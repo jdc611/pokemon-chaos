@@ -415,3 +415,9 @@ const u16 gMetatileAttributes_HallOfFame[] = INCBIN_U16("data/tilesets/secondary
 
 const u16 gMetatiles_ChaosRanch[] = INCBIN_U16("data/tilesets/secondary/chaos_ranch/metatiles.bin");
 const u16 gMetatileAttributes_ChaosRanch[] = INCBIN_U16("data/tilesets/secondary/chaos_ranch/metatile_attributes.bin");
+
+const u16 gMetatiles_ChimeraGreywake[] = INCBIN_U16("data/tilesets/primary/chimera_greywake/metatiles.bin");
+const u16 gMetatileAttributes_ChimeraGreywake[] = INCBIN_U16("data/tilesets/primary/chimera_greywake/metatile_attributes.bin");
+
+const u16 gMetatiles_ChimeraGreywakeSecondary[] = INCBIN_U16("data/tilesets/secondary/chimera_greywake/metatiles.bin");
+const u16 gMetatileAttributes_ChimeraGreywakeSecondary[] = INCBIN_U16("data/tilesets/secondary/chimera_greywake/metatile_attributes.bin");

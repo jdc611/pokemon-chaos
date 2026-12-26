@@ -1978,66 +1978,26 @@ static bool8 RunFieldCallback(void)
 extern EWRAM_DATA u8 gRunSetupStartRegion;
 extern EWRAM_DATA bool8 gDebugForceKantoNewGame;
 
-static void Task_QuickStartChooseStarter(u8 taskId)
-{
-    if (gPaletteFade.active || ArePlayerFieldControlsLocked())
-        return;
-    ScriptContext_SetupScript(EventScript_ChaosQuickStart);
-    DestroyTask(taskId);
-}
-
 void CB2_NewGame(void)
 {
-    const bool8 debugForceKanto = gDebugForceKantoNewGame;
-
     FieldClearVBlankHBlankCallbacks();
     StopMapMusic();
     ResetSafariZoneFlag_();
-    if (debugForceKanto)
-        NewGameInitDataKanto();
-    else
-        NewGameInitData();
+    NewGameInitDataKanto();
 
-    // Diagnostic path: after all destructive new-game initialization has
-    // completed, force the actual live save warp to Pallet again. This removes
-    // region-state handoff as a variable from the Start+Select test.
-    if (debugForceKanto)
-    {
-        // Quick start skips the intro, but uses Oak's physical starter balls.
-        VarSet(VAR_MAP_SCENE_PALLET_TOWN_OAK, 1);
-        VarSet(VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 2);
-        FlagClear(FLAG_HIDE_OAK_IN_HIS_LAB);
-        if (IsIronmonRun())
-        {
-            FlagClear(FLAG_HIDE_RIVAL_IN_LAB);
-            FlagClear(FLAG_BEAT_RIVAL_IN_OAKS_LAB);
-        }
-        else
-        {
-            FlagSet(FLAG_HIDE_RIVAL_IN_LAB);
-            FlagSet(FLAG_BEAT_RIVAL_IN_OAKS_LAB);
-        }
-        FlagClear(FLAG_HIDE_BULBASAUR_BALL);
-        FlagClear(FLAG_HIDE_CHARMANDER_BALL);
-        FlagClear(FLAG_HIDE_SQUIRTLE_BALL);
-        SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), MAP_NUM(MAP_PALLET_TOWN_PROFESSOR_OAKS_LAB), WARP_ID_NONE, 6, 5);
-        WarpIntoMap();
-        gRunSetupStartRegion = 1;
-        gDebugForceKantoNewGame = FALSE;
-    }
+    // Chimera starts in its original initiation hall, not a legacy story map.
+    SetWarpDestination(MAP_GROUP(MAP_CHIMERA_GREYWAKE), MAP_NUM(MAP_CHIMERA_GREYWAKE), WARP_ID_NONE, 8, 10);
+    WarpIntoMap();
+    VarSet(VAR_CHIMERA_STORY, 0);
+    FlagSet(FLAG_SYS_B_DASH);
+    gRunSetupStartRegion = 1;
+    gDebugForceKantoNewGame = FALSE;
 
     ResetInitialPlayerAvatarState();
     PlayTimeCounter_Start();
     ScriptContext_Init();
     UnlockPlayerFieldControls();
-    // Kanto starts directly in the Pallet Town bedroom.  This is already a
-    // fresh map load, so do not install a warp-return callback: that callback
-    // expects return-to-field fade state which does not exist after the intro.
-    // Let RunFieldCallback() take its normal NULL path (FieldCB_DefaultWarpExit).
-    if (IS_FRLG || debugForceKanto || gRunSetupStartRegion)
-        gFieldCallback = FieldCB_WarpExitFadeFromBlack;
-    else
-        gFieldCallback = ExecuteTruckSequence;
+    gFieldCallback = FieldCB_WarpExitFadeFromBlack;
     gFieldCallback2 = NULL;
     // The intro uses gMain.state for its own scene progression. DoMapLoadLoop
     // expects a fresh state machine. Emerald's stock intro happens to arrive
@@ -2047,8 +2007,7 @@ void CB2_NewGame(void)
     SetFieldVBlankCallback();
     SetMainCallback1(CB1_Overworld);
     SetMainCallback2(CB2_Overworld);
-    if (debugForceKanto)
-        CreateTask(Task_QuickStartChooseStarter, 20);
+    // The three Greywake terminals handle binding the starter.
 #if OW_USE_FAKE_RTC
     // Wall clock now track local time so we set it to 10AM to match initial wall clock time
     RtcCalcLocalTimeOffset(0, 10, 0, 0);

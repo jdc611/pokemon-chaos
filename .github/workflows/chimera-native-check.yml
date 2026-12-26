@@ -9,6 +9,12 @@ on:
       - 'src/data/pokemon/chimera_native*'
       - 'src/data/pokemon/species_info.h'
       - 'src/debug.c'
+      - 'src/overworld.c'
+      - 'src/new_game.c'
+      - 'src/data/tilesets/**'
+      - 'data/maps/ChimeraGreywake/**'
+      - 'data/layouts/ChimeraGreywake/**'
+      - 'data/tilesets/**'
       - 'src/battle_main.c'
       - 'src/main.c'
       - 'include/chimera_native.h'
@@ -38,4 +44,4 @@ jobs:
       - name: Compile only affected engine objects
         run: |
           # No music compilation, no link, and no ROM or binary artifacts.
-          make BUILD=firered -j2 build/firered/src/pokemon.o build/firered/src/debug.o build/firered/src/battle_main.o build/firered/src/main.o
+          make BUILD=firered -j2 build/firered/src/pokemon.o build/firered/src/debug.o build/firered/src/battle_main.o build/firered/src/main.o build/firered/src/overworld.o build/firered/src/new_game.o build/firered/src/tilesets.o build/firered/data/maps.o build/firered/data/map_events.o build/firered/data/event_scripts.o

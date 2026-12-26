@@ -205,6 +205,21 @@ void NewGameInitData(void)
     // state. Region selection must not depend on mutable setup EWRAM after this.
     const bool8 startInKanto = sForceKantoNewGame || gRunSetupStartRegion;
     const u8 selectedPlayerModel = gRunSetupPlayerModel;
+
+    // The old Chaos presets must not silently alter a Chimera campaign.
+    gRunSetupRandomizerEnabled = RUN_WILD_NORMAL;
+    gRunSetupStarterMode = RUN_STARTER_NORMAL;
+    gRunSetupFilterMode = RUN_FILTER_NONE;
+    gRunSetupFilterValue = 0;
+    gRunSetupBstMode = RUN_BST_OFF;
+    gRunSetupAbilityMode = RUN_ABILITIES_NORMAL;
+    gRunSetupDifficulty = RUN_DIFFICULTY_NORMAL;
+    gRunSetupMovesetMode = RUN_MOVESETS_NORMAL;
+    gRunSetupEvolutionMode = RUN_EVOLUTIONS_NORMAL;
+    gRunSetupItemRandomization = RUN_TOGGLE_OFF;
+    gRunSetupNuzlocke = FALSE;
+    gRunSetupEzCatch = FALSE;
+    gRunSetupCarePackages = FALSE;
 #if IS_FRLG
     u8 rivalName[PLAYER_NAME_LENGTH + 1];
 #endif

@@ -9336,6 +9336,19 @@
       "border_filepath": "data/layouts/ChaosPokemonRanch/border.bin",
       "blockdata_filepath": "data/layouts/ChaosPokemonRanch/map.bin",
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_CHIMERA_GREYWAKE",
+      "name": "ChimeraGreywake_Layout",
+      "width": 17,
+      "height": 13,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_ChimeraGreywake",
+      "secondary_tileset": "gTileset_ChimeraGreywakeSecondary",
+      "border_filepath": "data/layouts/ChimeraGreywake/border.bin",
+      "blockdata_filepath": "data/layouts/ChimeraGreywake/map.bin",
+      "layout_version": "frlg"
     }
   ]
 }

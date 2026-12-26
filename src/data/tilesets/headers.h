@@ -1550,3 +1550,15 @@ const struct Tileset gTileset_ChaosRanch = {
  .palettes=gTilesetPalettes_ChaosRanch, .metatiles=gMetatiles_ChaosRanch,
  .metatileAttributes=gMetatileAttributes_ChaosRanch, .callback=NULL,
 };
+
+const struct Tileset gTileset_ChimeraGreywake = {
+    .isCompressed = TRUE, .isSecondary = FALSE,
+    .tiles = gTilesetTiles_ChimeraGreywake, .palettes = gTilesetPalettes_ChimeraGreywake,
+    .metatiles = gMetatiles_ChimeraGreywake, .metatileAttributes = gMetatileAttributes_ChimeraGreywake, .callback = NULL,
+};
+
+const struct Tileset gTileset_ChimeraGreywakeSecondary = {
+    .isCompressed = TRUE, .isSecondary = TRUE,
+    .tiles = gTilesetTiles_ChimeraGreywakeSecondary, .palettes = gTilesetPalettes_ChimeraGreywakeSecondary,
+    .metatiles = gMetatiles_ChimeraGreywakeSecondary, .metatileAttributes = gMetatileAttributes_ChimeraGreywakeSecondary, .callback = NULL,
+};

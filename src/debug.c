@@ -5483,6 +5483,81 @@ static void ChimeraEndNativeBattle(void)
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
+// Story binding is separate from the reversible Battle Lab preview.
+bool32 ChimeraBindStarter(void)
+{
+    static const enum Species starters[] = { SPECIES_MORFEX, SPECIES_URSAROK, SPECIES_SOLRAITH };
+    struct Pokemon *mon = &gPlayerParty[0];
+    if (VarGet(VAR_CHIMERA_STORY) != 0 || CalculatePlayerPartyCount() != 0
+        || gSpecialVar_0x8004 >= ARRAY_COUNT(starters))
+        return FALSE;
+
+    CreateMon(mon, starters[gSpecialVar_0x8004], 5, Random32(), OTID_STRUCT_PLAYER_ID);
+    SetMonMoveSlot(mon, MOVE_BITE, 0);
+    SetMonMoveSlot(mon, MOVE_SWIFT, 1);
+    SetMonMoveSlot(mon, MOVE_PROTECT, 2);
+    SetMonMoveSlot(mon, MOVE_NONE, 3);
+    CalculatePlayerPartyCount();
+    FlagSet(FLAG_SYS_POKEMON_GET);
+    VarSet(VAR_CHIMERA_STORY, 1);
+    return TRUE;
+}
+
+bool32 ChimeraCanTrial(void)
+{
+    enum Species species = GetMonData(&gPlayerParty[0], MON_DATA_SPECIES);
+    return VarGet(VAR_CHIMERA_STORY) == 1 && CalculatePlayerPartyCount() == 1
+        && (species == SPECIES_MORFEX || species == SPECIES_URSAROK || species == SPECIES_SOLRAITH);
+}
+
+static void ChimeraEndInitiationTrial(void)
+{
+    if (gBattleOutcome == B_OUTCOME_WON)
+        VarSet(VAR_CHIMERA_STORY, 2);
+    HealPlayerParty();
+    ZeroEnemyPartyMons();
+    gChimeraNativeTestActive = FALSE;
+    gIsDebugBattle = FALSE;
+    SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+
+void ChimeraStartInitiationTrial(void)
+{
+    enum Species species = GetMonData(&gPlayerParty[0], MON_DATA_SPECIES);
+    HealPlayerParty();
+    ZeroEnemyPartyMons();
+    CreateMonWithIVs(&gEnemyParty[0], species, 3, Random32(), OTID_STRUCT_PRESET(12345), 8);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_BITE, 0);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_SWIFT, 1);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_NONE, 2);
+    SetMonMoveSlot(&gEnemyParty[0], MOVE_NONE, 3);
+    CalculateEnemyPartyCount();
+
+    sChimeraTestTrainer = sDebugTrainers[DIFFICULTY_NORMAL][DEBUG_TRAINER_AI];
+    memset(&sChimeraTestMon, 0, sizeof(sChimeraTestMon));
+    sChimeraTestMon.species = species;
+    sChimeraTestMon.lvl = 3;
+    sChimeraTestMon.moves[0] = MOVE_BITE;
+    sChimeraTestMon.moves[1] = MOVE_SWIFT;
+    sChimeraTestTrainer.party = &sChimeraTestMon;
+    sChimeraTestTrainer.partySize = 1;
+    sChimeraTestTrainer.battleType = TRAINER_BATTLE_TYPE_SINGLES;
+    sChimeraTestTrainer.aiFlags = AI_FLAG_BASIC_TRAINER;
+    memset(sChimeraTestTrainer.items, 0, sizeof(sChimeraTestTrainer.items));
+    StringCopy(sChimeraTestTrainer.trainerName, COMPOUND_STRING("Voss"));
+    InitTrainerBattleParameter();
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_NONE;
+    TRAINER_BATTLE_PARAM.opponentB = 0xFFFF;
+    gPartnerTrainerId = 0;
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    gDebugAIFlags = AI_FLAG_BASIC_TRAINER;
+    gChimeraNativeTestActive = TRUE;
+    gIsDebugBattle = TRUE;
+    gBattleEnvironment = BattleSetup_GetEnvironmentId();
+    BattleSetup_StartTrainerBattle_Debug();
+    gMain.savedCallback = ChimeraEndInitiationTrial;
+}
+
 static void DebugAction_ChimeraBattle(u8 taskId, const void *params)
 {
     const enum Species species = *(const enum Species *)params;

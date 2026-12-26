@@ -3063,3 +3063,43 @@ const u16 gTilesetPalettes_ChaosRanch[][16] =
  INCGFX_U16("data/tilesets/secondary/chaos_ranch/palettes/14.pal", ".gbapal"),
  INCGFX_U16("data/tilesets/secondary/chaos_ranch/palettes/15.pal", ".gbapal"),
 };
+
+const u32 gTilesetTiles_ChimeraGreywake[] = INCGFX_U32("data/tilesets/primary/chimera_greywake/tiles.png", ".4bpp.fastSmol");
+const u16 gTilesetPalettes_ChimeraGreywake[][16] = {
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+};
+
+const u32 gTilesetTiles_ChimeraGreywakeSecondary[] = INCGFX_U32("data/tilesets/secondary/chimera_greywake/tiles.png", ".4bpp.fastSmol");
+const u16 gTilesetPalettes_ChimeraGreywakeSecondary[][16] = {
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/primary/chimera_greywake/palettes/00.pal", ".gbapal"),
+};
