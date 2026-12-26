@@ -17,10 +17,10 @@ Path("src/chimera_silent_audio.c").write_text(r'''
 const struct ToneData voicegroup_dummy = {0};
 struct ToneData gCryTable[1] = {0};
 struct ToneData gCryTable_Reverse[1] = {0};
-static u8 sEndTrack[] = {0xB1};
-static struct SongHeader sSilentSong = {
+static const u8 sEndTrack[] = {0xB1};
+static const struct SongHeader sSilentSong = {
     .trackCount = 1, .blockCount = 0, .priority = 0, .reverb = 0,
-    .tone = (struct ToneData *)&voicegroup_dummy, .part = {sEndTrack},
+    .tone = (struct ToneData *)&voicegroup_dummy, .part = {(u8 *)sEndTrack},
 };
 static struct MusicPlayerTrack sTracks[4];
 const struct MusicPlayer gMPlayTable[] = {
@@ -30,7 +30,7 @@ const struct MusicPlayer gMPlayTable[] = {
     { .info = &gMPlayInfo_SE3, .track = &sTracks[3], .numTracks = 1 },
 };
 const struct Song gSongTable[1024] = {
-    [0 ... 1023] = { .header = &sSilentSong, .ms = 0, .me = 0 },
+    [0 ... 1023] = { .header = (struct SongHeader *)&sSilentSong, .ms = 0, .me = 0 },
 };
 ''')
 p=Path("src/m4a.c")
@@ -50,8 +50,8 @@ s=s.replace(a,a+"\n    if (mplayInfo == NULL)\n        return;")
 p.write_text(s)
 p=Path("src/sound.c")
 s=p.read_text()
-a="void PlayCryInternal(enum Species species, s8 pan, s8 volume, u8 priority, u8 mode)\\n{"
+a="void PlayCryInternal(enum Species species, s8 pan, s8 volume, u8 priority, u8 mode)\n{"
 assert a in s
-s=s.replace(a,a+"\\n    gMPlay_PokemonCry = &gPokemonCryMusicPlayers[0];\\n    return;")
+s=s.replace(a,a+"\n    gMPlay_PokemonCry = &gPokemonCryMusicPlayers[0];\n    return;")
 p.write_text(s)
 print("Silent audio inputs generated; no music or sample assets present.")
