@@ -1,0 +1,42 @@
+name: Chimera native silent link and smoke check
+on:
+  push:
+    branches: [project-chimera]
+    paths:
+      - 'chimera_game/native/prepare_silent_build.py'
+      - '.github/workflows/chimera-native-link.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  link-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /*
+            !/sound/
+          sparse-checkout-cone-mode: false
+      - name: Native tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3 python3-pil
+      - name: Prepare silent native build
+        run: python3 chimera_game/native/prepare_silent_build.py
+      - name: Link native engine
+        run: make BUILD=firered -j2 rom
+      - name: Verify linked binary without publishing it
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          roms=list(Path('.').glob('*.gba'))
+          assert len(roms)==1, roms
+          raw=roms[0].read_bytes()
+          assert 192 < len(raw) <= 32*1024*1024
+          assert (-(sum(raw[0xa0:0xbd])+0x19)&255)==raw[0xbd]
+          print('Native ROM linked:', roms[0].name, len(raw), hashlib.sha256(raw).hexdigest())
+          PY
+          # This is a public source repository; never publish a ROM or binary artifact.
