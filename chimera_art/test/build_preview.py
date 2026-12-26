@@ -38,6 +38,7 @@ frames=[]
 lings=[
  ('001-morfex','MORFEX','ENERGY BLADES',('PSYCHIC','PSYCHIC / FIGHT'),([90,85,110,75,90,50],[90,115,75,75,70,75]),('#b791fa','#57dcf2')),
  ('002-ursarok','URSAROK','OOZE ARMOR',('NORMAL','POISON / STEEL'),([95,110,85,45,75,90],[95,120,100,45,80,60]),('#9dacb9','#a9ea37')),
+ ('003-solraith','SOLRAITH','DIVINE RADIANCE',('GHOST','GHOST / FAIRY'),([70,40,60,125,110,95],[70,40,60,110,140,80]),('#c8b9e9','#f4d179')),
 ]
 for folder,name,mod_name,types,stats,colors in lings:
  ASSET=ROOT/'lings'/folder
@@ -73,7 +74,7 @@ for folder,name,mod_name,types,stats,colors in lings:
      y=54+i*11
      txt(d,(127,y),label,8,'#d8e2f0',True)
      d.rectangle((157,y+2,211,y+6),fill='#121d30')
-     d.rectangle((157,y+2,157+(v*54//130),y+6),fill=accent)
+     d.rectangle((157,y+2,157+(v*54//(140 if name=="SOLRAITH" else 130)),y+6),fill=accent)
      d.text((233,y),str(v),font=font(8,True),fill='white',anchor='rt')
     txt(d,(127,124),'TOTAL 500',8,'#d8e2f0',True)
    d.rectangle((0,136,239,159),fill='#10182b')
@@ -91,7 +92,7 @@ for folder,name,mod_name,types,stats,colors in lings:
 for index,frm in enumerate(frames):
  words=struct.unpack('<38400H',frm)
  (OUT/f'frame{index}.rle').write_bytes(rle(words))
-# A tiny original ARM-mode GBA viewer uses four uncompressed pages.
+# A tiny original ARM-mode GBA viewer uses twelve uncompressed pages.
 # Minimal ARM encoder, no external toolchain.
 ops=[];labels={};branches=[];literals=[]
 def emit(x): ops.append(x)
@@ -121,7 +122,7 @@ label('release');ldrh(0,6);andi(0,0,7);cmp(0,7);jump('release',1)
 label('press');ldrh(0,6);andi(0,0,7);cmp(0,7);jump('press',0)
 tst(0,1);jump('button_b',1);eori(4,4,1);jump('render')
 label('button_b');tst(0,2);jump('button_select',1);eori(4,4,2);jump('render')
-label('button_select');eori(4,4,4);jump('render')
+label('button_select');dp(4,4,4,4);tst(4,8);jump('render',0);tst(4,4);jump('render',0);dp(2,4,4,12);jump('render')
 # literal pool follows code; then pointer table and page data
 code_offset=0xc0
 poolpos=len(ops)
@@ -143,7 +144,7 @@ rom+=struct.pack('<%dI'%len(ops),*ops)
 assert len(rom)==tablepos
 rom+=struct.pack('<%dI'%len(frames),*[0x08000000+framepos+i*76800 for i in range(len(frames))])
 rom+=b''.join(frames)
-(OUT/'Project_Chimera_Ling_Test_002.gba').write_bytes(rom)
+(OUT/'Project_Chimera_Ling_Test_003.gba').write_bytes(rom)
 assert (sum(rom[0xa0:0xbe])+0x19)%256==0
 # Test each packed frame reconstructs exact original pixels.
 for i,frm in enumerate(frames):
@@ -151,4 +152,5 @@ for i,frm in enumerate(frames):
  reconstructed=[]
  for n,v in zip(data[::2],data[1::2]): reconstructed.extend([v]*n)
  assert struct.pack('<38400H',*reconstructed)==frm
-print('Built',len(rom),'bytes; eight RGB555 screens verified.')
+print('Built',len(rom),'bytes; twelve RGB555 screens verified.')
+

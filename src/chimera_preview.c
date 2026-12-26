@@ -10,7 +10,11 @@ static const u16 sFrame4[] = INCBIN_U16("chimera_art/test/frame4.rle");
 static const u16 sFrame5[] = INCBIN_U16("chimera_art/test/frame5.rle");
 static const u16 sFrame6[] = INCBIN_U16("chimera_art/test/frame6.rle");
 static const u16 sFrame7[] = INCBIN_U16("chimera_art/test/frame7.rle");
-static const u16 *const sFrames[] = {sFrame0, sFrame1, sFrame2, sFrame3, sFrame4, sFrame5, sFrame6, sFrame7};
+static const u16 sFrame8[] = INCBIN_U16("chimera_art/test/frame8.rle");
+static const u16 sFrame9[] = INCBIN_U16("chimera_art/test/frame9.rle");
+static const u16 sFrame10[] = INCBIN_U16("chimera_art/test/frame10.rle");
+static const u16 sFrame11[] = INCBIN_U16("chimera_art/test/frame11.rle");
+static const u16 *const sFrames[] = {sFrame0, sFrame1, sFrame2, sFrame3, sFrame4, sFrame5, sFrame6, sFrame7, sFrame8, sFrame9, sFrame10, sFrame11};
 
 void ChimeraPreview(void);
 
@@ -56,7 +60,8 @@ void ChimeraPreview(void)
         else if (pressed & 2)
             page ^= 2;
         else if (pressed & 4)
-            page ^= 4;
+            page = (page + 4) % 12;
         DrawPreview(page);
     }
 }
+
