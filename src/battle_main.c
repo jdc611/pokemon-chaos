@@ -82,6 +82,7 @@
 #include "constants/trainers.h"
 #include "constants/weather.h"
 #include "cable_club.h"
+#include "chimera_native.h"
 
 extern const struct BgTemplate gBattleBgTemplates[];
 extern const struct WindowTemplate *const gBattleWindowTemplates[];
@@ -1731,10 +1732,56 @@ static void CB2_HandleStartMultiBattle(void)
     }
 }
 
+// Apply idle movement only to the OAM snapshot, never to lasting sprite state.
+// This avoids interfering with native animations and controller callbacks.
+static void BuildChimeraNativeOam(void)
+{
+    s8 shifts[MAX_BATTLERS_COUNT] = {0};
+    const s8 breath[] = {0, 0, -1, -1, -1, 0, 0, 0};
+    const s8 hover[] = {0, -1, -2, -3, -3, -2, -1, 0};
+    const u32 phase = (gMain.vblankCounter1 >> 3) & 7;
+
+    if (gChimeraNativeTestActive && !gAnimScriptActive && gAnimVisualTaskCount == 0)
+    {
+        for (u32 i = 0; i < gBattlersCount; ++i)
+        {
+            const u8 id = gBattlerSpriteIds[i];
+            if (id >= MAX_SPRITES || gBattleMons[i].hp == 0)
+                continue;
+            struct Sprite *sprite = &gSprites[id];
+            if (!sprite->inUse || sprite->invisible || sprite->callback != SpriteCallbackDummy
+             || sprite->x2 != 0 || sprite->y2 != 0)
+                continue;
+            switch (gBattleMons[i].species)
+            {
+            case SPECIES_MORFEX:
+            case SPECIES_MORFEX_MOD_TEST:
+                shifts[i] = breath[phase];
+                break;
+            case SPECIES_URSAROK:
+            case SPECIES_URSAROK_MOD_TEST:
+                shifts[i] = breath[(phase + 2) & 7];
+                break;
+            case SPECIES_SOLRAITH:
+            case SPECIES_SOLRAITH_MOD_TEST:
+                shifts[i] = hover[phase];
+                break;
+            default:
+                break;
+            }
+            sprite->y2 += shifts[i];
+        }
+    }
+    BuildOamBuffer();
+    for (u32 i = 0; i < gBattlersCount; ++i)
+        if (shifts[i] != 0)
+            gSprites[gBattlerSpriteIds[i]].y2 -= shifts[i];
+}
+
 void BattleMainCB2(void)
 {
     AnimateSprites();
-    BuildOamBuffer();
+    BuildChimeraNativeOam();
     RunTextPrinters();
     UpdatePaletteFade();
     RunTasks();

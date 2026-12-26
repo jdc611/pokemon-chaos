@@ -79,6 +79,8 @@
 #include "battle_partner.h"
 #include "starter_choose.h"
 #include "caps.h"
+#include "chimera_native.h"
+#include "constants/moves.h"
 
 enum FollowerNPCCreateDebugMenu
 {
@@ -328,6 +330,11 @@ static void DebugAction_Party_ClearPokerus(u8 taskId);
 static void DebugAction_Party_ClearParty(u8 taskId);
 static void DebugAction_Party_SetParty(u8 taskId);
 static void DebugAction_Party_BattleSingle(u8 taskId);
+static void DebugAction_ChimeraBattle(u8 taskId, const void *params);
+EWRAM_DATA bool8 gChimeraNativeTestActive = FALSE;
+static EWRAM_DATA struct Pokemon sChimeraPartyBackup[PARTY_SIZE] = {0};
+static EWRAM_DATA struct Trainer sChimeraTestTrainer = {0};
+static EWRAM_DATA struct TrainerMon sChimeraTestMon = {0};
 
 static void DebugAction_Trainers_SwitchDoublesFlag(u8 taskId);
 static void DebugAction_Trainers_SetRematch(u8 taskId);
@@ -1189,8 +1196,20 @@ static const struct DebugMenuOption sChaosDebugDiagnostics[] =
     { NULL }
 };
 
+static const struct DebugMenuOption sChimeraNativeBattles[] =
+{
+    { COMPOUND_STRING("Morfex Base"), DebugAction_ChimeraBattle, &(const enum Species){SPECIES_MORFEX} },
+    { COMPOUND_STRING("Morfex Mod"), DebugAction_ChimeraBattle, &(const enum Species){SPECIES_MORFEX_MOD_TEST} },
+    { COMPOUND_STRING("Ursarok Base"), DebugAction_ChimeraBattle, &(const enum Species){SPECIES_URSAROK} },
+    { COMPOUND_STRING("Ursarok Mod"), DebugAction_ChimeraBattle, &(const enum Species){SPECIES_URSAROK_MOD_TEST} },
+    { COMPOUND_STRING("Solraith Base"), DebugAction_ChimeraBattle, &(const enum Species){SPECIES_SOLRAITH} },
+    { COMPOUND_STRING("Solraith Mod"), DebugAction_ChimeraBattle, &(const enum Species){SPECIES_SOLRAITH_MOD_TEST} },
+    { NULL }
+};
+
 static const struct DebugMenuOption sDebugMenu_Actions_Main[] __attribute__((unused)) =
 {
+    { COMPOUND_STRING("Chimera Battle Lab"), DebugAction_OpenSubMenu, sChimeraNativeBattles },
     { COMPOUND_STRING("Kanto Warps"), DebugAction_OpenSubMenu, sDebugMenu_Actions_KantoWarps },
     { COMPOUND_STRING("Battle Tests"), DebugAction_OpenSubMenu, sChaosDebugBattles },
     { COMPOUND_STRING("Test Supplies"), DebugAction_OpenSubMenu, sChaosDebugSupplies },
@@ -5399,6 +5418,8 @@ const struct Trainer sDebugTrainers[DIFFICULTY_COUNT][DEBUG_TRAINERS_COUNT] =
 
 const struct Trainer* GetDebugAiTrainer(void)
 {
+    if (gChimeraNativeTestActive)
+        return &sChimeraTestTrainer;
     return &sDebugTrainers[DIFFICULTY_NORMAL][DEBUG_TRAINER_AI];
 }
 
@@ -5447,6 +5468,68 @@ static void DebugAction_Party_BattleSingle(u8 taskId)
     gBattleEnvironment = BattleSetup_GetEnvironmentId();
     CalculateEnemyPartyCount();
     BattleSetup_StartTrainerBattle_Debug();
+    Debug_DestroyMenu_Full(taskId);
+}
+
+// The normal debug battle setup is reused, but the return callback restores the party.
+// Use a disposable test save: this is a rendering/combat lab, not a progression event.
+static void ChimeraEndNativeBattle(void)
+{
+    memcpy(gParties[B_TRAINER_PLAYER], sChimeraPartyBackup, sizeof(sChimeraPartyBackup));
+    CalculatePlayerPartyCount();
+    gChimeraNativeTestActive = FALSE;
+    gIsDebugBattle = FALSE;
+    ZeroEnemyPartyMons();
+    SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+
+static void DebugAction_ChimeraBattle(u8 taskId, const void *params)
+{
+    const enum Species species = *(const enum Species *)params;
+    static const enum Move testMoves[MAX_MON_MOVES] =
+    {
+        MOVE_AERIAL_ACE, MOVE_SHADOW_BALL, MOVE_PSYBEAM, MOVE_PROTECT
+    };
+    memcpy(sChimeraPartyBackup, gParties[B_TRAINER_PLAYER], sizeof(sChimeraPartyBackup));
+    ZeroPlayerPartyMons();
+    ZeroEnemyPartyMons();
+
+    // Both sides use the same test variant: front and back are visible together.
+    CreateMonWithIVs(&gParties[B_TRAINER_PLAYER][0], species, 25, 0, OTID_STRUCT_PLAYER_ID, 15);
+    CreateMonWithIVs(&gParties[B_TRAINER_OPPONENT_A][0], species, 25, 0, OTID_STRUCT_PRESET(12345), 15);
+    for (u32 i = 0; i < MAX_MON_MOVES; ++i)
+    {
+        SetMonMoveSlot(&gParties[B_TRAINER_PLAYER][0], testMoves[i], i);
+        SetMonMoveSlot(&gParties[B_TRAINER_OPPONENT_A][0], testMoves[i], i);
+    }
+    CalculatePlayerPartyCount();
+    CalculateEnemyPartyCount();
+
+    // Reuse the engine's debug trainer renderer and AI without using a story trainer.
+    sChimeraTestTrainer = sDebugTrainers[DIFFICULTY_NORMAL][DEBUG_TRAINER_AI];
+    memset(&sChimeraTestMon, 0, sizeof(sChimeraTestMon));
+    sChimeraTestMon.species = species;
+    sChimeraTestMon.lvl = 25;
+    for (u32 i = 0; i < MAX_MON_MOVES; ++i)
+        sChimeraTestMon.moves[i] = testMoves[i];
+    sChimeraTestTrainer.party = &sChimeraTestMon;
+    sChimeraTestTrainer.partySize = 1;
+    sChimeraTestTrainer.battleType = TRAINER_BATTLE_TYPE_SINGLES;
+    sChimeraTestTrainer.aiFlags = AI_FLAG_BASIC_TRAINER;
+    memset(sChimeraTestTrainer.items, 0, sizeof(sChimeraTestTrainer.items));
+    StringCopy(sChimeraTestTrainer.trainerName, COMPOUND_STRING("Warden"));
+
+    InitTrainerBattleParameter();
+    TRAINER_BATTLE_PARAM.opponentA = TRAINER_NONE;
+    TRAINER_BATTLE_PARAM.opponentB = 0xFFFF;
+    gPartnerTrainerId = 0;
+    gBattleTypeFlags = BATTLE_TYPE_TRAINER;
+    gDebugAIFlags = AI_FLAG_BASIC_TRAINER;
+    gChimeraNativeTestActive = TRUE;
+    gIsDebugBattle = TRUE;
+    gBattleEnvironment = BattleSetup_GetEnvironmentId();
+    BattleSetup_StartTrainerBattle_Debug();
+    gMain.savedCallback = ChimeraEndNativeBattle;
     Debug_DestroyMenu_Full(taskId);
 }
 

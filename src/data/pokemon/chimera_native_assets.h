@@ -1,0 +1,25 @@
+// Native 4bpp images; generated from approved original artwork.
+static const u32 sChimeraFront_Morfex_base[] = INCGFX_U32("graphics/chimera/morfex_base/anim_front.png", ".4bpp.smol");
+static const u32 sChimeraBack_Morfex_base[] = INCGFX_U32("graphics/chimera/morfex_base/back.png", ".4bpp.smol");
+static const u16 sChimeraPalette_Morfex_base[] = INCGFX_U16("graphics/chimera/morfex_base/normal.pal", ".gbapal");
+static const u8 sChimeraIcon_Morfex_base[] = INCGFX_U8("graphics/chimera/morfex_base/icon.png", ".4bpp");
+static const u32 sChimeraFront_Morfex_mod[] = INCGFX_U32("graphics/chimera/morfex_mod/anim_front.png", ".4bpp.smol");
+static const u32 sChimeraBack_Morfex_mod[] = INCGFX_U32("graphics/chimera/morfex_mod/back.png", ".4bpp.smol");
+static const u16 sChimeraPalette_Morfex_mod[] = INCGFX_U16("graphics/chimera/morfex_mod/normal.pal", ".gbapal");
+static const u8 sChimeraIcon_Morfex_mod[] = INCGFX_U8("graphics/chimera/morfex_mod/icon.png", ".4bpp");
+static const u32 sChimeraFront_Ursarok_base[] = INCGFX_U32("graphics/chimera/ursarok_base/anim_front.png", ".4bpp.smol");
+static const u32 sChimeraBack_Ursarok_base[] = INCGFX_U32("graphics/chimera/ursarok_base/back.png", ".4bpp.smol");
+static const u16 sChimeraPalette_Ursarok_base[] = INCGFX_U16("graphics/chimera/ursarok_base/normal.pal", ".gbapal");
+static const u8 sChimeraIcon_Ursarok_base[] = INCGFX_U8("graphics/chimera/ursarok_base/icon.png", ".4bpp");
+static const u32 sChimeraFront_Ursarok_mod[] = INCGFX_U32("graphics/chimera/ursarok_mod/anim_front.png", ".4bpp.smol");
+static const u32 sChimeraBack_Ursarok_mod[] = INCGFX_U32("graphics/chimera/ursarok_mod/back.png", ".4bpp.smol");
+static const u16 sChimeraPalette_Ursarok_mod[] = INCGFX_U16("graphics/chimera/ursarok_mod/normal.pal", ".gbapal");
+static const u8 sChimeraIcon_Ursarok_mod[] = INCGFX_U8("graphics/chimera/ursarok_mod/icon.png", ".4bpp");
+static const u32 sChimeraFront_Solraith_base[] = INCGFX_U32("graphics/chimera/solraith_base/anim_front.png", ".4bpp.smol");
+static const u32 sChimeraBack_Solraith_base[] = INCGFX_U32("graphics/chimera/solraith_base/back.png", ".4bpp.smol");
+static const u16 sChimeraPalette_Solraith_base[] = INCGFX_U16("graphics/chimera/solraith_base/normal.pal", ".gbapal");
+static const u8 sChimeraIcon_Solraith_base[] = INCGFX_U8("graphics/chimera/solraith_base/icon.png", ".4bpp");
+static const u32 sChimeraFront_Solraith_mod[] = INCGFX_U32("graphics/chimera/solraith_mod/anim_front.png", ".4bpp.smol");
+static const u32 sChimeraBack_Solraith_mod[] = INCGFX_U32("graphics/chimera/solraith_mod/back.png", ".4bpp.smol");
+static const u16 sChimeraPalette_Solraith_mod[] = INCGFX_U16("graphics/chimera/solraith_mod/normal.pal", ".gbapal");
+static const u8 sChimeraIcon_Solraith_mod[] = INCGFX_U8("graphics/chimera/solraith_mod/icon.png", ".4bpp");
