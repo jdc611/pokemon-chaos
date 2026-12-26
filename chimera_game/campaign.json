@@ -1,0 +1,38 @@
+{
+ "title":"Project Chimera",
+ "campaign":"The Quiet Signal",
+ "status":"Story and encounter blueprint; only Greywake Yard, Glassfen Crossing and East Relay are playable in Chapter 001.",
+ "setting":"Asterreach is a network of settlements divided by abandoned resonance infrastructure. Wardens cross the frontier with a single bonded Ling. Lings are not collected; bonding is a lifelong mutual choice.",
+ "characters":[
+  {"name":"Maelin Voss","role":"Keeper of Greywake","arc":"Retired field Warden who trains recruits. Protective to a fault; learns to trust the new generation."},
+  {"name":"Renn Calder","role":"Fellow trainee","arc":"Competitive, loyal friend. Chases recognition until his partnership forces him to value restraint."},
+  {"name":"Nia Sable","role":"Survey technician and Warden","arc":"Tracks the quiet signal. Practical and funny; skeptical of the relay authority."},
+  {"name":"Iven Rook","role":"Canal guide","arc":"Maintains ferries and rescue posts. Offers aid instead of a formal challenge."},
+  {"name":"Tessa Vale","role":"Director of the Lattice Commission","arc":"Believes a controlled system is the only way to keep settlements alive. The danger is institutional, not a cartoon villain."},
+  {"name":"Orrin Quell","role":"Independent engineer","arc":"Former Commission engineer; understands the buried stations, but conceals the original design failure."},
+  {"name":"Sera Venn","role":"Warden marshal","arc":"Initially follows Commission protocol. Can become an ally after seeing contradictory evidence."}
+ ],
+ "chapters":[
+  {"id":1,"name":"The Silent Trail","areas":["Greywake Yard","Glassfen Crossing","East Relay"],"story":"The protagonist bonds with a Ling, earns a license and investigates an abruptly silent relay. The restored station answers with a pattern that was never part of its protocol.","objective":"License and restore relay","trials":[{"handler":"Renn Calder","ling":4,"level":1},{"handler":"Nia Sable","ling":5,"level":2},{"handler":"Maelin Voss","ling":6,"level":3}],"dialogue":["Voss: Your Ling is not equipment. Listen when it refuses.","Nia: That isn't a transmission. It's a reply."]},
+  {"id":2,"name":"Below the Floodline","areas":["Brackwater Docks","Floodline Tunnels","Tern's Watch"],"story":"A surge disrupts the canals. The player helps ferry crews and follows the reply through obsolete maintenance channels; the pattern appears associated with Lings displaced by the stations.","objective":"Restore crossings and recover field logs","trials":[{"handler":"Iven Rook","ling":7,"level":5},{"handler":"Warden Pell","ling":8,"level":7},{"handler":"Renn Calder","ling":4,"level":9}],"dialogue":["Rook: A rescue is worth more than a clean record.","Renn: Fine. We can settle the score when everyone gets home."]},
+  {"id":3,"name":"The Sleeping Grid","areas":["Ironreach Market","Cinder Steps","Hush Foundry"],"story":"Quell reveals the original lattice was designed to translate the Lings' resonance, not harvest it. Recent modifications have turned translation into extraction.","objective":"Locate the old design and shut down an unsafe conduit","trials":[{"handler":"Mechanic Suri","ling":9,"level":12},{"handler":"Marshal Sera Venn","ling":10,"level":15},{"handler":"Orrin Quell","ling":11,"level":17}],"dialogue":["Quell: The machine worked. What we asked it to do was the problem."]},
+  {"id":4,"name":"The Broken Accord","areas":["Auric Hollow","Whiteglass Archive","Crown Cableway"],"story":"Nia leads a search through the Commission archive. Vale's emergency measures were imposed after the first failed winter. The choice is not whether people need power, but whether the current method can continue.","objective":"Obtain proof and present it to local councils","trials":[{"handler":"Archivist Lio","ling":12,"level":21},{"handler":"Warden Esme","ling":13,"level":23},{"handler":"Nia Sable","ling":5,"level":26}],"dialogue":["Nia: Don't give them a speech. Give them something they can check."]},
+  {"id":5,"name":"An Answer in the Dark","areas":["Ashen Rise","The Still Observatory","Riven Bridge"],"story":"The quiet signal comes from a collective of stranded Lings. Their message is an attempt to coordinate a return, but a surge threatens to sever the network. Renn and Voss assist in evacuations.","objective":"Hold the frontier routes and establish a safe resonance path","trials":[{"handler":"Renn Calder","ling":4,"level":30},{"handler":"Warden Den","ling":14,"level":34},{"handler":"Marshal Sera Venn","ling":10,"level":37}],"dialogue":["Voss: You don't have to win every fight. You have to get them through."]},
+  {"id":6,"name":"The Last Relay","areas":["Commission Spire","The Confluence","Greywake Return"],"story":"Vale must be convinced to authorize a new resonance protocol before an uncontrolled shutdown. The final challenge is a Warden trial testing whether the player's bond can stabilize the transition. The story concludes with Lings returning and Wardens building a voluntary network.","objective":"Stabilize the confluence; return home","trials":[{"handler":"Tessa Vale","ling":15,"level":42},{"handler":"Orrin Quell","ling":11,"level":45},{"handler":"Maelin Voss","ling":6,"level":48}],"dialogue":["Vale: If you are wrong, the lights go out.","Voss: Then we keep the lights on together."] }
+ ],
+ "placeholder_roster":[
+  {"id":4,"name":"Ling 004","role":"rival's mobile partner","status":"unassigned art and final stats"},
+  {"id":5,"name":"Ling 005","role":"survey specialist","status":"unassigned art and final stats"},
+  {"id":6,"name":"Ling 006","role":"Keeper's enduring partner","status":"unassigned art and final stats"},
+  {"id":7,"name":"Ling 007","role":"canal rescue specialist","status":"placeholder"},
+  {"id":8,"name":"Ling 008","role":"defensive gate Warden","status":"placeholder"},
+  {"id":9,"name":"Ling 009","role":"industrial striker","status":"placeholder"},
+  {"id":10,"name":"Ling 010","role":"marshal's versatile partner","status":"placeholder"},
+  {"id":11,"name":"Ling 011","role":"technical specialist","status":"placeholder"},
+  {"id":12,"name":"Ling 012","role":"archive guardian","status":"placeholder"},
+  {"id":13,"name":"Ling 013","role":"aerial traversal specialist","status":"placeholder"},
+  {"id":14,"name":"Ling 014","role":"frontier endurance","status":"placeholder"},
+  {"id":15,"name":"Ling 015","role":"director's partner","status":"placeholder"}
+ ],
+ "encounter_rule":"Each named handler uses precisely one Ling. Returning characters retain that partner and gain different builds across progression. Placeholder IDs are permanent assignment slots, not final design names."
+}

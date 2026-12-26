@@ -1,0 +1,394 @@
+{
+  "revision": 1,
+  "project": "Project Chimera",
+  "partners": [
+    {
+      "id": 1,
+      "name": "Morfex",
+      "standard_types": [
+        "Psychic"
+      ],
+      "modified_types": [
+        "Psychic",
+        "Fighting"
+      ],
+      "base_stats": [
+        90,
+        85,
+        110,
+        75,
+        90,
+        50
+      ],
+      "modified_stats": [
+        90,
+        115,
+        75,
+        75,
+        70,
+        75
+      ],
+      "mod": "Energy Blades",
+      "starter_moves": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ursarok",
+      "standard_types": [
+        "Normal"
+      ],
+      "modified_types": [
+        "Poison",
+        "Steel"
+      ],
+      "base_stats": [
+        95,
+        110,
+        85,
+        45,
+        75,
+        90
+      ],
+      "modified_stats": [
+        95,
+        120,
+        100,
+        45,
+        80,
+        60
+      ],
+      "mod": "Ooze Armor",
+      "starter_moves": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Solraith",
+      "standard_types": [
+        "Ghost"
+      ],
+      "modified_types": [
+        "Ghost",
+        "Fairy"
+      ],
+      "base_stats": [
+        70,
+        40,
+        60,
+        125,
+        110,
+        95
+      ],
+      "modified_stats": [
+        70,
+        40,
+        60,
+        110,
+        140,
+        80
+      ],
+      "mod": "Divine Radiance",
+      "starter_moves": [
+        3,
+        1
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": 0,
+      "name": "Impact",
+      "type": "Normal",
+      "category": "physical",
+      "power": 24,
+      "accuracy": 100,
+      "tags": [
+        "punch",
+        "contact",
+        "strike"
+      ],
+      "tier": "common",
+      "min_offer_level": 1
+    },
+    {
+      "id": 1,
+      "name": "Mind Spike",
+      "type": "Psychic",
+      "category": "special",
+      "power": 22,
+      "accuracy": 100,
+      "tags": [
+        "pulse",
+        "projectile"
+      ],
+      "tier": "common",
+      "min_offer_level": 1
+    },
+    {
+      "id": 2,
+      "name": "Claw Rake",
+      "type": "Normal",
+      "category": "physical",
+      "power": 25,
+      "accuracy": 100,
+      "tags": [
+        "slash",
+        "contact"
+      ],
+      "tier": "common",
+      "min_offer_level": 1
+    },
+    {
+      "id": 3,
+      "name": "Wisp Volley",
+      "type": "Ghost",
+      "category": "special",
+      "power": 24,
+      "accuracy": 100,
+      "tags": [
+        "projectile",
+        "spectral"
+      ],
+      "tier": "common",
+      "min_offer_level": 1
+    },
+    {
+      "id": 4,
+      "name": "Arc Cutter",
+      "type": "Fighting",
+      "category": "physical",
+      "power": 31,
+      "accuracy": 100,
+      "tags": [
+        "slash",
+        "energy",
+        "contact"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 5,
+      "name": "Venom Jab",
+      "type": "Poison",
+      "category": "physical",
+      "power": 28,
+      "accuracy": 100,
+      "tags": [
+        "punch",
+        "venom",
+        "contact"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 6,
+      "name": "Lumen Burst",
+      "type": "Fairy",
+      "category": "special",
+      "power": 30,
+      "accuracy": 100,
+      "tags": [
+        "pulse",
+        "radiant",
+        "energy"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 7,
+      "name": "Graviton Beam",
+      "type": "Psychic",
+      "category": "special",
+      "power": 34,
+      "accuracy": 100,
+      "tags": [
+        "beam",
+        "energy"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 8,
+      "name": "Riftfall",
+      "type": "Ghost",
+      "category": "special",
+      "power": 50,
+      "accuracy": 100,
+      "tags": [
+        "field",
+        "spectral",
+        "energy"
+      ],
+      "tier": "epic",
+      "min_offer_level": 2
+    },
+    {
+      "id": 9,
+      "name": "Tremor Fist",
+      "type": "Fighting",
+      "category": "physical",
+      "power": 32,
+      "accuracy": 100,
+      "tags": [
+        "punch",
+        "contact",
+        "strike"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 10,
+      "name": "Echo Lance",
+      "type": "Ghost",
+      "category": "special",
+      "power": 32,
+      "accuracy": 100,
+      "tags": [
+        "projectile",
+        "spectral"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 11,
+      "name": "Steel Break",
+      "type": "Steel",
+      "category": "physical",
+      "power": 32,
+      "accuracy": 100,
+      "tags": [
+        "strike",
+        "contact"
+      ],
+      "tier": "uncommon",
+      "min_offer_level": 2
+    },
+    {
+      "id": 12,
+      "name": "Phase Cleave",
+      "type": "Ghost",
+      "category": "physical",
+      "power": 37,
+      "accuracy": 100,
+      "tags": [
+        "slash",
+        "contact",
+        "spectral"
+      ],
+      "tier": "rare",
+      "min_offer_level": 3
+    },
+    {
+      "id": 13,
+      "name": "Toxin Rush",
+      "type": "Poison",
+      "category": "physical",
+      "power": 36,
+      "accuracy": 100,
+      "tags": [
+        "punch",
+        "contact",
+        "venom"
+      ],
+      "tier": "rare",
+      "min_offer_level": 3
+    },
+    {
+      "id": 14,
+      "name": "Corona Ray",
+      "type": "Fairy",
+      "category": "special",
+      "power": 38,
+      "accuracy": 100,
+      "tags": [
+        "beam",
+        "radiant",
+        "energy"
+      ],
+      "tier": "rare",
+      "min_offer_level": 3
+    },
+    {
+      "id": 15,
+      "name": "Rift Spear",
+      "type": "Psychic",
+      "category": "special",
+      "power": 39,
+      "accuracy": 100,
+      "tags": [
+        "projectile",
+        "energy"
+      ],
+      "tier": "rare",
+      "min_offer_level": 3
+    }
+  ],
+  "modifiers": [
+    {
+      "id": "keen_edge",
+      "name": "Keen Edge",
+      "source": "ability",
+      "match_any": [
+        "slash"
+      ],
+      "damage_multiplier": 1.25
+    },
+    {
+      "id": "iron_knuckle",
+      "name": "Iron Knuckle",
+      "source": "ability",
+      "match_any": [
+        "punch"
+      ],
+      "damage_multiplier": 1.25
+    },
+    {
+      "id": "radiant_core",
+      "name": "Radiant Core",
+      "source": "ability",
+      "match_any": [
+        "radiant"
+      ],
+      "damage_multiplier": 1.25
+    },
+    {
+      "id": "conductor",
+      "name": "Conductor",
+      "source": "equipment",
+      "match_any": [
+        "beam",
+        "pulse"
+      ],
+      "damage_multiplier": 1.15
+    },
+    {
+      "id": "venom_cell",
+      "name": "Venom Cell",
+      "source": "equipment",
+      "match_any": [
+        "venom"
+      ],
+      "damage_multiplier": 1.15
+    }
+  ],
+  "design": {
+    "level_move_choices": [
+      2,
+      3
+    ],
+    "epic_early_probability": "1/128 per offer",
+    "mod_unlock": "random between first and second victories in chapter prototype",
+    "tag_rule": "Each modifier applies once per move if any required tag matches; type, contact and category are separate. Proposed boosts are not active in chapter prototype."
+  }
+}
