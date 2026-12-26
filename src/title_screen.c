@@ -63,9 +63,9 @@ static void SpriteCB_PokemonLogoShine(struct Sprite *sprite);
 static const u16 sUnusedUnknownPal[] = INCGFX_U16("graphics/title_screen/unused.pal", ".gbapal");
 
 // Approved Chaos full-screen title artwork.
-static const u32 sChaosTitleGfx[] = INCGFX_U32("graphics/title_screen/chaos_title.png", ".4bpp.smol");
-static const u32 sChaosTitleTilemap[] = INCGFX_U32("graphics/title_screen/chaos_title.bin", ".smolTM");
-static const u16 sChaosTitlePal[] = INCGFX_U16("graphics/title_screen/chaos_title.png", ".gbapal");
+static const u32 sChaosTitleGfx[] = INCGFX_U32("graphics/title_screen/chimera_title.png", ".4bpp.smol");
+static const u32 sChaosTitleTilemap[] = INCGFX_U32("graphics/title_screen/chimera_title.bin", ".smolTM");
+static const u16 sChaosTitlePal[] = INCGFX_U16("graphics/title_screen/chimera_title.png", ".gbapal");
 static const u32 sTitleScreenLogoShineGfx[] = INCGFX_U32("graphics/title_screen/logo_shine.png", ".4bpp.smol");
 static const u32 sTitleScreenCloudsGfx[] = INCGFX_U32("graphics/title_screen/clouds.png", ".4bpp.smol");
 

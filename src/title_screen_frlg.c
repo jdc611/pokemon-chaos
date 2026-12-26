@@ -385,9 +385,9 @@ static const u32 *const sUnused_Tilemaps[] = {
 // Approved full-screen Chaos artwork; keep particles outside the central logo.
 #define CHAOS_STAR_TAG 3100
 #define CHAOS_WARM_STAR_TAG 3101
-static const u32 sChaosTitleGfx[] = INCGFX_U32("graphics/title_screen/chaos_title.png", ".4bpp.smol");
-static const u32 sChaosTitleMap[] = INCGFX_U32("graphics/title_screen/chaos_title.bin", ".smolTM");
-static const u16 sChaosTitlePal[] = INCGFX_U16("graphics/title_screen/chaos_title.png", ".gbapal");
+static const u32 sChaosTitleGfx[] = INCGFX_U32("graphics/title_screen/chimera_title.png", ".4bpp.smol");
+static const u32 sChaosTitleMap[] = INCGFX_U32("graphics/title_screen/chimera_title.bin", ".smolTM");
+static const u16 sChaosTitlePal[] = INCGFX_U16("graphics/title_screen/chimera_title.png", ".gbapal");
 static const struct BgTemplate sChaosTitleBg[] = {
     { .bg = 0, .charBaseIndex = 0, .mapBaseIndex = 28, .screenSize = 0, .paletteMode = 0, .priority = 1 },
 };
@@ -445,9 +445,9 @@ static void Task_ChaosTitleInput(u8 taskId)
         SetMainCallback2(CB2_FadeOutTransitionToResetRtcScreen);
     else if (JOY_HELD(KEYSTROKE_BERRY_FIX) == KEYSTROKE_BERRY_FIX)
         SetMainCallback2(CB2_FadeOutTransitionToBerryFix);
-    else if ((QUICKSTART && JOY_NEW(SELECT_BUTTON)) || JOY_NEW(A_BUTTON | START_BUTTON))
+    else if (JOY_NEW(SELECT_BUTTON) || JOY_NEW(A_BUTTON | START_BUTTON))
     {
-        gTasks[taskId].data[0] = QUICKSTART && JOY_NEW(SELECT_BUTTON) ? 2 : 1;
+        gTasks[taskId].data[0] = JOY_NEW(SELECT_BUTTON) ? 2 : 1;
         FadeOutBGM(4);
         BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
     }

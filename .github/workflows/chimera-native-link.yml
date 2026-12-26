@@ -4,6 +4,9 @@ on:
     branches: [project-chimera]
     paths:
       - 'chimera_game/native/prepare_silent_build.py'
+      - 'graphics/title_screen/chimera_title.*'
+      - 'src/title_screen*.c'
+      - 'src/main_menu.c'
       - '.github/workflows/chimera-native-link.yml'
   workflow_dispatch:
 permissions:
@@ -26,7 +29,7 @@ jobs:
       - name: Prepare silent native build
         run: python3 chimera_game/native/prepare_silent_build.py
       - name: Link native engine
-        run: make BUILD=firered -j2 rom
+        run: make BUILD=firered TITLE=CHIMERA GAME_CODE=CHIM -j2 rom
       - name: Verify linked binary without publishing it
         run: |
           python3 - <<'PY'

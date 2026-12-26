@@ -2132,7 +2132,13 @@ static void RunSetup_StartForFireRed(bool8 quickStart)
 #if IS_FRLG
         StringCopy(gSaveBlock1Ptr->rivalName, COMPOUND_STRING("BLUE"));
 #endif
-        sRunSetupPage = RUN_SETUP_PAGE_RANDOMIZER;
+        // Chimera test shortcut: bypass legacy Chaos setup and load Greywake.
+        StringCopy(gSaveBlock2Ptr->playerName, COMPOUND_STRING("WARDEN"));
+        gRunSetupWorldSeed = sRunSetupSeed;
+        gRunSetupSeedIsCustom = FALSE;
+        gRunSetupMinimalGrindingMode = FALSE;
+        SetMainCallback2(CB2_NewGame);
+        return;
     }
     CB2_RunSetup_Init();
 }
