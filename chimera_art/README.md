@@ -1,14 +1,10 @@
 # Project Chimera artwork library
 
-Keep original art and derived assets together by Ling, separate from engine-specific generated graphics.
+Original Ling artwork preserved separately from game engine assets.
 
-## Layout
+- `lings/001-morfex/master/` — original approved reference JPEG.
+- `lings/001-morfex/battle/` — four approved 64×64 indexed PNGs.
+- `lings/001-morfex/portraits/` — two 112×112 portraits.
+- `test/` — RGB555 preview screens, generator and controls.
 
-- `lings/001-morfex/master/` — original reference and approved clean sprite sheet.
-- `lings/001-morfex/battle/` — base_front.png, base_back.png, mod_front.png, mod_back.png; 64×64 indexed PNG, 15 visible colors plus transparency.
-- `lings/001-morfex/portraits/` — base.png and mod.png; target 112×112 pending engine validation.
-- `lings/001-morfex/previews/` — enlarged nearest-neighbor previews.
-
-Use the same layout for future Lings. Preserve master art unchanged; derive game assets from it. One signature modification per Ling; no evolution. Keep engine integration separate and verify palettes and in-game rendering before release.
-
-Morfex: Bulwark base; Energy Blades modification. Artwork files pending import.
+Morfex: base Bulwark appearance; signature Energy Blades modification. No evolution. The visual test is separate from combat mechanics; actual partner integration and gameplay are pending.

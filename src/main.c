@@ -89,8 +89,11 @@ void EnableVCountIntrAtLine150(void);
 
 #define B_START_SELECT (B_BUTTON | START_BUTTON | SELECT_BUTTON)
 
+extern void ChimeraPreview(void);
+
 void AgbMain(void)
 {
+    ChimeraPreview(); // Project Chimera visual test; START continues normal boot.
     *(vu16 *)BG_PLTT = RGB_WHITE; // Set the backdrop to white on startup
     InitGpuRegManager();
     REG_WAITCNT = WAITCNT_PREFETCH_ENABLE
