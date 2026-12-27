@@ -13,8 +13,10 @@ enum { BB_ITEM_NONE, BB_STANCE_BAND, BB_FOCUS_LENS, BB_GUARD_CLASP, BB_MOMENTUM_
 enum { BB_OK, BB_INVALID, BB_LOCKED, BB_PENDING, BB_FULL };
 enum { BB_EVENT_WAVE=1, BB_EVENT_BARRIER=2, BB_EVENT_MISS=4, BB_EVENT_GUARD=8, BB_EVENT_FAINT=16, BB_EVENT_HEAL=32, BB_EVENT_RESOLVE=64 };
 enum { BB_MAX_LEVEL=50, BB_SLOTS=4, BB_MOVE_COUNT=48, BB_SAVE_BYTES=128, BB_CAMPAIGN_SAVE_BYTES=4+1+4+4*BB_SAVE_BYTES+4 };
-typedef struct { const char *name; uint8_t type, category, power, accuracy, min_level, rarity, species; uint16_t tags; } BBMove;
-typedef struct { const char *name,*mod; uint16_t stats[BB_STATS]; int8_t delta[BB_STATS]; uint8_t type[2],mod_type[2],ability,mod_ability; } BBSpecies;
+typedef char BBRosterFitsMoveMask[(BB_SPECIES_COUNT<=64)?1:-1];
+typedef char BBMovesFitLearnedMask[(BB_MOVE_COUNT<=64)?1:-1];
+typedef struct { const char *name; uint8_t type, category, power, accuracy, min_level, rarity; uint64_t species; uint16_t tags; } BBMove;
+typedef struct { const char *name,*mod; uint16_t stats[BB_STATS]; int8_t delta[BB_STATS]; uint8_t type[2],mod_type[2],ability,mod_ability,starter_attack,starter_secondary; } BBSpecies;
 typedef struct {
  uint32_t seed,identity; uint64_t learned,bond_events;
  uint16_t xp,hp; int8_t variance[BB_STATS];

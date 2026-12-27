@@ -16,8 +16,11 @@ unlocks an existing accessory early.
 
 Capabilities are data-driven in field.c, not tied to battle typing or to map
 scripts. A future species can reuse a capability or add another one by extending
-the capability enum/table and site data. The larger roster still requires the
-normal battle data, move pools, palettes and sprite changes.
+the capability enum/table and site data. The starter list pages automatically and the move eligibility mask supports up
+to 64 species. Starter move slots are species data, and sprite/palette packing
+reads ordered asset folders. Adding partners still requires normal battle data,
+move pools, palettes and four original sprites. The separate learned-move mask
+currently supports up to 64 distinct moves.
 
 The native maps use the existing original Greywake tileset with newly authored
 16x16 terrain, humanoid markers, doors and field obstacles. They are simple

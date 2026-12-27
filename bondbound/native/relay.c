@@ -18,7 +18,7 @@ void relay_input(BBRelay *r,unsigned k){
  BBPartner *p=&r->c.player; BBOffer o;unsigned choice;
  if(r->screen==R_EXIT)return;
  if(r->screen==R_ERROR){if(k&R_B)rscreen(r,R_EXIT);return;}
- if(r->screen==R_CHOOSE){r->cursor=rnext(r->cursor,6,k);if(k&R_B)rscreen(r,R_EXIT);else if(k&R_A){bb_campaign_init(&r->c,r->rng,r->cursor);r->dirty=1;rscreen(r,R_HUB);}return;}
+ if(r->screen==R_CHOOSE){r->cursor=rnext(r->cursor,BB_SPECIES_COUNT,k);if(k&R_B)rscreen(r,R_EXIT);else if(k&R_A){bb_campaign_init(&r->c,r->rng,r->cursor);r->dirty=1;rscreen(r,R_HUB);}return;}
  if(r->screen==R_BATTLE){
   r->cursor=rnext(r->cursor,4,k);
   if((k&(R_LEFT|R_RIGHT))&&r->e.battle.count[1]==2)r->target^=1;

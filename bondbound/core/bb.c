@@ -2,15 +2,15 @@
 #include <string.h>
 /* Prototype numbers: independently authored, deliberately configurable. */
 const BBSpecies bb_species[BB_SPECIES_COUNT]={
- {"Morfex","Energy Blades",{90,85,110,75,90,50},{0,30,-35,0,-20,25},{BB_MIND,BB_NONE},{BB_MIND,BB_FIGHT},BB_BULWARK,BB_EDGE},
- {"Ursarok","Ooze Armor",{95,110,85,45,75,90},{0,10,15,0,5,-30},{BB_NORMAL,BB_NONE},{BB_POISON,BB_STEEL},BB_INSTINCT,BB_VENOM},
- {"Solraith","Divine Radiance",{70,40,60,125,110,95},{0,0,0,-15,30,-15},{BB_GHOST,BB_NONE},{BB_GHOST,BB_FAIRY},BB_SPECTRAL,BB_RADIANCE},
- {"Tiderook","Tidal Barrier",{90,80,95,95,90,50},{0,0,0,0,0,0},{BB_WATER,BB_DRAGON},{BB_WATER,BB_DRAGON},BB_TIDAL_WAVE,BB_TIDAL_BARRIER},
- {"Veyrion","Overcharge",{70,75,70,110,70,105},{0,0,-15,20,-15,10},{BB_ELECTRIC,BB_FLYING},{BB_ELECTRIC,BB_FLYING},BB_STORM,BB_OVERCHARGE},
- {"Cindervex","Inferno Cannons",{75,120,75,75,65,90},{0,-45,0,45,0,0},{BB_FIRE,BB_BUG},{BB_FIRE,BB_BUG},BB_EMBER,BB_CANNON},
+ {"Morfex","Energy Blades",{90,85,110,75,90,50},{0,30,-35,0,-20,25},{BB_MIND,BB_NONE},{BB_MIND,BB_FIGHT},BB_BULWARK,BB_EDGE,4,2},
+ {"Ursarok","Ooze Armor",{95,110,85,45,75,90},{0,10,15,0,5,-30},{BB_NORMAL,BB_NONE},{BB_POISON,BB_STEEL},BB_INSTINCT,BB_VENOM,6,4},
+ {"Solraith","Divine Radiance",{70,40,60,125,110,95},{0,0,0,-15,30,-15},{BB_GHOST,BB_NONE},{BB_GHOST,BB_FAIRY},BB_SPECTRAL,BB_RADIANCE,7,2},
+ {"Tiderook","Tidal Barrier",{90,80,95,95,90,50},{0,0,0,0,0,0},{BB_WATER,BB_DRAGON},{BB_WATER,BB_DRAGON},BB_TIDAL_WAVE,BB_TIDAL_BARRIER,8,2},
+ {"Veyrion","Overcharge",{70,75,70,110,70,105},{0,0,-15,20,-15,10},{BB_ELECTRIC,BB_FLYING},{BB_ELECTRIC,BB_FLYING},BB_STORM,BB_OVERCHARGE,10,2},
+ {"Cindervex","Inferno Cannons",{75,120,75,75,65,90},{0,-45,0,45,0,0},{BB_FIRE,BB_BUG},{BB_FIRE,BB_BUG},BB_EMBER,BB_CANNON,12,2},
 };
-#define ALL 63
-#define S(x) (1u<<(x))
+#define ALL UINT64_MAX
+#define S(x) (UINT64_C(1)<<(x))
 #define M(n,t,c,p,a,l,r,s,f) {n,t,c,p,a,l,r,s,f}
 const BBMove bb_moves[BB_MOVE_COUNT]={
  M("None",0,0,0,0,0,0,0,0),
@@ -89,9 +89,9 @@ int bb_init(BBPartner *p,uint32_t seed,uint32_t id,uint8_t species){
  for(unsigned i=0;i<10;i++){unsigned a=1+bb_random(&r)%5,b=1+bb_random(&r)%5;
   if(a!=b&&p->variance[a]<(int)(bb_species[species].stats[a]*3/100)&&p->variance[b]>-(int)(bb_species[species].stats[b]*3/100)){p->variance[a]++;p->variance[b]--;}}
  p->mod_unlock_level=9+bb_random(&r)%8;p->next_move_level=7;
- p->moves[0]=1;p->moves[1]=species==BB_URSAROK?4:2;p->moves[2]=3;p->learned=(1ull<<1)|(1ull<<p->moves[1])|(1ull<<3);
+ p->moves[0]=1;p->moves[1]=bb_species[species].starter_secondary;p->moves[2]=3;p->learned=(1ull<<1)|(1ull<<p->moves[1])|(1ull<<3);
  /* Type-matched starter attack, never an empty/ineffective initial loadout. */
- unsigned m=species==BB_MORFEX?4:species==BB_URSAROK?6:species==BB_SOLRAITH?7:species==BB_TIDEROOK?8:species==BB_VEYRION?10:12;
+ unsigned m=bb_species[species].starter_attack;
  p->moves[3]=m;p->learned|=1ull<<m;p->hp=bb_stat(p,BB_HP);return BB_OK;
 }
 unsigned bb_training_left(const BBPartner *p){unsigned n=p->level/5;for(unsigned i=0;i<BB_STATS;i++){if(p->training[i]>n)return 0;n-=p->training[i];}return n;}
@@ -108,7 +108,7 @@ int bb_move_offer(const BBPartner *p,BBOffer *out){
  unsigned milestone=p->next_move_level;
  for(unsigned j=0;j<2;j++){unsigned candidates[BB_MOVE_COUNT],weights[BB_MOVE_COUNT],count=0,total=0;
   unsigned rare=bb_random(&r)%1000,epic=rare<(milestone<20?5u:milestone*2u);
-  for(unsigned m=1;m<BB_MOVE_COUNT;m++){const BBMove *v=&bb_moves[m];if(has_move(p,m)||!(v->species&(1u<<p->species))||(j&&m==out->move[0]))continue;
+  for(unsigned m=1;m<BB_MOVE_COUNT;m++){const BBMove *v=&bb_moves[m];if(has_move(p,m)||!(v->species&(UINT64_C(1)<<p->species))||(j&&m==out->move[0]))continue;
    if((v->rarity==3&&!epic)||(v->min_level>milestone&&!(v->rarity==3&&epic)))continue;
    unsigned w=v->rarity==3?10000:v->rarity==2?2:v->rarity==1?4:8;
    if(j&&v->category!=bb_moves[out->move[0]].category)w*=2;

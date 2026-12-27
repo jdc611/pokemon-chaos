@@ -28,7 +28,7 @@ static void moveinfo(unsigned m,int x,int y){if(m>=BB_MOVE_COUNT)return;const BB
 void relay_draw(const BBRelay *r,uint8_t *frame,uint16_t *palette,const uint8_t *sprites,unsigned tick){
  rf=frame;rp=palette;ra=sprites;const uint16_t ui[]={0x0842,0x10a5,0x1ce8,0x254b,0x356c,0x7fff,0x53df,0x43d0,0x35df}; memcpy(rp,ui,sizeof(ui));memset(rf,1,240*160);rect(0,0,240,20,0);rect(0,20,240,1,6);label(8,7,"BONDBOUND",6);label(145,7,"PARTNER LINK",5);rect(0,147,240,13,0);
  const BBPartner *p=&r->c.player;BBOffer o;
- if(r->screen==R_CHOOSE){BBPartner q;bb_init(&q,r->rng,1,r->cursor);label(8,25,"CHOOSE YOUR PARTNER",5);for(unsigned i=0;i<6;i++)line(40+i*15,bb_species[i].name,r->cursor==i);sprite(&q,0,160,40,0);typing(&q,155,112);for(unsigned i=0;i<BB_FIELD_COUNT;i++)if(bb_field_skills(&q)&(1u<<i)){label(144,136,bb_field_names[i],7);break;}label(8,151,"A BOND   B BACK",6);return;}
+ if(r->screen==R_CHOOSE){BBPartner q;bb_init(&q,r->rng,1,r->cursor);label(8,25,"CHOOSE YOUR PARTNER",5);unsigned start=(r->cursor/6)*6;for(unsigned i=start;i<BB_SPECIES_COUNT&&i<start+6;i++)line(40+(i-start)*15,bb_species[i].name,r->cursor==i);sprite(&q,0,160,40,0);typing(&q,155,112);for(unsigned i=0;i<BB_FIELD_COUNT;i++)if(bb_field_skills(&q)&(1u<<i)){label(144,136,bb_field_names[i],7);break;}label(8,151,"A BOND   B BACK",6);return;}
  if(r->screen==R_ERROR){label(8,40,"SAVE COULD NOT BE READ",8);label(8,56,"NO PROGRESS WAS OVERWRITTEN",5);label(8,151,"B RETURN",5);return;}
  if(r->screen==R_BATTLE){const BBBattle *b=&r->e.battle;rect(0,21,240,91,3);
   for(unsigned s=0;s<2;s++)for(unsigned i=0;i<b->count[s];i++){int x=b->count[s]==2?(s?119+57*i:1+57*i):(s?164:17);int y=s?31:44;fighter(&b->side[s][i],!s,x,y,s*2+i,tick,s&&i==r->target);}

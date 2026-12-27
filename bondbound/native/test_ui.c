@@ -2,12 +2,12 @@
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
-static uint8_t frame[240*160], sprites[49152];
+static uint8_t frame[240*160], sprites[BB_SPECIES_COUNT*4*2048];
 static uint16_t palette[256];
 static void draw(BBRelay *r){relay_draw(r,frame,palette,sprites,1);}
 int main(void){
  FILE *f=fopen("bondbound/native/sprites.bin","rb");assert(f&&fread(sprites,1,sizeof sprites,f)==sizeof sprites);fclose(f);
- for(unsigned seed=1;seed<=64;seed++)for(unsigned starter=0;starter<6;starter++){
+ for(unsigned seed=1;seed<=64;seed++)for(unsigned starter=0;starter<BB_SPECIES_COUNT;starter++){
   BBRelay r;uint8_t save[132]={0};relay_open(&r,save,seed);assert(r.screen==R_CHOOSE);draw(&r);
   for(unsigned i=0;i<starter;i++)relay_input(&r,R_DOWN);
   relay_input(&r,R_A);assert(r.c.player.species==starter&&r.c.player.hp>0);
