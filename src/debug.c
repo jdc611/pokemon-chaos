@@ -5483,6 +5483,40 @@ static void ChimeraEndNativeBattle(void)
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
+// Bondbound's introductory kits are deliberately small and species-specific.
+static void ChimeraGetInitialMoves(enum Species species, enum Move moves[MAX_MON_MOVES])
+{
+    switch (species)
+    {
+    case SPECIES_MORFEX:
+        moves[0] = MOVE_CONFUSION;
+        moves[1] = MOVE_METAL_CLAW;
+        break;
+    case SPECIES_URSAROK:
+        moves[0] = MOVE_SCRATCH;
+        moves[1] = MOVE_BITE;
+        break;
+    case SPECIES_SOLRAITH:
+        moves[0] = MOVE_HEX;
+        moves[1] = MOVE_CONFUSION;
+        break;
+    default:
+        moves[0] = MOVE_BITE;
+        moves[1] = MOVE_SWIFT;
+        break;
+    }
+    moves[2] = MOVE_PROTECT;
+    moves[3] = MOVE_NONE;
+}
+
+static void ChimeraSetInitialMoves(struct Pokemon *mon)
+{
+    enum Move moves[MAX_MON_MOVES];
+    ChimeraGetInitialMoves(GetMonData(mon, MON_DATA_SPECIES), moves);
+    for (u32 i = 0; i < MAX_MON_MOVES; i++)
+        SetMonMoveSlot(mon, moves[i], i);
+}
+
 // Story binding is separate from the reversible Battle Lab preview.
 bool32 ChimeraBindStarter(void)
 {
@@ -5492,11 +5526,8 @@ bool32 ChimeraBindStarter(void)
         || gSpecialVar_0x8004 >= ARRAY_COUNT(starters))
         return FALSE;
 
-    CreateMon(mon, starters[gSpecialVar_0x8004], 5, Random32(), OTID_STRUCT_PLAYER_ID);
-    SetMonMoveSlot(mon, MOVE_BITE, 0);
-    SetMonMoveSlot(mon, MOVE_SWIFT, 1);
-    SetMonMoveSlot(mon, MOVE_PROTECT, 2);
-    SetMonMoveSlot(mon, MOVE_NONE, 3);
+    CreateMonWithIVs(mon, starters[gSpecialVar_0x8004], 5, Random32(), OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
+    ChimeraSetInitialMoves(mon);
     CalculatePlayerPartyCount();
     FlagSet(FLAG_SYS_POKEMON_GET);
     VarSet(VAR_CHIMERA_STORY, 1);
@@ -5523,12 +5554,29 @@ static void ChimeraEndInitiationTrial(void)
 
 void ChimeraStartInitiationTrial(void)
 {
-    enum Species species = GetMonData(&gPlayerParty[0], MON_DATA_SPECIES);
+    struct Pokemon *mon = &gPlayerParty[0];
+    enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+    enum Move moves[MAX_MON_MOVES];
+    ChimeraGetInitialMoves(species, moves);
+
+    // Repair a starter created by Playtest 001 if its stats were never initialized.
+    if (GetMonData(mon, MON_DATA_MAX_HP) == 0)
+    {
+        SetBoxMonIVs(&mon->box, USE_RANDOM_IVS);
+        CalculateMonStats(mon);
+    }
+    // Migrate only the exact provisional kit, not moves chosen by the player.
+    if (GetMonData(mon, MON_DATA_MOVE1) == MOVE_BITE
+        && GetMonData(mon, MON_DATA_MOVE2) == MOVE_SWIFT
+        && GetMonData(mon, MON_DATA_MOVE3) == MOVE_PROTECT
+        && GetMonData(mon, MON_DATA_MOVE4) == MOVE_NONE)
+        ChimeraSetInitialMoves(mon);
+
     HealPlayerParty();
     ZeroEnemyPartyMons();
     CreateMonWithIVs(&gEnemyParty[0], species, 3, Random32(), OTID_STRUCT_PRESET(12345), 8);
-    SetMonMoveSlot(&gEnemyParty[0], MOVE_BITE, 0);
-    SetMonMoveSlot(&gEnemyParty[0], MOVE_SWIFT, 1);
+    SetMonMoveSlot(&gEnemyParty[0], moves[0], 0);
+    SetMonMoveSlot(&gEnemyParty[0], moves[1], 1);
     SetMonMoveSlot(&gEnemyParty[0], MOVE_NONE, 2);
     SetMonMoveSlot(&gEnemyParty[0], MOVE_NONE, 3);
     CalculateEnemyPartyCount();
@@ -5537,8 +5585,8 @@ void ChimeraStartInitiationTrial(void)
     memset(&sChimeraTestMon, 0, sizeof(sChimeraTestMon));
     sChimeraTestMon.species = species;
     sChimeraTestMon.lvl = 3;
-    sChimeraTestMon.moves[0] = MOVE_BITE;
-    sChimeraTestMon.moves[1] = MOVE_SWIFT;
+    sChimeraTestMon.moves[0] = moves[0];
+    sChimeraTestMon.moves[1] = moves[1];
     sChimeraTestTrainer.party = &sChimeraTestMon;
     sChimeraTestTrainer.partySize = 1;
     sChimeraTestTrainer.battleType = TRAINER_BATTLE_TYPE_SINGLES;

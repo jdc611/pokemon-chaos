@@ -36,7 +36,11 @@ void AssignUsableGimmicks(void)
 // Returns whether a battler is able to use a gimmick. Checks consumption and gimmick specific functions.
 bool32 CanActivateGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
-    return gGimmicksInfo[gimmick].CanActivate != NULL && gGimmicksInfo[gimmick].CanActivate(battler);
+    // Bondbound: no inherited battle transformations or special super-moves.
+    // Future bond abilities will be implemented explicitly, not through this gate.
+    (void)battler;
+    (void)gimmick;
+    return FALSE;
 }
 
 // Returns whether the player has a gimmick selected while in the move selection menu.
@@ -65,22 +69,8 @@ enum Gimmick GetActiveGimmick(enum BattlerId battler)
 // Returns whether a trainer mon is intended to use an unrestrictive gimmick via .useGimmick (i.e Tera).
 bool32 ShouldTrainerBattlerUseGimmick(enum BattlerId battler, enum Gimmick gimmick)
 {
-    // There are no trainer party settings in battles, but the AI needs to know which gimmick to use.
-    #if TESTING
-    return gimmick == TestRunner_Battle_GetChosenGimmick(GetBattlerTrainer(battler), gBattlerPartyIndexes[battler]);
-    #else
-    // The player can bypass these checks because they can choose through the controller.
-    if (IsOnPlayerSide(battler) && !((gBattleTypeFlags & BATTLE_TYPE_MULTI) && GetBattlerPosition(battler) == B_POSITION_PLAYER_RIGHT))
-        return TRUE;
-
-    // When reading trainer party data, we load invalid values in struct Pokemon to indicate the gimmick should not be used
-    struct Pokemon *mon = GetBattlerMon(battler);
-    if (gimmick == GIMMICK_TERA && GetMonData(mon, MON_DATA_TERA_TYPE) != TYPE_MYSTERY)
-        return TRUE;
-    if (gimmick == GIMMICK_DYNAMAX && GetMonData(mon, MON_DATA_DYNAMAX_LEVEL) != BLOCK_AI_DYNAMAX)
-        return TRUE;
-    #endif
-
+    (void)battler;
+    (void)gimmick;
     return FALSE;
 }
 
