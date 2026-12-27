@@ -1267,7 +1267,11 @@ struct SaveBlock1
     /*0x2E28*/ OldMan oldMan;
     /*0x2e64*/ struct DewfordTrend dewfordTrends[SAVED_TRENDS_COUNT];
     /*0x2e90*/ struct ContestWinner contestWinners[NUM_CONTEST_WINNERS]; // see CONTEST_WINNER_*
-    /*0x3030*/ struct DayCare daycare;
+    /*0x3030*/ union
+    {
+        struct DayCare daycare; // legacy layout only; breeding is disabled in Bondbound
+        u8 bondboundRelaySave[132];
+    };
 #if FREE_LINK_BATTLE_RECORDS == FALSE
     /*0x3150*/ struct LinkBattleRecords linkBattleRecords;
 #endif //FREE_LINK_BATTLE_RECORDS
@@ -1309,8 +1313,6 @@ struct SaveBlock1
     struct DaycareMon route5DayCareMon;
 #endif
     u8 chaosObservedSpeciesLow[116];
-    // Original Bondbound relay persistence; append to preserve older field offsets.
-    u8 bondboundRelaySave[132];
     // sizeof: 0x3???
 };
 

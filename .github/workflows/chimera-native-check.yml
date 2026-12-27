@@ -6,6 +6,7 @@ on:
     paths:
       - 'bondbound/**'
       - 'src/bondbound_relay.c'
+      - 'src/daycare.c'
       - 'include/global.h'
       - 'data/specials.inc'
       - 'graphics/chimera/**'
@@ -53,4 +54,4 @@ jobs:
       - name: Compile only affected engine objects
         run: |
           # No music compilation, no link, and no ROM or binary artifacts.
-          make BUILD=firered -j2 build/firered/src/bondbound_relay.o build/firered/src/save.o build/firered/src/pokemon.o build/firered/src/debug.o build/firered/src/battle_main.o build/firered/src/main.o build/firered/src/overworld.o build/firered/src/new_game.o build/firered/src/tilesets.o build/firered/data/maps.o build/firered/data/map_events.o build/firered/data/event_scripts.o
+          make BUILD=firered -j2 build/firered/src/bondbound_relay.o build/firered/src/save.o build/firered/src/daycare.o build/firered/src/pokemon.o build/firered/src/debug.o build/firered/src/battle_main.o build/firered/src/main.o build/firered/src/overworld.o build/firered/src/new_game.o build/firered/src/tilesets.o build/firered/data/maps.o build/firered/data/map_events.o build/firered/data/event_scripts.o
