@@ -1,4 +1,5 @@
 #include "relay_draw.h"
+#include "../world/field.h"
 #include <string.h>
 /* Small original 5x7 display lettering. Each column stores seven pixels. */
 static const uint8_t letters[36][5]={
@@ -12,7 +13,7 @@ static const uint8_t letters[36][5]={
 static const char *const types[]={"","Normal","Mind","Fight","Poison","Steel","Ghost","Fairy","Water","Dragon","Electric","Flying","Fire","Bug"};
 static const char *const abilities[]={"","Bulwark","Edge","Instinct","Venom","Spectral","Radiance","Tidal Wave","Tidal Barrier","Storm","Overcharge","Ember","Cannon"};
 static const char *const statnames[]={"HP","Attack","Defense","Sp.Attack","Sp.Defense","Speed"};
-static const char *const hub[]={"Continue story","Partner build","New move choice","Learned moves","Instincts","Accessory","Practice battle","Return to Greywake"};
+static const char *const hub[]={"Continue story","Partner build","New move choice","Learned moves","Instincts","Accessory","Practice battle","Return to field"};
 static uint8_t *rf;
 static uint16_t *rp;
 static const uint8_t *ra;
@@ -25,9 +26,9 @@ static void typing(const BBPartner *p,int x,int y){label(x,y,types[bb_type(p,0)]
 static void fighter(const BBFighter *f,int back,int x,int y,unsigned slot,unsigned tick,int selected){if(selected)rect(x,y-9,64,2,6);label(x,y-7,bb_species[f->partner->species].name,5);rect(x,y+1,60,3,2);rect(x,y+1,60*f->hp/f->max_hp,3,7);if(f->hp)sprite(f->partner,back,x,y+5-(tick%2),slot);else label(x+6,y+30,"DOWN",8);}
 static void moveinfo(unsigned m,int x,int y){if(m>=BB_MOVE_COUNT)return;const BBMove *v=&bb_moves[m];label(x,y,v->name,6);label(x,y+10,types[v->type],5);label(x,y+20,v->category==BB_PHYSICAL?"Physical":v->category==BB_SPECIAL?"Special":"Status",5);label(x,y+30,"Power",5);num(x+40,y+30,v->power,6);label(x,y+40,"Acc",5);num(x+40,y+40,v->accuracy,6);const char *tag[]={"Contact","Slash","Punch","Bite","Projectile","Sound","Heal","Guard","Priority","Multi-hit","Slow","Recoil"};int py=y+51;for(unsigned i=0;i<12;i++)if(v->tags&(1u<<i)){if(py>138)break;label(x,py,tag[i],7);py+=9;}}
 void relay_draw(const BBRelay *r,uint8_t *frame,uint16_t *palette,const uint8_t *sprites,unsigned tick){
- rf=frame;rp=palette;ra=sprites;const uint16_t ui[]={0x0842,0x10a5,0x1ce8,0x254b,0x356c,0x7fff,0x53df,0x43d0,0x35df}; memcpy(rp,ui,sizeof(ui));memset(rf,1,240*160);rect(0,0,240,20,0);rect(0,20,240,1,6);label(8,7,"BONDBOUND",6);label(145,7,"GREYWAKE RELAY",5);rect(0,147,240,13,0);
+ rf=frame;rp=palette;ra=sprites;const uint16_t ui[]={0x0842,0x10a5,0x1ce8,0x254b,0x356c,0x7fff,0x53df,0x43d0,0x35df}; memcpy(rp,ui,sizeof(ui));memset(rf,1,240*160);rect(0,0,240,20,0);rect(0,20,240,1,6);label(8,7,"BONDBOUND",6);label(145,7,"PARTNER LINK",5);rect(0,147,240,13,0);
  const BBPartner *p=&r->c.player;BBOffer o;
- if(r->screen==R_CHOOSE){BBPartner q;bb_init(&q,r->rng,1,r->cursor);label(8,25,"CHOOSE YOUR PARTNER",5);for(unsigned i=0;i<6;i++)line(40+i*15,bb_species[i].name,r->cursor==i);sprite(&q,0,160,40,0);typing(&q,155,112);label(8,151,"A BOND   B BACK",6);return;}
+ if(r->screen==R_CHOOSE){BBPartner q;bb_init(&q,r->rng,1,r->cursor);label(8,25,"CHOOSE YOUR PARTNER",5);for(unsigned i=0;i<6;i++)line(40+i*15,bb_species[i].name,r->cursor==i);sprite(&q,0,160,40,0);typing(&q,155,112);for(unsigned i=0;i<BB_FIELD_COUNT;i++)if(bb_field_skills(&q)&(1u<<i)){label(144,136,bb_field_names[i],7);break;}label(8,151,"A BOND   B BACK",6);return;}
  if(r->screen==R_ERROR){label(8,40,"SAVE COULD NOT BE READ",8);label(8,56,"NO PROGRESS WAS OVERWRITTEN",5);label(8,151,"B RETURN",5);return;}
  if(r->screen==R_BATTLE){const BBBattle *b=&r->e.battle;rect(0,21,240,91,3);
   for(unsigned s=0;s<2;s++)for(unsigned i=0;i<b->count[s];i++){int x=b->count[s]==2?(s?119+57*i:1+57*i):(s?164:17);int y=s?31:44;fighter(&b->side[s][i],!s,x,y,s*2+i,tick,s&&i==r->target);}
@@ -35,7 +36,7 @@ void relay_draw(const BBRelay *r,uint8_t *frame,uint16_t *palette,const uint8_t 
   label(8,151,"A ACT  D-PAD TARGET  B RETREAT",5);return;}
  if(r->screen==R_BRIEF){unsigned i=r->c.checkpoint;label(8,34,relay_chapters[i],6);label(8,54,relay_story[i],5);label(8,74,bb_campaign_battle_party(i)==2?"Two partners on each side":"One partner on each side",7);if(i==2||i==7)sprite(&r->c.friend_partner,0,160,75,0);else if(i==4)sprite(&r->c.ally,0,160,75,0);else if(i==1||i==5||i==6)sprite(&r->c.rival,0,160,75,0);label(8,151,"A BEGIN  B BACK",6);return;}
  if(r->screen==R_RESULT){label(8,38,r->notice,6);sprite(p,0,89,53,0);label(8,126,"Level",5);num(47,126,p->level,6);label(104,126,"Bond",5);num(137,126,p->bond,6);label(8,151,"A CONTINUE",6);return;}
- if(r->screen==R_HUB){for(unsigned i=0;i<8;i++)line(27+i*14,hub[i],i==r->cursor);sprite(p,0,161,30,0);label(145,98,bb_species[p->species].name,6);label(145,110,"Lv",5);num(162,110,p->level,6);label(187,110,"Bond",5);num(217,110,p->bond,6);label(145,122,r->c.checkpoint<8?relay_chapters[r->c.checkpoint]:"Story complete",7);label(145,134,bb_campaign_battle_party(r->c.checkpoint)==2?"Paired battle":"Solo battle",5);}
+ if(r->screen==R_HUB){for(unsigned i=0;i<8;i++)line(27+i*14,i==0&&r->site==R_SITE_SERVICE?"Find next story site":hub[i],i==r->cursor);sprite(p,0,161,30,0);label(145,98,bb_species[p->species].name,6);label(145,110,"Lv",5);num(162,110,p->level,6);label(187,110,"Bond",5);num(217,110,p->bond,6);label(145,122,r->c.checkpoint<8?relay_chapters[r->c.checkpoint]:"Story complete",7);label(145,134,bb_campaign_battle_party(r->c.checkpoint)==2?"Paired battle":"Solo battle",5);}
  else if(r->screen==R_BUILD){for(unsigned i=0;i<6;i++){line(26+i*13,statnames[i],i==r->cursor);num(79,26+i*13,bb_stat(p,i),6);num(113,26+i*13,p->training[i],7);}line(104,"Modification",r->cursor==6);line(117,"Bond color",r->cursor==7);label(8,133,"Points",5);num(55,133,bb_training_left(p),6);sprite(p,0,168,30,0);typing(p,143,99);label(143,120,abilities[bb_ability(p)],6);label(143,132,p->mod_on?"Mod on":p->mod_unlocked?"Mod off":"Mod unlock Lv",5);if(!p->mod_unlocked)num(225,132,p->mod_unlock_level,7);}
  else if(r->screen==R_DRAFT){label(8,26,"MOVE DRAFT",6);if(bb_move_offer(p,&o)==BB_OK){line(43,bb_moves[o.move[0]].name,r->cursor==0);line(58,bb_moves[o.move[1]].name,r->cursor==1);moveinfo(o.move[r->cursor],144,40);}else{label(8,45,"Next move at level",5);num(127,45,p->next_move_level,6);}}
  else if(r->screen==R_SLOT){label(8,27,"REPLACE AN ACTIVE SLOT",6);for(unsigned i=0;i<4;i++)line(45+i*18,bb_moves[p->moves[i]].name,i==r->cursor);unsigned m=r->choice;if(r->source==R_DRAFT&&bb_move_offer(p,&o)==BB_OK)m=o.move[r->choice];moveinfo(m,145,41);}

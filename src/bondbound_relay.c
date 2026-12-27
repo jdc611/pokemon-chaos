@@ -13,6 +13,7 @@
 #include "../bondbound/native/relay_save.c"
 #include "../bondbound/native/relay.c"
 #include "../bondbound/native/relay_draw.c"
+#include "../bondbound/world/field.c"
 
 static const u8 sBondSprites[] = INCBIN_U8("bondbound/native/sprites.bin");
 static EWRAM_DATA BBRelay sRelay = {0};
@@ -69,7 +70,7 @@ static void BondMain(void)
     sBondTick++;
 }
 
-void BondboundOpenRelay(void)
+static void BondboundOpenAt(unsigned site)
 {
     sBondFrame = Alloc(240 * 160);
     if (sBondFrame == NULL)
@@ -96,9 +97,38 @@ void BondboundOpenRelay(void)
     *(volatile u32 *)0x0400002C = 0;
     sBondPage = 0;
     sBondTick = 1;
-    relay_open(&sRelay, gSaveBlock1Ptr->bondboundRelaySave, Random32());
+    relay_open_at(&sRelay, gSaveBlock1Ptr->bondboundRelaySave, Random32(), site);
     relay_draw(&sRelay, sBondFrame, sBondPalette, sBondSprites, 0);
     sBondReady = TRUE;
     SetVBlankCallback(BondVBlank);
     SetMainCallback2(BondMain);
+}
+
+/* Original field scripts use a validated save record, not old party data. */
+void BondboundOpenRelay(void) { BondboundOpenAt(R_SITE_SERVICE); }
+void BondboundOpenStory(void) { BondboundOpenAt(gSpecialVar_0x8004); }
+u16 BondboundCheckpoint(void)
+{
+    BBCampaign c;
+    if (bb_native_load(&c, gSaveBlock1Ptr->bondboundRelaySave) != BB_OK)
+        return 0;
+    return c.checkpoint + 1;
+}
+u16 BondboundFieldAction(void)
+{
+    BBCampaign c;
+    if (bb_native_load(&c, gSaveBlock1Ptr->bondboundRelaySave) != BB_OK)
+        return BB_FIELD_UNAVAILABLE;
+    unsigned result = bb_field_claim(&c, gSpecialVar_0x8004);
+    if (result == BB_FIELD_NEW && bb_native_save(&c, gSaveBlock1Ptr->bondboundRelaySave) != BB_OK)
+        return BB_FIELD_UNAVAILABLE;
+    return result;
+}
+u16 BondboundFieldCheck(void)
+{
+    BBCampaign c;
+    unsigned node = gSpecialVar_0x8004;
+    if (node >= BB_FIELD_NODES || bb_native_load(&c, gSaveBlock1Ptr->bondboundRelaySave) != BB_OK)
+        return 0;
+    return !!(bb_field_skills(&c.player) & (1u << bb_field_nodes[node].skill));
 }

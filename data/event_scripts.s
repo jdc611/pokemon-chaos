@@ -1748,3 +1748,31 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/ChaosPokemonRanch/scripts.inc"
 
 	.include "data/maps/ChimeraGreywake/scripts.inc"
+
+	.include "data/maps/BondboundAshline/scripts.inc"
+
+	.include "data/maps/BondboundTidebridge/scripts.inc"
+
+	.include "data/maps/BondboundArchive/scripts.inc"
+
+	.include "data/maps/BondboundStormreach/scripts.inc"
+
+	.include "data/maps/BondboundRedglass/scripts.inc"
+
+	.include "data/maps/BondboundIronGate/scripts.inc"
+
+	.include "data/maps/BondboundQuietSpire/scripts.inc"
+
+	.include "data/maps/BondboundFieldYard/scripts.inc"
+
+	.include "data/maps/BondboundMagnetVault/scripts.inc"
+
+	.include "data/maps/BondboundStoneCache/scripts.inc"
+
+	.include "data/maps/BondboundVeilRoom/scripts.inc"
+
+	.include "data/maps/BondboundTidalCove/scripts.inc"
+
+	.include "data/maps/BondboundSkyDeck/scripts.inc"
+
+	.include "data/maps/BondboundEmberHollow/scripts.inc"

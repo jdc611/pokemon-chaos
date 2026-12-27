@@ -15,7 +15,14 @@ on:
       - 'src/battle_gimmick.c'
       - 'src/battle_message.c'
       - 'src/data/moves_info.h'
-      - 'data/maps/ChimeraGreywake/scripts.inc'
+      - 'data/maps/ChimeraGreywake/**'
+      - 'data/maps/Bondbound*/**'
+      - 'data/layouts/Bondbound*/**'
+      - 'data/maps/map_groups.json'
+      - 'data/layouts/layouts.json'
+      - 'data/event_scripts.s'
+      - 'data/specials.inc'
+      - 'data/tilesets/primary/chimera_greywake/**'
       - '.github/workflows/chimera-native-link.yml'
   workflow_dispatch:
 permissions:
@@ -54,10 +61,10 @@ jobs:
           # Only an encrypted transfer can leave this public workflow.
       - name: Encrypt private playtest transfer
         run: |
-          openssl cms -encrypt -aes-256-gcm -binary -in pokefirered.gba -outform DER -out Bondbound_Playtest_002.gba.cms chimera_game/native/playtest-transfer-cert.pem
+          openssl cms -encrypt -aes-256-gcm -binary -in pokefirered.gba -outform DER -out Bondbound_Playtest_003.gba.cms chimera_game/native/playtest-transfer-cert.pem
       - uses: actions/upload-artifact@v4
         with:
-          name: Bondbound-002-private-playtest-transfer
-          path: Bondbound_Playtest_002.gba.cms
+          name: Bondbound-003-private-playtest-transfer
+          path: Bondbound_Playtest_003.gba.cms
           retention-days: 1
           if-no-files-found: error

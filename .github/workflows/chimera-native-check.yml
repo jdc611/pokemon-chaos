@@ -18,6 +18,11 @@ on:
       - 'src/new_game.c'
       - 'src/data/tilesets/**'
       - 'data/maps/ChimeraGreywake/**'
+      - 'data/maps/Bondbound*/**'
+      - 'data/layouts/Bondbound*/**'
+      - 'data/maps/map_groups.json'
+      - 'data/layouts/layouts.json'
+      - 'data/event_scripts.s'
       - 'data/layouts/ChimeraGreywake/**'
       - 'data/tilesets/**'
       - 'src/battle_main.c'
@@ -50,7 +55,12 @@ jobs:
         run: |
           make -C bondbound/core test
           gcc -std=c99 -Wall -Wextra -Werror bondbound/core/bb.c bondbound/core/bb_palettes.c bondbound/native/relay_save.c bondbound/native/test_relay.c -o /tmp/relay_save && /tmp/relay_save
-          gcc -std=c99 -Wall -Wextra -Werror bondbound/core/bb.c bondbound/core/bb_palettes.c bondbound/native/relay_save.c bondbound/native/relay.c bondbound/native/relay_draw.c bondbound/native/test_ui.c -o /tmp/relay_ui && /tmp/relay_ui
+          gcc -std=c99 -Wall -Wextra -Werror bondbound/core/bb.c bondbound/core/bb_palettes.c bondbound/native/relay_save.c bondbound/native/relay.c bondbound/native/relay_draw.c bondbound/world/field.c bondbound/native/test_ui.c -o /tmp/relay_ui && /tmp/relay_ui
+      - name: Verify the original world and site locks
+        run: |
+          python3 bondbound/world/build_world.py
+          git diff --exit-code -- data/maps/ChimeraGreywake data/maps/Bondbound* data/layouts/ data/tilesets/primary/chimera_greywake data/event_scripts.s data/maps/map_groups.json
+          gcc -std=c99 -Wall -Wextra -Werror bondbound/core/bb.c bondbound/core/bb_palettes.c bondbound/native/relay_save.c bondbound/native/relay.c bondbound/world/field.c bondbound/world/test_world.c -o /tmp/bb_world && /tmp/bb_world
       - name: Compile only affected engine objects
         run: |
           # No music compilation, no link, and no ROM or binary artifacts.

@@ -1,0 +1,8 @@
+[
+ {"skill":"Magnetic lift","obstacle":"A heavy magnetic lock blocks a passage.","success":"Your partner lifts the lock with magnetic force.","region":3,"map":"BondboundMagnetVault","name":"Magnet Vault","terrain":"archive","item":"Guard Clasp"},
+ {"skill":"Rubble break","obstacle":"A mass of fallen stone blocks a supply tunnel.","success":"Your partner breaks the rubble and clears a path.","region":1,"map":"BondboundStoneCache","name":"Stone Cache","terrain":"ridge","item":"Stance Band"},
+ {"skill":"Spirit passage","obstacle":"A thin veil hides a passage beyond the wall.","success":"Your partner reveals the passage through the veil.","region":3,"map":"BondboundVeilRoom","name":"Veil Room","terrain":"spire","item":"Focus Lens"},
+ {"skill":"Current ride","obstacle":"A fast current hides a ledge on the other bank.","success":"Your partner carries you safely across the current.","region":2,"map":"BondboundTidalCove","name":"Tidal Cove","terrain":"coast","item":"Guard Clasp"},
+ {"skill":"Circuit charge","obstacle":"A dead lift needs a surge of electricity.","success":"Your partner powers the circuit. The lift rises.","region":4,"map":"BondboundSkyDeck","name":"Sky Deck","terrain":"storm","item":"Momentum Charm"},
+ {"skill":"Heat seal","obstacle":"A frozen seal closes a forgotten tunnel.","success":"Your partner melts the seal and opens the tunnel.","region":5,"map":"BondboundEmberHollow","name":"Ember Hollow","terrain":"ridge","item":"Stance Band"}
+]
