@@ -4,7 +4,7 @@
 #include <stddef.h>
 enum { BB_HP, BB_ATK, BB_DEF, BB_SPA, BB_SPD, BB_SPE, BB_STATS };
 enum { BB_MORFEX, BB_URSAROK, BB_SOLRAITH, BB_TIDEROOK, BB_VEYRION, BB_CINDERVEX, BB_SPECIES_COUNT };
-enum { BB_NONE, BB_NORMAL, BB_MIND, BB_FIGHT, BB_POISON, BB_STEEL, BB_GHOST, BB_FAIRY, BB_WATER, BB_DRAGON, BB_ELECTRIC, BB_FLYING, BB_FIRE, BB_BUG, BB_TYPES };
+enum { BB_NONE, BB_AFF_FLAME, BB_AFF_AQUA, BB_AFF_SURGE, BB_AFF_ALLOY, BB_AFF_FORCE, BB_AFF_MIND, BB_AFF_RADIANCE, BB_AFF_VOID, BB_TYPES };
 enum { BB_PHYSICAL, BB_SPECIAL, BB_STATUS };
 enum { BB_CONTACT=1, BB_SLASH=2, BB_PUNCH=4, BB_BITE=8, BB_PROJECTILE=16, BB_SOUND=32, BB_HEAL=64, BB_GUARD=128, BB_PRIORITY=256, BB_MULTI=512, BB_SLOW=1024, BB_RECOIL=2048 };
 enum { BB_ABILITY_NONE, BB_BULWARK, BB_EDGE, BB_INSTINCT, BB_VENOM, BB_SPECTRAL, BB_RADIANCE, BB_TIDAL_WAVE, BB_TIDAL_BARRIER, BB_STORM, BB_OVERCHARGE, BB_EMBER, BB_CANNON };
@@ -42,6 +42,10 @@ int bb_init(BBPartner *p,uint32_t seed,uint32_t identity,uint8_t species);
 uint16_t bb_stat(const BBPartner *p,unsigned stat);
 uint8_t bb_ability(const BBPartner *p);
 uint8_t bb_type(const BBPartner *p,unsigned slot);
+const char *bb_affinity_name(unsigned affinity);
+/* Multipliers in sixteenths: 16 is neutral, 24 is strong. */
+unsigned bb_affinity_effect(unsigned attack,unsigned defender1,unsigned defender2);
+unsigned bb_move_effectiveness(const BBFighter *a,const BBFighter *d,unsigned move);
 unsigned bb_training_left(const BBPartner *p);
 int bb_train(BBPartner *p,unsigned stat,int delta);
 int bb_mod(BBPartner *p,int on);

@@ -2,65 +2,65 @@
 #include <string.h>
 /* Prototype numbers: independently authored, deliberately configurable. */
 const BBSpecies bb_species[BB_SPECIES_COUNT]={
- {"Morfex","Energy Blades",{90,85,110,75,90,50},{0,30,-35,0,-20,25},{BB_MIND,BB_NONE},{BB_MIND,BB_FIGHT},BB_BULWARK,BB_EDGE,4,2},
- {"Ursarok","Ooze Armor",{95,110,85,45,75,90},{0,10,15,0,5,-30},{BB_NORMAL,BB_NONE},{BB_POISON,BB_STEEL},BB_INSTINCT,BB_VENOM,6,4},
- {"Solraith","Divine Radiance",{70,40,60,125,110,95},{0,0,0,-15,30,-15},{BB_GHOST,BB_NONE},{BB_GHOST,BB_FAIRY},BB_SPECTRAL,BB_RADIANCE,7,2},
- {"Tiderook","Tidal Barrier",{90,80,95,95,90,50},{0,0,0,0,0,0},{BB_WATER,BB_DRAGON},{BB_WATER,BB_DRAGON},BB_TIDAL_WAVE,BB_TIDAL_BARRIER,8,2},
- {"Veyrion","Overcharge",{70,75,70,110,70,105},{0,0,-15,20,-15,10},{BB_ELECTRIC,BB_FLYING},{BB_ELECTRIC,BB_FLYING},BB_STORM,BB_OVERCHARGE,10,2},
- {"Cindervex","Inferno Cannons",{75,120,75,75,65,90},{0,-45,0,45,0,0},{BB_FIRE,BB_BUG},{BB_FIRE,BB_BUG},BB_EMBER,BB_CANNON,12,2},
+ {"Morfex","Energy Blades",{90,85,110,75,90,50},{0,30,-35,0,-20,25},{BB_AFF_MIND,BB_AFF_ALLOY},{BB_AFF_MIND,BB_AFF_FORCE},BB_BULWARK,BB_EDGE,4,2},
+ {"Ursarok","Ooze Armor",{95,110,85,45,75,90},{0,10,15,0,5,-30},{BB_AFF_FORCE,BB_NONE},{BB_AFF_VOID,BB_AFF_ALLOY},BB_INSTINCT,BB_VENOM,6,4},
+ {"Solraith","Divine Radiance",{70,40,60,125,110,95},{0,0,0,-15,30,-15},{BB_AFF_VOID,BB_NONE},{BB_AFF_VOID,BB_AFF_RADIANCE},BB_SPECTRAL,BB_RADIANCE,7,2},
+ {"Tiderook","Tidal Barrier",{90,80,95,95,90,50},{0,0,0,0,0,0},{BB_AFF_AQUA,BB_NONE},{BB_AFF_AQUA,BB_NONE},BB_TIDAL_WAVE,BB_TIDAL_BARRIER,8,2},
+ {"Veyrion","Overcharge",{70,75,70,110,70,105},{0,0,-15,20,-15,10},{BB_AFF_SURGE,BB_NONE},{BB_AFF_SURGE,BB_NONE},BB_STORM,BB_OVERCHARGE,10,2},
+ {"Cindervex","Inferno Cannons",{75,120,75,75,65,90},{0,-45,0,45,0,0},{BB_AFF_FLAME,BB_NONE},{BB_AFF_FLAME,BB_NONE},BB_EMBER,BB_CANNON,12,2},
 };
 #define ALL UINT64_MAX
 #define S(x) (UINT64_C(1)<<(x))
 #define M(n,t,c,p,a,l,r,s,f) {n,t,c,p,a,l,r,s,f}
 const BBMove bb_moves[BB_MOVE_COUNT]={
  M("None",0,0,0,0,0,0,0,0),
- M("Force Tap",BB_NORMAL,BB_PHYSICAL,35,100,1,0,ALL,BB_CONTACT),
- M("Pulse Dart",BB_NORMAL,BB_SPECIAL,35,100,1,0,ALL,BB_PROJECTILE),
- M("Brace",BB_NORMAL,BB_STATUS,0,100,1,0,ALL,BB_GUARD),
- M("Mind Arc",BB_MIND,BB_SPECIAL,45,95,4,0,S(BB_MORFEX)|S(BB_URSAROK),BB_PROJECTILE),
- M("Iron Palm",BB_FIGHT,BB_PHYSICAL,45,95,4,0,S(BB_MORFEX)|S(BB_URSAROK),BB_CONTACT|BB_PUNCH),
- M("Rend",BB_NORMAL,BB_PHYSICAL,50,95,4,0,S(BB_URSAROK)|S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
- M("Veil Spark",BB_GHOST,BB_SPECIAL,45,95,4,0,S(BB_SOLRAITH),BB_PROJECTILE),
- M("Sea Lance",BB_WATER,BB_SPECIAL,45,95,4,0,S(BB_TIDEROOK),BB_PROJECTILE),
- M("Riptide Claw",BB_DRAGON,BB_PHYSICAL,45,95,4,0,S(BB_TIDEROOK),BB_CONTACT|BB_SLASH),
- M("Volt Dart",BB_ELECTRIC,BB_SPECIAL,45,95,4,0,S(BB_VEYRION),BB_PROJECTILE),
- M("Wing Cut",BB_FLYING,BB_PHYSICAL,45,95,4,0,S(BB_VEYRION),BB_CONTACT|BB_SLASH),
- M("Ember Edge",BB_FIRE,BB_PHYSICAL,45,95,4,0,S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
- M("Flare Jet",BB_FIRE,BB_SPECIAL,45,95,4,0,S(BB_CINDERVEX),BB_PROJECTILE),
- M("Recenter",BB_NORMAL,BB_STATUS,0,100,5,0,ALL,BB_HEAL),
- M("Quick Jab",BB_NORMAL,BB_PHYSICAL,30,100,5,0,ALL,BB_CONTACT|BB_PUNCH|BB_PRIORITY),
- M("Pressure Pulse",BB_NORMAL,BB_SPECIAL,50,90,8,1,ALL,BB_PROJECTILE|BB_SLOW),
- M("Twin Strike",BB_NORMAL,BB_PHYSICAL,30,90,8,1,ALL,BB_CONTACT|BB_MULTI),
- M("Mind Break",BB_MIND,BB_SPECIAL,65,90,12,1,S(BB_MORFEX),BB_PROJECTILE),
- M("Toxic Rake",BB_POISON,BB_PHYSICAL,65,90,12,1,S(BB_URSAROK),BB_CONTACT|BB_SLASH),
- M("Bright Lance",BB_FAIRY,BB_SPECIAL,65,90,12,1,S(BB_SOLRAITH),BB_PROJECTILE),
- M("Tidal Crash",BB_WATER,BB_PHYSICAL,60,85,12,1,S(BB_TIDEROOK),BB_CONTACT),
- M("Thunder Arc",BB_ELECTRIC,BB_SPECIAL,65,90,12,1,S(BB_VEYRION),BB_PROJECTILE),
- M("Furnace Burst",BB_FIRE,BB_SPECIAL,65,90,12,1,S(BB_CINDERVEX),BB_PROJECTILE),
- M("Shell Strike",BB_STEEL,BB_PHYSICAL,65,90,15,1,S(BB_URSAROK)|S(BB_MORFEX),BB_CONTACT),
- M("Echo Jet",BB_GHOST,BB_SPECIAL,75,85,18,2,S(BB_SOLRAITH),BB_SOUND),
- M("Dragon Surge",BB_DRAGON,BB_SPECIAL,75,85,18,2,S(BB_TIDEROOK),BB_PROJECTILE),
- M("Sky Surge",BB_FLYING,BB_SPECIAL,75,85,18,2,S(BB_VEYRION),BB_PROJECTILE),
- M("Searing Rake",BB_BUG,BB_PHYSICAL,75,85,18,2,S(BB_CINDERVEX),BB_SLASH|BB_CONTACT),
- M("Devastation",BB_NORMAL,BB_PHYSICAL,100,75,26,3,ALL,BB_CONTACT|BB_RECOIL),
- M("Nova Ray",BB_NORMAL,BB_SPECIAL,100,75,26,3,ALL,BB_PROJECTILE|BB_RECOIL),
- M("Quiet Force",BB_NORMAL,BB_SPECIAL,80,90,20,2,ALL,BB_SOUND),
- M("Kite Lunge",BB_NORMAL,BB_PHYSICAL,40,100,7,0,ALL,BB_CONTACT),
- M("Ripple Shot",BB_NORMAL,BB_SPECIAL,45,100,7,0,ALL,BB_PROJECTILE),
- M("Hook Sweep",BB_NORMAL,BB_PHYSICAL,45,90,11,1,ALL,BB_CONTACT|BB_SLOW),
- M("Distant Echo",BB_NORMAL,BB_SPECIAL,55,90,11,1,ALL,BB_SOUND),
- M("Cleaving Rush",BB_FIGHT,BB_PHYSICAL,55,90,15,1,S(BB_MORFEX)|S(BB_URSAROK),BB_CONTACT|BB_SLASH),
- M("Astral Thread",BB_MIND,BB_SPECIAL,60,95,15,1,S(BB_MORFEX)|S(BB_SOLRAITH),BB_PROJECTILE),
- M("Coral Pike",BB_WATER,BB_SPECIAL,65,90,15,1,S(BB_TIDEROOK),BB_PROJECTILE),
- M("Storm Feather",BB_FLYING,BB_SPECIAL,60,95,15,1,S(BB_VEYRION),BB_PROJECTILE),
- M("Cinder Lash",BB_FIRE,BB_PHYSICAL,65,90,15,1,S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
- M("Venom Volley",BB_POISON,BB_SPECIAL,60,90,15,1,S(BB_URSAROK)|S(BB_CINDERVEX),BB_PROJECTILE),
- M("Driving Blow",BB_NORMAL,BB_PHYSICAL,70,90,23,2,ALL,BB_CONTACT|BB_PUNCH),
- M("Ringing Shot",BB_NORMAL,BB_SPECIAL,70,90,23,2,ALL,BB_PROJECTILE|BB_SOUND),
- M("Rebound",BB_NORMAL,BB_PHYSICAL,80,85,27,2,ALL,BB_CONTACT|BB_RECOIL),
- M("Crest Beam",BB_NORMAL,BB_SPECIAL,85,85,31,2,ALL,BB_PROJECTILE),
- M("Twin Flash",BB_NORMAL,BB_SPECIAL,40,90,27,2,ALL,BB_MULTI|BB_PROJECTILE),
- M("Last Light",BB_NORMAL,BB_SPECIAL,90,85,39,2,ALL,BB_PROJECTILE|BB_RECOIL),
+ M("Force Tap",BB_AFF_FORCE,BB_PHYSICAL,35,100,1,0,ALL,BB_CONTACT),
+ M("Pulse Dart",BB_AFF_FORCE,BB_SPECIAL,35,100,1,0,ALL,BB_PROJECTILE),
+ M("Brace",BB_AFF_FORCE,BB_STATUS,0,100,1,0,ALL,BB_GUARD),
+ M("Mind Arc",BB_AFF_MIND,BB_SPECIAL,45,95,4,0,S(BB_MORFEX)|S(BB_URSAROK),BB_PROJECTILE),
+ M("Iron Palm",BB_AFF_FORCE,BB_PHYSICAL,45,95,4,0,S(BB_MORFEX)|S(BB_URSAROK),BB_CONTACT|BB_PUNCH),
+ M("Rend",BB_AFF_FORCE,BB_PHYSICAL,50,95,4,0,S(BB_URSAROK)|S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
+ M("Veil Spark",BB_AFF_VOID,BB_SPECIAL,45,95,4,0,S(BB_SOLRAITH),BB_PROJECTILE),
+ M("Sea Lance",BB_AFF_AQUA,BB_SPECIAL,45,95,4,0,S(BB_TIDEROOK),BB_PROJECTILE),
+ M("Riptide Claw",BB_AFF_AQUA,BB_PHYSICAL,45,95,4,0,S(BB_TIDEROOK),BB_CONTACT|BB_SLASH),
+ M("Volt Dart",BB_AFF_SURGE,BB_SPECIAL,45,95,4,0,S(BB_VEYRION),BB_PROJECTILE),
+ M("Wing Cut",BB_AFF_FORCE,BB_PHYSICAL,45,95,4,0,S(BB_VEYRION),BB_CONTACT|BB_SLASH),
+ M("Ember Edge",BB_AFF_FLAME,BB_PHYSICAL,45,95,4,0,S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
+ M("Flare Jet",BB_AFF_FLAME,BB_SPECIAL,45,95,4,0,S(BB_CINDERVEX),BB_PROJECTILE),
+ M("Recenter",BB_AFF_FORCE,BB_STATUS,0,100,5,0,ALL,BB_HEAL),
+ M("Quick Jab",BB_AFF_FORCE,BB_PHYSICAL,30,100,5,0,ALL,BB_CONTACT|BB_PUNCH|BB_PRIORITY),
+ M("Pressure Pulse",BB_AFF_FORCE,BB_SPECIAL,50,90,8,1,ALL,BB_PROJECTILE|BB_SLOW),
+ M("Twin Strike",BB_AFF_FORCE,BB_PHYSICAL,30,90,8,1,ALL,BB_CONTACT|BB_MULTI),
+ M("Mind Break",BB_AFF_MIND,BB_SPECIAL,65,90,12,1,S(BB_MORFEX),BB_PROJECTILE),
+ M("Toxic Rake",BB_AFF_VOID,BB_PHYSICAL,65,90,12,1,S(BB_URSAROK),BB_CONTACT|BB_SLASH),
+ M("Bright Lance",BB_AFF_RADIANCE,BB_SPECIAL,65,90,12,1,S(BB_SOLRAITH),BB_PROJECTILE),
+ M("Tidal Crash",BB_AFF_AQUA,BB_PHYSICAL,60,85,12,1,S(BB_TIDEROOK),BB_CONTACT),
+ M("Thunder Arc",BB_AFF_SURGE,BB_SPECIAL,65,90,12,1,S(BB_VEYRION),BB_PROJECTILE),
+ M("Furnace Burst",BB_AFF_FLAME,BB_SPECIAL,65,90,12,1,S(BB_CINDERVEX),BB_PROJECTILE),
+ M("Shell Strike",BB_AFF_ALLOY,BB_PHYSICAL,65,90,15,1,S(BB_URSAROK)|S(BB_MORFEX),BB_CONTACT),
+ M("Echo Jet",BB_AFF_VOID,BB_SPECIAL,75,85,18,2,S(BB_SOLRAITH),BB_SOUND),
+ M("Ocean Surge",BB_AFF_AQUA,BB_SPECIAL,75,85,18,2,S(BB_TIDEROOK),BB_PROJECTILE),
+ M("Sky Surge",BB_AFF_SURGE,BB_SPECIAL,75,85,18,2,S(BB_VEYRION),BB_PROJECTILE),
+ M("Searing Rake",BB_AFF_FLAME,BB_PHYSICAL,75,85,18,2,S(BB_CINDERVEX),BB_SLASH|BB_CONTACT),
+ M("Devastation",BB_AFF_FORCE,BB_PHYSICAL,100,75,26,3,ALL,BB_CONTACT|BB_RECOIL),
+ M("Nova Ray",BB_AFF_RADIANCE,BB_SPECIAL,100,75,26,3,ALL,BB_PROJECTILE|BB_RECOIL),
+ M("Quiet Force",BB_AFF_FORCE,BB_SPECIAL,80,90,20,2,ALL,BB_SOUND),
+ M("Kite Lunge",BB_AFF_FORCE,BB_PHYSICAL,40,100,7,0,ALL,BB_CONTACT),
+ M("Ripple Shot",BB_AFF_AQUA,BB_SPECIAL,45,100,7,0,ALL,BB_PROJECTILE),
+ M("Hook Sweep",BB_AFF_FORCE,BB_PHYSICAL,45,90,11,1,ALL,BB_CONTACT|BB_SLOW),
+ M("Distant Echo",BB_AFF_FORCE,BB_SPECIAL,55,90,11,1,ALL,BB_SOUND),
+ M("Cleaving Rush",BB_AFF_FORCE,BB_PHYSICAL,55,90,15,1,S(BB_MORFEX)|S(BB_URSAROK),BB_CONTACT|BB_SLASH),
+ M("Astral Thread",BB_AFF_MIND,BB_SPECIAL,60,95,15,1,S(BB_MORFEX)|S(BB_SOLRAITH),BB_PROJECTILE),
+ M("Coral Pike",BB_AFF_AQUA,BB_SPECIAL,65,90,15,1,S(BB_TIDEROOK),BB_PROJECTILE),
+ M("Storm Feather",BB_AFF_SURGE,BB_SPECIAL,60,95,15,1,S(BB_VEYRION),BB_PROJECTILE),
+ M("Cinder Lash",BB_AFF_FLAME,BB_PHYSICAL,65,90,15,1,S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
+ M("Venom Volley",BB_AFF_VOID,BB_SPECIAL,60,90,15,1,S(BB_URSAROK)|S(BB_CINDERVEX),BB_PROJECTILE),
+ M("Driving Blow",BB_AFF_FORCE,BB_PHYSICAL,70,90,23,2,ALL,BB_CONTACT|BB_PUNCH),
+ M("Ringing Shot",BB_AFF_FORCE,BB_SPECIAL,70,90,23,2,ALL,BB_PROJECTILE|BB_SOUND),
+ M("Rebound",BB_AFF_FORCE,BB_PHYSICAL,80,85,27,2,ALL,BB_CONTACT|BB_RECOIL),
+ M("Crest Beam",BB_AFF_MIND,BB_SPECIAL,85,85,31,2,ALL,BB_PROJECTILE),
+ M("Twin Flash",BB_AFF_SURGE,BB_SPECIAL,40,90,27,2,ALL,BB_MULTI|BB_PROJECTILE),
+ M("Last Light",BB_AFF_RADIANCE,BB_SPECIAL,90,85,39,2,ALL,BB_PROJECTILE|BB_RECOIL),
 };
 #undef M
 static unsigned min_u(unsigned a,unsigned b){return a<b?a:b;}
@@ -128,25 +128,32 @@ static unsigned inst_category(unsigned i){return i==BB_STEADY_HAND?BB_COUNTERSTE
 int bb_equip_instinct(BBPartner *p,unsigned i,unsigned slot){if(slot>=2||i>=BB_INST_COUNT||(i&&!(p->instincts_known&(1u<<i))))return BB_INVALID;if(i&&p->bond<(slot?50:25))return BB_LOCKED;if(i&&p->instincts[1-slot]&&inst_category(i)==inst_category(p->instincts[1-slot]))return BB_INVALID;p->instincts[slot]=(uint8_t)i;return BB_OK;}
 void bb_unlock_item(BBPartner *p,unsigned i){if(i<BB_ITEM_COUNT)p->items_owned|=1u<<i;}
 int bb_equip_item(BBPartner *p,unsigned i){if(i>=BB_ITEM_COUNT||(i&&!(p->items_owned&(1u<<i))))return BB_LOCKED;unsigned hp=bb_stat(p,BB_HP);p->item=(uint8_t)i;preserve_hp(p,hp);return BB_OK;}
-/* Every matchup not explicitly listed is neutral. Units: 0, 1/2, 1, 2. */
-static unsigned effectiveness(unsigned a,unsigned d){
- if(!d)return 2;
- switch(a){
- case BB_NORMAL: if(d==BB_GHOST)return 0;if(d==BB_STEEL)return 1;break;
- case BB_MIND: if(d==BB_FIGHT||d==BB_POISON)return 4;if(d==BB_MIND||d==BB_STEEL)return 1;break;
- case BB_FIGHT: if(d==BB_NORMAL||d==BB_STEEL)return 4;if(d==BB_GHOST)return 0;if(d==BB_POISON||d==BB_FLYING||d==BB_BUG||d==BB_FAIRY||d==BB_MIND)return 1;break;
- case BB_POISON: if(d==BB_FAIRY)return 4;if(d==BB_STEEL)return 0;if(d==BB_POISON||d==BB_GHOST)return 1;break;
- case BB_STEEL: if(d==BB_FAIRY)return 4;if(d==BB_FIRE||d==BB_WATER||d==BB_ELECTRIC||d==BB_STEEL)return 1;break;
- case BB_GHOST: if(d==BB_GHOST||d==BB_MIND)return 4;if(d==BB_NORMAL)return 0;break;
- case BB_FAIRY: if(d==BB_DRAGON||d==BB_FIGHT)return 4;if(d==BB_FIRE||d==BB_POISON||d==BB_STEEL)return 1;break;
- case BB_WATER: if(d==BB_FIRE)return 4;if(d==BB_WATER||d==BB_DRAGON)return 1;break;
- case BB_DRAGON: if(d==BB_DRAGON)return 4;if(d==BB_FAIRY)return 0;if(d==BB_STEEL)return 1;break;
- case BB_ELECTRIC: if(d==BB_WATER||d==BB_FLYING)return 4;if(d==BB_ELECTRIC||d==BB_DRAGON)return 1;break;
- case BB_FLYING: if(d==BB_BUG||d==BB_FIGHT)return 4;if(d==BB_ELECTRIC||d==BB_STEEL)return 1;break;
- case BB_FIRE: if(d==BB_BUG||d==BB_STEEL)return 4;if(d==BB_FIRE||d==BB_WATER||d==BB_DRAGON)return 1;break;
- case BB_BUG: if(d==BB_MIND)return 4;if(d==BB_FIGHT||d==BB_FIRE||d==BB_FAIRY||d==BB_STEEL||d==BB_GHOST||d==BB_POISON||d==BB_FLYING)return 1;break;
- }
- return 2;
+/* Attacking affinity rows, defending affinity columns. Quarter units:
+ * immunity 0, resistance 3, neutral 4, strength 6. */
+static const uint8_t affinity[BB_TYPES][BB_TYPES]={
+ /*                         none flame aqua surge alloy force mind light void */
+ [BB_NONE]         ={4,4,4,4,4,4,4,4,4},
+ [BB_AFF_FLAME]    ={4,4,0,4,6,4,4,4,4},
+ [BB_AFF_AQUA]     ={4,6,4,3,4,4,4,4,4},
+ [BB_AFF_SURGE]    ={4,4,6,4,4,3,4,4,4},
+ [BB_AFF_ALLOY]    ={4,3,4,4,4,4,6,4,4},
+ [BB_AFF_FORCE]    ={4,4,4,6,4,6,3,4,4},
+ [BB_AFF_MIND]     ={4,4,4,4,3,6,4,4,4},
+ [BB_AFF_RADIANCE] ={4,4,4,4,4,4,4,4,6},
+ [BB_AFF_VOID]     ={4,4,4,4,4,4,4,6,4},
+};
+const char *bb_affinity_name(unsigned a){
+ static const char *const names[BB_TYPES]={"","Flame","Aqua","Surge","Alloy","Force","Mind","Radiance","Void"};
+ return a<BB_TYPES?names[a]:"";
+}
+unsigned bb_affinity_effect(unsigned a,unsigned d1,unsigned d2){
+ if(a>=BB_TYPES||d1>=BB_TYPES||d2>=BB_TYPES)return 16;
+ if(d1==d2)d2=BB_NONE;
+ return affinity[a][d1]*affinity[a][d2];
+}
+unsigned bb_move_effectiveness(const BBFighter *a,const BBFighter *d,unsigned move){
+ if(!a||!d||!move||move>=BB_MOVE_COUNT||bb_moves[move].category==BB_STATUS)return 16;
+ return a->wave?24:bb_affinity_effect(bb_moves[move].type,bb_type(d->partner,0),bb_type(d->partner,1));
 }
 static int instinct(const BBPartner *p,unsigned i){return p->instincts[0]==i||p->instincts[1]==i;}
 void bb_fighter_init(BBFighter *f,BBPartner *p){
@@ -162,9 +169,9 @@ static unsigned attack_damage(const BBFighter *a,const BBFighter *d,const BBMove
  unsigned atk=bb_stat(a->partner,m->category==BB_PHYSICAL?BB_ATK:BB_SPA),def=bb_stat(d->partner,m->category==BB_PHYSICAL?BB_DEF:BB_SPD);
  unsigned n=((2*a->partner->level/5+2)*m->power*atk/max_u(1,def))/50+2;
  unsigned stab=tidal||m->type==bb_type(a->partner,0)||m->type==bb_type(a->partner,1);
- unsigned type=tidal?8:effectiveness(m->type,bb_type(d->partner,0))*effectiveness(m->type,bb_type(d->partner,1));
+ unsigned type=tidal?24:bb_affinity_effect(m->type,bb_type(d->partner,0),bb_type(d->partner,1));
  if(!type)return 0;
- n=n*(stab?3:2)*type/8;
+ n=n*(stab?3:2)*type/32;
  if(instinct(a->partner,BB_FOLLOW_THROUGH)&&a->last_category!=255&&a->last_category!=m->category&&a->last_category!=BB_STATUS)n=n*110/100;
  if(a->partner->item==BB_MOMENTUM_CHARM&&a->last_move&&!(bb_moves[a->last_move].tags&m->tags))n=n*105/100;
  if(a->partner->item==BB_FOCUS_LENS&&m->category==BB_PHYSICAL)n=n*95/100;

@@ -33,10 +33,10 @@ static void test_tides(void){
  bb_level(&a,20);bb_level(&d,20);hp(&a);hp(&d);
  bb_fighter_init(&fa,&a);bb_fighter_init(&fd,&d);uint32_t rng=roll_for(70,0);
  r=bb_attack(&fa,&fd,1,&rng);CHECK((r.events&(BB_EVENT_WAVE|BB_EVENT_MISS))==(BB_EVENT_WAVE|BB_EVENT_MISS));CHECK(!fa.wave&&!r.damage);
- rng=roll_for(100,1);r=bb_attack(&fa,&fd,1,&rng);CHECK(!r.damage); /* ordinary normal not effective against ghost */
+ rng=roll_for(100,1);r=bb_attack(&fa,&fd,1,&rng);CHECK(r.damage>0); /* Force is neutral against Void */
  bb_fighter_init(&fa,&a);bb_fighter_init(&fd,&d);rng=roll_for(70,1);r=bb_attack(&fa,&fd,1,&rng);CHECK(r.damage>0&&(r.events&BB_EVENT_WAVE)); /* first hit forces matchup */
  bb_fighter_init(&fa,&a);bb_fighter_init(&fd,&d);rng=roll_for(100,1);r=bb_attack(&fa,&fd,3,&rng);CHECK(fa.wave&&r.events&BB_EVENT_GUARD);
- BBPartner defender;bb_init(&defender,9,3,BB_TIDEROOK);bb_level(&defender,20);CHECK(bb_mod(&defender,1)==BB_OK);CHECK(bb_type(&defender,0)==BB_WATER&&bb_type(&defender,1)==BB_DRAGON);
+ BBPartner defender;bb_init(&defender,9,3,BB_TIDEROOK);bb_level(&defender,20);CHECK(bb_mod(&defender,1)==BB_OK);CHECK(bb_type(&defender,0)==BB_AFF_AQUA&&bb_type(&defender,1)==BB_NONE);
  for(unsigned i=0;i<BB_STATS;i++){unsigned v=bb_stat(&defender,i);bb_mod(&defender,0);CHECK(v==bb_stat(&defender,i));bb_mod(&defender,1);}
  give(&a,17,0);hp(&a);hp(&defender);bb_fighter_init(&fa,&a);bb_fighter_init(&fd,&defender);
  rng=roll_for(63,1);r=bb_attack(&fa,&fd,17,&rng);CHECK((r.events&BB_EVENT_BARRIER)&&!fd.barrier&&r.hits==2&&r.damage>0);
@@ -72,4 +72,24 @@ static void test_campaign_encounters(void){
   uint8_t data[BB_CAMPAIGN_SAVE_BYTES];BBCampaign d;CHECK(bb_campaign_save(&c,data)==BB_OK);CHECK(bb_campaign_load(&d,data)==BB_OK);CHECK(d.checkpoint==3&&d.friend_partner.identity==c.friend_partner.identity);
  }
 }
-int main(void){test_partner();test_tides();test_npcs();test_battle();test_campaign_encounters();printf("PASS: %u assertions across all six partners, save/reload, deterministic offers, bond/training, Tidal Wave/Barrier and 2v2.\n",count);return 0;}
+static void test_affinities(void){
+ const unsigned expected[8][8]={
+  {16,0,16,24,16,16,16,16},{24,16,12,16,16,16,16,16},
+  {16,24,16,16,12,16,16,16},{12,16,16,16,16,24,16,16},
+  {16,16,24,16,24,12,16,16},{16,16,16,12,24,16,16,16},
+  {16,16,16,16,16,16,16,24},{16,16,16,16,16,16,24,16}
+ };
+ for(unsigned a=1;a<BB_TYPES;a++)for(unsigned d=1;d<BB_TYPES;d++){
+  CHECK(bb_affinity_effect(a,d,BB_NONE)==expected[a-1][d-1]);
+  CHECK(bb_affinity_effect(a,d,d)==expected[a-1][d-1]);
+  for(unsigned e=1;e<BB_TYPES;e++)if(e!=d)CHECK(bb_affinity_effect(a,d,e)==expected[a-1][d-1]*expected[a-1][e-1]/16);
+ }
+ BBPartner a,d;BBFighter fa,fd;
+ bb_init(&a,1,1,BB_CINDERVEX);bb_init(&d,1,2,BB_TIDEROOK);bb_fighter_init(&fa,&a);bb_fighter_init(&fd,&d);
+ CHECK(bb_move_effectiveness(&fa,&fd,12)==0);uint32_t rng=roll_for(95,1);CHECK(bb_attack(&fa,&fd,12,&rng).damage==0);
+ CHECK(bb_move_effectiveness(&fa,&fd,1)==16);rng=roll_for(100,1);CHECK(bb_attack(&fa,&fd,1,&rng).damage>0);
+ CHECK(bb_move_effectiveness(&fd,&fa,8)==24);CHECK(bb_move_effectiveness(&fd,&fa,3)==16);
+ for(unsigned s=0;s<BB_SPECIES_COUNT;s++){BBPartner p;bb_init(&p,1,1,s);bb_level(&p,20);for(unsigned mod=0;mod<=1;mod++){CHECK(bb_mod(&p,mod)==BB_OK);CHECK(bb_type(&p,0)>0&&bb_type(&p,0)<BB_TYPES);CHECK(bb_type(&p,1)<BB_TYPES&&bb_type(&p,0)!=bb_type(&p,1));}}
+ for(unsigned m=1;m<BB_MOVE_COUNT;m++)CHECK(bb_moves[m].type>0&&bb_moves[m].type<BB_TYPES);
+}
+int main(void){test_affinities();test_partner();test_tides();test_npcs();test_battle();test_campaign_encounters();printf("PASS: %u assertions across all six partners, save/reload, deterministic offers, bond/training, Tidal Wave/Barrier and 2v2.\n",count);return 0;}
