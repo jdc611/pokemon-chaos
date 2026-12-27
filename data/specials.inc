@@ -719,3 +719,5 @@ gSpecials::
 	def_special ChimeraBindStarter
 	def_special ChimeraCanTrial
 	def_special ChimeraStartInitiationTrial, waitstate=1
+
+	def_special BondboundOpenRelay, waitstate=1

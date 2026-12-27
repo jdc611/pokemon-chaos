@@ -1309,6 +1309,8 @@ struct SaveBlock1
     struct DaycareMon route5DayCareMon;
 #endif
     u8 chaosObservedSpeciesLow[116];
+    // Original Bondbound relay persistence; append to preserve older field offsets.
+    u8 bondboundRelaySave[132];
     // sizeof: 0x3???
 };
 

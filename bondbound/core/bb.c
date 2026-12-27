@@ -17,7 +17,7 @@ const BBMove bb_moves[BB_MOVE_COUNT]={
  M("Force Tap",BB_NORMAL,BB_PHYSICAL,35,100,1,0,ALL,BB_CONTACT),
  M("Pulse Dart",BB_NORMAL,BB_SPECIAL,35,100,1,0,ALL,BB_PROJECTILE),
  M("Brace",BB_NORMAL,BB_STATUS,0,100,1,0,ALL,BB_GUARD),
- M("Mind Arc",BB_MIND,BB_SPECIAL,45,95,4,0,S(BB_MORFEX),BB_PROJECTILE),
+ M("Mind Arc",BB_MIND,BB_SPECIAL,45,95,4,0,S(BB_MORFEX)|S(BB_URSAROK),BB_PROJECTILE),
  M("Iron Palm",BB_FIGHT,BB_PHYSICAL,45,95,4,0,S(BB_MORFEX)|S(BB_URSAROK),BB_CONTACT|BB_PUNCH),
  M("Rend",BB_NORMAL,BB_PHYSICAL,50,95,4,0,S(BB_URSAROK)|S(BB_CINDERVEX),BB_CONTACT|BB_SLASH),
  M("Veil Spark",BB_GHOST,BB_SPECIAL,45,95,4,0,S(BB_SOLRAITH),BB_PROJECTILE),
@@ -89,7 +89,7 @@ int bb_init(BBPartner *p,uint32_t seed,uint32_t id,uint8_t species){
  for(unsigned i=0;i<10;i++){unsigned a=1+bb_random(&r)%5,b=1+bb_random(&r)%5;
   if(a!=b&&p->variance[a]<(int)(bb_species[species].stats[a]*3/100)&&p->variance[b]>-(int)(bb_species[species].stats[b]*3/100)){p->variance[a]++;p->variance[b]--;}}
  p->mod_unlock_level=9+bb_random(&r)%8;p->next_move_level=7;
- p->moves[0]=1;p->moves[1]=2;p->moves[2]=3;p->learned=(1ull<<1)|(1ull<<2)|(1ull<<3);
+ p->moves[0]=1;p->moves[1]=species==BB_URSAROK?4:2;p->moves[2]=3;p->learned=(1ull<<1)|(1ull<<p->moves[1])|(1ull<<3);
  /* Type-matched starter attack, never an empty/ineffective initial loadout. */
  unsigned m=species==BB_MORFEX?4:species==BB_URSAROK?6:species==BB_SOLRAITH?7:species==BB_TIDEROOK?8:species==BB_VEYRION?10:12;
  p->moves[3]=m;p->learned|=1ull<<m;p->hp=bb_stat(p,BB_HP);return BB_OK;
@@ -265,7 +265,7 @@ int bb_campaign_begin(BBCampaign *c,BBEncounter *e,unsigned i){
  if(!c||!e||i>=BB_ENCOUNTER_COUNT||i!=c->checkpoint)return BB_INVALID;
  memset(e,0,sizeof(*e));e->index=i;unsigned lv=encounters[i].level;
  if(encounters[i].rival)e->enemies[0]=c->rival;
- else {bb_init(&e->enemies[0],c->seed,100+i*2,encounter_species(c->seed,c->player.species,i));if(i){bb_level(&e->enemies[0],max_u(5,lv));grow_npc(&e->enemies[0],i,0);}else {e->enemies[0].level=3;e->enemies[0].moves[3]=0;}}
+ else {bb_init(&e->enemies[0],c->seed,100+i*2,encounter_species(c->seed,c->player.species,i));if(i){bb_level(&e->enemies[0],max_u(5,lv));grow_npc(&e->enemies[0],i,0);}else {e->enemies[0].level=3;}}
  e->enemies[0].hp=bb_stat(&e->enemies[0],BB_HP);
  BBPartner *ally=NULL,*other=NULL;
  if(encounters[i].paired){

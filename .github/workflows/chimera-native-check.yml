@@ -4,6 +4,10 @@ on:
   push:
     branches: [project-chimera]
     paths:
+      - 'bondbound/**'
+      - 'src/bondbound_relay.c'
+      - 'include/global.h'
+      - 'data/specials.inc'
       - 'graphics/chimera/**'
       - 'chimera_game/native/**'
       - 'src/data/pokemon/chimera_native*'
@@ -41,7 +45,12 @@ jobs:
           sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3 python3-pil
       - name: Check original indexed assets
         run: python3 chimera_game/native/check_assets.py
+      - name: Test original Bondbound systems
+        run: |
+          make -C bondbound/core test
+          gcc -std=c99 -Wall -Wextra -Werror bondbound/core/bb.c bondbound/core/bb_palettes.c bondbound/native/relay_save.c bondbound/native/test_relay.c -o /tmp/relay_save && /tmp/relay_save
+          gcc -std=c99 -Wall -Wextra -Werror bondbound/core/bb.c bondbound/core/bb_palettes.c bondbound/native/relay_save.c bondbound/native/relay.c bondbound/native/relay_draw.c bondbound/native/test_ui.c -o /tmp/relay_ui && /tmp/relay_ui
       - name: Compile only affected engine objects
         run: |
           # No music compilation, no link, and no ROM or binary artifacts.
-          make BUILD=firered -j2 build/firered/src/pokemon.o build/firered/src/debug.o build/firered/src/battle_main.o build/firered/src/main.o build/firered/src/overworld.o build/firered/src/new_game.o build/firered/src/tilesets.o build/firered/data/maps.o build/firered/data/map_events.o build/firered/data/event_scripts.o
+          make BUILD=firered -j2 build/firered/src/bondbound_relay.o build/firered/src/save.o build/firered/src/pokemon.o build/firered/src/debug.o build/firered/src/battle_main.o build/firered/src/main.o build/firered/src/overworld.o build/firered/src/new_game.o build/firered/src/tilesets.o build/firered/data/maps.o build/firered/data/map_events.o build/firered/data/event_scripts.o
