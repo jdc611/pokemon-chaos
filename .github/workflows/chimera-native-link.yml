@@ -1,4 +1,4 @@
-name: Chimera native silent link and smoke check
+name: Bondbound native playtest build
 on:
   push:
     branches: [project-chimera]
@@ -7,6 +7,7 @@ on:
       - 'graphics/title_screen/chimera_title.*'
       - 'src/title_screen*.c'
       - 'src/main_menu.c'
+      - 'data/maps/ChimeraGreywake/scripts.inc'
       - '.github/workflows/chimera-native-link.yml'
   workflow_dispatch:
 permissions:
@@ -29,7 +30,7 @@ jobs:
       - name: Prepare silent native build
         run: python3 chimera_game/native/prepare_silent_build.py
       - name: Link native engine
-        run: make BUILD=firered TITLE=CHIMERA GAME_CODE=CHIM -j2 rom
+        run: make BUILD=firered TITLE=BONDBOUND GAME_CODE=BNDB -j2 rom
       - name: Verify linked binary without publishing it
         run: |
           python3 - <<'PY'
@@ -42,4 +43,13 @@ jobs:
           assert (-(sum(raw[0xa0:0xbd])+0x19)&255)==raw[0xbd]
           print('Native ROM linked:', roms[0].name, len(raw), hashlib.sha256(raw).hexdigest())
           PY
-          # This is a public source repository; never publish a ROM or binary artifact.
+          # Only an encrypted transfer can leave this public workflow.
+      - name: Encrypt private playtest transfer
+        run: |
+          openssl cms -encrypt -aes-256-gcm -binary -in pokefirered.gba -outform DER -out Bondbound_Playtest_001.gba.cms chimera_game/native/playtest-transfer-cert.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Bondbound-private-playtest-transfer
+          path: Bondbound_Playtest_001.gba.cms
+          retention-days: 1
+          if-no-files-found: error

@@ -100,32 +100,32 @@ Chimera_Close::
 
 Chimera_Text_Voss:
 	.string "VOSS: Welcome to Greywake.\p"
-	.string "A Warden stands beside one Ling.\n"
+	.string "A bond is a mutual choice.\n"
 	.string "Not a collection. A partner.\p"
 	.string "Three are waiting to meet you.\n"
-	.string "Choose the one you trust.\p"
+	.string "Meet them. See who trusts you.\p"
 	.string "Then report to the trial console.$"
 Chimera_Text_Bound:
-	.string "VOSS: Your link is established.\p"
+	.string "VOSS: Your bond is established.\p"
 	.string "The trial console is southeast.\n"
 	.string "Let's see how you work together.$"
 Chimera_Text_After:
-	.string "VOSS: You're a Warden now.\p"
+	.string "VOSS: You're bonded now.\p"
 	.string "Stay close. The eastern relay\n"
 	.string "has been acting strangely.\p"
 	.string "Dispatch is not open yet.$"
 Chimera_Text_Morfex:
 	.string "MORFEX: Heavy armor, patient\n"
 	.string "defense and measured strikes.\p"
-	.string "Bind with Morfex?$"
+	.string "Bond with Morfex?$"
 Chimera_Text_Ursarok:
 	.string "URSAROK: A fierce, resilient\n"
 	.string "fighter with raw physical power.\p"
-	.string "Bind with Ursarok?$"
+	.string "Bond with Ursarok?$"
 Chimera_Text_Solraith:
 	.string "SOLRAITH: An elusive spirit\n"
 	.string "with unusual special attacks.\p"
-	.string "Bind with Solraith?$"
+	.string "Bond with Solraith?$"
 Chimera_Text_Chosen:
 	.string "VOSS: A good choice.\p"
 	.string "You don't outgrow your partner.\n"
@@ -133,14 +133,14 @@ Chimera_Text_Chosen:
 	.string "Go to the trial console.$"
 Chimera_Text_Already:
 	.string "Your bond is permanent.\n"
-	.string "One Warden. One Ling.$"
+	.string "One bond. One partner.$"
 Chimera_Text_Trial:
 	.string "VOSS: This relay projects a\n"
 	.string "practice echo of your partner.\p"
 	.string "Win a one-on-one trial.\n"
 	.string "Ready to begin?$"
 Chimera_Text_TrialLocked:
-	.string "Bind with your Ling first.$"
+	.string "Bond with your Ling first.$"
 Chimera_Text_Retry:
 	.string "VOSS: It's all right.\n"
 	.string "Your partner is recovered.\p"
@@ -148,15 +148,15 @@ Chimera_Text_Retry:
 	.string "Try again when you're ready.$"
 Chimera_Text_Won:
 	.string "VOSS: Trial completed.\n"
-	.string "Your Warden license is active.\p"
+	.string "Your trial is cleared.\p"
 	.string "Something odd just came in from\n"
 	.string "the eastern relay. Speak to Nia.$"
 Chimera_Text_Nia:
 	.string "NIA: I work on the relay network.\p"
-	.string "People think Lings are weapons.\n"
+	.string "People think partners are weapons.\n"
 	.string "They're missing the point.$"
 Chimera_Text_NiaAfter:
 	.string "NIA: A relay just sent a signal\n"
-	.string "without a Warden attached.\p"
+	.string "without a bonded person nearby.\p"
 	.string "That shouldn't be possible.\n"
 	.string "We'll find out why.$"
