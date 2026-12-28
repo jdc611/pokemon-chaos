@@ -1,4 +1,4 @@
-# Glaciavolt
+# Glaciember
 
 Approved original volcanic glacier elemental beast, with the approved fiery sprite revision (orange/yellow flame markings across chest, arms and tail, retaining icy blue dorsal crystals).
 
