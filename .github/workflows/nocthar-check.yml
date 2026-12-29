@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -29,7 +29,7 @@ jobs:
           sha256sum pokefirered.gba
       - uses: actions/checkout@v4
         with:
-          ref: 2421e94573a9b98f76cac488930ff18a89a0ed44
+          ref: 737a8417e636ca47bdd6a4c01bb5a43ab93c9df3
           path: baseline
       - name: Check the same pre-existing project revision
         working-directory: baseline

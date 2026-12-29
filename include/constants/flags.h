@@ -9,6 +9,8 @@
 // Reserved after checking both native and shared map scripts.
 #define FLAG_CHAOS_ARCADE_WELCOME 0x4F8
 #define FLAG_HIDE_CHAOS_ARCADE_WORKER 0x4F9
+// Permanent unused flag in both native and shared maps.
+#define FLAG_NOCTHAR_RELIC 0x020
 
 // Temporary Flags
 // These temporary flags are are cleared every time a map is loaded. They are used
@@ -56,7 +58,6 @@
 #else
 
 #define FLAG_UNUSED_0x020    0x20 // Reserved by Nocthar edition
-#define FLAG_NOCTHAR_RELIC    FLAG_UNUSED_0x020
 #define FLAG_UNUSED_0x021    0x21 // Unused Flag
 #define FLAG_UNUSED_0x022    0x22 // Unused Flag
 #define FLAG_UNUSED_0x023    0x23 // Unused Flag
