@@ -23,4 +23,4 @@ jobs:
           python3 .github/scripts/apply_stat_colors_levelcap_exp.py
           python3 .github/scripts/materialize_chaos_title.py
           chmod +x tools/mgba/mgba-rom-test
-          make firered check -j$(nproc) -O TESTS='Nocthar custom line:*'
+          make BUILD=firered check -j$(nproc) -O TESTS='Nocthar custom line:*'
