@@ -57,7 +57,7 @@ First four moves are initial fusion kit, further moves learn at 45, 50, 55, 60, 
 - Starting moves: Shadow Claw, X-Scissor, Night Slash, Agility.
 - Level-up: 45 Bitter Blade; 50 Psycho Cut; 55 Swords Dance; 60 Leech Life.
 - TM compatibility candidates: Protect, X-Scissor, Shadow Claw, U-turn, Aerial Ace, Swords Dance, Night Slash, Poison Jab, Brick Break.
-- Use Scizor as proposed fully evolved parent; Kleavor is an optional alternative only if explicitly approved, not Scyther directly. Existing prototype spread.
+- Confirmed fully evolved recipe: Scizor + Ceruledge. Kleavor option not registered. Existing prototype spread.
 
 ### Dreadmaul
 - Recipe: Machamp + Gengar. Heavy brawler.
@@ -134,7 +134,7 @@ First four moves are initial fusion kit, further moves learn at 45, 50, 55, 60, 
 - Starting moves: Metal Claw, Brick Break, Bullet Punch, Detect.
 - Level-up: 45 Iron Head; 50 Sacred Sword; 55 Close Combat; 60 Swords Dance.
 - TM compatibility candidates: Protect, Flash Cannon, Iron Head, Aura Sphere, Brick Break, Shadow Claw, Rock Slide, Swords Dance, Poison Jab.
-- Kingambit replaces proposed Bisharp to meet fully evolved rule; confirm recipe.
+- Confirmed fully evolved recipe: Lucario + Kingambit.
 
 ### Fenroth
 - Recipe: Midnight Lycanroc + Obstagoon. Primal physical predator.
@@ -148,7 +148,7 @@ First four moves are initial fusion kit, further moves learn at 45, 50, 55, 60, 
 - Starting moves: Earth Power, Dragon Pulse, Surf, Air Slash.
 - Level-up: 45 Earthquake; 50 Hydro Pump; 55 Draco Meteor; 60 Hurricane.
 - TM compatibility candidates: Protect, Earthquake, Earth Power, Dragon Pulse, Draco Meteor, Surf, Hydro Pump, Ice Beam, Thunderbolt, Flamethrower, Hurricane, Rock Slide.
-- 780 BST; special triple recipe, proposed postgame only. Ability boosts Water and Flying by 20%, rather than extra STAB or triple typing.
+- 780 BST; special triple recipe, proposed postgame only. Approved Water STAB in addition to Ground and Dragon; ability benefits from every active weather (proposed 20% direct attack damage increase).
 
 ## Starter stats
 | Name | Typing | HP | Atk | Def | SpA | SpD | Spe | BST | Abilities |
@@ -200,7 +200,7 @@ All five lines use proposed level 16/36 evolutions; the three ordinary starters 
 ## Custom battle mechanics
 - **Winterbloom:** Verdafrost only; a successful damaging Ice move deals zero damage and raises Speed by one stage. No activation if blocked, immune by another effect, or missed. No activation on status moves.
 - **AdaptiveShift:** Pixit, Bitrix, Prismorph. Before a damaging opponent move resolves, after accuracy and protection checks, select uniformly among single types with 0.5x effectiveness against its actual type, excluding 0x immunities. If none, retain current type. Apply change before immunity and damage checks; once per incoming move, not per hit. Status, fixed-damage, residual and ally/self attacks do not trigger. Retain type while active; proposed reset to Normal when switching or leaving battle. Regular STAB only if the attack's own type matches current type. No automatic offensive conversion.
-- **PrimordialBalance:** Terralidon only. Water and Flying damage x1.2; ordinary Ground/Dragon STAB only. No automatic weather, immunities or triple typing.
+- **PrimordialBalance:** Terralidon only. Ground/Dragon defensive typing. Water moves receive full 1.5x STAB as if Water were a third offensive type; Ground and Dragon use normal STAB. No extra Flying STAB. In every active weather condition, proposed 1.2x direct attack damage multiplier, including sun, rain, sandstorm, snow/hail and other supported weather variants. This stacks multiplicatively with normal STAB and weather effects; no additional boost in clear weather, no automatic weather or extra defensive typing. Weather boost magnitude is proposed pending playtesting.
 - **Chaos Pulse:** 110 power, 100 accuracy, 10 PP, special; uniform Fire/Ice/Electric/Grass/Water/Ghost/Dark/Psychic/Ground/Dragon; guaranteed ordinary 1.5x STAB regardless of type, normal effectiveness, no secondary effect. Learned by Oblivyre at level 50.
 
 ## Acquisition and other defaults
@@ -219,8 +219,8 @@ All five lines use proposed level 16/36 evolutions; the three ordinary starters 
 - moves: first four fusion moves are starting level-40 kit; later moves spaced by five levels from level 45, also accessible through reminder once eligible. Starter level entries shared across line; evolution-only moves available once evolved. Existing engine TM compatibility to be mapped before integration..
 
 ## Decisions pending before implementation
-- Confirm Scizor for Revenyx, Kingambit for Auralith, Midnight Lycanroc + Obstagoon for Fenroth, Charmander + Aron for Cindlet, and provisional Dreadmaul/legendary recipes.
-- Confirm Terralidon Ground/Dragon with partial Water/Flying offensive affinity, postgame access, and 780 BST.
+- Confirm Midnight Lycanroc + Obstagoon for Fenroth, Charmander + Aron for Cindlet, and provisional Dreadmaul/legendary recipes. Fully evolved Scizor and Kingambit recipes confirmed.
+- Terralidon: Ground/Dragon defensive type, Water STAB and benefit from all weather confirmed. Confirm proposed 20% weather damage boost, postgame access, and 780 BST during balance review.
 - Confirm Adaptive Shift switch reset, hit order, non-triggering effects, and random resisting type selection.
 - Confirm starter abilities, evolution levels, move availability and final TM bitsets against actual engine; in-game balance playtest remains required.
 - Armored canine concept is excluded (no approved sprites, overlaps Auralith pairing); saved/unfinished Gravitron and Aqualith concepts also excluded. No assumption that these are playable or that current ROM is built.

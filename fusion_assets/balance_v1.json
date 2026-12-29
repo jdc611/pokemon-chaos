@@ -30,7 +30,7 @@
   "customAbilities": {
     "Winterbloom": "Verdafrost only; a successful damaging Ice move deals zero damage and raises Speed by one stage. No activation if blocked, immune by another effect, or missed. No activation on status moves.",
     "AdaptiveShift": "Pixit, Bitrix, Prismorph. Before a damaging opponent move resolves, after accuracy and protection checks, select uniformly among single types with 0.5x effectiveness against its actual type, excluding 0x immunities. If none, retain current type. Apply change before immunity and damage checks; once per incoming move, not per hit. Status, fixed-damage, residual and ally/self attacks do not trigger. Retain type while active; proposed reset to Normal when switching or leaving battle. Regular STAB only if the attack's own type matches current type. No automatic offensive conversion.",
-    "PrimordialBalance": "Terralidon only. Water and Flying damage x1.2; ordinary Ground/Dragon STAB only. No automatic weather, immunities or triple typing."
+    "PrimordialBalance": "Terralidon only. Ground/Dragon defensive typing. Water moves receive full 1.5x STAB as if Water were a third offensive type; Ground and Dragon use normal STAB. No extra Flying STAB. In every active weather condition, proposed 1.2x direct attack damage multiplier, including sun, rain, sandstorm, snow/hail and other supported weather variants. This stacks multiplicatively with normal STAB and weather effects; no additional boost in clear weather, no automatic weather or extra defensive typing. Weather boost magnitude is proposed pending playtesting."
   },
   "customMoves": {
     "ChaosPulse": {
@@ -304,7 +304,7 @@
           "move": "Leech Life"
         }
       ],
-      "note": "Use Scizor as proposed fully evolved parent; Kleavor is an optional alternative only if explicitly approved, not Scyther directly. Existing prototype spread.",
+      "note": "Confirmed fully evolved recipe: Scizor + Ceruledge. Kleavor option not registered. Existing prototype spread.",
       "tmCandidates": [
         "Protect",
         "X-Scissor",
@@ -984,7 +984,7 @@
           "move": "Swords Dance"
         }
       ],
-      "note": "Kingambit replaces proposed Bisharp to meet fully evolved rule; confirm recipe.",
+      "note": "Confirmed fully evolved recipe: Lucario + Kingambit.",
       "tmCandidates": [
         "Protect",
         "Flash Cannon",
@@ -1107,7 +1107,7 @@
           "move": "Hurricane"
         }
       ],
-      "note": "780 BST; special triple recipe, proposed postgame only. Ability boosts Water and Flying by 20%, rather than extra STAB or triple typing.",
+      "note": "780 BST; special triple recipe, proposed postgame only. Approved Water STAB in addition to Ground and Dragon; ability benefits from every active weather (proposed 20% direct attack damage increase).",
       "tmCandidates": [
         "Protect",
         "Earthquake",
@@ -1121,7 +1121,13 @@
         "Flamethrower",
         "Hurricane",
         "Rock Slide"
-      ]
+      ],
+      "offensiveStabTypes": [
+        "Ground",
+        "Dragon",
+        "Water"
+      ],
+      "weatherDamageMultiplier": 1.2
     }
   ],
   "starters": [
