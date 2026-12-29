@@ -2574,4 +2574,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
     },
+    [ABILITY_WINTERBLOOM] =
+    {
+        .name = _("Winterbloom"),
+        .description = COMPOUND_STRING("Ice hits raise Speed instead."),
+        .aiRating = 8,
+        .breakable = TRUE,
+    },
 };

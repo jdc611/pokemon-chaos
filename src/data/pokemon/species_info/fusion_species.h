@@ -436,7 +436,7 @@
         .types = MON_TYPES(TYPE_GRASS, TYPE_DRAGON), .catchRate = 3, .expYield = 277,
         .evYield_SpAttack = 3, .genderRatio = PERCENT_FEMALE(12.5), .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_NONE, ABILITY_NONE, ABILITY_NONE },
+        .abilities = { ABILITY_WINTERBLOOM, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Verdafrost"), .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NONE, .categoryName = _("Fusion"), .height = 10, .weight = 100,
         .description = COMPOUND_STRING("A lab-born fusion partner."), .pokemonScale = 256, .trainerScale = 256,

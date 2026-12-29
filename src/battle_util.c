@@ -2353,6 +2353,10 @@ bool32 CanAbilityAbsorbMove(struct DamageContext *ctx)
         if (ctx->moveType == TYPE_ELECTRIC)
             battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_SPEED, 1);
         break;
+    case ABILITY_WINTERBLOOM:
+        if (ctx->moveType == TYPE_ICE && !IsBattleMoveStatus(ctx->move))
+            battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_SPEED, 1);
+        break;
     case ABILITY_LIGHTNING_ROD:
         if (GetConfig(B_REDIRECT_ABILITY_IMMUNITY) >= GEN_5 && ctx->moveType == TYPE_ELECTRIC)
             battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_SPATK, 1);
