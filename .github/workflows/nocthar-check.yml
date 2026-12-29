@@ -6,6 +6,8 @@ on:
       - 'test/battle/nocthar.c'
       - '.github/workflows/nocthar-native.yml'
       - '.github/workflows/nocthar-check.yml'
+      - '.github/workflows/nocthar-exact-patch.yml'
+      - 'tools/chaos/nocthar_exact_bps.py'
   workflow_dispatch:
 permissions:
   contents: read

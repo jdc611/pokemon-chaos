@@ -1,0 +1,46 @@
+name: Nocthar exact V3 patch
+on:
+  push:
+    branches: [chaos-nocthar]
+    paths:
+      - '.github/workflows/nocthar-exact-patch.yml'
+      - 'tools/chaos/nocthar_exact_bps.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-patch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: target
+      - uses: actions/checkout@v4
+        with:
+          ref: '2236d7ccbb40cf139c587cf4a666d8b178140c79'
+          path: index
+          sparse-checkout: fingerprints
+      - name: Verify source assets
+        run: python3 target/tools/chaos/check_nocthar.py
+      - name: Install original project toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3 python3-pil
+      - name: Compile the existing modified project
+        working-directory: target
+        run: |
+          python3 .github/scripts/apply_stat_colors_levelcap_exp.py
+          python3 .github/scripts/materialize_chaos_title.py
+          make firered -j$(nproc) -O
+          sha256sum pokefirered.gba
+      - name: Produce only BPS changes from exact V3 block fingerprints
+        run: |
+          python3 target/tools/chaos/nocthar_exact_bps.py index/fingerprints target/pokefirered.gba Nocthar_Chaos_V3.bps --source-size 33554432 --source-crc32 ccdcde2a --source-sha256 292de9294cfc3a55754cbdcce0e5b35b7302c7e5bab733c30f01c1f472bdf5cd --index-sha256 9e4c7855910f3e7b25a0bd2bb60dadb6181e7a93963b23e934db9fbfc81f6dad
+      - name: Publish only patch and validation manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: nocthar-exact-v3-patch
+          path: |
+            Nocthar_Chaos_V3.bps
+            Nocthar_Chaos_V3.json

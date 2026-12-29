@@ -1,5 +1,7 @@
 #include "global.h"
 #include "pokemon.h"
+#include "event_data.h"
+#include "run_settings.h"
 #include "move.h"
 #include "test/test.h"
 #include "test/battle.h"
@@ -40,4 +42,19 @@ SINGLE_BATTLE_TEST("Nocthar custom line: Noctharite enables Mega Evolution")
     } THEN {
         EXPECT_EQ(player->species, SPECIES_NOCTHAR_MEGA);
     }
+}
+
+extern void GiveChaosOakStarter(void);
+extern void ResolveChaosOakStarters(void);
+
+TEST("Nocthar custom line: Oak starter resolves and is granted at level 5")
+{
+    ZeroPlayerPartyMons();
+    gSaveBlock3Ptr->starterMode = RUN_STARTER_KANTO;
+    gSpecialVar_0x8004 = 0;
+    ResolveChaosOakStarters();
+    EXPECT_EQ(gSpecialVar_0x8005, SPECIES_LUNIMP);
+    GiveChaosOakStarter();
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES), SPECIES_LUNIMP);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL), 5);
 }
