@@ -2565,4 +2565,13 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Spicy Spray"),
         .description = COMPOUND_STRING("Burns the foe when damaged."),
     },
+    [ABILITY_PRIMORDIAL_BALANCE] =
+    {
+        .name = _("Primal Balance"),
+        .description = COMPOUND_STRING("Water STAB; weather ups damage."),
+        .aiRating = 9,
+        .cantBeCopied = TRUE,
+        .cantBeSwapped = TRUE,
+        .cantBeTraced = TRUE,
+    },
 };

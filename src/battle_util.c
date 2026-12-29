@@ -7419,6 +7419,9 @@ static inline uq4_12_t GetParentalBondModifier(enum BattlerId battlerAtk)
 
 static inline uq4_12_t GetSameTypeAttackBonusModifier(struct DamageContext *ctx)
 {
+    if (ctx->moveType == TYPE_WATER && ctx->abilities[ctx->battlerAtk] == ABILITY_PRIMORDIAL_BALANCE)
+        return UQ_4_12(1.5);
+
     if (ctx->moveType != TYPE_MYSTERY)
     {
         if ((IS_BATTLER_OF_TYPE(ctx->battlerAtk, ctx->moveType) && ctx->move != MOVE_STRUGGLE)
@@ -7790,6 +7793,8 @@ static inline s32 DoMoveDamageCalcVars(struct DamageContext *ctx)
     DAMAGE_APPLY_MODIFIER(GetTargetDamageModifier(ctx));
     DAMAGE_APPLY_MODIFIER(GetParentalBondModifier(ctx->battlerAtk));
     DAMAGE_APPLY_MODIFIER(GetWeatherDamageModifier(ctx));
+    if (ctx->abilities[ctx->battlerAtk] == ABILITY_PRIMORDIAL_BALANCE && ctx->weather != B_WEATHER_NONE)
+        DAMAGE_APPLY_MODIFIER(UQ_4_12(1.2));
     DAMAGE_APPLY_MODIFIER(GetCriticalModifier(ctx->isCrit));
     DAMAGE_APPLY_MODIFIER(GetGlaiveRushModifier(ctx->battlerDef));
 
