@@ -1,0 +1,1767 @@
+{
+  "statsOrder": [
+    "HP",
+    "Attack",
+    "Defense",
+    "Special Attack",
+    "Special Defense",
+    "Speed"
+  ],
+  "status": "draft for user approval; not ROM implementation",
+  "fusionEligibility": {
+    "parentCount": 2,
+    "specialParentCount": 3,
+    "minLevel": 40,
+    "fullyEvolvedRequired": true,
+    "activeVictoriesPerParent": 15,
+    "outputLevel": "minimum parent level",
+    "consumeAll": true,
+    "repeatable": true,
+    "unregisteredRecipes": false
+  },
+  "availability": {
+    "commonFusions": "as soon as all eligible parents are available and machine unlocked",
+    "legendaryParentFusions": "late-game as parents become available",
+    "Terralidon": "proposed post-Champion",
+    "regularStarters": "choose one at level 5, lab-made, no machine requirement",
+    "Shadelet": "proposed unlock after first Champion clear",
+    "Pixit": "Kai exclusive, proposed later reward after his postgame storyline"
+  },
+  "customAbilities": {
+    "Winterbloom": "Verdafrost only; a successful damaging Ice move deals zero damage and raises Speed by one stage. No activation if blocked, immune by another effect, or missed. No activation on status moves.",
+    "AdaptiveShift": "Pixit, Bitrix, Prismorph. Before a damaging opponent move resolves, after accuracy and protection checks, select uniformly among single types with 0.5x effectiveness against its actual type, excluding 0x immunities. If none, retain current type. Apply change before immunity and damage checks; once per incoming move, not per hit. Status, fixed-damage, residual and ally/self attacks do not trigger. Retain type while active; proposed reset to Normal when switching or leaving battle. Regular STAB only if the attack's own type matches current type. No automatic offensive conversion.",
+    "PrimordialBalance": "Terralidon only. Water and Flying damage x1.2; ordinary Ground/Dragon STAB only. No automatic weather, immunities or triple typing."
+  },
+  "customMoves": {
+    "ChaosPulse": {
+      "power": 110,
+      "accuracy": 100,
+      "pp": 10,
+      "category": "special",
+      "randomTypes": [
+        "Fire",
+        "Ice",
+        "Electric",
+        "Grass",
+        "Water",
+        "Ghost",
+        "Dark",
+        "Psychic",
+        "Ground",
+        "Dragon"
+      ],
+      "typeSelection": "uniform per use",
+      "stabMultiplier": 1.5,
+      "secondaryEffect": null,
+      "learnLevel": 50,
+      "exclusiveTo": "Oblivyre"
+    }
+  },
+  "defaults": {
+    "catchability": "machine or scripted reward only; no wild spawns in initial release",
+    "breeding": "initially undiscoverable egg group so no bypass of fusion requirements",
+    "gender": "fusion species genderless by default as a provisional simplification; starter normal gender ratios except Shadelet and Pixit lines genderless",
+    "growthRate": "Medium Slow for starter lines and most fusions; Slow for fusion BST >= 630",
+    "evYield": "2 for fused species (highest role stat), 3 for Terralidon and legendary-parent fusions; first/mid/final starter stage yields 1/2/3",
+    "abilities": "slash means standard alternatives unless described as hidden; assign deterministic first slot for initial testing, then support alternate slot in final",
+    "moves": "first four fusion moves are starting level-40 kit; later moves spaced by five levels from level 45, also accessible through reminder once eligible. Starter level entries shared across line; evolution-only moves available once evolved. Existing engine TM compatibility to be mapped before integration."
+  },
+  "fusions": [
+    {
+      "name": "Dreaddon",
+      "parents": [
+        "Aggron",
+        "Tyranitar"
+      ],
+      "type": [
+        "Rock",
+        "Steel"
+      ],
+      "stats": [
+        100,
+        140,
+        150,
+        55,
+        100,
+        55
+      ],
+      "bst": 600,
+      "ability": [
+        "Filter"
+      ],
+      "role": "Physical tank",
+      "initialMoves": [
+        "Iron Head",
+        "Rock Slide",
+        "Crunch",
+        "Iron Defense"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Stone Edge"
+        },
+        {
+          "level": 50,
+          "move": "Heavy Slam"
+        },
+        {
+          "level": 55,
+          "move": "Earthquake"
+        },
+        {
+          "level": 60,
+          "move": "Body Press"
+        }
+      ],
+      "note": "Approved prototype spread; Filter replaces redundant Solid Rock option.",
+      "tmCandidates": [
+        "Protect",
+        "Earthquake",
+        "Rock Slide",
+        "Stone Edge",
+        "Bulldoze",
+        "Dragon Tail",
+        "Iron Head",
+        "Rest",
+        "Stealth Rock",
+        "Thunder Wave"
+      ]
+    },
+    {
+      "name": "Cinderwing",
+      "parents": [
+        "Skarmory",
+        "Talonflame"
+      ],
+      "type": [
+        "Fire",
+        "Steel"
+      ],
+      "stats": [
+        85,
+        115,
+        100,
+        90,
+        75,
+        125
+      ],
+      "bst": 590,
+      "ability": [
+        "Flame Body",
+        "Flash Fire"
+      ],
+      "role": "Fast pivot",
+      "initialMoves": [
+        "Fire Fang",
+        "Steel Wing",
+        "Acrobatics",
+        "U-turn"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Flare Blitz"
+        },
+        {
+          "level": 50,
+          "move": "Brave Bird"
+        },
+        {
+          "level": 55,
+          "move": "Iron Head"
+        },
+        {
+          "level": 60,
+          "move": "Roost"
+        }
+      ],
+      "note": "Existing prototype spread; flying moves are coverage, not STAB.",
+      "tmCandidates": [
+        "Protect",
+        "Flamethrower",
+        "Overheat",
+        "Steel Wing",
+        "Flash Cannon",
+        "U-turn",
+        "Roost",
+        "Will-O-Wisp",
+        "Taunt",
+        "Aerial Ace"
+      ]
+    },
+    {
+      "name": "Ignisaper",
+      "parents": [
+        "Infernape",
+        "Aegislash"
+      ],
+      "type": [
+        "Fire",
+        "Fighting"
+      ],
+      "stats": [
+        90,
+        135,
+        105,
+        65,
+        90,
+        115
+      ],
+      "bst": 600,
+      "ability": [
+        "Tough Claws",
+        "Battle Armor"
+      ],
+      "role": "Physical duelist",
+      "initialMoves": [
+        "Fire Punch",
+        "Brick Break",
+        "Metal Claw",
+        "Protect"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Flare Blitz"
+        },
+        {
+          "level": 50,
+          "move": "Close Combat"
+        },
+        {
+          "level": 55,
+          "move": "Sacred Sword"
+        },
+        {
+          "level": 60,
+          "move": "King's Shield"
+        },
+        {
+          "level": 65,
+          "move": "Swords Dance"
+        }
+      ],
+      "note": "Existing prototype.",
+      "tmCandidates": [
+        "Protect",
+        "Fire Punch",
+        "Flamethrower",
+        "Brick Break",
+        "Earthquake",
+        "Swords Dance",
+        "Rock Slide",
+        "Shadow Claw",
+        "Thunder Punch",
+        "Iron Head"
+      ]
+    },
+    {
+      "name": "Revenyx",
+      "parents": [
+        "Scizor",
+        "Ceruledge"
+      ],
+      "type": [
+        "Bug",
+        "Ghost"
+      ],
+      "stats": [
+        75,
+        145,
+        90,
+        65,
+        80,
+        135
+      ],
+      "bst": 590,
+      "ability": [
+        "Sharpness",
+        "Technician"
+      ],
+      "role": "Fast blade sweeper",
+      "initialMoves": [
+        "Shadow Claw",
+        "X-Scissor",
+        "Night Slash",
+        "Agility"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Bitter Blade"
+        },
+        {
+          "level": 50,
+          "move": "Psycho Cut"
+        },
+        {
+          "level": 55,
+          "move": "Swords Dance"
+        },
+        {
+          "level": 60,
+          "move": "Leech Life"
+        }
+      ],
+      "note": "Use Scizor as proposed fully evolved parent; Kleavor is an optional alternative only if explicitly approved, not Scyther directly. Existing prototype spread.",
+      "tmCandidates": [
+        "Protect",
+        "X-Scissor",
+        "Shadow Claw",
+        "U-turn",
+        "Aerial Ace",
+        "Swords Dance",
+        "Night Slash",
+        "Poison Jab",
+        "Brick Break"
+      ]
+    },
+    {
+      "name": "Dreadmaul",
+      "parents": [
+        "Machamp",
+        "Gengar"
+      ],
+      "type": [
+        "Fighting",
+        "Ghost"
+      ],
+      "stats": [
+        95,
+        140,
+        100,
+        70,
+        85,
+        90
+      ],
+      "bst": 580,
+      "ability": [
+        "Iron Fist",
+        "No Guard"
+      ],
+      "role": "Heavy brawler",
+      "initialMoves": [
+        "Shadow Punch",
+        "Drain Punch",
+        "Knock Off",
+        "Bulk Up"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Close Combat"
+        },
+        {
+          "level": 50,
+          "move": "Shadow Claw"
+        },
+        {
+          "level": 55,
+          "move": "Ice Punch"
+        },
+        {
+          "level": 60,
+          "move": "Thunder Punch"
+        }
+      ],
+      "note": "Proposed recipe from original concept.",
+      "tmCandidates": [
+        "Protect",
+        "Brick Break",
+        "Shadow Claw",
+        "Poison Jab",
+        "Earthquake",
+        "Bulk Up",
+        "Rock Slide",
+        "Thunder Punch",
+        "Ice Punch",
+        "Will-O-Wisp"
+      ]
+    },
+    {
+      "name": "Malgrum",
+      "parents": [
+        "Grimmsnarl",
+        "Slaking"
+      ],
+      "type": [
+        "Dark",
+        "Fairy"
+      ],
+      "stats": [
+        130,
+        135,
+        95,
+        65,
+        90,
+        70
+      ],
+      "bst": 585,
+      "ability": [
+        "Intimidate"
+      ],
+      "role": "Bulky bruiser",
+      "initialMoves": [
+        "Crunch",
+        "Spirit Break",
+        "Hammer Arm",
+        "Taunt"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Play Rough"
+        },
+        {
+          "level": 50,
+          "move": "Sucker Punch"
+        },
+        {
+          "level": 55,
+          "move": "Earthquake"
+        },
+        {
+          "level": 60,
+          "move": "Bulk Up"
+        }
+      ],
+      "note": "No Truant; avoid Prankster and huge Slaking Attack simultaneously.",
+      "tmCandidates": [
+        "Protect",
+        "Crunch",
+        "Play Rough",
+        "Brick Break",
+        "Earthquake",
+        "Bulk Up",
+        "Taunt",
+        "Thunder Wave",
+        "Reflect",
+        "Light Screen"
+      ]
+    },
+    {
+      "name": "Vexyron",
+      "parents": [
+        "Mewtwo",
+        "Zoroark"
+      ],
+      "type": [
+        "Psychic",
+        "Dark"
+      ],
+      "stats": [
+        90,
+        75,
+        80,
+        150,
+        100,
+        145
+      ],
+      "bst": 640,
+      "ability": [
+        "Illusion"
+      ],
+      "role": "Illusion-based special sweeper",
+      "initialMoves": [
+        "Psyshock",
+        "Dark Pulse",
+        "Shadow Ball",
+        "Calm Mind"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Psychic"
+        },
+        {
+          "level": 50,
+          "move": "Flamethrower"
+        },
+        {
+          "level": 55,
+          "move": "Thunderbolt"
+        },
+        {
+          "level": 60,
+          "move": "Focus Blast"
+        }
+      ],
+      "note": "Legendary-parent fusion; no Recover on this draft.",
+      "tmCandidates": [
+        "Protect",
+        "Psychic",
+        "Psyshock",
+        "Dark Pulse",
+        "Shadow Ball",
+        "Thunderbolt",
+        "Flamethrower",
+        "Ice Beam",
+        "Focus Blast",
+        "Calm Mind",
+        "Taunt"
+      ]
+    },
+    {
+      "name": "Vyrnox",
+      "parents": [
+        "Sceptile",
+        "Chandelure"
+      ],
+      "type": [
+        "Grass",
+        "Ghost"
+      ],
+      "stats": [
+        80,
+        75,
+        80,
+        135,
+        100,
+        130
+      ],
+      "bst": 600,
+      "ability": [
+        "Infiltrator",
+        "Flash Fire"
+      ],
+      "role": "Fast special attacker",
+      "initialMoves": [
+        "Leaf Storm",
+        "Flamethrower",
+        "Nasty Plot",
+        "Focus Blast"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Leaf Storm"
+        },
+        {
+          "level": 50,
+          "move": "Poltergeist"
+        },
+        {
+          "level": 55,
+          "move": "Flamethrower"
+        },
+        {
+          "level": 60,
+          "move": "Nasty Plot"
+        }
+      ],
+      "note": "Fast but vulnerable to physical hits.",
+      "tmCandidates": [
+        "Protect",
+        "Energy Ball",
+        "Giga Drain",
+        "Shadow Ball",
+        "Flamethrower",
+        "Focus Blast",
+        "Will-O-Wisp",
+        "Sunny Day",
+        "Solar Beam",
+        "Taunt"
+      ]
+    },
+    {
+      "name": "Vultherion",
+      "parents": [
+        "Arcanine",
+        "Salamence"
+      ],
+      "type": [
+        "Fire",
+        "Flying"
+      ],
+      "stats": [
+        100,
+        140,
+        90,
+        95,
+        85,
+        120
+      ],
+      "bst": 630,
+      "ability": [
+        "Intimidate",
+        "Flash Fire"
+      ],
+      "role": "Aerial physical sweeper",
+      "initialMoves": [
+        "Fire Fang",
+        "Aerial Ace",
+        "Crunch",
+        "Dragon Claw"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Flare Blitz"
+        },
+        {
+          "level": 50,
+          "move": "Brave Bird"
+        },
+        {
+          "level": 55,
+          "move": "Extreme Speed"
+        },
+        {
+          "level": 60,
+          "move": "Dragon Dance"
+        }
+      ],
+      "note": "No Moxie initially; 4x Rock weakness remains.",
+      "tmCandidates": [
+        "Protect",
+        "Flamethrower",
+        "Fire Fang",
+        "Dragon Claw",
+        "Earthquake",
+        "Aerial Ace",
+        "Rock Slide",
+        "Roost",
+        "Will-O-Wisp"
+      ]
+    },
+    {
+      "name": "Glaciember",
+      "parents": [
+        "Baxcalibur",
+        "Typhlosion"
+      ],
+      "type": [
+        "Fire",
+        "Ice"
+      ],
+      "stats": [
+        110,
+        125,
+        90,
+        115,
+        80,
+        80
+      ],
+      "bst": 600,
+      "ability": [
+        "Thermal Exchange",
+        "Snow Warning"
+      ],
+      "role": "Mixed attacker",
+      "initialMoves": [
+        "Ice Fang",
+        "Flame Wheel",
+        "Ice Shard",
+        "Flame Charge"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Icicle Crash"
+        },
+        {
+          "level": 50,
+          "move": "Ice Beam"
+        },
+        {
+          "level": 55,
+          "move": "Flare Blitz"
+        },
+        {
+          "level": 60,
+          "move": "Flamethrower"
+        },
+        {
+          "level": 65,
+          "move": "Earthquake"
+        }
+      ],
+      "note": "4x Rock weakness remains; no automatic weather combination.",
+      "tmCandidates": [
+        "Protect",
+        "Ice Beam",
+        "Blizzard",
+        "Flamethrower",
+        "Overheat",
+        "Earthquake",
+        "Rock Slide",
+        "Brick Break",
+        "Thunder Punch",
+        "Snowscape"
+      ]
+    },
+    {
+      "name": "Cragstrike",
+      "parents": [
+        "Aerodactyl",
+        "Rampardos"
+      ],
+      "type": [
+        "Rock",
+        "Flying"
+      ],
+      "stats": [
+        90,
+        145,
+        90,
+        55,
+        80,
+        120
+      ],
+      "bst": 580,
+      "ability": [
+        "Rock Head",
+        "Sheer Force"
+      ],
+      "role": "Fast physical impact attacker",
+      "initialMoves": [
+        "Rock Slide",
+        "Wing Attack",
+        "Crunch",
+        "Take Down"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Head Smash"
+        },
+        {
+          "level": 50,
+          "move": "Brave Bird"
+        },
+        {
+          "level": 55,
+          "move": "Earthquake"
+        },
+        {
+          "level": 60,
+          "move": "Stone Edge"
+        }
+      ],
+      "note": "Rock Head negates recoil, so avoid giving it setup initially.",
+      "tmCandidates": [
+        "Protect",
+        "Rock Slide",
+        "Stone Edge",
+        "Earthquake",
+        "Aerial Ace",
+        "Crunch",
+        "Dragon Claw",
+        "Stealth Rock",
+        "Taunt"
+      ]
+    },
+    {
+      "name": "Nexarion",
+      "parents": [
+        "Darkrai",
+        "Gallade"
+      ],
+      "type": [
+        "Psychic",
+        "Ghost"
+      ],
+      "stats": [
+        80,
+        145,
+        85,
+        95,
+        105,
+        140
+      ],
+      "bst": 650,
+      "ability": [
+        "Sharpness"
+      ],
+      "role": "Nightmare duelist",
+      "initialMoves": [
+        "Psycho Cut",
+        "Shadow Claw",
+        "Night Slash",
+        "Swords Dance"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Sacred Sword"
+        },
+        {
+          "level": 50,
+          "move": "Leaf Blade"
+        },
+        {
+          "level": 55,
+          "move": "Close Combat"
+        },
+        {
+          "level": 60,
+          "move": "Shadow Sneak"
+        }
+      ],
+      "note": "Genderless; late legendary fusion; no sleep-spam gimmick.",
+      "tmCandidates": [
+        "Protect",
+        "Psycho Cut",
+        "Shadow Claw",
+        "Brick Break",
+        "Aerial Ace",
+        "Leaf Blade",
+        "X-Scissor",
+        "Swords Dance",
+        "Will-O-Wisp",
+        "Taunt"
+      ]
+    },
+    {
+      "name": "Hydreigar",
+      "parents": [
+        "Hydreigon",
+        "Gengar"
+      ],
+      "type": [
+        "Ghost",
+        "Dragon"
+      ],
+      "stats": [
+        95,
+        85,
+        90,
+        150,
+        100,
+        115
+      ],
+      "bst": 635,
+      "ability": [
+        "Levitate"
+      ],
+      "role": "Special nightmare sweeper",
+      "initialMoves": [
+        "Dragon Pulse",
+        "Shadow Ball",
+        "Dark Pulse",
+        "Will-O-Wisp"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Draco Meteor"
+        },
+        {
+          "level": 50,
+          "move": "Sludge Bomb"
+        },
+        {
+          "level": 55,
+          "move": "Flamethrower"
+        },
+        {
+          "level": 60,
+          "move": "Nasty Plot"
+        }
+      ],
+      "note": "Premium pseudo-legendary fusion; no speed boosting ability.",
+      "tmCandidates": [
+        "Protect",
+        "Dragon Pulse",
+        "Draco Meteor",
+        "Shadow Ball",
+        "Dark Pulse",
+        "Flamethrower",
+        "Sludge Bomb",
+        "Focus Blast",
+        "Will-O-Wisp",
+        "Taunt"
+      ]
+    },
+    {
+      "name": "Aqualyss",
+      "parents": [
+        "Gyarados",
+        "Milotic"
+      ],
+      "type": [
+        "Water",
+        "Dragon"
+      ],
+      "stats": [
+        115,
+        85,
+        95,
+        115,
+        125,
+        70
+      ],
+      "bst": 605,
+      "ability": [
+        "Marvel Scale",
+        "Competitive"
+      ],
+      "role": "Special tank",
+      "initialMoves": [
+        "Surf",
+        "Dragon Pulse",
+        "Ice Beam",
+        "Aqua Ring"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Hydro Pump"
+        },
+        {
+          "level": 50,
+          "move": "Dragon Tail"
+        },
+        {
+          "level": 55,
+          "move": "Recover"
+        },
+        {
+          "level": 60,
+          "move": "Haze"
+        }
+      ],
+      "note": "Strong utility; no simultaneous offensive and defensive proc ability.",
+      "tmCandidates": [
+        "Protect",
+        "Surf",
+        "Waterfall",
+        "Ice Beam",
+        "Dragon Pulse",
+        "Rain Dance",
+        "Aqua Tail",
+        "Dragon Tail",
+        "Rest",
+        "Scald"
+      ]
+    },
+    {
+      "name": "Auralith",
+      "parents": [
+        "Lucario",
+        "Kingambit"
+      ],
+      "type": [
+        "Fighting",
+        "Steel"
+      ],
+      "stats": [
+        85,
+        135,
+        100,
+        80,
+        85,
+        115
+      ],
+      "bst": 600,
+      "ability": [
+        "Inner Focus",
+        "Sharpness"
+      ],
+      "role": "Armored physical duelist",
+      "initialMoves": [
+        "Metal Claw",
+        "Brick Break",
+        "Bullet Punch",
+        "Detect"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Iron Head"
+        },
+        {
+          "level": 50,
+          "move": "Sacred Sword"
+        },
+        {
+          "level": 55,
+          "move": "Close Combat"
+        },
+        {
+          "level": 60,
+          "move": "Swords Dance"
+        }
+      ],
+      "note": "Kingambit replaces proposed Bisharp to meet fully evolved rule; confirm recipe.",
+      "tmCandidates": [
+        "Protect",
+        "Flash Cannon",
+        "Iron Head",
+        "Aura Sphere",
+        "Brick Break",
+        "Shadow Claw",
+        "Rock Slide",
+        "Swords Dance",
+        "Poison Jab"
+      ]
+    },
+    {
+      "name": "Fenroth",
+      "parents": [
+        "Midnight Lycanroc",
+        "Obstagoon"
+      ],
+      "type": [
+        "Rock",
+        "Dark"
+      ],
+      "stats": [
+        100,
+        135,
+        95,
+        55,
+        85,
+        115
+      ],
+      "bst": 585,
+      "ability": [
+        "Tough Claws",
+        "Guts"
+      ],
+      "role": "Primal physical predator",
+      "initialMoves": [
+        "Crunch",
+        "Rock Slide",
+        "Slash",
+        "Taunt"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Stone Edge"
+        },
+        {
+          "level": 50,
+          "move": "Close Combat"
+        },
+        {
+          "level": 55,
+          "move": "Sucker Punch"
+        },
+        {
+          "level": 60,
+          "move": "Facade"
+        }
+      ],
+      "note": "Proposed original recipe; 4x Fighting weakness remains.",
+      "tmCandidates": [
+        "Protect",
+        "Rock Slide",
+        "Stone Edge",
+        "Crunch",
+        "Facade",
+        "Brick Break",
+        "Earthquake",
+        "Rock Tomb",
+        "Taunt",
+        "Bulk Up"
+      ]
+    },
+    {
+      "name": "Terralidon",
+      "parents": [
+        "Groudon",
+        "Kyogre",
+        "Rayquaza"
+      ],
+      "type": [
+        "Ground",
+        "Dragon"
+      ],
+      "stats": [
+        125,
+        145,
+        130,
+        145,
+        125,
+        110
+      ],
+      "bst": 780,
+      "ability": [
+        "Primordial Balance"
+      ],
+      "role": "Postgame three-parent apex",
+      "initialMoves": [
+        "Earth Power",
+        "Dragon Pulse",
+        "Surf",
+        "Air Slash"
+      ],
+      "levelUp": [
+        {
+          "level": 45,
+          "move": "Earthquake"
+        },
+        {
+          "level": 50,
+          "move": "Hydro Pump"
+        },
+        {
+          "level": 55,
+          "move": "Draco Meteor"
+        },
+        {
+          "level": 60,
+          "move": "Hurricane"
+        }
+      ],
+      "note": "780 BST; special triple recipe, proposed postgame only. Ability boosts Water and Flying by 20%, rather than extra STAB or triple typing.",
+      "tmCandidates": [
+        "Protect",
+        "Earthquake",
+        "Earth Power",
+        "Dragon Pulse",
+        "Draco Meteor",
+        "Surf",
+        "Hydro Pump",
+        "Ice Beam",
+        "Thunderbolt",
+        "Flamethrower",
+        "Hurricane",
+        "Rock Slide"
+      ]
+    }
+  ],
+  "starters": [
+    {
+      "name": "Cindlet",
+      "line": "Cindlet",
+      "type": [
+        "Fire"
+      ],
+      "stats": [
+        48,
+        67,
+        52,
+        42,
+        48,
+        53
+      ],
+      "bst": 310,
+      "ability": [
+        "Blaze"
+      ],
+      "evolveLevel": 16,
+      "evolvesTo": "Pyroclast"
+    },
+    {
+      "name": "Pyroclast",
+      "line": "Cindlet",
+      "type": [
+        "Fire",
+        "Steel"
+      ],
+      "stats": [
+        65,
+        92,
+        78,
+        52,
+        65,
+        73
+      ],
+      "bst": 425,
+      "ability": [
+        "Blaze"
+      ],
+      "evolveLevel": 36,
+      "evolvesTo": "Magmaraud"
+    },
+    {
+      "name": "Magmaraud",
+      "line": "Cindlet",
+      "type": [
+        "Fire",
+        "Steel"
+      ],
+      "stats": [
+        85,
+        125,
+        105,
+        65,
+        80,
+        95
+      ],
+      "bst": 555,
+      "ability": [
+        "Blaze",
+        "Filter"
+      ],
+      "evolveLevel": null,
+      "evolvesTo": null
+    },
+    {
+      "name": "Wisplet",
+      "line": "Wisplet",
+      "type": [
+        "Water"
+      ],
+      "stats": [
+        42,
+        45,
+        42,
+        65,
+        49,
+        67
+      ],
+      "bst": 310,
+      "ability": [
+        "Torrent"
+      ],
+      "evolveLevel": 16,
+      "evolvesTo": "Murkwisp"
+    },
+    {
+      "name": "Murkwisp",
+      "line": "Wisplet",
+      "type": [
+        "Water",
+        "Ghost"
+      ],
+      "stats": [
+        58,
+        55,
+        58,
+        90,
+        65,
+        89
+      ],
+      "bst": 415,
+      "ability": [
+        "Torrent"
+      ],
+      "evolveLevel": 36,
+      "evolvesTo": "Spectrantis"
+    },
+    {
+      "name": "Spectrantis",
+      "line": "Wisplet",
+      "type": [
+        "Water",
+        "Ghost"
+      ],
+      "stats": [
+        75,
+        65,
+        75,
+        125,
+        85,
+        125
+      ],
+      "bst": 550,
+      "ability": [
+        "Torrent",
+        "Infiltrator"
+      ],
+      "evolveLevel": null,
+      "evolvesTo": null
+    },
+    {
+      "name": "Sproutail",
+      "line": "Sproutail",
+      "type": [
+        "Grass"
+      ],
+      "stats": [
+        52,
+        42,
+        52,
+        59,
+        60,
+        45
+      ],
+      "bst": 310,
+      "ability": [
+        "Overgrow"
+      ],
+      "evolveLevel": 16,
+      "evolvesTo": "Floravine"
+    },
+    {
+      "name": "Floravine",
+      "line": "Sproutail",
+      "type": [
+        "Grass",
+        "Dragon"
+      ],
+      "stats": [
+        70,
+        54,
+        72,
+        82,
+        85,
+        57
+      ],
+      "bst": 420,
+      "ability": [
+        "Overgrow"
+      ],
+      "evolveLevel": 36,
+      "evolvesTo": "Verdafrost"
+    },
+    {
+      "name": "Verdafrost",
+      "line": "Sproutail",
+      "type": [
+        "Grass",
+        "Dragon"
+      ],
+      "stats": [
+        105,
+        65,
+        95,
+        115,
+        105,
+        70
+      ],
+      "bst": 555,
+      "ability": [
+        "Winterbloom"
+      ],
+      "evolveLevel": null,
+      "evolvesTo": null
+    },
+    {
+      "name": "Shadelet",
+      "line": "Shadelet",
+      "type": [
+        "Dark"
+      ],
+      "stats": [
+        45,
+        40,
+        45,
+        75,
+        45,
+        65
+      ],
+      "bst": 315,
+      "ability": [
+        "Infiltrator"
+      ],
+      "evolveLevel": 16,
+      "evolvesTo": "Noctyron"
+    },
+    {
+      "name": "Noctyron",
+      "line": "Shadelet",
+      "type": [
+        "Dark",
+        "Psychic"
+      ],
+      "stats": [
+        65,
+        55,
+        60,
+        100,
+        70,
+        90
+      ],
+      "bst": 440,
+      "ability": [
+        "Infiltrator"
+      ],
+      "evolveLevel": 36,
+      "evolvesTo": "Oblivyre"
+    },
+    {
+      "name": "Oblivyre",
+      "line": "Shadelet",
+      "type": [
+        "Dark",
+        "Psychic"
+      ],
+      "stats": [
+        80,
+        70,
+        80,
+        145,
+        95,
+        130
+      ],
+      "bst": 600,
+      "ability": [
+        "Infiltrator"
+      ],
+      "evolveLevel": null,
+      "evolvesTo": null
+    },
+    {
+      "name": "Pixit",
+      "line": "Pixit",
+      "type": [
+        "Normal"
+      ],
+      "stats": [
+        44,
+        42,
+        40,
+        60,
+        44,
+        55
+      ],
+      "bst": 285,
+      "ability": [
+        "Adaptive Shift"
+      ],
+      "evolveLevel": 16,
+      "evolvesTo": "Bitrix"
+    },
+    {
+      "name": "Bitrix",
+      "line": "Pixit",
+      "type": [
+        "Normal"
+      ],
+      "stats": [
+        60,
+        55,
+        55,
+        80,
+        55,
+        75
+      ],
+      "bst": 380,
+      "ability": [
+        "Adaptive Shift"
+      ],
+      "evolveLevel": 36,
+      "evolvesTo": "Prismorph"
+    },
+    {
+      "name": "Prismorph",
+      "line": "Pixit",
+      "type": [
+        "Normal"
+      ],
+      "stats": [
+        80,
+        75,
+        75,
+        100,
+        75,
+        95
+      ],
+      "bst": 500,
+      "ability": [
+        "Adaptive Shift"
+      ],
+      "evolveLevel": null,
+      "evolvesTo": null
+    }
+  ],
+  "starterLines": [
+    {
+      "line": "Cindlet",
+      "origin": "Lab fusion: Charmander + Aron (proposed updated steel recipe; originally Machop)",
+      "learn": [
+        {
+          "level": 5,
+          "move": "Ember"
+        },
+        {
+          "level": 8,
+          "move": "Scratch"
+        },
+        {
+          "level": 12,
+          "move": "Metal Claw"
+        },
+        {
+          "level": 16,
+          "move": "Flame Charge"
+        },
+        {
+          "level": 20,
+          "move": "Fire Fang"
+        },
+        {
+          "level": 25,
+          "move": "Iron Defense"
+        },
+        {
+          "level": 30,
+          "move": "Iron Head"
+        },
+        {
+          "level": 36,
+          "move": "Fire Punch"
+        },
+        {
+          "level": 42,
+          "move": "Flare Blitz"
+        },
+        {
+          "level": 48,
+          "move": "Heavy Slam"
+        },
+        {
+          "level": 54,
+          "move": "Earthquake"
+        }
+      ],
+      "tms": [
+        "Flamethrower",
+        "Brick Break",
+        "Rock Slide",
+        "Earthquake",
+        "Protect",
+        "Will-O-Wisp",
+        "Swords Dance"
+      ],
+      "role": "Physical tank/brawler; Filter is hidden final-stage candidate only.",
+      "note": null
+    },
+    {
+      "line": "Wisplet",
+      "origin": "Lab fusion: Froakie + Gastly",
+      "learn": [
+        {
+          "level": 5,
+          "move": "Water Gun"
+        },
+        {
+          "level": 8,
+          "move": "Quick Attack"
+        },
+        {
+          "level": 12,
+          "move": "Astonish"
+        },
+        {
+          "level": 16,
+          "move": "Water Pulse"
+        },
+        {
+          "level": 20,
+          "move": "Confuse Ray"
+        },
+        {
+          "level": 25,
+          "move": "Hex"
+        },
+        {
+          "level": 30,
+          "move": "Swift"
+        },
+        {
+          "level": 36,
+          "move": "Shadow Ball"
+        },
+        {
+          "level": 42,
+          "move": "Surf"
+        },
+        {
+          "level": 48,
+          "move": "Hydro Pump"
+        },
+        {
+          "level": 54,
+          "move": "Dark Pulse"
+        }
+      ],
+      "tms": [
+        "Ice Beam",
+        "Scald",
+        "Sludge Bomb",
+        "U-turn",
+        "Taunt",
+        "Protect",
+        "Calm Mind"
+      ],
+      "role": "Fast special ninja with no evasion boosting gimmick.",
+      "note": null
+    },
+    {
+      "line": "Sproutail",
+      "origin": "Lab fusion: Tropius + Dreepy",
+      "learn": [
+        {
+          "level": 5,
+          "move": "Absorb"
+        },
+        {
+          "level": 8,
+          "move": "Growth"
+        },
+        {
+          "level": 12,
+          "move": "Twister"
+        },
+        {
+          "level": 16,
+          "move": "Mega Drain"
+        },
+        {
+          "level": 20,
+          "move": "Leech Seed"
+        },
+        {
+          "level": 25,
+          "move": "Dragon Breath"
+        },
+        {
+          "level": 30,
+          "move": "Giga Drain"
+        },
+        {
+          "level": 36,
+          "move": "Dragon Pulse"
+        },
+        {
+          "level": 42,
+          "move": "Synthesis"
+        },
+        {
+          "level": 48,
+          "move": "Energy Ball"
+        },
+        {
+          "level": 54,
+          "move": "Leaf Storm"
+        }
+      ],
+      "tms": [
+        "Air Slash",
+        "Solar Beam",
+        "Protect",
+        "Earth Power",
+        "Reflect",
+        "Light Screen"
+      ],
+      "role": "Bulky special support; Winterbloom activates on final evolution only.",
+      "note": null
+    },
+    {
+      "line": "Shadelet",
+      "origin": "Secret lab fusion; no normal recipe, post-Champion unlock proposed",
+      "learn": [
+        {
+          "level": 5,
+          "move": "Pursuit"
+        },
+        {
+          "level": 8,
+          "move": "Confusion"
+        },
+        {
+          "level": 12,
+          "move": "Swift"
+        },
+        {
+          "level": 16,
+          "move": "Psybeam"
+        },
+        {
+          "level": 20,
+          "move": "Feint Attack"
+        },
+        {
+          "level": 25,
+          "move": "Shadow Ball"
+        },
+        {
+          "level": 30,
+          "move": "Psyshock"
+        },
+        {
+          "level": 36,
+          "move": "Dark Pulse"
+        },
+        {
+          "level": 42,
+          "move": "Psychic"
+        },
+        {
+          "level": 50,
+          "move": "Chaos Pulse"
+        },
+        {
+          "level": 56,
+          "move": "Aura Sphere"
+        }
+      ],
+      "tms": [
+        "Thunderbolt",
+        "Ice Beam",
+        "Flamethrower",
+        "Energy Ball",
+        "Taunt",
+        "Protect"
+      ],
+      "role": "Fast special offense; genderless.",
+      "note": "no Nasty Plot/reliable recovery initially"
+    },
+    {
+      "line": "Pixit",
+      "origin": "Kai's unique lab experiment; possible Eevee + Porygon inspiration only, no normal recipe",
+      "learn": [
+        {
+          "level": 5,
+          "move": "Tackle"
+        },
+        {
+          "level": 8,
+          "move": "Swift"
+        },
+        {
+          "level": 12,
+          "move": "Charge Beam"
+        },
+        {
+          "level": 16,
+          "move": "Psybeam"
+        },
+        {
+          "level": 20,
+          "move": "Water Pulse"
+        },
+        {
+          "level": 25,
+          "move": "Shock Wave"
+        },
+        {
+          "level": 30,
+          "move": "Signal Beam"
+        },
+        {
+          "level": 36,
+          "move": "Tri Attack"
+        },
+        {
+          "level": 42,
+          "move": "Power Gem"
+        },
+        {
+          "level": 48,
+          "move": "Discharge"
+        },
+        {
+          "level": 54,
+          "move": "Hyper Voice"
+        }
+      ],
+      "tms": [
+        "Flamethrower",
+        "Ice Beam",
+        "Thunderbolt",
+        "Surf",
+        "Energy Ball",
+        "Earth Power",
+        "Psychic",
+        "Shadow Ball",
+        "Dark Pulse",
+        "Flash Cannon",
+        "Aura Sphere",
+        "Dragon Pulse",
+        "Dazzling Gleam",
+        "Power Gem",
+        "Protect"
+      ],
+      "role": "Reactive defensive pivot with manually chosen coverage, no guaranteed offensive STAB.",
+      "note": "no recovery or offensive setup initially"
+    }
+  ]
+}
