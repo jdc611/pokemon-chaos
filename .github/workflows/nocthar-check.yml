@@ -1,0 +1,56 @@
+name: Nocthar source build and verified delta
+on:
+  push:
+    branches: [chaos-nocthar]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: target
+      - name: Check original Nocthar line
+        run: python3 target/tools/chaos/check_nocthar.py
+      - name: Set up existing project's toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3 python3-pil
+      - name: Build modified project for local CI validation
+        working-directory: target
+        run: |
+          python3 .github/scripts/apply_stat_colors_levelcap_exp.py
+          python3 .github/scripts/materialize_chaos_title.py
+          make firered -j$(nproc) -O
+          test -s pokefirered.gba
+          sha256sum pokefirered.gba
+      - uses: actions/checkout@v4
+        with:
+          ref: 2421e94573a9b98f76cac488930ff18a89a0ed44
+          path: baseline
+      - name: Check the same pre-existing project revision
+        working-directory: baseline
+        run: |
+          python3 .github/scripts/apply_stat_colors_levelcap_exp.py
+          python3 .github/scripts/materialize_chaos_title.py
+          make firered -j$(nproc) -O
+          sha256sum pokefirered.gba
+      - name: Produce original changes as a verified patch only
+        id: patch
+        run: |
+          if echo '292de9294cfc3a55754cbdcce0e5b35b7302c7e5bab733c30f01c1f472bdf5cd  baseline/pokefirered.gba' | sha256sum -c --status; then
+            python3 target/tools/chaos/nocthar_bps.py baseline/pokefirered.gba target/pokefirered.gba Nocthar_Chaos_V3.bps --expected-source-sha256 292de9294cfc3a55754cbdcce0e5b35b7302c7e5bab733c30f01c1f472bdf5cd
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'The CI baseline does not match the saved V3 build. Not publishing an incompatible patch.'
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish delta; never the base or complete ROM
+        if: steps.patch.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: nocthar-chaos-v3-delta
+          path: Nocthar_Chaos_V3.bps
