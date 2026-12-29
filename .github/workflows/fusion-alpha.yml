@@ -1,0 +1,29 @@
+name: Fusion branch validation
+on:
+  push:
+    branches: [pokemon-fusion]
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3-pil
+      - name: Validate roster and fusion core
+        run: |
+          python3 tools/fusion/generate_roster.py
+          git diff --exit-code
+          gcc -std=c11 -Werror -Wall -Wextra -Iinclude src/fusion_core.c tools/fusion/test_core.c -o /tmp/fusion_test
+          /tmp/fusion_test
+      - name: Native compile
+        run: |
+          set -o pipefail
+          python3 .github/scripts/materialize_chaos_title.py
+          make firered -k -j$(nproc) -O 2>&1 | tee build.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fusion-build-log
+          path: build.log
+          if-no-files-found: ignore

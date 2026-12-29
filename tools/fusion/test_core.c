@@ -1,0 +1,48 @@
+#include "fusion/core.h"
+#include "constants/species.h"
+#include <assert.h>
+#include <stdio.h>
+#include <string.h>
+static unsigned randomIndex(unsigned bound, void *ctx) { unsigned n=*(unsigned*)ctx; assert(n<bound); return n; }
+static unsigned effect(uint8_t a,uint8_t d,void *ctx) { (void)a;(void)ctx; return d==2||d==4?2:d==3?0:4; }
+static struct FusionIndividual parent(uint32_t id,uint16_t species,uint8_t level)
+{ return (struct FusionIndividual){id,species,15,level,true,false}; }
+int main(void) {
+ size_t n, i, j; struct FusionResult result;
+ const struct FusionRecipe *recipes=FusionRecipeTable(&n); assert(n==17);
+ for(i=0;i<n;i++) {
+   struct FusionIndividual party[6]={{0}},original[6];
+   const struct FusionRecipe *r=&recipes[i];
+   size_t slots[3]={2,1,0},count=r->count+1;
+   for(j=0;j<r->count;j++) party[j]=parent(j+1,r->parents[j],40+j);
+   party[r->count]=parent(99,SPECIES_CINDLET,50);
+   if(r->count==2) slots[0]=0;
+   memcpy(original,party,sizeof(party));
+   assert(FusionCommitModel(party,&count,slots,r->count,true,false,100,&result)==FUSION_CANCELLED);
+   assert(!memcmp(party,original,sizeof(party)));
+   party[0].activeVictories=14;
+   assert(FusionCommitModel(party,&count,slots,r->count,true,true,100,&result)==FUSION_NOT_ELIGIBLE);
+   party[0].activeVictories=15;
+   if(r->count==3) assert(FusionCommitModel(party,&count,slots,r->count,false,true,100,&result)==FUSION_LOCKED);
+   assert(FusionCommitModel(party,&count,slots,r->count,true,true,100,&result)==FUSION_OK);
+   assert(count==2 && party[0].species==r->output && party[0].level==40 && party[1].identity==99 && party[0].activeVictories==0);
+ }
+ struct FusionIndividual p[6]={parent(1,SPECIES_AGGRON,50),parent(2,SPECIES_TYRANITAR,50)};
+ size_t slots[3]={0,0,0}; n=2; assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_DUPLICATE);
+ slots[1]=1; p[0].fullyEvolved=false; assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_NOT_ELIGIBLE);
+ p[0].fullyEvolved=true;p[0].level=39;assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_NOT_ELIGIBLE);
+ p[0].level=50;p[0].egg=true;assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_NOT_ELIGIBLE);
+ p[0].egg=false;p[0].species=SPECIES_CINDLET;assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_NO_RECIPE);
+ p[0].activeVictories=0;FusionRecordVictory(&p[0],true,false);FusionRecordVictory(&p[0],false,true);assert(p[0].activeVictories==0);
+ FusionRecordVictory(&p[0],true,true);assert(p[0].activeVictories==1);
+ uint8_t types[]={1,2,3,4};unsigned index=0;assert(FusionAdaptiveType(1,1,types,4,true,effect,randomIndex,&index)==2);
+ index=1;assert(FusionAdaptiveType(1,1,types,4,true,effect,randomIndex,&index)==4);
+ assert(FusionAdaptiveType(1,1,types,4,false,effect,randomIndex,&index)==1);
+ int8_t stage=5;assert(FusionWinterbloom(true,16,16,&stage)&&stage==6);assert(FusionWinterbloom(true,16,16,&stage)&&stage==6);
+ assert(!FusionWinterbloom(false,16,16,&stage));assert(!FusionWinterbloom(true,1,16,&stage));
+ assert(FusionHasStab(12,5,17,true,12,false));assert(!FusionHasStab(3,5,17,true,12,false));
+ assert(FusionHasStab(3,5,17,false,12,true));assert(!FusionHasStab(12,5,17,false,12,false));
+ assert(FusionWeatherPercent(true,true)==120&&FusionWeatherPercent(true,false)==100&&FusionWeatherPercent(false,true)==100);
+ uint8_t pulse[]={11,16,14,13,12,8,18,15,5,17};for(index=0;index<10;index++)assert(FusionChaosPulseType(pulse,randomIndex,&index)==pulse[index]);
+ puts("PASS: 17 registered recipes, eligibility, cancellation, party preservation, victory counts, and custom mechanic helpers.");
+}
