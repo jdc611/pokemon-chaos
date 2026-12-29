@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "status": "original dialogue ready for native event scripting",
+  "events": [
+    {
+      "id": "lab_intro",
+      "trigger": "before starter selection",
+      "speaker": "Fusion Researcher",
+      "lines": [
+        "We used to think compatible creatures could only share traits through ordinary evolution.",
+        "Our newest research shows something stranger: two distinct creatures can become one entirely new partner.",
+        "These three were raised here from the moment they fused. Pick the one you want to grow alongside."
+      ]
+    },
+    {
+      "id": "kai_intro",
+      "trigger": "after starter selection",
+      "speaker": "Kai",
+      "lines": [
+        "I guess that makes us the first real field test. No pressure, right?",
+        "Mine's Pixit. It changes its makeup when it senses an incoming attack. I haven't figured out how to make the most of that yet.",
+        "Let's see how far we can take them. I'll catch up with you!"
+      ]
+    },
+    {
+      "id": "kai_early",
+      "trigger": "after first friendly battle",
+      "speaker": "Kai",
+      "lines": [
+        "That was great! I keep trying to predict what Pixit will become instead of trusting it.",
+        "Guess we both have some learning to do."
+      ]
+    },
+    {
+      "id": "machine_explanation",
+      "trigger": "first visit to fusion workshop",
+      "speaker": "Research Engineer",
+      "lines": [
+        "This machine can combine two compatible creatures into a single new species.",
+        "Each must be fully evolved, at least level 40, and have actively battled in 15 victories.",
+        "Just sharing experience doesn't count. We need proof that both partners can handle the change.",
+        "Fusion is permanent. Both parents become the new creature. Think carefully before confirming."
+      ]
+    },
+    {
+      "id": "machine_ineligible",
+      "trigger": "selected parent fails requirements",
+      "speaker": "Research Engineer",
+      "lines": ["One of those partners isn't ready. Check its evolution, level and active victories."]
+    },
+    {
+      "id": "machine_invalid_recipe",
+      "trigger": "no registered recipe",
+      "speaker": "Research Engineer",
+      "lines": ["These partners aren't compatible. I won't risk a fusion that the machine can't stabilize."]
+    },
+    {
+      "id": "machine_confirm",
+      "trigger": "eligible recipe preview",
+      "speaker": "Research Engineer",
+      "lines": ["They're compatible. If you proceed, both partners will permanently become one. Are you certain?"]
+    },
+    {
+      "id": "machine_complete",
+      "trigger": "successful transaction",
+      "speaker": "Research Engineer",
+      "lines": ["The fusion is stable. Meet your new partner. Its journey starts with you."]
+    },
+    {
+      "id": "kai_midgame",
+      "trigger": "after fourth badge",
+      "speaker": "Kai",
+      "lines": [
+        "I've been keeping track of which attacks Bitrix adapts to. It's not just memorizing the type. It's changing itself before the hit lands.",
+        "But if I don't have a matching move, that new type doesn't help my attack. Choosing what to teach it is the hard part."
+      ]
+    },
+    {
+      "id": "kai_late",
+      "trigger": "before final gym",
+      "speaker": "Kai",
+      "lines": [
+        "Prismorph's starting to look less like a creature and more like the machine that made it.",
+        "It's still the same little partner I met back at the lab. I don't think either of us has to stay the way we began."
+      ]
+    },
+    {
+      "id": "triple_unlock",
+      "trigger": "first champion clear; workshop",
+      "speaker": "Research Engineer",
+      "lines": [
+        "There is one more possibility we've never dared to test. Three compatible signatures: earth, sea and sky.",
+        "The machine can now attempt that special fusion. It won't accept three partners for any other recipe.",
+        "All three will be consumed. We may never see anything quite like the result again."
+      ]
+    },
+    {
+      "id": "shadow_unlock",
+      "trigger": "first champion clear; research annex",
+      "speaker": "Research Engineer",
+      "lines": [
+        "A fourth experimental starter was kept here under observation. We weren't sure how it would react to a trainer.",
+        "You've proven yourself. I think it's ready to choose a partner, if you're willing."
+      ]
+    },
+    {
+      "id": "kai_postgame",
+      "trigger": "postgame friendly rival quest completion",
+      "speaker": "Kai",
+      "lines": [
+        "You know, I used to think I had to keep up with you. Now I'm just glad we started this journey together.",
+        "The lab has another stable Pixit ready for a partner. I told them you were the first person I'd ask."
+      ]
+    }
+  ],
+  "research_hints": [
+    {"species": "Dreaddon", "line": "Dense armor and an equally powerful mineral structure can reinforce each other."},
+    {"species": "Hydreigar", "line": "A many-headed drake and an especially mischievous spirit may share a surprising connection."},
+    {"species": "Glaciember", "line": "Cold and heat seem incompatible, but the laboratory detected one pair that stabilizes both extremes."},
+    {"species": "Fenroth", "line": "Two territorial nocturnal fighters can produce something far more primal than either one alone."},
+    {"species": "Terralidon", "line": "Three ancient signatures have been identified: sea, land and sky. The machine is not yet ready for them."}
+  ]
+}
