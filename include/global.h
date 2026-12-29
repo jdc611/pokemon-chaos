@@ -367,6 +367,8 @@ struct SaveBlock3
     u8 leagueMostType, leagueCap, leagueBadges, leagueEzCatch;
     u8 leagueBestNickname[11];
     struct IronmonRunState ironmon;
+    // Fusion-only continuation of the legacy observation bitmap; append-only.
+    u8 fusionObservedSpecies[(NUM_SPECIES + 7) / 8 - (SPECIES_DREADDON + 7) / 8];
 
 }; /* max size 1624 bytes */
 
@@ -720,7 +722,7 @@ struct SaveBlock2
     /*0x624*/ u16 contestLinkResults[CONTEST_CATEGORIES_COUNT][CONTESTANT_COUNT];
     /*0x64C*/ struct BattleFrontier frontier;
     // Append-only observed-identity bitmap; preserve all legacy field offsets.
-    u8 chaosObservedSpeciesHigh[(NUM_SPECIES + 7) / 8 - 116];
+    u8 chaosObservedSpeciesHigh[(SPECIES_DREADDON + 7) / 8 - 116];
 }; // sizeof=0xF2C
 
 extern struct SaveBlock2 *gSaveBlock2Ptr;

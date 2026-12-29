@@ -8,14 +8,17 @@
 #include "constants/battle.h"
 
 #define OBSERVATION_MAGIC 0x434F4231
-#define OBSERVATION_VERSION 2
+#define OBSERVATION_VERSION 3
 
 static u8 *SeenByte(u32 species)
 {
     u32 byte = species >> 3;
     if (byte < sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow))
         return &gSaveBlock1Ptr->chaosObservedSpeciesLow[byte];
-    return &gSaveBlock2Ptr->chaosObservedSpeciesHigh[byte - sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow)];
+    byte -= sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow);
+    if (byte < sizeof(gSaveBlock2Ptr->chaosObservedSpeciesHigh))
+        return &gSaveBlock2Ptr->chaosObservedSpeciesHigh[byte];
+    return &gSaveBlock3Ptr->fusionObservedSpecies[byte - sizeof(gSaveBlock2Ptr->chaosObservedSpeciesHigh)];
 }
 
 void ChaosObservationsReset(void)
@@ -23,6 +26,7 @@ void ChaosObservationsReset(void)
     memset(&gPokemonStoragePtr->observations, 0, sizeof(gPokemonStoragePtr->observations));
     memset(gSaveBlock1Ptr->chaosObservedSpeciesLow, 0, sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow));
     memset(gSaveBlock2Ptr->chaosObservedSpeciesHigh, 0, sizeof(gSaveBlock2Ptr->chaosObservedSpeciesHigh));
+    memset(gSaveBlock3Ptr->fusionObservedSpecies, 0, sizeof(gSaveBlock3Ptr->fusionObservedSpecies));
 }
 
 bool32 ChaosHasObservedSpecies(u32 species)
@@ -31,7 +35,7 @@ bool32 ChaosHasObservedSpecies(u32 species)
     if (species == SPECIES_NONE || species >= NUM_SPECIES || journal->magic != OBSERVATION_MAGIC
      || journal->seed != gSaveBlock3Ptr->worldSeed || journal->count > CHAOS_OBSERVATION_CAPACITY)
         return FALSE;
-    if (journal->version == OBSERVATION_VERSION)
+    if (journal->version == OBSERVATION_VERSION || (journal->version == 2 && species < SPECIES_DREADDON))
         return (*SeenByte(species) & (1 << (species & 7))) != 0;
     // Read older internal checkpoint saves without mutating them in the UI.
     if (journal->version == 1)
@@ -44,7 +48,7 @@ bool32 ChaosHasObservedSpecies(u32 species)
 const struct ChaosObservationJournal *ChaosObservationsRead(void)
 {
     const struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
-    if (journal->magic != OBSERVATION_MAGIC || (journal->version != OBSERVATION_VERSION && journal->version != 1)
+    if (journal->magic != OBSERVATION_MAGIC || (journal->version != OBSERVATION_VERSION && journal->version != 2 && journal->version != 1)
      || journal->seed != gSaveBlock3Ptr->worldSeed || journal->count > CHAOS_OBSERVATION_CAPACITY)
         return NULL;
     for (u32 i = 0; i < journal->count; i++)
@@ -91,10 +95,16 @@ static void Observe(u32 species, u32 fact, u32 amount, bool32 maximum)
         journal->seed = gSaveBlock3Ptr->worldSeed;
         journal->version = OBSERVATION_VERSION;
     }
+    else if (journal->version == 2)
+    {
+        memset(gSaveBlock3Ptr->fusionObservedSpecies, 0, sizeof(gSaveBlock3Ptr->fusionObservedSpecies));
+        journal->version = OBSERVATION_VERSION;
+    }
     else if (journal->version == 1)
     {
         memset(gSaveBlock1Ptr->chaosObservedSpeciesLow, 0, sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow));
         memset(gSaveBlock2Ptr->chaosObservedSpeciesHigh, 0, sizeof(gSaveBlock2Ptr->chaosObservedSpeciesHigh));
+        memset(gSaveBlock3Ptr->fusionObservedSpecies, 0, sizeof(gSaveBlock3Ptr->fusionObservedSpecies));
         for (u32 i = 0; i < journal->count; i++)
             if (journal->facts[i].fact == CHAOS_OBS_SEEN)
                 *SeenByte(journal->facts[i].species) |= 1 << (journal->facts[i].species & 7);
