@@ -1,0 +1,26 @@
+name: Nocthar native gameplay checks
+on:
+  push:
+    branches: [chaos-nocthar]
+    paths:
+      - 'test/battle/nocthar.c'
+      - '.github/workflows/nocthar-native.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install native toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3 python3-pil libsdl2-2.0-0 libelf1t64 libmgba0.10
+      - name: Native emulator battle and evolution checks
+        run: |
+          python3 .github/scripts/apply_stat_colors_levelcap_exp.py
+          python3 .github/scripts/materialize_chaos_title.py
+          chmod +x tools/mgba/mgba-rom-test
+          make firered check -j$(nproc) -O TESTS='Nocthar custom line:*'

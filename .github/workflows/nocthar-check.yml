@@ -2,6 +2,10 @@ name: Nocthar source build and verified delta
 on:
   push:
     branches: [chaos-nocthar]
+    paths-ignore:
+      - 'test/battle/nocthar.c'
+      - '.github/workflows/nocthar-native.yml'
+      - '.github/workflows/nocthar-check.yml'
   workflow_dispatch:
 permissions:
   contents: read
