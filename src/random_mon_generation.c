@@ -74,6 +74,8 @@ static bool32 IsMoveInMoveset(enum Move move, enum Move *moves, u32 count);
 
 static bool32 IsSpeciesBannedByRandomSpeciesOptions(enum Species species, const struct RandomSpeciesGeneratorOptions *options, const struct FilterFuncArgs *filterFuncArgs)
 {
+    if (species >= SPECIES_LUNIMP && species <= SPECIES_NOCTHAR_MEGA)
+        return TRUE;
     enum Species baseSpecies = GET_BASE_SPECIES_ID(species);
     const struct SpeciesInfo *speciesInfo = &gSpeciesInfo[species];
 

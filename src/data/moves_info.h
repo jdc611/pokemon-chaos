@@ -11552,6 +11552,23 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_MudBomb,
     },
 
+    [MOVE_PSYCHO_REND] =
+    {
+        .name = COMPOUND_STRING("Psycho Rend"),
+        .description = COMPOUND_STRING("Rends with psychic claws.\nHigh critical-hit ratio."),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_PSYCHIC,
+        .accuracy = 100,
+        .criticalHitStage = 1,
+        .pp = 10,
+        .target = TARGET_SELECTED,
+        .category = DAMAGE_CATEGORY_PHYSICAL,
+        .makesContact = TRUE,
+        .slicingMove = TRUE,
+        .battleAnimScript = gBattleAnimMove_PsychoCut,
+    },
+
     [MOVE_PSYCHO_CUT] =
     {
         .name = COMPOUND_STRING("Psycho Cut"),

@@ -246,6 +246,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         //.perfectIVCount = NUM_STATS,
     },
     */
+    #include "nocthar_species.inc"
     [SPECIES_SYNKITH] =
     {
         .baseHP        = 55,

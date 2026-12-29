@@ -1,3 +1,6 @@
+static const u32 sItemIcon_Noctharite[] = INCGFX_U32("graphics/items/icons/noctharite.png", ".4bpp.smol");
+static const u16 sItemIconPalette_Noctharite[] = INCGFX_U16("graphics/items/icon_palettes/noctharite.pal", ".gbapal");
+
 #if I_USE_EVO_HELD_ITEMS_FROM_BAG == TRUE
     #define EVO_HELD_ITEM_TYPE ITEM_USE_PARTY_MENU
     #define EVO_HELD_ITEM_FIELD_FUNC ItemUseOutOfBattle_EvolutionStone
@@ -3182,6 +3185,20 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_StrangeSouvenir,
     },
 
+    [ITEM_NOCTHARITE] =
+    {
+        .name = ITEM_NAME("Noctharite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING("A moonlit relic for\nNocthar's Mega\nEvolution."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = sItemIcon_Noctharite,
+        .iconPalette = sItemIconPalette_Noctharite,
+    },
     [ITEM_NIDOKINGITE] =
     {
         .name = ITEM_NAME("Nidokingite"),

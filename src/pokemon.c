@@ -460,6 +460,7 @@ const struct NatureInfo gNaturesInfo[NUM_NATURES] =
 };
 
 #include "data/graphics/pokemon.h"
+#include "data/graphics/nocthar_line.h"
 #include "data/graphics/chaos_mega.h"
 
 #include "data/pokemon/trainer_class_lookups.h"
@@ -493,6 +494,7 @@ const struct NatureInfo gNaturesInfo[NUM_NATURES] =
 #include "data/pokemon/wild_encounter_ow_behavior.h"
 #include "data/object_events/object_event_pic_tables_followers.h"
 
+#include "data/pokemon/nocthar_data.h"
 #include "data/pokemon/species_info.h"
 
 #define PP_UP_SHIFTS(val)           val,        (val) << 2,        (val) << 4,        (val) << 6
@@ -3145,6 +3147,9 @@ enum Ability GetAbilityBySpecies(enum Species species, u8 abilityNum)
 
 enum Ability GetBoxMonAbility(struct BoxPokemon *mon)
 {
+    enum Species noctharSpecies = GetBoxMonData(mon, MON_DATA_SPECIES);
+    if (noctharSpecies >= SPECIES_LUNIMP && noctharSpecies <= SPECIES_NOCTHAR_MEGA)
+        return gLastUsedAbility = gSpeciesInfo[noctharSpecies].abilities[0];
     enum Ability ability = GetBoxMonData(mon, MON_DATA_CHAOS_STARTER_ABILITY);
     if (ability == CHAOS_ABILITY_NATIVE_HIDDEN)
     {
@@ -3315,6 +3320,8 @@ enum Ability GetRandomizedAbilityForSeed(enum Species species, u8 slot, u32 seed
 enum Ability GetSpeciesAbility(enum Species species, u8 slot)
 {
     species = SanitizeSpeciesId(species);
+    if (species >= SPECIES_LUNIMP && species <= SPECIES_NOCTHAR_MEGA)
+        return gSpeciesInfo[species].abilities[slot];
 
     if (gSaveBlock3Ptr != NULL && gSaveBlock3Ptr->abilityMode == RUN_ABILITIES_RANDOM)
         return GetRandomizedAbilityForSeed(species, slot, gSaveBlock3Ptr->worldSeed);
@@ -3436,6 +3443,8 @@ static bool32 SpeciesBeginsThreeStageLine(enum Species species)
 
 u8 GetRandomEvolutionLevelForSettings(enum Species species, u32 seed)
 {
+    if (species == SPECIES_LUNIMP) return 16;
+    if (species == SPECIES_VEYLUP) return 36;
     u32 hash = RunEvolutionHash(seed ^ ((u32)species * 0x9E3779B9));
     if (GetSpeciesPreEvolution(species) != SPECIES_NONE)
         return 34 + (hash % 7);
@@ -3522,6 +3531,7 @@ static void BuildRandomEvolutionPools(void)
         bool32 special;
 
         if (!IsSpeciesEnabled(candidate) || GET_BASE_SPECIES_ID(candidate) != candidate
+         || (candidate >= SPECIES_LUNIMP && candidate <= SPECIES_NOCTHAR_MEGA)
          || gSpeciesInfo[candidate].isMegaEvolution)
             continue;
 
@@ -3560,6 +3570,9 @@ enum Species GetRandomEvolutionTargetForSettings(enum Species species, u8 diffic
     enum Species best = SPECIES_NONE;
 
     species = SanitizeSpeciesId(species);
+    if (species == SPECIES_LUNIMP) return SPECIES_VEYLUP;
+    if (species == SPECIES_VEYLUP) return SPECIES_NOCTHAR;
+    if (species == SPECIES_NOCTHAR || species == SPECIES_NOCTHAR_MEGA) return SPECIES_NONE;
     BuildRandomEvolutionPools();
 
     if (species <= SPECIES_NONE || species >= NUM_SPECIES
@@ -5213,7 +5226,8 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
     enum HoldEffect holdEffect;
     const struct Evolution *evolutions = GetSpeciesEvolutions(species);
 
-    if (gSaveBlock3Ptr != NULL && gSaveBlock3Ptr->evolutionMode == RUN_EVOLUTIONS_RANDOM)
+    if (gSaveBlock3Ptr != NULL && gSaveBlock3Ptr->evolutionMode == RUN_EVOLUTIONS_RANDOM
+     && !(species >= SPECIES_LUNIMP && species <= SPECIES_NOCTHAR_MEGA))
     {
         if (evolutions == NULL || (mode != EVO_MODE_NORMAL && mode != EVO_MODE_BATTLE_ONLY))
             return SPECIES_NONE;

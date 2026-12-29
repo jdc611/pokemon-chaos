@@ -599,7 +599,7 @@ static u16 ChooseChaosCounterStarter(u16 playerSpecies)
 void GiveChaosOakStarter(void)
 {
     struct PokemonTemplate starter = {0};
-    starter.species = gSpecialVar_0x8004;
+    starter.species = SPECIES_LUNIMP;
     starter.level = 5;
     starter.heldItem = ITEM_NONE;
     starter.nature = NATURE_RANDOM;
@@ -612,18 +612,14 @@ void GiveChaosOakStarter(void)
     for (u32 i = 0; i < MAX_MON_MOVES; i++)
         starter.moves[i] = MOVE_DEFAULT;
     ScriptGiveMonParameterized(B_SIDE_PLAYER, PARTY_SIZE, &starter);
-    ApplyCustomStarterRunAbility(&gParties[B_TRAINER_PLAYER][0]);
+    // This signature partner intentionally keeps its native ability.
 }
 
 void ResolveChaosOakStarters(void)
 {
-    static const u8 kantoSlots[] = {0, 2, 1};
     static const u16 kantoRivals[] = {SPECIES_CHARMANDER, SPECIES_BULBASAUR, SPECIES_SQUIRTLE};
     u8 ball = gSpecialVar_0x8004 % STARTER_MON_COUNT;
-    u8 slot = gSaveBlock3Ptr->starterMode == RUN_STARTER_KANTO ? kantoSlots[ball] : ball;
-
-    GenerateRandomStarters();
-    gSpecialVar_0x8005 = GetStarterPokemon(slot);
+    gSpecialVar_0x8005 = SPECIES_LUNIMP;
     if (gSaveBlock3Ptr->starterMode == RUN_STARTER_KANTO && gSaveBlock3Ptr->filterMode == RUN_FILTER_NONE)
         gSpecialVar_0x8006 = kantoRivals[ball];
     else

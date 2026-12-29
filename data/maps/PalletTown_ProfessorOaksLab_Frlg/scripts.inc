@@ -567,6 +567,7 @@ PalletTown_ProfessorOaksLab_EventScript_RivalChoseStarter::
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
+	call_if_set FLAG_BADGE04_GET, NoctharStory_Relic
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
@@ -1077,13 +1078,11 @@ PalletTown_ProfessorOaksLab_EventScript_BulbasaurBall::
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_ConfirmStarterChoice::
-	specialvar VAR_RESULT, ChaosOakStarterIsCustom
-	goto_if_ne VAR_RESULT, TRUE, PalletTown_ProfessorOaksLab_EventScript_ResolveStarterChoice
-	special ChooseOakStarter
+	@ Nocthar edition: keep rival resolution, skip randomized player choice.
 PalletTown_ProfessorOaksLab_EventScript_ResolveStarterChoice::
 	copyvar VAR_0x8004, PLAYER_STARTER_NUM
 	special ResolveChaosOakStarters
-	copyvar PLAYER_STARTER_SPECIES, VAR_0x8005
+	setvar PLAYER_STARTER_SPECIES, SPECIES_LUNIMP
 	copyvar RIVAL_STARTER_SPECIES, VAR_0x8006
 	applymovement LOCALID_OAKS_LAB_PROF_OAK, Common_Movement_FaceRight
 	waitmovement 0
@@ -1127,6 +1126,7 @@ PalletTown_ProfessorOaksLab_EventScript_ChoseStarter::
 	setflag FLAG_PALLET_LADY_NOT_BLOCKING_SIGN
 	copyvar VAR_0x8004, PLAYER_STARTER_SPECIES
 	special GiveChaosOakStarter
+	msgbox NoctharStory_Intro
 	giveitem ITEM_POKE_BALL, 5
 	copyvar VAR_CHAOS_RIVAL_STARTER, RIVAL_STARTER_SPECIES
 	copyvar VAR_STARTER_MON, PLAYER_STARTER_NUM
@@ -1683,3 +1683,5 @@ PalletTown_ProfessorOaksLab_EventScript_FinishQuickStart::
 	setvar VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 6
 	releaseall
 	end
+
+.include "data/maps/PalletTown_ProfessorOaksLab_Frlg/nocthar_story.inc"
