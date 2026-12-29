@@ -198,18 +198,18 @@ static void GenerateRandomStarters(void)
     if (gSaveBlock3Ptr->starterMode == RUN_STARTER_NORMAL && !filtered)
     {
         sRandomStartersValid = FALSE;
-        sStarterMon[0] = SPECIES_TREECKO;
-        sStarterMon[1] = SPECIES_TORCHIC;
-        sStarterMon[2] = SPECIES_MUDKIP;
+        sStarterMon[0] = SPECIES_SPROUTAIL;
+        sStarterMon[1] = SPECIES_CINDLET;
+        sStarterMon[2] = SPECIES_WISPLET;
         return;
     }
 
     if (gSaveBlock3Ptr->starterMode == RUN_STARTER_KANTO && !filtered)
     {
         sRandomStartersValid = FALSE;
-        sStarterMon[0] = SPECIES_BULBASAUR;
-        sStarterMon[1] = SPECIES_CHARMANDER;
-        sStarterMon[2] = SPECIES_SQUIRTLE;
+        sStarterMon[0] = SPECIES_SPROUTAIL;
+        sStarterMon[1] = SPECIES_CINDLET;
+        sStarterMon[2] = SPECIES_WISPLET;
         return;
     }
 
@@ -277,9 +277,9 @@ static void GenerateRandomStarters(void)
     {
         // Only reachable with an older/corrupt setup that has no valid trio.
         // Do not show repeated balls even in that unsupported state.
-        sStarterMon[0] = SPECIES_TREECKO;
-        sStarterMon[1] = SPECIES_TORCHIC;
-        sStarterMon[2] = SPECIES_MUDKIP;
+        sStarterMon[0] = SPECIES_SPROUTAIL;
+        sStarterMon[1] = SPECIES_CINDLET;
+        sStarterMon[2] = SPECIES_WISPLET;
     }
     sRandomStartersSeed = gSaveBlock3Ptr->worldSeed;
     sRandomStartersFilterValue = gSaveBlock3Ptr->filterValue;
@@ -922,6 +922,9 @@ static void Task_CreateStarterLabel(u8 taskId)
 static bool32 IsCustomStarterEligible(enum Species species)
 {
     u16 i;
+
+    if (!IsIronmonRun())
+        return species == SPECIES_CINDLET || species == SPECIES_WISPLET || species == SPECIES_SPROUTAIL;
 
     if (!IsCustomStarterBaseEligible(species))
         return FALSE;
