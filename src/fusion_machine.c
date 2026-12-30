@@ -2,6 +2,7 @@
 #include "global.h"
 #include "battle.h"
 #include "battle_util.h"
+#include "battle_controllers.h"
 #include "event_data.h"
 #include "pokemon.h"
 #include "random.h"
