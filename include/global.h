@@ -367,8 +367,8 @@ struct SaveBlock3
     u8 leagueMostType, leagueCap, leagueBadges, leagueEzCatch;
     u8 leagueBestNickname[11];
     struct IronmonRunState ironmon;
-    // Fusion-only continuation of the legacy observation bitmap; append-only.
-    u8 fusionObservedSpecies[(NUM_SPECIES + 7) / 8 - (SPECIES_DREADDON + 7) / 8];
+    // Original 32 fusion IDs retain their exact SaveBlock3 footprint.
+    u8 fusionObservedSpecies[(SPECIES_ABYSSFANG + 7) / 8 - (SPECIES_DREADDON + 7) / 8];
 
 }; /* max size 1624 bytes */
 

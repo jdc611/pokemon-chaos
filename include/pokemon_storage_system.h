@@ -26,6 +26,8 @@ struct PokemonStorage
     /*0x83C2*/ u8 boxWallpapers[TOTAL_BOXES_COUNT];
     /*0x8432*/ struct Pokemon fusions[MAX_FUSION_STORAGE];
     struct ChaosObservationJournal observations;
+    // Spill only the appended fusion roster bitmap into remaining flash space.
+    u8 fusionRosterObservedSpecies[(NUM_SPECIES + 7) / 8 - (SPECIES_ABYSSFANG + 7) / 8];
 };
 
 extern struct PokemonStorage *gPokemonStoragePtr;
