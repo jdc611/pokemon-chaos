@@ -25,3 +25,8 @@ Ordinary Kanto trainer rebalance: 1526 original roster slots across 604 trainer 
 - First League: four individual singles battles, then Oak.
 - After Hall of Fame and all eight gym rematches: Lorelei + Bruno, then Agatha + Lance, each a native two-opponent double battle with three monsters per opponent. Ironmon retains its existing sequential singles compatibility.
 - Lobby begins a fresh challenge; paired victories unlock both rooms. A trainer with fewer than two healthy partners may retreat to the lobby and restart.
+
+### Native regional Dex
+- 150 permanent custom entries, ordered with starter families first. Nimblo's four weather forms and Triavon's hero form share their base entries; all 18 Mimiko evolutions count independently. The National Dex retains parent species and their prior IDs.
+- Separate 256-entry seen/caught bitmaps, native sorting and acquisition hooks (including fusion creation). Legacy save offsets and campaign ledger unchanged. The detailed observation journal now holds 241 rather than 252 facts; migration keeps the first 241 and reconstructs custom seen/owned flags from surviving observations and actual party/box specimens. Previously consumed or released creatures cannot be reliably recovered.
+- Descriptions and measurements are initial design values; heights and weights are now species-specific and affect weight-based battle moves. Gameplay and Dex visual testing remain necessary.

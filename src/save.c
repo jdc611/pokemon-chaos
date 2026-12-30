@@ -89,6 +89,10 @@ STATIC_ASSERT(sizeof(struct SaveBlock1) <= SECTOR_DATA_SIZE * (SECTOR_ID_SAVEBLO
 STATIC_ASSERT(sizeof(struct PokemonStorage) <= SECTOR_DATA_SIZE * (SECTOR_ID_PKMN_STORAGE_END - SECTOR_ID_PKMN_STORAGE_START + 1), PokemonStorageFreeSpace);
 STATIC_ASSERT(offsetof(struct PokemonStorage, observations) == 34144, ChaosObservationLegacyStoragePrefix);
 STATIC_ASSERT(sizeof(struct ChaosObservationJournal) == 1548, FusionProgressPreservesJournalSize);
+STATIC_ASSERT(offsetof(struct ChaosObservationJournal, fusionProgressMagic) == 1524, FusionDexPreservesCampaignMagic);
+STATIC_ASSERT(offsetof(struct ChaosObservationJournal, fusionProgressVars) == 1526, FusionDexPreservesCampaignVars);
+STATIC_ASSERT(offsetof(struct ChaosObservationJournal, fusionProgressReserved) == 1546, FusionDexPreservesCampaignTail);
+STATIC_ASSERT(FUSION_DEX_COUNT <= FUSION_DEX_CAPACITY, FusionDexFlagCapacity);
 STATIC_ASSERT(sizeof(((struct ChaosObservationJournal *)0)->fusionProgressVars) / sizeof(u16) == FUSION_VARS_COUNT, FusionProgressVarCount);
 #if IS_FRLG
 STATIC_ASSERT(offsetof(struct SaveBlock1, chaosObservedSpeciesLow) == 15756, ChaosObservationLegacySave1Prefix);

@@ -24,16 +24,16 @@ static u8 *SeenByte(u32 species)
     return &gPokemonStoragePtr->fusionRosterObservedSpecies[byte - sizeof(gSaveBlock3Ptr->fusionObservedSpecies)];
 }
 
-// Old internal saves may have occupied the final four observation slots.
+// Older internal saves may occupy the newly reserved Dex or ledger slots.
 void ChaosObservationsPrepareFusionProgress(void)
 {
     struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
-    if (journal->fusionProgressMagic == FUSION_PROGRESS_MAGIC) return;
     if (journal->magic == OBSERVATION_MAGIC && journal->count > CHAOS_OBSERVATION_CAPACITY && journal->count <= 256)
     {
         journal->count = CHAOS_OBSERVATION_CAPACITY;
         journal->full = TRUE;
     }
+    if (journal->fusionProgressMagic == FUSION_PROGRESS_MAGIC) return;
     memset(journal->fusionProgressVars, 0, sizeof(journal->fusionProgressVars));
     journal->fusionProgressReserved = 0;
     journal->fusionProgressMagic = FUSION_PROGRESS_MAGIC;
@@ -41,7 +41,7 @@ void ChaosObservationsPrepareFusionProgress(void)
 
 void ChaosObservationsReset(void)
 {
-    memset(&gPokemonStoragePtr->observations, 0, offsetof(struct ChaosObservationJournal, fusionProgressMagic));
+    memset(&gPokemonStoragePtr->observations, 0, offsetof(struct ChaosObservationJournal, fusionDexSeen));
     memset(gSaveBlock1Ptr->chaosObservedSpeciesLow, 0, sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow));
     memset(gSaveBlock2Ptr->chaosObservedSpeciesHigh, 0, sizeof(gSaveBlock2Ptr->chaosObservedSpeciesHigh));
     memset(gSaveBlock3Ptr->fusionObservedSpecies, 0, sizeof(gSaveBlock3Ptr->fusionObservedSpecies));
@@ -64,6 +64,82 @@ bool32 ChaosHasObservedSpecies(u32 species)
             if (journal->facts[i].species == species && journal->facts[i].fact == CHAOS_OBS_SEEN)
                 return TRUE;
     return FALSE;
+}
+
+
+// The ledger's pre-existing reserved word identifies the new Dex format.
+// Its offset and the campaign variable offsets remain unchanged.
+void FusionDexReset(void)
+{
+    struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
+    memset(journal->fusionDexSeen, 0, sizeof(journal->fusionDexSeen));
+    memset(journal->fusionDexCaught, 0, sizeof(journal->fusionDexCaught));
+    journal->fusionDexReserved = 0;
+    journal->fusionProgressReserved = FUSION_DEX_SAVE_MAGIC;
+}
+
+static void FusionDexRecoverSpecies(struct ChaosObservationJournal *journal, u32 species, bool32 owned)
+{
+    if (species == SPECIES_NONE || species >= NUM_SPECIES)
+        return;
+    u32 dex = SpeciesToNationalPokedexNum(species);
+    if (dex < FUSION_DEX_FIRST || dex >= NATIONAL_DEX_CUSTOM_END)
+        return;
+    u32 index = dex - FUSION_DEX_FIRST;
+    journal->fusionDexSeen[index >> 3] |= 1 << (index & 7);
+    if (owned)
+        journal->fusionDexCaught[index >> 3] |= 1 << (index & 7);
+}
+
+static void FusionDexPrepare(void)
+{
+    struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
+    ChaosObservationsPrepareFusionProgress();
+    if (journal->fusionProgressReserved == FUSION_DEX_SAVE_MAGIC)
+        return;
+
+    // Older builds had no custom caught flags. Recover what can be proven
+    // from observations and the player's actual party and PC, never invent
+    // ownership of released or consumed specimens.
+    FusionDexReset();
+    for (u32 species = SPECIES_DREADDON; species < NUM_SPECIES; species++)
+        if (ChaosHasObservedSpecies(species))
+            FusionDexRecoverSpecies(journal, species, FALSE);
+
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        if (!GetMonData(mon, MON_DATA_IS_EGG))
+            FusionDexRecoverSpecies(journal, GetMonData(mon, MON_DATA_SPECIES), TRUE);
+    }
+    for (u32 box = 0; box < TOTAL_BOXES_COUNT; box++)
+        for (u32 slot = 0; slot < IN_BOX_COUNT; slot++)
+        {
+            u32 species = GetBoxMonDataAt(box, slot, MON_DATA_SPECIES);
+            if (species != SPECIES_NONE && !GetBoxMonDataAt(box, slot, MON_DATA_IS_EGG))
+                FusionDexRecoverSpecies(journal, species, TRUE);
+        }
+}
+
+s8 FusionDexGetSet(u32 dexIndex, u8 caseID)
+{
+    if (dexIndex >= FUSION_DEX_COUNT || dexIndex >= FUSION_DEX_CAPACITY)
+        return 0;
+    FusionDexPrepare();
+    struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
+    u32 index = dexIndex >> 3;
+    u8 mask = 1 << (dexIndex & 7);
+    switch (caseID)
+    {
+    case FLAG_GET_SEEN: return (journal->fusionDexSeen[index] & mask) != 0;
+    case FLAG_GET_CAUGHT: return (journal->fusionDexCaught[index] & mask) != 0;
+    case FLAG_SET_SEEN: journal->fusionDexSeen[index] |= mask; break;
+    case FLAG_SET_CAUGHT:
+        journal->fusionDexSeen[index] |= mask;
+        journal->fusionDexCaught[index] |= mask;
+        break;
+    }
+    return 0;
 }
 
 const struct ChaosObservationJournal *ChaosObservationsRead(void)

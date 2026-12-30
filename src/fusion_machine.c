@@ -11,6 +11,7 @@
 #include "constants/flags.h"
 #include "constants/items.h"
 #include "constants/pokemon.h"
+#include "constants/pokedex.h"
 #include "fusion/core.h"
 #include "fusion/machine.h"
 #include "fusion/relics.h"
@@ -224,6 +225,8 @@ void FusionMachineCommit(void)
     // Single synchronous commit: preserve all nonparents and clear consumed slots.
     memcpy(gParties[B_TRAINER_PLAYER], next, sizeof(next));
     CalculatePlayerPartyCount();
+    HandleSetPokedexFlagFromMon(&output, FLAG_SET_SEEN);
+    HandleSetPokedexFlagFromMon(&output, FLAG_SET_CAUGHT);
     StringCopy(gStringVar1, GetSpeciesName(result.species));
     gSpecialVar_Result = FUSION_OK;
 }

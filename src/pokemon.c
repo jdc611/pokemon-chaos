@@ -136,7 +136,7 @@ static const struct CombinedMove sCombinedMoves[2] =
 #define KANTO_TO_NATIONAL(name)     [KANTO_DEX_##name - 1] = NATIONAL_DEX_##name,
 #define HOENN_TO_NATIONAL(name)     [HOENN_DEX_##name - 1] = NATIONAL_DEX_##name,
 
-static const enum NationalDexOrder sKantoToNationalOrder[KANTO_DEX_COUNT] =
+static const enum NationalDexOrder sKantoToNationalOrder[KANTO_DEX_LEGACY_COUNT - 1] =
 {
     FOREACH_SPECIES_IN_KANTO_DEX_ORDER(KANTO_TO_NATIONAL)
 };
@@ -5446,8 +5446,19 @@ bool8 IsMonPastEvolutionLevel(struct Pokemon *mon)
     return FALSE;
 }
 
+static const enum Species sFusionDexSpecies[] =
+{
+#define FUSION_DEX_SPECIES(name) SPECIES_##name,
+    FOREACH_FUSION_DEX_ENTRY(FUSION_DEX_SPECIES)
+#undef FUSION_DEX_SPECIES
+};
+
+STATIC_ASSERT(ARRAY_COUNT(sFusionDexSpecies) == FUSION_DEX_COUNT, FusionDexMappingSize);
+
 enum Species NationalPokedexNumToSpecies(enum NationalDexOrder nationalNum)
 {
+    if (nationalNum >= FUSION_DEX_FIRST && nationalNum < NATIONAL_DEX_CUSTOM_END)
+        return sFusionDexSpecies[nationalNum - FUSION_DEX_FIRST];
     enum Species species;
 
     if (!nationalNum)
@@ -5475,15 +5486,19 @@ enum KantoDexOrder NationalToKantoOrder(enum NationalDexOrder nationalNum)
 {
     u16 kantoNum;
 
+    if (IS_FRLG)
+        return nationalNum >= FUSION_DEX_FIRST && nationalNum < NATIONAL_DEX_CUSTOM_END
+            ? nationalNum - FUSION_DEX_FIRST + 1 : 0;
+
     if (!nationalNum)
         return 0;
 
     kantoNum = 0;
 
-    while (kantoNum < KANTO_DEX_COUNT && sKantoToNationalOrder[kantoNum] != nationalNum)
+    while (kantoNum < ARRAY_COUNT(sKantoToNationalOrder) && sKantoToNationalOrder[kantoNum] != nationalNum)
         kantoNum++;
 
-    if (kantoNum >= KANTO_DEX_COUNT)
+    if (kantoNum >= ARRAY_COUNT(sKantoToNationalOrder))
         return 0;
 
     return kantoNum + 1;
@@ -5546,8 +5561,10 @@ enum NationalDexOrder RegionalToNationalOrder(u32 regionalNum)
 
 enum NationalDexOrder KantoToNationalOrder(enum KantoDexOrder kantoNum)
 {
-    if (!kantoNum || kantoNum >= (KANTO_DEX_COUNT + 1))
+    if (!kantoNum || kantoNum >= KANTO_DEX_COUNT)
         return 0;
+    if (IS_FRLG)
+        return FUSION_DEX_FIRST + kantoNum - 1;
 
     return sKantoToNationalOrder[kantoNum - 1];
 }

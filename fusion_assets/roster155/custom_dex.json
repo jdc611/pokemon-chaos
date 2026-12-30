@@ -1,0 +1,1230 @@
+{
+  "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
+  "unique_species": 150,
+  "alternate_forms": 5,
+  "capacity": 256,
+  "entries": [
+    {
+      "regional_number": 1,
+      "species": "CINDLET",
+      "category": "Ember Cub",
+      "height_dm": 6,
+      "weight_hg": 95,
+      "description": "It clenches its small fists to spark flames. It loves testing its strength against fallen logs."
+    },
+    {
+      "regional_number": 2,
+      "species": "PYROCLAST",
+      "category": "Forge Brawle",
+      "height_dm": 12,
+      "weight_hg": 420,
+      "description": "Metallic scales harden on its arms as it trains. Its punches leave bright circles in cooled stone."
+    },
+    {
+      "regional_number": 3,
+      "species": "MAGMARAUD",
+      "category": "Steel Furnac",
+      "height_dm": 20,
+      "weight_hg": 1390,
+      "description": "Its steel armor stores heat from its core. It releases the pressure in explosive bursts during combat."
+    },
+    {
+      "regional_number": 4,
+      "species": "WISPLET",
+      "category": "Mist Frog",
+      "height_dm": 5,
+      "weight_hg": 55,
+      "description": "Tiny bubbles of mist drift around its throat. It hides in shallow pools and leaps out when startled."
+    },
+    {
+      "regional_number": 5,
+      "species": "MURKWISP",
+      "category": "Mist Scout",
+      "height_dm": 10,
+      "weight_hg": 215,
+      "description": "It slips between reeds without a ripple. The ghostly vapor around its body conceals its movements."
+    },
+    {
+      "regional_number": 6,
+      "species": "SPECTRANTIS",
+      "category": "Mist Shinobi",
+      "height_dm": 17,
+      "weight_hg": 560,
+      "description": "It crosses water almost without a sound. Its spectral mist hides the direction of its next attack."
+    },
+    {
+      "regional_number": 7,
+      "species": "SPROUTAIL",
+      "category": "Seed Drake",
+      "height_dm": 5,
+      "weight_hg": 40,
+      "description": "It floats on tiny leafy fins. The bud at its tail opens briefly when it gathers sunlight."
+    },
+    {
+      "regional_number": 8,
+      "species": "FLORAVINE",
+      "category": "Leaf Glider",
+      "height_dm": 14,
+      "weight_hg": 285,
+      "description": "Its leaf crests catch warm air currents. It uses its long vine tail to steer through the canopy."
+    },
+    {
+      "regional_number": 9,
+      "species": "VERDAFROST",
+      "category": "Canopy Drake",
+      "height_dm": 28,
+      "weight_hg": 830,
+      "description": "Its body draws in the energy of freezing attacks. The colder the sky becomes, the faster it glides."
+    },
+    {
+      "regional_number": 10,
+      "species": "SHADELET",
+      "category": "Hidden Shado",
+      "height_dm": 5,
+      "weight_hg": 35,
+      "description": "It waits in dark corners and watches silently. A glimmer of red gives away its hiding place."
+    },
+    {
+      "regional_number": 11,
+      "species": "NOCTYRON",
+      "category": "Twilight Bla",
+      "height_dm": 11,
+      "weight_hg": 220,
+      "description": "It trains its movements in darkness. A sudden flash from its hands often precedes an unknown attack."
+    },
+    {
+      "regional_number": 12,
+      "species": "OBLIVYRE",
+      "category": "Eclipse",
+      "height_dm": 19,
+      "weight_hg": 620,
+      "description": "It gathers energy from many elements. Even its trainer cannot predict which force its next burst will use."
+    },
+    {
+      "regional_number": 13,
+      "species": "PIXIT",
+      "category": "Pixel Fox",
+      "height_dm": 5,
+      "weight_hg": 65,
+      "description": "Its angular tail rearranges when it learns something new. It likes to follow curious researchers."
+    },
+    {
+      "regional_number": 14,
+      "species": "BITRIX",
+      "category": "Data Fox",
+      "height_dm": 10,
+      "weight_hg": 220,
+      "description": "Its shifting markings record signals from battle. It experiments with new patterns while it rests."
+    },
+    {
+      "regional_number": 15,
+      "species": "PRISMORPH",
+      "category": "Adaptive Cod",
+      "height_dm": 17,
+      "weight_hg": 595,
+      "description": "Its digital shell recalculates defenses as attacks approach."
+    },
+    {
+      "regional_number": 16,
+      "species": "NIBLET",
+      "category": "Nibbling Pup",
+      "height_dm": 4,
+      "weight_hg": 50,
+      "description": "It nibbles tender plants beside trails. It travels in small groups and quickly scatters when frightened."
+    },
+    {
+      "regional_number": 17,
+      "species": "MEADOWMUNCH",
+      "category": "Meadow Graze",
+      "height_dm": 12,
+      "weight_hg": 380,
+      "description": "It grazes slowly until danger appears."
+    },
+    {
+      "regional_number": 18,
+      "species": "PIPRUFF",
+      "category": "Meadow Chick",
+      "height_dm": 4,
+      "weight_hg": 45,
+      "description": "Its fluffy crest ruffles in a breeze. It takes short hops before attempting its first long flight."
+    },
+    {
+      "regional_number": 19,
+      "species": "GALECREST",
+      "category": "Wind Crest",
+      "height_dm": 10,
+      "weight_hg": 190,
+      "description": "Its crest tilts into the wind to guide its flights. It practices sharp turns over open meadows."
+    },
+    {
+      "regional_number": 20,
+      "species": "AEROKICK",
+      "category": "Jet Talon",
+      "height_dm": 16,
+      "weight_hg": 420,
+      "description": "Its distinct fighting stance begins with a powerful kick. It uses air currents to recover its balance."
+    },
+    {
+      "regional_number": 21,
+      "species": "TUFTSEED",
+      "category": "Tuft Sprout",
+      "height_dm": 4,
+      "weight_hg": 25,
+      "description": "Its light seedlike tufts catch the breeze. It drifts short distances between sunny patches of grass."
+    },
+    {
+      "regional_number": 22,
+      "species": "WISPOLLEN",
+      "category": "Pollen Drift",
+      "height_dm": 10,
+      "weight_hg": 105,
+      "description": "It carries light pollen through meadows. A soft glow surrounds it whenever the wind lifts its tufts."
+    },
+    {
+      "regional_number": 23,
+      "species": "OTTLET",
+      "category": "River Pup",
+      "height_dm": 5,
+      "weight_hg": 80,
+      "description": "It paddles near calm riverbanks. It collects favorite pebbles and carries them back to its resting place."
+    },
+    {
+      "regional_number": 24,
+      "species": "DRIFTOTTER",
+      "category": "River Drifte",
+      "height_dm": 10,
+      "weight_hg": 240,
+      "description": "It rides river currents with little effort. It rests on calm banks after searching for food."
+    },
+    {
+      "regional_number": 25,
+      "species": "NUTCHIP",
+      "category": "Nut Gatherer",
+      "height_dm": 4,
+      "weight_hg": 45,
+      "description": "It hides nuts in little woodland caches. It remembers more hiding places than its size would suggest."
+    },
+    {
+      "regional_number": 26,
+      "species": "BOUGHMUNK",
+      "category": "Grove Sentry",
+      "height_dm": 10,
+      "weight_hg": 260,
+      "description": "It keeps hidden stores of seeds in woodland groves. It defends its cache with surprising determination."
+    },
+    {
+      "regional_number": 27,
+      "species": "FLICKERLET",
+      "category": "Glow Larva",
+      "height_dm": 3,
+      "weight_hg": 20,
+      "description": "A faint light flickers when it gets excited. It uses short flashes to stay close to others at night."
+    },
+    {
+      "regional_number": 28,
+      "species": "LUMIFLY",
+      "category": "Beacon Moth",
+      "height_dm": 11,
+      "weight_hg": 150,
+      "description": "Its luminous wings make it easy to follow at night. It signals to companions through pulses of light."
+    },
+    {
+      "regional_number": 29,
+      "species": "MUDPUP",
+      "category": "Mud Pup",
+      "height_dm": 5,
+      "weight_hg": 95,
+      "description": "Its muddy coat keeps it cool on warm days. It digs little channels along the edges of pools."
+    },
+    {
+      "regional_number": 30,
+      "species": "SILTANDER",
+      "category": "Mud Runner",
+      "height_dm": 12,
+      "weight_hg": 340,
+      "description": "It coats itself in thick silt to deflect impacts."
+    },
+    {
+      "regional_number": 31,
+      "species": "LAMBELLE",
+      "category": "Pasture Lamb",
+      "height_dm": 5,
+      "weight_hg": 78,
+      "description": "It follows its herd using quiet calls. Its soft fleece helps it settle near other creatures."
+    },
+    {
+      "regional_number": 32,
+      "species": "FLEECELYN",
+      "category": "Fleece Keepe",
+      "height_dm": 11,
+      "weight_hg": 320,
+      "description": "Its soft coat helps calm restless companions. Herds gather around it when the weather turns cold."
+    },
+    {
+      "regional_number": 33,
+      "species": "CRABLET",
+      "category": "Tide Claw",
+      "height_dm": 4,
+      "weight_hg": 80,
+      "description": "It grips rocks with its tiny claws as the tide rises. It collects smooth stones in shallow pools."
+    },
+    {
+      "regional_number": 34,
+      "species": "TIDECLASP",
+      "category": "Tide Breaker",
+      "height_dm": 12,
+      "weight_hg": 530,
+      "description": "Its heavy claws anchor it against powerful waves. It can hold tight to rocks during the strongest tides."
+    },
+    {
+      "regional_number": 35,
+      "species": "RIBBUL",
+      "category": "Sand Pup",
+      "height_dm": 5,
+      "weight_hg": 120,
+      "description": "It burrows through loose sand to stay cool. A dusty puff is its small but effective defense."
+    },
+    {
+      "regional_number": 36,
+      "species": "DUNERIB",
+      "category": "Sand Burrow",
+      "height_dm": 11,
+      "weight_hg": 340,
+      "description": "It stores noxious grit under its ridges. A puff of dust warns others not to invade its burrow."
+    },
+    {
+      "regional_number": 37,
+      "species": "FLUFFLET",
+      "category": "Soft Puff",
+      "height_dm": 4,
+      "weight_hg": 35,
+      "description": "It curls into a fluffy ball when surprised. It prefers quiet meadows where the wind is gentle."
+    },
+    {
+      "regional_number": 38,
+      "species": "CHITTER",
+      "category": "Signal Bug",
+      "height_dm": 4,
+      "weight_hg": 35,
+      "description": "It calls softly to others hidden in grass. Its small chirps become sharper as danger draws near."
+    },
+    {
+      "regional_number": 39,
+      "species": "RESONARCH",
+      "category": "Resonance Bu",
+      "height_dm": 13,
+      "weight_hg": 240,
+      "description": "It amplifies vibrations into electric pulses. Its resonant calls carry farther across open meadows."
+    },
+    {
+      "regional_number": 40,
+      "species": "BURROWBIT",
+      "category": "Tunnel Digge",
+      "height_dm": 5,
+      "weight_hg": 110,
+      "description": "It digs shallow tunnels to escape danger. Fresh little mounds of soil reveal where it has been."
+    },
+    {
+      "regional_number": 41,
+      "species": "TERRAMOLE",
+      "category": "Earth Drill",
+      "height_dm": 14,
+      "weight_hg": 710,
+      "description": "Its hardened claws break through dense soil. It digs broad tunnels that other small creatures use."
+    },
+    {
+      "regional_number": 42,
+      "species": "KICKLET",
+      "category": "Young Kicker",
+      "height_dm": 5,
+      "weight_hg": 85,
+      "description": "It practices kicks on soft grass. Its determination outpaces the strength of its small legs."
+    },
+    {
+      "regional_number": 43,
+      "species": "HITMONORRIS",
+      "category": "Roundhouse",
+      "height_dm": 17,
+      "weight_hg": 735,
+      "description": "It prefers practice to boasting. A carefully timed roundhouse kick can send a heavy training stone flying."
+    },
+    {
+      "regional_number": 44,
+      "species": "ZIPTOE",
+      "category": "Spark Toe",
+      "height_dm": 5,
+      "weight_hg": 60,
+      "description": "Its feet release little sparks as it scurries. It hides beneath warm stones when its charge is low."
+    },
+    {
+      "regional_number": 45,
+      "species": "ARCFRILL",
+      "category": "Spark Gecko",
+      "height_dm": 12,
+      "weight_hg": 280,
+      "description": "The frill along its body crackles with stored energy. It darts between rocks before releasing a shock."
+    },
+    {
+      "regional_number": 46,
+      "species": "OWLUME",
+      "category": "Mind Owl",
+      "height_dm": 5,
+      "weight_hg": 60,
+      "description": "It stares silently from low branches. Its unusual focus helps it sense distant activity in the forest."
+    },
+    {
+      "regional_number": 47,
+      "species": "NOCTOVIS",
+      "category": "Night Oracle",
+      "height_dm": 15,
+      "weight_hg": 290,
+      "description": "It studies the forest from high branches."
+    },
+    {
+      "regional_number": 48,
+      "species": "SONIBAT",
+      "category": "Cave Bat",
+      "height_dm": 5,
+      "weight_hg": 55,
+      "description": "Soft echoes help it avoid rocks in dark caves. It calls more loudly when separated from companions."
+    },
+    {
+      "regional_number": 49,
+      "species": "ECHOVANE",
+      "category": "Echo Bat",
+      "height_dm": 14,
+      "weight_hg": 310,
+      "description": "Its calls reveal narrow cave openings. It alters their pitch to confuse anything pursuing it."
+    },
+    {
+      "regional_number": 50,
+      "species": "SPORELET",
+      "category": "Shade Sprout",
+      "height_dm": 4,
+      "weight_hg": 50,
+      "description": "It grows best in damp shadows. Little clouds of spores drift from it whenever it hops."
+    },
+    {
+      "regional_number": 51,
+      "species": "MYCOVOID",
+      "category": "Shade Fungus",
+      "height_dm": 14,
+      "weight_hg": 460,
+      "description": "Its spores drift through dark tunnels. A strange chill settles over anything that enters its territory."
+    },
+    {
+      "regional_number": 52,
+      "species": "CHAMIN",
+      "category": "Mind Chime",
+      "height_dm": 5,
+      "weight_hg": 65,
+      "description": "It watches objects with intense concentration. Small stones sometimes drift a little closer to it."
+    },
+    {
+      "regional_number": 53,
+      "species": "CHROMANCE",
+      "category": "Mind Weaver",
+      "height_dm": 13,
+      "weight_hg": 330,
+      "description": "It concentrates psychic power into shifting patterns. These patterns seem to guide its movements."
+    },
+    {
+      "regional_number": 54,
+      "species": "RIVETGRUB",
+      "category": "Metal Grub",
+      "height_dm": 4,
+      "weight_hg": 65,
+      "description": "It gathers small mineral fragments while crawling. These harden into the protective shell it will develop."
+    },
+    {
+      "regional_number": 55,
+      "species": "CLAMPOD",
+      "category": "Iron Pupa",
+      "height_dm": 8,
+      "weight_hg": 360,
+      "description": "Its shell hardens into metallic plates."
+    },
+    {
+      "regional_number": 56,
+      "species": "FERROSTAG",
+      "category": "Iron Stag",
+      "height_dm": 18,
+      "weight_hg": 1180,
+      "description": "The metal armor developed in its youth now protects its whole body. It contests territory with its horns."
+    },
+    {
+      "regional_number": 57,
+      "species": "CRAGKID",
+      "category": "Rock Kid",
+      "height_dm": 6,
+      "weight_hg": 260,
+      "description": "It butts loose rocks for practice. Its sturdy body helps it traverse steep mountain slopes."
+    },
+    {
+      "regional_number": 58,
+      "species": "RAMMIR",
+      "category": "Crag Charger",
+      "height_dm": 18,
+      "weight_hg": 1400,
+      "description": "It trains against boulders high in the mountains."
+    },
+    {
+      "regional_number": 59,
+      "species": "GEMSTING",
+      "category": "Gem Sting",
+      "height_dm": 6,
+      "weight_hg": 220,
+      "description": "It hides among crystals in caves. Its sharp stinger carries a potent venom concentrated from minerals."
+    },
+    {
+      "regional_number": 60,
+      "species": "VITRISCORP",
+      "category": "Gem Scorpion",
+      "height_dm": 15,
+      "weight_hg": 670,
+      "description": "Its crystalline armor gleams in cave light. It delivers concentrated venom through a mineral stinger."
+    },
+    {
+      "regional_number": 61,
+      "species": "GLIMPEBBLE",
+      "category": "Spark Stone",
+      "height_dm": 3,
+      "weight_hg": 95,
+      "description": "It hoards tiny glimmering stones. Its own rocky shell shines faintly when moonlight reaches it."
+    },
+    {
+      "regional_number": 62,
+      "species": "PRISMAPH",
+      "category": "Prism Guardi",
+      "height_dm": 14,
+      "weight_hg": 620,
+      "description": "Light shines through mineral surfaces on its body. It scatters brilliant colors across cave walls."
+    },
+    {
+      "regional_number": 63,
+      "species": "RIVFIN",
+      "category": "River Fish",
+      "height_dm": 5,
+      "weight_hg": 90,
+      "description": "Its flexible fins let it dart around river stones. It gathers in quiet pools between currents."
+    },
+    {
+      "regional_number": 64,
+      "species": "RIVETIDE",
+      "category": "Iron Fish",
+      "height_dm": 15,
+      "weight_hg": 660,
+      "description": "Metallic scales protect it against fast currents. It uses quick bursts of speed to turn upstream."
+    },
+    {
+      "regional_number": 65,
+      "species": "SPARKFRY",
+      "category": "Spark Fish",
+      "height_dm": 4,
+      "weight_hg": 45,
+      "description": "Small electric pulses ripple around it in water. It uses them to signal others without splashing."
+    },
+    {
+      "regional_number": 66,
+      "species": "VOLTSTREAM",
+      "category": "Current Fish",
+      "height_dm": 13,
+      "weight_hg": 430,
+      "description": "It generates strong currents as it swims. Schools follow its electrical signals through cloudy water."
+    },
+    {
+      "regional_number": 67,
+      "species": "LURKLUME",
+      "category": "Deep Lure",
+      "height_dm": 7,
+      "weight_hg": 130,
+      "description": "A small glowing lure guides it through dim sea caves. It withdraws its light if something approaches."
+    },
+    {
+      "regional_number": 68,
+      "species": "ABYSSFANG",
+      "category": "Deep Angler",
+      "height_dm": 19,
+      "weight_hg": 610,
+      "description": "A glow in the deep sea draws prey toward its jaws. It extinguishes the lure when danger is nearby."
+    },
+    {
+      "regional_number": 69,
+      "species": "JELLUME",
+      "category": "Venom Jelly",
+      "height_dm": 6,
+      "weight_hg": 80,
+      "description": "A gentle glow attracts attention in the dark sea. It releases a cloud of venom when startled."
+    },
+    {
+      "regional_number": 70,
+      "species": "VENOMELLA",
+      "category": "Venom Bloom",
+      "height_dm": 15,
+      "weight_hg": 390,
+      "description": "Its fluid body carries potent toxins. It unfurls gracefully in the sea to warn others away."
+    },
+    {
+      "regional_number": 71,
+      "species": "MANTLET",
+      "category": "Reef Ray",
+      "height_dm": 7,
+      "weight_hg": 135,
+      "description": "It flutters its small fins to ride gentle waves."
+    },
+    {
+      "regional_number": 72,
+      "species": "AEROMANTA",
+      "category": "Sky Ray",
+      "height_dm": 22,
+      "weight_hg": 870,
+      "description": "It glides low above waves before rising on an updraft. Its wide fins let it turn with startling grace."
+    },
+    {
+      "regional_number": 73,
+      "species": "DUSKCHICK",
+      "category": "Twilight Chi",
+      "height_dm": 5,
+      "weight_hg": 70,
+      "description": "It seeks shade during the hottest hours. At dusk it practices little flights above the sand."
+    },
+    {
+      "regional_number": 74,
+      "species": "CARRIONYX",
+      "category": "Dusk Raptor",
+      "height_dm": 16,
+      "weight_hg": 355,
+      "description": "It circles dry plains on warm currents. It can spot movement across long distances in fading light."
+    },
+    {
+      "regional_number": 75,
+      "species": "FLOEPUFF",
+      "category": "Snow Pup",
+      "height_dm": 5,
+      "weight_hg": 105,
+      "description": "It floats beside small pieces of ice. Its round body keeps it insulated in chilly coastal water."
+    },
+    {
+      "regional_number": 76,
+      "species": "GLACISEAL",
+      "category": "Ice Seal",
+      "height_dm": 13,
+      "weight_hg": 740,
+      "description": "It slides over ice to reach the sea. A thick protective coat helps it dive into freezing water."
+    },
+    {
+      "regional_number": 77,
+      "species": "TUSKLET",
+      "category": "Frost Calf",
+      "height_dm": 7,
+      "weight_hg": 320,
+      "description": "It uses its short tusks to dig in snow. Thick insulation protects it from freezing winds."
+    },
+    {
+      "regional_number": 78,
+      "species": "GLACIROX",
+      "category": "Ice Mammoth",
+      "height_dm": 27,
+      "weight_hg": 2500,
+      "description": "It clears snow with strong tusks. Frozen soil beneath its enormous feet cracks under its weight."
+    },
+    {
+      "regional_number": 79,
+      "species": "VIREMITE",
+      "category": "Toxic Mite",
+      "height_dm": 5,
+      "weight_hg": 110,
+      "description": "It feeds on mineral deposits in dark industrial caves. Its small body contains surprisingly strong toxins."
+    },
+    {
+      "regional_number": 80,
+      "species": "VIREGARDE",
+      "category": "Toxic Guard",
+      "height_dm": 12,
+      "weight_hg": 535,
+      "description": "Metal plates seal corrosive fluids beneath its hide. It can release a controlled spray when threatened."
+    },
+    {
+      "regional_number": 81,
+      "species": "VIREXAL",
+      "category": "Toxic Armor",
+      "height_dm": 22,
+      "weight_hg": 1320,
+      "description": "Its sleek metal armor resists its own corrosive secretions. It uses its speed to strike and withdraw."
+    },
+    {
+      "regional_number": 82,
+      "species": "VOLTICK",
+      "category": "Plasma Pup",
+      "height_dm": 5,
+      "weight_hg": 80,
+      "description": "Tiny sparks gather in its warm coat. Its energy surges whenever it races across hot ground."
+    },
+    {
+      "regional_number": 83,
+      "species": "VOLTRAZE",
+      "category": "Plasma Runne",
+      "height_dm": 12,
+      "weight_hg": 355,
+      "description": "Its body stores intense heat and charge. It races over volcanic ground to discharge excess energy."
+    },
+    {
+      "regional_number": 84,
+      "species": "VOLTFLARE",
+      "category": "Plasma Beast",
+      "height_dm": 20,
+      "weight_hg": 790,
+      "description": "Fire and electricity surge together through its body. It releases bright plasma bursts in battle."
+    },
+    {
+      "regional_number": 85,
+      "species": "CINDROCK",
+      "category": "Magma Hatch",
+      "height_dm": 8,
+      "weight_hg": 480,
+      "description": "The cracks in its rocky skin glow when it is excited. It rests in warm volcanic shelters."
+    },
+    {
+      "regional_number": 86,
+      "species": "CHAOSSAL",
+      "category": "Lava Titan",
+      "height_dm": 37,
+      "weight_hg": 7800,
+      "description": "Lava pulses beneath its stone hide. It leaves cooled black rock wherever its great feet come to rest."
+    },
+    {
+      "regional_number": 87,
+      "species": "FERNODON",
+      "category": "Fossil Fern",
+      "height_dm": 8,
+      "weight_hg": 440,
+      "description": "Revived from an ancient fossil, it carries growing foliage on its rocky body. It rests in sunlight."
+    },
+    {
+      "regional_number": 88,
+      "species": "TERRAFROND",
+      "category": "Ancient Fron",
+      "height_dm": 22,
+      "weight_hg": 1840,
+      "description": "Its fossilized armor supports a mass of prehistoric greenery. It spends long hours soaking up sunlight."
+    },
+    {
+      "regional_number": 89,
+      "species": "GORGONUB",
+      "category": "Fossil Fang",
+      "height_dm": 7,
+      "weight_hg": 365,
+      "description": "This newly revived creature studies everything with wary eyes. Ancient rocks reinforce its small body."
+    },
+    {
+      "regional_number": 90,
+      "species": "NIGHFANG",
+      "category": "Fossil Hunte",
+      "height_dm": 20,
+      "weight_hg": 1290,
+      "description": "Its revived body retains stone armor from a prehistoric age. It stalks silently despite its mass."
+    },
+    {
+      "regional_number": 91,
+      "species": "MIMIKO",
+      "category": "Change Monke",
+      "height_dm": 6,
+      "weight_hg": 95,
+      "description": "It responds to elemental stones in a remarkable way. Researchers study its many possible evolutions."
+    },
+    {
+      "regional_number": 92,
+      "species": "MIMIKO_NORMAL",
+      "category": "Plain Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Its steady footwork helps it navigate many terrains. It retains the playful habits of its youth."
+    },
+    {
+      "regional_number": 93,
+      "species": "MIMIKO_FIRE",
+      "category": "Ember Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Heat gathers at its hands and tail. It swings through hot air with remarkable ease."
+    },
+    {
+      "regional_number": 94,
+      "species": "MIMIKO_WATER",
+      "category": "Tidal Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It gathers water around its limbs and tail. It is unusually comfortable swimming beneath the surface."
+    },
+    {
+      "regional_number": 95,
+      "species": "MIMIKO_ELECTRIC",
+      "category": "Spark Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It leaps between branches as sparks fly from its body. Its quick reflexes are difficult to match."
+    },
+    {
+      "regional_number": 96,
+      "species": "MIMIKO_GRASS",
+      "category": "Grove Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It nurtures leafy growths with sunlight. Its agile tail helps it travel through thick foliage."
+    },
+    {
+      "regional_number": 97,
+      "species": "MIMIKO_ICE",
+      "category": "Frost Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Cold energy gathers around its paws. It swings with confidence even on slippery frozen branches."
+    },
+    {
+      "regional_number": 98,
+      "species": "MIMIKO_FIGHTING",
+      "category": "Combat Monke",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It trains repeatedly to improve its balance and strikes. Its movements are direct and disciplined."
+    },
+    {
+      "regional_number": 99,
+      "species": "MIMIKO_PSYCHIC",
+      "category": "Mind Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It moves small objects with focused thought. It studies its surroundings before making a quick decision."
+    },
+    {
+      "regional_number": 100,
+      "species": "MIMIKO_DARK",
+      "category": "Shade Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It keeps to shadowed branches and observes quietly. Its clever feints often catch rivals off guard."
+    },
+    {
+      "regional_number": 101,
+      "species": "MIMIKO_FAIRY",
+      "category": "Charm Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Its graceful movements calm some creatures. Unusual energy gathers around it when it becomes excited."
+    },
+    {
+      "regional_number": 102,
+      "species": "MIMIKO_BUG",
+      "category": "Chitin Monke",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "A protective shell reinforces parts of its body. It climbs quickly and senses motion around it."
+    },
+    {
+      "regional_number": 103,
+      "species": "MIMIKO_DRAGON",
+      "category": "Drake Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Natural draconic traits reinforce its agile frame. It releases concentrated energy when challenged."
+    },
+    {
+      "regional_number": 104,
+      "species": "MIMIKO_FLYING",
+      "category": "Gale Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Wind supports its long leaps between trees. It steers through the air with graceful movements."
+    },
+    {
+      "regional_number": 105,
+      "species": "MIMIKO_GHOST",
+      "category": "Wraith Monke",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "Shadowy wisps trail from its limbs as it moves. It slips silently between dark places."
+    },
+    {
+      "regional_number": 106,
+      "species": "MIMIKO_GROUND",
+      "category": "Earth Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It climbs rough slopes and digs into soft soil. It senses slight vibrations through its feet."
+    },
+    {
+      "regional_number": 107,
+      "species": "MIMIKO_POISON",
+      "category": "Venom Monkey",
+      "height_dm": 11,
+      "weight_hg": 245,
+      "description": "It keeps its toxins in check while traveling. It uses them only when forced to defend itself."
+    },
+    {
+      "regional_number": 108,
+      "species": "MIMIKO_ROCK",
+      "category": "Stone Ape",
+      "height_dm": 18,
+      "weight_hg": 930,
+      "description": "Its massive rocky arms support a heavy frame. It can break loose stones with one powerful strike."
+    },
+    {
+      "regional_number": 109,
+      "species": "MIMIKO_STEEL",
+      "category": "Metal Monkey",
+      "height_dm": 11,
+      "weight_hg": 560,
+      "description": "Metallic plates protect its body without limiting its agility. It uses sturdy hands to climb."
+    },
+    {
+      "regional_number": 110,
+      "species": "NIMBLO",
+      "category": "Weather Mimi",
+      "height_dm": 6,
+      "weight_hg": 75,
+      "description": "It usually wears a bored expression. Its entire body changes with the weather, but its face never does."
+    },
+    {
+      "regional_number": 111,
+      "species": "TRIAVON",
+      "category": "Hidden Hero",
+      "height_dm": 14,
+      "weight_hg": 480,
+      "description": "It conceals extraordinary strength beneath an ordinary appearance. It awakens after returning to battle."
+    },
+    {
+      "regional_number": 112,
+      "species": "AUREVANT",
+      "category": "Radiant Hero",
+      "height_dm": 19,
+      "weight_hg": 610,
+      "description": "Its white mantle appears luminous in darkness. It stands between vulnerable creatures and danger."
+    },
+    {
+      "regional_number": 113,
+      "species": "GRAVARYN",
+      "category": "Gravity Drak",
+      "height_dm": 29,
+      "weight_hg": 2860,
+      "description": "It adjusts its immense weight using strange energy. Its metal plating shifts as it rises into the air."
+    },
+    {
+      "regional_number": 114,
+      "species": "BLINDRAKE",
+      "category": "Cave Tracker",
+      "height_dm": 15,
+      "weight_hg": 580,
+      "description": "It senses movement through the cave floor instead of relying on sight. It rarely leaves deep tunnels."
+    },
+    {
+      "regional_number": 115,
+      "species": "CHROMAPOD",
+      "category": "Prism Pod",
+      "height_dm": 11,
+      "weight_hg": 280,
+      "description": "It gathers unusual signals near industrial waterways. Its colors shift as it responds to them."
+    },
+    {
+      "regional_number": 116,
+      "species": "DUALTHANE",
+      "category": "Twin Core",
+      "height_dm": 22,
+      "weight_hg": 1280,
+      "description": "Its two heads command fire and water. The central core holds their opposing energies in equilibrium."
+    },
+    {
+      "regional_number": 117,
+      "species": "DUNESLITH",
+      "category": "Dune Drake",
+      "height_dm": 21,
+      "weight_hg": 960,
+      "description": "It travels beneath dry sand and rises without warning. The ridges along its body deflect loose grit."
+    },
+    {
+      "regional_number": 118,
+      "species": "FULGHEIST",
+      "category": "Storm Spirit",
+      "height_dm": 12,
+      "weight_hg": 120,
+      "description": "It appears near electrical disturbances. Tiny arcs dance around it even when the sky is clear."
+    },
+    {
+      "regional_number": 119,
+      "species": "INKWISP",
+      "category": "Marsh Wisp",
+      "height_dm": 7,
+      "weight_hg": 70,
+      "description": "Its inky mist hides it among reeds. It can drift through shallow water without disturbing the surface."
+    },
+    {
+      "regional_number": 120,
+      "species": "STEEPIRIT",
+      "category": "Haunted Stee",
+      "height_dm": 6,
+      "weight_hg": 70,
+      "description": "It appears in quiet buildings long after they are abandoned. A faint chill follows wherever it drifts."
+    },
+    {
+      "regional_number": 121,
+      "species": "STRIDUNE",
+      "category": "Dune Strider",
+      "height_dm": 10,
+      "weight_hg": 200,
+      "description": "Its quick legs carry it over loose ground. It pauses in open meadows to sense vibrations around it."
+    },
+    {
+      "regional_number": 122,
+      "species": "THANORVE",
+      "category": "Grave Watche",
+      "height_dm": 17,
+      "weight_hg": 290,
+      "description": "It is often seen near graveyards or hospitals. It lingers where life is fragile, watching without a word."
+    },
+    {
+      "regional_number": 123,
+      "species": "WICKWRAITH",
+      "category": "Candle Wrait",
+      "height_dm": 13,
+      "weight_hg": 160,
+      "description": "Its ghostly flames drift through old ruins. They appear to flicker in rhythm with its movements."
+    },
+    {
+      "regional_number": 124,
+      "species": "DREADDON",
+      "category": "Fortress",
+      "height_dm": 25,
+      "weight_hg": 3200,
+      "description": "Its layered ore armor withstands landslides. It moves only when a battle demands its full strength."
+    },
+    {
+      "regional_number": 125,
+      "species": "CINDERWING",
+      "category": "Forge Bird",
+      "height_dm": 19,
+      "weight_hg": 920,
+      "description": "Molten heat circulates under its metal feathers. Each wingbeat scatters sparks that cool into steel."
+    },
+    {
+      "regional_number": 126,
+      "species": "IGNISAPER",
+      "category": "Forge Ape",
+      "height_dm": 18,
+      "weight_hg": 1150,
+      "description": "It tempers its shield and sword in its own flames. It treats a worthy rival with solemn respect."
+    },
+    {
+      "regional_number": 127,
+      "species": "REVENYX",
+      "category": "Spectral Edg",
+      "height_dm": 20,
+      "weight_hg": 380,
+      "description": "Its glassy wings make no sound. It guides spectral fire along its blades in a single precise strike."
+    },
+    {
+      "regional_number": 128,
+      "species": "DREADMAUL",
+      "category": "Hex Brawler",
+      "height_dm": 23,
+      "weight_hg": 1400,
+      "description": "Four fists gather shadow energy at once. Its dreadful grin rarely changes, even in battle."
+    },
+    {
+      "regional_number": 129,
+      "species": "MALGRUM",
+      "category": "Ogre Mane",
+      "height_dm": 26,
+      "weight_hg": 1880,
+      "description": "Its living mane moves like extra limbs. It rarely rises from a nap unless its territory is threatened."
+    },
+    {
+      "regional_number": 130,
+      "species": "VEXYRON",
+      "category": "Illusionist",
+      "height_dm": 19,
+      "weight_hg": 720,
+      "description": "Crimson afterimages follow its tail. It uses them to draw attention away from its real movements."
+    },
+    {
+      "regional_number": 131,
+      "species": "VYRNOX",
+      "category": "Lantern Drak",
+      "height_dm": 22,
+      "weight_hg": 580,
+      "description": "The flames on its branching tail guide travelers through dark forests. They give off almost no heat."
+    },
+    {
+      "regional_number": 132,
+      "species": "VULTHERION",
+      "category": "Ember Griffi",
+      "height_dm": 32,
+      "weight_hg": 2400,
+      "description": "Its mighty wings ride currents above volcanoes. The mane glows when it shelters a trusted companion."
+    },
+    {
+      "regional_number": 133,
+      "species": "GLACIEMBER",
+      "category": "Frost Forge",
+      "height_dm": 24,
+      "weight_hg": 1650,
+      "description": "Freezing blue fire bursts from its crystalline back. Its chest burns hot enough to melt the ice below."
+    },
+    {
+      "regional_number": 134,
+      "species": "CRAGSTRIKE",
+      "category": "Sky Ram",
+      "height_dm": 24,
+      "weight_hg": 1340,
+      "description": "It folds its wings before a headfirst dive. Its mineral crown absorbs the impact of a collision."
+    },
+    {
+      "regional_number": 135,
+      "species": "NEXARION",
+      "category": "Night Duelis",
+      "height_dm": 19,
+      "weight_hg": 510,
+      "description": "Floating blades circle its wrists in perfect silence. It glides rather than stepping into combat."
+    },
+    {
+      "regional_number": 136,
+      "species": "HYDREIGAR",
+      "category": "Night Drake",
+      "height_dm": 30,
+      "weight_hg": 880,
+      "description": "Two shadowy mouths echo its laughter. It vanishes into a violet mist whenever a foe looks away."
+    },
+    {
+      "regional_number": 137,
+      "species": "AQUALYSS",
+      "category": "Tidal Crown",
+      "height_dm": 64,
+      "weight_hg": 945,
+      "description": "Its shimmering fins steer it through deep currents. A swift twist of its body can whip up a tidal surge."
+    },
+    {
+      "regional_number": 138,
+      "species": "AURALITH",
+      "category": "Blade Guard",
+      "height_dm": 18,
+      "weight_hg": 970,
+      "description": "Cyan energy flows along the seams of its natural armor. Its blades emerge only when it chooses to fight."
+    },
+    {
+      "regional_number": 139,
+      "species": "FENROTH",
+      "category": "Rage Wolf",
+      "height_dm": 24,
+      "weight_hg": 1230,
+      "description": "It runs on all fours when hunting. In battle it rises upright, its heavy mane bristling with energy."
+    },
+    {
+      "regional_number": 140,
+      "species": "TERRALIDON",
+      "category": "Primal Balan",
+      "height_dm": 111,
+      "weight_hg": 10904,
+      "description": "It channels the land, sea and sky through glowing armor. Its strength adapts as the weather shifts."
+    },
+    {
+      "regional_number": 141,
+      "species": "AEVORYN",
+      "category": "Sky Legend",
+      "height_dm": 32,
+      "weight_hg": 510,
+      "description": "Old accounts describe its presence above remote ruins. Those who see it feel an unusual sense of calm."
+    },
+    {
+      "regional_number": 142,
+      "species": "ECHORYN",
+      "category": "Hearing Lege",
+      "height_dm": 23,
+      "weight_hg": 410,
+      "description": "It hears faint vibrations over vast distances. Ancient people treated its calls as a warning of change."
+    },
+    {
+      "regional_number": 143,
+      "species": "ENTROVAR",
+      "category": "Shadow Legen",
+      "height_dm": 36,
+      "weight_hg": 1360,
+      "description": "Legends speak of a shadow that deepens as light fades. Its presence makes even fierce dragons retreat."
+    },
+    {
+      "regional_number": 144,
+      "species": "GUSTAVORE",
+      "category": "Taste Legend",
+      "height_dm": 21,
+      "weight_hg": 760,
+      "description": "It detects minute traces of substances by taste."
+    },
+    {
+      "regional_number": 145,
+      "species": "MIRRATH",
+      "category": "Mirror Legen",
+      "height_dm": 24,
+      "weight_hg": 520,
+      "description": "Old tales describe visions that reflect the watcher's thoughts."
+    },
+    {
+      "regional_number": 146,
+      "species": "OCULYRA",
+      "category": "Sight Legend",
+      "height_dm": 22,
+      "weight_hg": 440,
+      "description": "It perceives details hidden from ordinary eyes. The legends say it can see through deceptive images."
+    },
+    {
+      "regional_number": 147,
+      "species": "OLFACTYR",
+      "category": "Scent Legend",
+      "height_dm": 25,
+      "weight_hg": 920,
+      "description": "It follows scents across ground that has been washed by rain. It rarely loses a trail once found."
+    },
+    {
+      "regional_number": 148,
+      "species": "ONEIRATH",
+      "category": "Dream Legend",
+      "height_dm": 30,
+      "weight_hg": 580,
+      "description": "It is said to travel between the waking world and dreams. Its presence leaves the air unusually still."
+    },
+    {
+      "regional_number": 149,
+      "species": "SENSARITH",
+      "category": "Touch Legend",
+      "height_dm": 25,
+      "weight_hg": 1430,
+      "description": "It reads pressure and vibration through its body. Even faint tremors tell it what lies beyond a wall."
+    },
+    {
+      "regional_number": 150,
+      "species": "SOMNIMBUS",
+      "category": "Sleep Legend",
+      "height_dm": 24,
+      "weight_hg": 270,
+      "description": "It drifts through the sky like a living cloud. Those who meet it report unusually peaceful dreams."
+    }
+  ],
+  "alternate_form_entries": [
+    {
+      "species": "NIMBLO_RAIN",
+      "shares": "NIMBLO"
+    },
+    {
+      "species": "NIMBLO_SAND",
+      "shares": "NIMBLO"
+    },
+    {
+      "species": "NIMBLO_SNOW",
+      "shares": "NIMBLO"
+    },
+    {
+      "species": "NIMBLO_SUN",
+      "shares": "NIMBLO"
+    },
+    {
+      "species": "TRIAVON_HERO",
+      "shares": "TRIAVON"
+    }
+  ]
+}
