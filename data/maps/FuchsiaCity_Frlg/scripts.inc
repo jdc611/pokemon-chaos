@@ -250,3 +250,40 @@ FuchsiaCity_Text_MyFatherIsGymLeader::
 	.string "I'm training to use POISON POKéMON\n"
 	.string "as well as my father.$"
 
+
+@ Original research rival: optional, badge-gated challenge.
+FusionKai_FUCHSIA::
+	lock
+	faceplayer
+	goto_if_unset FLAG_BADGE04_GET, FusionKai_FUCHSIA_Wait
+	goto_if_defeated TRAINER_FUSION_KAI_FUCHSIA, FusionKai_FUCHSIA_After
+	msgbox FusionKai_FUCHSIA_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionKai_FUCHSIA_End
+	trainerbattle_single TRAINER_FUSION_KAI_FUCHSIA, FusionKai_FUCHSIA_Battle, FusionKai_FUCHSIA_Defeat, FusionKai_FUCHSIA_After
+	goto FusionKai_FUCHSIA_After
+FusionKai_FUCHSIA_Wait::
+	msgbox FusionKai_FUCHSIA_WaitText
+	goto FusionKai_FUCHSIA_End
+FusionKai_FUCHSIA_After::
+	msgbox FusionKai_FUCHSIA_AfterText
+FusionKai_FUCHSIA_End::
+	release
+	end
+FusionKai_FUCHSIA_Offer::
+	.string "KAI: The old records say fusion\n"
+	.string "happened long before the machine.\p"
+	.string "Prismorph has learned so much.\n"
+	.string "Care to test our progress?$"
+FusionKai_FUCHSIA_WaitText::
+	.string "KAI: I'll be here after you\n"
+	.string "finish your fourth badge.$"
+FusionKai_FUCHSIA_Battle::
+	.string "KAI: Let's give it our best!$"
+FusionKai_FUCHSIA_Defeat::
+	.string "KAI: Great battle, partner!$"
+FusionKai_FUCHSIA_AfterText::
+	.string "KAI: You're getting strong!\n"
+	.string "I think the machine remembers\p"
+	.string "what the creatures can become.\n"
+	.string "I'll head to the island lab.\p"
+	.string "Keep working toward the League!$"

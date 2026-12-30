@@ -102,3 +102,40 @@ Route10_Text_RockTunnel::
 Route10_Text_PowerPlant::
 	.string "POWER PLANT$"
 
+
+@ Original research rival: optional, badge-gated challenge.
+FusionKai_ROUTE10::
+	lock
+	faceplayer
+	goto_if_unset FLAG_BADGE02_GET, FusionKai_ROUTE10_Wait
+	goto_if_defeated TRAINER_FUSION_KAI_ROUTE10, FusionKai_ROUTE10_After
+	msgbox FusionKai_ROUTE10_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionKai_ROUTE10_End
+	trainerbattle_single TRAINER_FUSION_KAI_ROUTE10, FusionKai_ROUTE10_Battle, FusionKai_ROUTE10_Defeat, FusionKai_ROUTE10_After
+	goto FusionKai_ROUTE10_After
+FusionKai_ROUTE10_Wait::
+	msgbox FusionKai_ROUTE10_WaitText
+	goto FusionKai_ROUTE10_End
+FusionKai_ROUTE10_After::
+	msgbox FusionKai_ROUTE10_AfterText
+FusionKai_ROUTE10_End::
+	release
+	end
+FusionKai_ROUTE10_Offer::
+	.string "KAI: Good to see you!\n"
+	.string "Bitrix is learning new ways to\p"
+	.string "adapt. I found a relic nearby.\n"
+	.string "How about a friendly battle?$"
+FusionKai_ROUTE10_WaitText::
+	.string "KAI: Come back after you earn\n"
+	.string "your second badge.$"
+FusionKai_ROUTE10_Battle::
+	.string "KAI: Let's give it our best!$"
+FusionKai_ROUTE10_Defeat::
+	.string "KAI: Great battle, partner!$"
+FusionKai_ROUTE10_AfterText::
+	.string "KAI: Thanks for the practice!\n"
+	.string "The relics seem to remember\p"
+	.string "the creatures they came from.\n"
+	.string "I want to find out why.\p"
+	.string "I'll look around FUCHSIA next.$"

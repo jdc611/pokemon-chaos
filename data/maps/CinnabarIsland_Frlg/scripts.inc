@@ -426,3 +426,66 @@ CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
 	.string "VERMILION PORT.\p"
 	.string "All right, thanks for your company!$"
 
+
+@ Original research rival: optional, badge-gated challenge.
+FusionKai_CINNABAR::
+	lock
+	faceplayer
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionKai_MASTER
+	goto_if_unset FLAG_BADGE05_GET, FusionKai_CINNABAR_Wait
+	goto_if_unset FLAG_BADGE06_GET, FusionKai_CINNABAR_Wait
+	goto_if_defeated TRAINER_FUSION_KAI_CINNABAR, FusionKai_CINNABAR_After
+	msgbox FusionKai_CINNABAR_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionKai_CINNABAR_End
+	trainerbattle_single TRAINER_FUSION_KAI_CINNABAR, FusionKai_CINNABAR_Battle, FusionKai_CINNABAR_Defeat, FusionKai_CINNABAR_After
+	goto FusionKai_CINNABAR_After
+FusionKai_CINNABAR_Wait::
+	msgbox FusionKai_CINNABAR_WaitText
+	goto FusionKai_CINNABAR_End
+FusionKai_CINNABAR_After::
+	msgbox FusionKai_CINNABAR_AfterText
+FusionKai_CINNABAR_End::
+	release
+	end
+FusionKai_CINNABAR_Offer::
+	.string "KAI: The island lab agrees.\n"
+	.string "Natural fusion isn't a myth!\p"
+	.string "Let's practice one last time\n"
+	.string "before you head to the League.$"
+FusionKai_CINNABAR_WaitText::
+	.string "KAI: Come back after the FUCHSIA\n"
+	.string "and SAFFRON GYM challenges.$"
+FusionKai_CINNABAR_Battle::
+	.string "KAI: Let's give it our best!$"
+FusionKai_CINNABAR_Defeat::
+	.string "KAI: Great battle, partner!$"
+FusionKai_CINNABAR_AfterText::
+	.string "KAI: I believe you can win.\n"
+	.string "Prismorph and I are rooting\p"
+	.string "for you. Oak will be waiting.\n"
+	.string "Come back after the League,\p"
+	.string "when we've both grown stronger.$"
+
+FusionKai_MASTER::
+	msgbox FusionKai_MASTER_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionKai_CINNABAR_End
+	cleartrainerflag TRAINER_FUSION_KAI_MASTER
+	trainerbattle_single TRAINER_FUSION_KAI_MASTER, FusionKai_MASTER_Battle, FusionKai_MASTER_Defeat, FusionKai_MASTER_Won
+	goto FusionKai_CINNABAR_End
+FusionKai_MASTER_Won::
+	msgbox FusionKai_MASTER_AfterText
+	goto FusionKai_CINNABAR_End
+FusionKai_MASTER_Offer::
+	.string "KAI: CHAMPION! Good to see you.\n"
+	.string "The ORIGIN research continues.\p"
+	.string "Prismorph and I have trained\n"
+	.string "for a new challenge. Ready?$"
+FusionKai_MASTER_Battle::
+	.string "KAI: No holding back this time!$"
+FusionKai_MASTER_Defeat::
+	.string "KAI: You're incredible!$"
+FusionKai_MASTER_AfterText::
+	.string "KAI: Every battle teaches us\n"
+	.string "something new about fusion.\p"
+	.string "Come back any time. Let's keep\n"
+	.string "getting stronger together.$"

@@ -1297,6 +1297,7 @@ PalletTown_ProfessorOaksLab_EventScript_Aide3::
 	goto_if_eq VAR_RESULT, TRUE, FusionResearchGiftOffer
 	famechecker FAMECHECKER_OAK, 2
 	msgbox PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons
+	msgbox FusionKai_LabHint
 	release
 	end
 
@@ -1773,3 +1774,9 @@ FusionResearchGiftNoRoomText::
 FusionResearchGiftFilterText::
 	.string "This partner does not match the\n"
 	.string "rules of your current run.$"
+
+FusionKai_LabHint::
+	.string "KAI is another research trainer.\n"
+	.string "His PIXIT adapts its own typing\p"
+	.string "to resist incoming attacks.\n"
+	.string "You may meet him near MT. MOON.$"

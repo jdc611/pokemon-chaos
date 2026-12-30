@@ -113,3 +113,40 @@ Route3_Text_RouteSign::
 	.string "ROUTE 3\n"
 	.string "MT. MOON AHEAD$"
 
+
+@ Original research rival: optional, badge-gated challenge.
+FusionKai_ROUTE3::
+	lock
+	faceplayer
+	goto_if_unset FLAG_BADGE01_GET, FusionKai_ROUTE3_Wait
+	goto_if_defeated TRAINER_FUSION_KAI_ROUTE3, FusionKai_ROUTE3_After
+	msgbox FusionKai_ROUTE3_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionKai_ROUTE3_End
+	trainerbattle_single TRAINER_FUSION_KAI_ROUTE3, FusionKai_ROUTE3_Battle, FusionKai_ROUTE3_Defeat, FusionKai_ROUTE3_After
+	goto FusionKai_ROUTE3_After
+FusionKai_ROUTE3_Wait::
+	msgbox FusionKai_ROUTE3_WaitText
+	goto FusionKai_ROUTE3_End
+FusionKai_ROUTE3_After::
+	msgbox FusionKai_ROUTE3_AfterText
+FusionKai_ROUTE3_End::
+	release
+	end
+FusionKai_ROUTE3_Offer::
+	.string "KAI: Hey! I'm Kai.\n"
+	.string "Oak gave me Pixit to study the\p"
+	.string "way partners adapt in battle.\n"
+	.string "Want to see what it can do?$"
+FusionKai_ROUTE3_WaitText::
+	.string "KAI: I'll wait until you're\n"
+	.string "ready for your first badge.$"
+FusionKai_ROUTE3_Battle::
+	.string "KAI: Let's give it our best!$"
+FusionKai_ROUTE3_Defeat::
+	.string "KAI: Great battle, partner!$"
+FusionKai_ROUTE3_AfterText::
+	.string "KAI: That was brilliant!\n"
+	.string "Pixit copies a resistance, not\p"
+	.string "your attack itself. Try coverage.\n"
+	.string "I'll keep studying the machine.\p"
+	.string "See you near Rock Tunnel!$"
