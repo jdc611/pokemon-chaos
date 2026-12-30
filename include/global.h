@@ -370,10 +370,6 @@ struct SaveBlock3
     // Original 32 fusion IDs retain their exact SaveBlock3 footprint.
     u8 fusionObservedSpecies[(SPECIES_ABYSSFANG + 7) / 8 - (SPECIES_DREADDON + 7) / 8];
 
-    // Dedicated progression storage, appended without shifting legacy fields.
-    u16 fusionProgressMagic;
-    u16 fusionProgressVars[10];
-
 }; /* max size 1624 bytes */
 
 extern struct SaveBlock3 *gSaveBlock3Ptr;

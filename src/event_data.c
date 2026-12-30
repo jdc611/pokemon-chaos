@@ -1,6 +1,7 @@
 #include "global.h"
 #include "event_data.h"
 #include "pokedex.h"
+#include "pokemon_storage_system.h"
 
 #define SPECIAL_FLAGS_SIZE  (NUM_SPECIAL_FLAGS / 8)  // 8 flags per byte
 #define TEMP_FLAGS_SIZE     (NUM_TEMP_FLAGS / 8)
@@ -53,8 +54,8 @@ void InitEventData(void)
     memset(gSaveBlock1Ptr->flags, 0, sizeof(gSaveBlock1Ptr->flags));
     memset(gSaveBlock1Ptr->vars, 0, sizeof(gSaveBlock1Ptr->vars));
     memset(sSpecialFlags, 0, sizeof(sSpecialFlags));
-    gSaveBlock3Ptr->fusionProgressMagic = 0xF731;
-    memset(gSaveBlock3Ptr->fusionProgressVars, 0, sizeof(gSaveBlock3Ptr->fusionProgressVars));
+    gPokemonStoragePtr->observations.fusionProgressMagic = FUSION_PROGRESS_MAGIC;
+    memset(gPokemonStoragePtr->observations.fusionProgressVars, 0, sizeof(gPokemonStoragePtr->observations.fusionProgressVars));
 }
 
 void ClearTempFieldEventData(void)
@@ -170,12 +171,8 @@ u16 *GetVarPointer(u16 id)
         return &gSaveBlock1Ptr->vars[id - VARS_START];
     else if (id >= FUSION_VARS_START && id <= FUSION_VARS_END)
     {
-        if (gSaveBlock3Ptr->fusionProgressMagic != 0xF731)
-        {
-            memset(gSaveBlock3Ptr->fusionProgressVars, 0, sizeof(gSaveBlock3Ptr->fusionProgressVars));
-            gSaveBlock3Ptr->fusionProgressMagic = 0xF731;
-        }
-        return &gSaveBlock3Ptr->fusionProgressVars[id - FUSION_VARS_START];
+        ChaosObservationsPrepareFusionProgress();
+        return &gPokemonStoragePtr->observations.fusionProgressVars[id - FUSION_VARS_START];
     }
     else if (id < SPECIAL_VARS_START)
         return NULL;

@@ -13,6 +13,7 @@
 #include "trainer_hill.h"
 #include "link.h"
 #include "constants/game_stat.h"
+#include "constants/vars.h"
 
 static u16 CalculateChecksum(void *, u16);
 static bool8 ReadFlashSector(u8, struct SaveSector *);
@@ -87,6 +88,8 @@ STATIC_ASSERT(offsetof(struct PokemonStorage, fusionRosterObservedSpecies) == 34
 STATIC_ASSERT(sizeof(struct SaveBlock1) <= SECTOR_DATA_SIZE * (SECTOR_ID_SAVEBLOCK1_END - SECTOR_ID_SAVEBLOCK1_START + 1), SaveBlock1FreeSpace);
 STATIC_ASSERT(sizeof(struct PokemonStorage) <= SECTOR_DATA_SIZE * (SECTOR_ID_PKMN_STORAGE_END - SECTOR_ID_PKMN_STORAGE_START + 1), PokemonStorageFreeSpace);
 STATIC_ASSERT(offsetof(struct PokemonStorage, observations) == 34144, ChaosObservationLegacyStoragePrefix);
+STATIC_ASSERT(sizeof(struct ChaosObservationJournal) == 1548, FusionProgressPreservesJournalSize);
+STATIC_ASSERT(sizeof(((struct ChaosObservationJournal *)0)->fusionProgressVars) / sizeof(u16) == FUSION_VARS_COUNT, FusionProgressVarCount);
 #if IS_FRLG
 STATIC_ASSERT(offsetof(struct SaveBlock1, chaosObservedSpeciesLow) == 15756, ChaosObservationLegacySave1Prefix);
 STATIC_ASSERT(offsetof(struct SaveBlock2, chaosObservedSpeciesHigh) == 3884, ChaosObservationLegacySave2Prefix);

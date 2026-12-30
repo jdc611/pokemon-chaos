@@ -307,7 +307,7 @@
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
 
-// Dedicated Fusion progression variables, mapped by GetVarPointer to SaveBlock3.
+// Dedicated Fusion progression variables, mapped by GetVarPointer to the fixed-size observation journal tail.
 #define FUSION_VARS_START 0x4100
 #define VAR_FUSION_RELIC_BALANCE 0x4100
 #define VAR_FUSION_ROAMER_CAUGHT 0x4101

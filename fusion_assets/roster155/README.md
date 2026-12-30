@@ -12,3 +12,5 @@ This content extends the existing pokemon-fusion branch of Chaos. No new battle 
 - Validation performed: static count, native enum collisions, native constants, level evolution references, graphic dimensions and indexed palettes, all wild base species reachable in static slots. The Oak integration passed native compilation and fusion-core validation; the subsequent Tower and stone additions are awaiting validation. No complete emulator-tested release is asserted.
 
 `native_manifest.json` records the provisional native balance decisions.
+
+Save layout note: the 10 new campaign variables occupy four former observation-log entries (capacity 252 instead of 256); the journal footprint and all other save offsets remain unchanged. Start a new save because older development saves may contain conflicting progression values in legacy variable slots.

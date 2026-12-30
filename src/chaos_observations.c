@@ -24,9 +24,24 @@ static u8 *SeenByte(u32 species)
     return &gPokemonStoragePtr->fusionRosterObservedSpecies[byte - sizeof(gSaveBlock3Ptr->fusionObservedSpecies)];
 }
 
+// Old internal saves may have occupied the final four observation slots.
+void ChaosObservationsPrepareFusionProgress(void)
+{
+    struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
+    if (journal->fusionProgressMagic == FUSION_PROGRESS_MAGIC) return;
+    if (journal->magic == OBSERVATION_MAGIC && journal->count > CHAOS_OBSERVATION_CAPACITY && journal->count <= 256)
+    {
+        journal->count = CHAOS_OBSERVATION_CAPACITY;
+        journal->full = TRUE;
+    }
+    memset(journal->fusionProgressVars, 0, sizeof(journal->fusionProgressVars));
+    journal->fusionProgressReserved = 0;
+    journal->fusionProgressMagic = FUSION_PROGRESS_MAGIC;
+}
+
 void ChaosObservationsReset(void)
 {
-    memset(&gPokemonStoragePtr->observations, 0, sizeof(gPokemonStoragePtr->observations));
+    memset(&gPokemonStoragePtr->observations, 0, offsetof(struct ChaosObservationJournal, fusionProgressMagic));
     memset(gSaveBlock1Ptr->chaosObservedSpeciesLow, 0, sizeof(gSaveBlock1Ptr->chaosObservedSpeciesLow));
     memset(gSaveBlock2Ptr->chaosObservedSpeciesHigh, 0, sizeof(gSaveBlock2Ptr->chaosObservedSpeciesHigh));
     memset(gSaveBlock3Ptr->fusionObservedSpecies, 0, sizeof(gSaveBlock3Ptr->fusionObservedSpecies));
@@ -35,6 +50,7 @@ void ChaosObservationsReset(void)
 
 bool32 ChaosHasObservedSpecies(u32 species)
 {
+    ChaosObservationsPrepareFusionProgress();
     const struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
     if (species == SPECIES_NONE || species >= NUM_SPECIES || journal->magic != OBSERVATION_MAGIC
      || journal->seed != gSaveBlock3Ptr->worldSeed || journal->count > CHAOS_OBSERVATION_CAPACITY)
@@ -52,6 +68,7 @@ bool32 ChaosHasObservedSpecies(u32 species)
 
 const struct ChaosObservationJournal *ChaosObservationsRead(void)
 {
+    ChaosObservationsPrepareFusionProgress();
     const struct ChaosObservationJournal *journal = &gPokemonStoragePtr->observations;
     if (journal->magic != OBSERVATION_MAGIC || (journal->version != OBSERVATION_VERSION && journal->version != 3 && journal->version != 2 && journal->version != 1)
      || journal->seed != gSaveBlock3Ptr->worldSeed || journal->count > CHAOS_OBSERVATION_CAPACITY)
