@@ -1,0 +1,207 @@
+#include "global.h"
+#include "pokemon.h"
+#include "constants/pokemon.h"
+#include "event_data.h"
+#include "constants/vars.h"
+#include "constants/flags.h"
+#include "caps.h"
+#include "ironmon.h"
+#include "malloc.h"
+#include "random.h"
+#include "script.h"
+#include "script_menu.h"
+#include "list_menu.h"
+#include "string_util.h"
+#include "task.h"
+#include "fusion/relics.h"
+
+#define RELIC_MAX 999
+#define RELIC_CANCEL 127
+
+struct LegacyParent { enum Species species; u8 price; bool8 postgame; };
+static const struct LegacyParent sLegacyParents[] = {
+    {SPECIES_AEGISLASH, 2, FALSE},
+    {SPECIES_AERODACTYL, 2, FALSE},
+    {SPECIES_AGGRON, 2, FALSE},
+    {SPECIES_ARCANINE, 2, FALSE},
+    {SPECIES_BAXCALIBUR, 3, FALSE},
+    {SPECIES_CERULEDGE, 2, FALSE},
+    {SPECIES_CHANDELURE, 2, FALSE},
+    {SPECIES_GALLADE, 2, FALSE},
+    {SPECIES_GENGAR, 2, FALSE},
+    {SPECIES_GRIMMSNARL, 2, FALSE},
+    {SPECIES_GYARADOS, 2, FALSE},
+    {SPECIES_HYDREIGON, 3, FALSE},
+    {SPECIES_INFERNAPE, 2, FALSE},
+    {SPECIES_KINGAMBIT, 2, FALSE},
+    {SPECIES_LUCARIO, 2, FALSE},
+    {SPECIES_LYCANROC_MIDNIGHT, 2, FALSE},
+    {SPECIES_MACHAMP, 2, FALSE},
+    {SPECIES_MILOTIC, 2, FALSE},
+    {SPECIES_OBSTAGOON, 2, FALSE},
+    {SPECIES_RAMPARDOS, 2, FALSE},
+    {SPECIES_SALAMENCE, 3, FALSE},
+    {SPECIES_SCEPTILE, 2, FALSE},
+    {SPECIES_SCIZOR, 2, FALSE},
+    {SPECIES_SKARMORY, 2, FALSE},
+    {SPECIES_SLAKING, 2, FALSE},
+    {SPECIES_TALONFLAME, 2, FALSE},
+    {SPECIES_TYPHLOSION, 2, FALSE},
+    {SPECIES_TYRANITAR, 3, FALSE},
+    {SPECIES_ZOROARK, 2, FALSE},
+    {SPECIES_DARKRAI, 5, TRUE},
+    {SPECIES_GROUDON, 5, TRUE},
+    {SPECIES_KYOGRE, 5, TRUE},
+    {SPECIES_MEWTWO, 5, TRUE},
+    {SPECIES_RAYQUAZA, 5, TRUE},
+};
+static EWRAM_DATA u16 sSelected = RELIC_CANCEL;
+
+void FusionRelicAward(u16 amount)
+{
+    VarSet(VAR_FUSION_RELIC_BALANCE, min(RELIC_MAX, (u32)VarGet(VAR_FUSION_RELIC_BALANCE) + amount));
+}
+
+// Claim-once ledger: preserve existing badge and rematch progression.
+static void SyncRewards(void)
+{
+    u16 claimed = VarGet(VAR_FUSION_RELIC_REWARDS);
+    u16 rematches = VarGet(VAR_CHAOS_REMATCHES);
+    for (u32 i = 0; i < 8; i++)
+    {
+        if (FlagGet(FLAG_BADGE01_GET + i) && !(claimed & (1u << i)))
+        {
+            claimed |= 1u << i;
+            FusionRelicAward(1);
+        }
+    }
+    for (u32 i = 0; i < 3; i++)
+    {
+        u16 bit = 1u << (8 + i);
+        if ((rematches & (1u << i)) && !(claimed & bit))
+        {
+            claimed |= bit;
+            FusionRelicAward(2);
+        }
+    }
+    if (FlagGet(FLAG_SYS_GAME_CLEAR) && !(claimed & (1u << 11)))
+    {
+        claimed |= 1u << 11;
+        FusionRelicAward(5);
+    }
+    VarSet(VAR_FUSION_RELIC_REWARDS, claimed);
+}
+
+void FusionRelicBalance(void)
+{
+    SyncRewards();
+    ConvertIntToDecimalStringN(gStringVar1, VarGet(VAR_FUSION_RELIC_BALANCE), STR_CONV_MODE_LEFT_ALIGN, 3);
+    gSpecialVar_Result = IsIronmonRun() ? 1 : 0;
+}
+
+// Three one-time exploration caches, independent of gym milestone claims.
+void FusionRelicCache(void)
+{
+    u16 index = gSpecialVar_0x8004;
+    u16 claimed = VarGet(VAR_FUSION_RELIC_REWARDS);
+    gSpecialVar_Result = 0;
+    if (index >= 3 || (claimed & (1u << (12 + index))))
+        return;
+    VarSet(VAR_FUSION_RELIC_REWARDS, claimed | (1u << (12 + index)));
+    FusionRelicAward(1);
+    gSpecialVar_Result = 1;
+}
+
+// Repeatable fallback so every recipe can be obtained without exhausting relics.
+void FusionRelicAwardVictory(void)
+{
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || IsIronmonRun())
+        return;
+    u16 progress = VarGet(VAR_FUSION_RELIC_PROGRESS) + 1;
+    if (progress >= 10)
+    {
+        FusionRelicAward(1);
+        progress = 0;
+    }
+    VarSet(VAR_FUSION_RELIC_PROGRESS, progress);
+}
+
+static void MenuFailed(u8 task)
+{
+    gSpecialVar_Result = RELIC_CANCEL;
+    ScriptContext_Enable();
+    DestroyTask(task);
+}
+
+static bool32 Unlocked(u32 index)
+{
+    return index < ARRAY_COUNT(sLegacyParents) && (!sLegacyParents[index].postgame || FlagGet(FLAG_SYS_GAME_CLEAR));
+}
+
+void FusionRelicMenu(void)
+{
+    u32 count = 0, n = 0;
+    sSelected = RELIC_CANCEL;
+    if (IsIronmonRun()) {CreateTask(MenuFailed, 0); return;}
+    SyncRewards();
+    for (u32 i = 0; i < ARRAY_COUNT(sLegacyParents); i++)
+        if (Unlocked(i)) count++;
+    struct ListMenuItem *items = AllocZeroed(count * sizeof(*items));
+    if (items == NULL) {CreateTask(MenuFailed, 0); return;}
+    for (u32 i = 0; i < ARRAY_COUNT(sLegacyParents); i++)
+    {
+        if (!Unlocked(i)) continue;
+        u8 *name = AllocZeroed(40);
+        if (name == NULL)
+        {
+            for (u32 j = 0; j < n; j++) Free((void *)items[j].name);
+            Free(items);
+            CreateTask(MenuFailed, 0);
+            return;
+        }
+        u8 *out = StringCopy(name, GetSpeciesName(sLegacyParents[i].species));
+        out = StringCopy(out, COMPOUND_STRING("  "));
+        out = ConvertIntToDecimalStringN(out, sLegacyParents[i].price, STR_CONV_MODE_LEFT_ALIGN, 1);
+        StringCopy(out, COMPOUND_STRING("R"));
+        items[n].name = name;
+        items[n++].id = i;
+    }
+    if (!ScriptMenu_MultichoiceDynamic(1, 4, count, items, FALSE, 6, 0, 0))
+        CreateTask(MenuFailed, 0);
+}
+
+void FusionRelicPreview(void)
+{
+    u16 choice = gSpecialVar_Result;
+    sSelected = RELIC_CANCEL;
+    gSpecialVar_Result = 1;
+    if (!Unlocked(choice) || IsIronmonRun())
+        return;
+    sSelected = choice;
+    StringCopy(gStringVar1, GetSpeciesName(sLegacyParents[choice].species));
+    ConvertIntToDecimalStringN(gStringVar2, sLegacyParents[choice].price, STR_CONV_MODE_LEFT_ALIGN, 1);
+    gSpecialVar_Result = 0;
+}
+
+void FusionRelicBuy(void)
+{
+    u16 choice = sSelected;
+    sSelected = RELIC_CANCEL;
+    gSpecialVar_Result = 3;
+    if (!Unlocked(choice) || IsIronmonRun())
+        return;
+    SyncRewards();
+    const struct LegacyParent *parent = &sLegacyParents[choice];
+    u16 balance = VarGet(VAR_FUSION_RELIC_BALANCE);
+    if (balance < parent->price) {gSpecialVar_Result = 1; return;}
+    struct Pokemon mon;
+    u8 level = min(30, GetCurrentLevelCap());
+    CreateMonWithIVs(&mon, parent->species, level, Random32(), OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
+    GiveMonInitialMoveset(&mon);
+    TrySetMonAbilityToActiveRunFilter(&mon);
+    if (!DoesMonMatchActiveRunFilter(&mon)) {gSpecialVar_Result = 4; return;}
+    if (GiveScriptedMonToPlayer(&mon, PARTY_SIZE) == MON_CANT_GIVE) {gSpecialVar_Result = 2; return;}
+    VarSet(VAR_FUSION_RELIC_BALANCE, balance - parent->price);
+    StringCopy(gStringVar1, GetSpeciesName(parent->species));
+    gSpecialVar_Result = 0;
+}

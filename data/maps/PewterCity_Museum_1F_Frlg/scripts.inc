@@ -174,6 +174,8 @@ PewterCity_Museum_1F_EventScript_AerodactylFossil::
 	special OpenMuseumFossilPic
 	msgbox PewterCity_Museum_1F_Text_AerodactylFossil
 	special CloseMuseumFossilPic
+	setvar VAR_0x8004, 0
+	call EventScript_FusionRelicCache
 	releaseall
 	end
 

@@ -13,6 +13,7 @@
 #include "constants/pokemon.h"
 #include "fusion/core.h"
 #include "fusion/machine.h"
+#include "fusion/relics.h"
 
 // Extra UI result; portable model error codes are unchanged.
 #define FUSION_REMOVE_ITEMS 8
@@ -78,6 +79,7 @@ void FusionBattleFinish(void)
 {
     if (IsCareerBattle() && gBattleOutcome == B_OUTCOME_WON)
     {
+        if (sActiveCount > 0) FusionRelicAwardVictory();
         for (u32 i = 0; i < PARTY_SIZE; i++)
         {
             struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];

@@ -186,6 +186,8 @@ SeafoamIslands_B4F_EventScript_RanFromArticuno::
 
 SeafoamIslands_B4F_EventScript_BoulderHintSign::
 	msgbox SeafoamIslands_B4F_Text_BouldersMightChangeWaterFlow, MSGBOX_SIGN
+	setvar VAR_0x8004, 1
+	call EventScript_FusionRelicCache
 	end
 
 SeafoamIslands_B4F_EventScript_FastCurrentSign::

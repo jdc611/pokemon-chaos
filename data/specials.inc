@@ -718,3 +718,9 @@ gSpecials::
 
 	def_special FusionMachinePreview
 	def_special FusionMachineCommit
+
+	def_special FusionRelicMenu, waitstate=1
+	def_special FusionRelicBalance
+	def_special FusionRelicPreview
+	def_special FusionRelicBuy
+	def_special FusionRelicCache

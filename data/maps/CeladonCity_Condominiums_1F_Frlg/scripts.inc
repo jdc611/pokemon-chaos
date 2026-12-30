@@ -98,3 +98,84 @@ CeladonCity_Condominiums_1F_Text_ManagersSuite::
 	.string "CELADON MANSION\n"
 	.string "Manager's Suite$"
 
+
+EventScript_FusionRelicMerchant::
+	lock
+	faceplayer
+	special FusionRelicBalance
+	goto_if_eq VAR_RESULT, 1, FusionRelic_Restricted
+	msgbox FusionRelic_TextIntro
+FusionRelic_Choose::
+	special FusionRelicBalance
+	msgbox FusionRelic_TextBalance, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionRelic_Exit
+	closemessage
+	special FusionRelicMenu
+	waitstate
+	special FusionRelicPreview
+	goto_if_ne VAR_RESULT, 0, FusionRelic_Exit
+	msgbox FusionRelic_TextConfirm, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionRelic_Choose
+	special FusionRelicBuy
+	goto_if_eq VAR_RESULT, 1, FusionRelic_NotEnough
+	goto_if_eq VAR_RESULT, 2, FusionRelic_NoRoom
+	goto_if_eq VAR_RESULT, 4, FusionRelic_Filter
+	goto_if_ne VAR_RESULT, 0, FusionRelic_Exit
+	msgbox FusionRelic_TextSuccess
+	goto FusionRelic_Choose
+FusionRelic_NotEnough::
+	msgbox FusionRelic_TextNotEnough
+	goto FusionRelic_Choose
+FusionRelic_NoRoom::
+	msgbox FusionRelic_TextNoRoom
+	release
+	end
+FusionRelic_Filter::
+	msgbox FusionRelic_TextFilter
+	goto FusionRelic_Choose
+FusionRelic_Restricted::
+	msgbox FusionRelic_TextRestricted
+	release
+	end
+FusionRelic_Exit::
+	release
+	end
+
+EventScript_FusionRelicCache::
+	special FusionRelicCache
+	goto_if_eq VAR_RESULT, 0, FusionRelic_CacheDone
+	msgbox FusionRelic_TextCache
+FusionRelic_CacheDone::
+	return
+
+FusionRelic_TextIntro::
+	.string "I preserve genetic relics from\n"
+	.string "before the natural fusions.\p"
+	.string "Earn relics through gym victories,\n"
+	.string "research and exploration.\p"
+	.string "Trade them for original partners.\n"
+	.string "The Champion may restore rare ones.$"
+FusionRelic_TextBalance::
+	.string "You have {STR_VAR_1} Fusion Relics.\n"
+	.string "Browse the original partners?$"
+FusionRelic_TextConfirm::
+	.string "Restore {STR_VAR_1} for {STR_VAR_2}\n"
+	.string "Fusion Relics?$"
+FusionRelic_TextSuccess::
+	.string "{STR_VAR_1} has been restored.\n"
+	.string "Check your party or PC.$"
+FusionRelic_TextNotEnough::
+	.string "You need more Fusion Relics.$"
+FusionRelic_TextNoRoom::
+	.string "Your party and storage are full.\n"
+	.string "No relics were spent.$"
+FusionRelic_TextFilter::
+	.string "This partner does not fit your\n"
+	.string "active run's ability rules.$"
+FusionRelic_TextRestricted::
+	.string "This service is unavailable under\n"
+	.string "your challenge rules.$"
+FusionRelic_TextCache::
+	.string "A preserved fragment of ancestral\n"
+	.string "genetic material!\p"
+	.string "You found a Fusion Relic.$"

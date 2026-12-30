@@ -15,6 +15,8 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_Computer::
 
 CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::
 	msgbox CinnabarIsland_PokemonLab_ResearchRoom_Text_AnAmberPipe, MSGBOX_SIGN
+	setvar VAR_0x8004, 2
+	call EventScript_FusionRelicCache
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons::
