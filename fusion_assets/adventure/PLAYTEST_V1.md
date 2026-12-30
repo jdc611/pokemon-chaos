@@ -1,0 +1,2 @@
+# Fusion Frontier Adventure V1
+Original GBA menu-based adventure prototype. Source and data archive includes actual compiler, 150-species assets and tests. All 10 regions, 26 trainer teams, 49 level evolutions, 18 stone evolutions, form graphics and SRAM roundtrip verified in a custom ARM harness; no physical/emulator confirmation. Original parent branch unchanged. Full walkable maps and legacy-parent fusion machine remain outstanding.
