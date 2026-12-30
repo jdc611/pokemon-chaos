@@ -1,6 +1,7 @@
+#include "fusion_icons.h"
 /* Generated from fusion_assets/balance_v1.json and indexed original artwork. */
-static const u32 sFusionFront_DREADDON[] = INCGFX_U32("fusion_assets/dreaddon/front.png", ".4bpp.smol");
-static const u32 sFusionBack_DREADDON[] = INCGFX_U32("fusion_assets/dreaddon/back.png", ".4bpp.smol");
+static const u32 sFusionFront_DREADDON[] = INCGFX_U32("fusion_assets/roster155/dreaddon/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DREADDON[] = INCGFX_U32("fusion_assets/roster155/dreaddon/back.png", ".4bpp.smol");
 static const u16 sFusionPal_DREADDON[] = {0x0000, 0x6F7C, 0x52D7, 0x5296, 0x4E75, 0x4633, 0x39F0, 0x318E, 0x296C, 0x294B, 0x252A, 0x2109, 0x1CE7, 0x1CC7, 0x10C6, 0x18A4};
 static const struct LevelUpMove sFusionLearn_DREADDON[] = {
     LEVEL_UP_MOVE(1, MOVE_IRON_HEAD),
@@ -14,8 +15,8 @@ static const struct LevelUpMove sFusionLearn_DREADDON[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_DREADDON[] = {MOVE_PROTECT, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_STONE_EDGE, MOVE_BULLDOZE, MOVE_DRAGON_TAIL, MOVE_IRON_HEAD, MOVE_REST, MOVE_STEALTH_ROCK, MOVE_THUNDER_WAVE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_CINDERWING[] = INCGFX_U32("fusion_assets/cinderwing/front.png", ".4bpp.smol");
-static const u32 sFusionBack_CINDERWING[] = INCGFX_U32("fusion_assets/cinderwing/back.png", ".4bpp.smol");
+static const u32 sFusionFront_CINDERWING[] = INCGFX_U32("fusion_assets/roster155/cinderwing/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CINDERWING[] = INCGFX_U32("fusion_assets/roster155/cinderwing/back.png", ".4bpp.smol");
 static const u16 sFusionPal_CINDERWING[] = {0x0000, 0x1464, 0x1CA7, 0x2D0A, 0x418E, 0x5633, 0x6AF8, 0x7B9D, 0x0C6A, 0x0891, 0x04D8, 0x055D, 0x0A1F, 0x12DF, 0x2B7F, 0x5FFF};
 static const struct LevelUpMove sFusionLearn_CINDERWING[] = {
     LEVEL_UP_MOVE(1, MOVE_FIRE_FANG),
@@ -29,9 +30,9 @@ static const struct LevelUpMove sFusionLearn_CINDERWING[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_CINDERWING[] = {MOVE_PROTECT, MOVE_FLAMETHROWER, MOVE_OVERHEAT, MOVE_STEEL_WING, MOVE_FLASH_CANNON, MOVE_U_TURN, MOVE_ROOST, MOVE_WILL_O_WISP, MOVE_TAUNT, MOVE_AERIAL_ACE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_IGNISAPER[] = INCGFX_U32("fusion_assets/ignisaper/front.png", ".4bpp.smol");
-static const u32 sFusionBack_IGNISAPER[] = INCGFX_U32("fusion_assets/ignisaper/back.png", ".4bpp.smol");
-static const u16 sFusionPal_IGNISAPER[] = {0x0000, 0x57BF, 0x475E, 0x26DE, 0x4EB9, 0x1E3C, 0x0DDD, 0x3E35, 0x2DB2, 0x053F, 0x1556, 0x10BA, 0x0C73, 0x252D, 0x14AA, 0x1045};
+static const u32 sFusionFront_IGNISAPER[] = INCGFX_U32("fusion_assets/roster155/ignisaper/front.png", ".4bpp.smol");
+static const u32 sFusionBack_IGNISAPER[] = INCGFX_U32("fusion_assets/roster155/ignisaper/back.png", ".4bpp.smol");
+static const u16 sFusionPal_IGNISAPER[] = {0x0000, 0x0C45, 0x14A9, 0x18EE, 0x1933, 0x19B8, 0x229C, 0x3B3F, 0x5B9F, 0x1090, 0x10D7, 0x0D3C, 0x0DFF, 0x12BF, 0x2B9F, 0x63DF};
 static const struct LevelUpMove sFusionLearn_IGNISAPER[] = {
     LEVEL_UP_MOVE(1, MOVE_FIRE_PUNCH),
     LEVEL_UP_MOVE(1, MOVE_BRICK_BREAK),
@@ -45,9 +46,9 @@ static const struct LevelUpMove sFusionLearn_IGNISAPER[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_IGNISAPER[] = {MOVE_PROTECT, MOVE_FIRE_PUNCH, MOVE_FLAMETHROWER, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_SWORDS_DANCE, MOVE_ROCK_SLIDE, MOVE_SHADOW_CLAW, MOVE_THUNDER_PUNCH, MOVE_IRON_HEAD, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_REVENYX[] = INCGFX_U32("fusion_assets/revenyx/front.png", ".4bpp.smol");
-static const u32 sFusionBack_REVENYX[] = INCGFX_U32("fusion_assets/revenyx/back.png", ".4bpp.smol");
-static const u16 sFusionPal_REVENYX[] = {0x0000, 0x7EBC, 0x6AB6, 0x7DDA, 0x5990, 0x70F3, 0x48EA, 0x34C6, 0x2C84, 0x7C31, 0x542A, 0x2063, 0x2423, 0x1021, 0x0801, 0x0400};
+static const u32 sFusionFront_REVENYX[] = INCGFX_U32("fusion_assets/roster155/revenyx/front.png", ".4bpp.smol");
+static const u32 sFusionBack_REVENYX[] = INCGFX_U32("fusion_assets/roster155/revenyx/back.png", ".4bpp.smol");
+static const u16 sFusionPal_REVENYX[] = {0x0000, 0x0C21, 0x1843, 0x2885, 0x34C7, 0x410A, 0x554E, 0x6131, 0x7175, 0x79F9, 0x7EBC, 0x30C9, 0x4CAE, 0x6C93, 0x7919, 0x7F3E};
 static const struct LevelUpMove sFusionLearn_REVENYX[] = {
     LEVEL_UP_MOVE(1, MOVE_SHADOW_CLAW),
     LEVEL_UP_MOVE(1, MOVE_X_SCISSOR),
@@ -60,8 +61,8 @@ static const struct LevelUpMove sFusionLearn_REVENYX[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_REVENYX[] = {MOVE_PROTECT, MOVE_X_SCISSOR, MOVE_SHADOW_CLAW, MOVE_U_TURN, MOVE_AERIAL_ACE, MOVE_SWORDS_DANCE, MOVE_NIGHT_SLASH, MOVE_POISON_JAB, MOVE_BRICK_BREAK, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_DREADMAUL[] = INCGFX_U32("fusion_assets/dreadmaul/front.png", ".4bpp.smol");
-static const u32 sFusionBack_DREADMAUL[] = INCGFX_U32("fusion_assets/dreadmaul/back.png", ".4bpp.smol");
+static const u32 sFusionFront_DREADMAUL[] = INCGFX_U32("fusion_assets/roster155/dreadmaul/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DREADMAUL[] = INCGFX_U32("fusion_assets/roster155/dreadmaul/back.png", ".4bpp.smol");
 static const u16 sFusionPal_DREADMAUL[] = {0x0000, 0x1423, 0x1845, 0x2466, 0x2C89, 0x348A, 0x40AE, 0x4CD2, 0x5935, 0x6834, 0x7459, 0x709D, 0x799F, 0x4E77, 0x673C, 0x6BDF};
 static const struct LevelUpMove sFusionLearn_DREADMAUL[] = {
     LEVEL_UP_MOVE(1, MOVE_SHADOW_PUNCH),
@@ -75,8 +76,8 @@ static const struct LevelUpMove sFusionLearn_DREADMAUL[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_DREADMAUL[] = {MOVE_PROTECT, MOVE_BRICK_BREAK, MOVE_SHADOW_CLAW, MOVE_POISON_JAB, MOVE_EARTHQUAKE, MOVE_BULK_UP, MOVE_ROCK_SLIDE, MOVE_THUNDER_PUNCH, MOVE_ICE_PUNCH, MOVE_WILL_O_WISP, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_MALGRUM[] = INCGFX_U32("fusion_assets/malgrum/front.png", ".4bpp.smol");
-static const u32 sFusionBack_MALGRUM[] = INCGFX_U32("fusion_assets/malgrum/back.png", ".4bpp.smol");
+static const u32 sFusionFront_MALGRUM[] = INCGFX_U32("fusion_assets/roster155/malgrum/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MALGRUM[] = INCGFX_U32("fusion_assets/roster155/malgrum/back.png", ".4bpp.smol");
 static const u16 sFusionPal_MALGRUM[] = {0x0000, 0x0C22, 0x1464, 0x18A6, 0x24E7, 0x2D2A, 0x3DCE, 0x188A, 0x20CF, 0x2D13, 0x41B8, 0x6F1F, 0x2D6E, 0x3E14, 0x4EFB, 0x5F7F};
 static const struct LevelUpMove sFusionLearn_MALGRUM[] = {
     LEVEL_UP_MOVE(1, MOVE_CRUNCH),
@@ -90,8 +91,8 @@ static const struct LevelUpMove sFusionLearn_MALGRUM[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_MALGRUM[] = {MOVE_PROTECT, MOVE_CRUNCH, MOVE_PLAY_ROUGH, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_BULK_UP, MOVE_TAUNT, MOVE_THUNDER_WAVE, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_VEXYRON[] = INCGFX_U32("fusion_assets/vexyron/front.png", ".4bpp.smol");
-static const u32 sFusionBack_VEXYRON[] = INCGFX_U32("fusion_assets/vexyron/back.png", ".4bpp.smol");
+static const u32 sFusionFront_VEXYRON[] = INCGFX_U32("fusion_assets/roster155/vexyron/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VEXYRON[] = INCGFX_U32("fusion_assets/roster155/vexyron/back.png", ".4bpp.smol");
 static const u16 sFusionPal_VEXYRON[] = {0x0000, 0x6EB9, 0x59D3, 0x452F, 0x2CC9, 0x3877, 0x2C8D, 0x2486, 0x1C65, 0x3855, 0x2C4E, 0x1C48, 0x1844, 0x1443, 0x1022, 0x1002};
 static const struct LevelUpMove sFusionLearn_VEXYRON[] = {
     LEVEL_UP_MOVE(1, MOVE_PSYSHOCK),
@@ -105,8 +106,8 @@ static const struct LevelUpMove sFusionLearn_VEXYRON[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_VEXYRON[] = {MOVE_PROTECT, MOVE_PSYCHIC, MOVE_PSYSHOCK, MOVE_DARK_PULSE, MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_FOCUS_BLAST, MOVE_CALM_MIND, MOVE_TAUNT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_VYRNOX[] = INCGFX_U32("fusion_assets/vyrnox/front.png", ".4bpp.smol");
-static const u32 sFusionBack_VYRNOX[] = INCGFX_U32("fusion_assets/vyrnox/back.png", ".4bpp.smol");
+static const u32 sFusionFront_VYRNOX[] = INCGFX_U32("fusion_assets/roster155/vyrnox/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VYRNOX[] = INCGFX_U32("fusion_assets/roster155/vyrnox/back.png", ".4bpp.smol");
 static const u16 sFusionPal_VYRNOX[] = {0x0000, 0x1022, 0x1884, 0x24A7, 0x38EA, 0x2104, 0x2965, 0x3606, 0x3E48, 0x608B, 0x7593, 0x7AB8, 0x7FD9, 0x0DD9, 0x02FF, 0x339F};
 static const struct LevelUpMove sFusionLearn_VYRNOX[] = {
     LEVEL_UP_MOVE(1, MOVE_LEAF_STORM),
@@ -120,8 +121,8 @@ static const struct LevelUpMove sFusionLearn_VYRNOX[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_VYRNOX[] = {MOVE_PROTECT, MOVE_ENERGY_BALL, MOVE_GIGA_DRAIN, MOVE_SHADOW_BALL, MOVE_FLAMETHROWER, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP, MOVE_SUNNY_DAY, MOVE_SOLAR_BEAM, MOVE_TAUNT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_VULTHERION[] = INCGFX_U32("fusion_assets/vultherion/front.png", ".4bpp.smol");
-static const u32 sFusionBack_VULTHERION[] = INCGFX_U32("fusion_assets/vultherion/back.png", ".4bpp.smol");
+static const u32 sFusionFront_VULTHERION[] = INCGFX_U32("fusion_assets/roster155/vultherion/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VULTHERION[] = INCGFX_U32("fusion_assets/roster155/vultherion/back.png", ".4bpp.smol");
 static const u16 sFusionPal_VULTHERION[] = {0x0000, 0x1043, 0x1886, 0x290B, 0x358E, 0x1488, 0x18AF, 0x14D5, 0x113A, 0x11DE, 0x1E5F, 0x1DB5, 0x2E7A, 0x36FE, 0x477F, 0x5FBF};
 static const struct LevelUpMove sFusionLearn_VULTHERION[] = {
     LEVEL_UP_MOVE(1, MOVE_FIRE_FANG),
@@ -135,8 +136,8 @@ static const struct LevelUpMove sFusionLearn_VULTHERION[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_VULTHERION[] = {MOVE_PROTECT, MOVE_FLAMETHROWER, MOVE_FIRE_FANG, MOVE_DRAGON_CLAW, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_ROCK_SLIDE, MOVE_ROOST, MOVE_WILL_O_WISP, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_GLACIEMBER[] = INCGFX_U32("fusion_assets/glaciember/front.png", ".4bpp.smol");
-static const u32 sFusionBack_GLACIEMBER[] = INCGFX_U32("fusion_assets/glaciember/back.png", ".4bpp.smol");
+static const u32 sFusionFront_GLACIEMBER[] = INCGFX_U32("fusion_assets/roster155/glaciember/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GLACIEMBER[] = INCGFX_U32("fusion_assets/roster155/glaciember/back.png", ".4bpp.smol");
 static const u16 sFusionPal_GLACIEMBER[] = {0x0000, 0x0C22, 0x1C84, 0x30E7, 0x416A, 0x3D8F, 0x5298, 0x6BBE, 0x0813, 0x049E, 0x021F, 0x0F7F, 0x37DF, 0x6542, 0x7664, 0x7FB2};
 static const struct LevelUpMove sFusionLearn_GLACIEMBER[] = {
     LEVEL_UP_MOVE(1, MOVE_ICE_FANG),
@@ -151,8 +152,8 @@ static const struct LevelUpMove sFusionLearn_GLACIEMBER[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_GLACIEMBER[] = {MOVE_PROTECT, MOVE_ICE_BEAM, MOVE_BLIZZARD, MOVE_FLAMETHROWER, MOVE_OVERHEAT, MOVE_EARTHQUAKE, MOVE_ROCK_SLIDE, MOVE_BRICK_BREAK, MOVE_THUNDER_PUNCH, MOVE_SNOWSCAPE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_CRAGSTRIKE[] = INCGFX_U32("fusion_assets/cragstrike/front.png", ".4bpp.smol");
-static const u32 sFusionBack_CRAGSTRIKE[] = INCGFX_U32("fusion_assets/cragstrike/back.png", ".4bpp.smol");
+static const u32 sFusionFront_CRAGSTRIKE[] = INCGFX_U32("fusion_assets/roster155/cragstrike/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CRAGSTRIKE[] = INCGFX_U32("fusion_assets/roster155/cragstrike/back.png", ".4bpp.smol");
 static const u16 sFusionPal_CRAGSTRIKE[] = {0x0000, 0x1042, 0x20A4, 0x354A, 0x45CF, 0x5674, 0x6319, 0x38A4, 0x50E5, 0x6DEB, 0x7AD4, 0x1CAC, 0x18B4, 0x213C, 0x42BB, 0x6BDF};
 static const struct LevelUpMove sFusionLearn_CRAGSTRIKE[] = {
     LEVEL_UP_MOVE(1, MOVE_ROCK_SLIDE),
@@ -166,8 +167,8 @@ static const struct LevelUpMove sFusionLearn_CRAGSTRIKE[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_CRAGSTRIKE[] = {MOVE_PROTECT, MOVE_ROCK_SLIDE, MOVE_STONE_EDGE, MOVE_EARTHQUAKE, MOVE_AERIAL_ACE, MOVE_CRUNCH, MOVE_DRAGON_CLAW, MOVE_STEALTH_ROCK, MOVE_TAUNT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_NEXARION[] = INCGFX_U32("fusion_assets/nexarion/front.png", ".4bpp.smol");
-static const u32 sFusionBack_NEXARION[] = INCGFX_U32("fusion_assets/nexarion/back.png", ".4bpp.smol");
+static const u32 sFusionFront_NEXARION[] = INCGFX_U32("fusion_assets/roster155/nexarion/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NEXARION[] = INCGFX_U32("fusion_assets/roster155/nexarion/back.png", ".4bpp.smol");
 static const u16 sFusionPal_NEXARION[] = {0x0000, 0x1022, 0x1864, 0x24A7, 0x34CA, 0x2C8E, 0x2834, 0x34BC, 0x629F, 0x5674, 0x6F3B, 0x6FDF, 0x588C, 0x79B6, 0x7EFC, 0x7787};
 static const struct LevelUpMove sFusionLearn_NEXARION[] = {
     LEVEL_UP_MOVE(1, MOVE_PSYCHO_CUT),
@@ -181,8 +182,8 @@ static const struct LevelUpMove sFusionLearn_NEXARION[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_NEXARION[] = {MOVE_PROTECT, MOVE_PSYCHO_CUT, MOVE_SHADOW_CLAW, MOVE_BRICK_BREAK, MOVE_AERIAL_ACE, MOVE_LEAF_BLADE, MOVE_X_SCISSOR, MOVE_SWORDS_DANCE, MOVE_WILL_O_WISP, MOVE_TAUNT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_HYDREIGAR[] = INCGFX_U32("fusion_assets/hydreigar/front.png", ".4bpp.smol");
-static const u32 sFusionBack_HYDREIGAR[] = INCGFX_U32("fusion_assets/hydreigar/back.png", ".4bpp.smol");
+static const u32 sFusionFront_HYDREIGAR[] = INCGFX_U32("fusion_assets/roster155/hydreigar/front.png", ".4bpp.smol");
+static const u32 sFusionBack_HYDREIGAR[] = INCGFX_U32("fusion_assets/roster155/hydreigar/back.png", ".4bpp.smol");
 static const u16 sFusionPal_HYDREIGAR[] = {0x0000, 0x1022, 0x1C44, 0x2486, 0x2C88, 0x3CCA, 0x48EE, 0x444B, 0x5C91, 0x74B6, 0x4078, 0x58BE, 0x6DBF, 0x4E34, 0x5F1C, 0x6BDF};
 static const struct LevelUpMove sFusionLearn_HYDREIGAR[] = {
     LEVEL_UP_MOVE(1, MOVE_DRAGON_PULSE),
@@ -196,9 +197,9 @@ static const struct LevelUpMove sFusionLearn_HYDREIGAR[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_HYDREIGAR[] = {MOVE_PROTECT, MOVE_DRAGON_PULSE, MOVE_DRACO_METEOR, MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_FLAMETHROWER, MOVE_SLUDGE_BOMB, MOVE_FOCUS_BLAST, MOVE_WILL_O_WISP, MOVE_TAUNT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_AQUALYSS[] = INCGFX_U32("fusion_assets/aqualyss/front.png", ".4bpp.smol");
-static const u32 sFusionBack_AQUALYSS[] = INCGFX_U32("fusion_assets/aqualyss/back.png", ".4bpp.smol");
-static const u16 sFusionPal_AQUALYSS[] = {0x0000, 0x2C82, 0x4D24, 0x61A6, 0x6EA8, 0x6F2A, 0x7792, 0x594C, 0x65F5, 0x6E98, 0x627C, 0x4A79, 0x533E, 0x77BE, 0x66B7, 0x3D3B};
+static const u32 sFusionFront_AQUALYSS[] = INCGFX_U32("fusion_assets/roster155/aqualyss/front.png", ".4bpp.smol");
+static const u32 sFusionBack_AQUALYSS[] = INCGFX_U32("fusion_assets/roster155/aqualyss/back.png", ".4bpp.smol");
+static const u16 sFusionPal_AQUALYSS[] = {0x0000, 0x1C62, 0x4103, 0x5DA5, 0x6E47, 0x66C5, 0x6F4B, 0x77B3, 0x412B, 0x59B0, 0x6E76, 0x76FA, 0x49F4, 0x52FD, 0x5F5F, 0x77DF};
 static const struct LevelUpMove sFusionLearn_AQUALYSS[] = {
     LEVEL_UP_MOVE(1, MOVE_SURF),
     LEVEL_UP_MOVE(1, MOVE_DRAGON_PULSE),
@@ -211,9 +212,9 @@ static const struct LevelUpMove sFusionLearn_AQUALYSS[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_AQUALYSS[] = {MOVE_PROTECT, MOVE_SURF, MOVE_WATERFALL, MOVE_ICE_BEAM, MOVE_DRAGON_PULSE, MOVE_RAIN_DANCE, MOVE_AQUA_TAIL, MOVE_DRAGON_TAIL, MOVE_REST, MOVE_SCALD, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_AURALITH[] = INCGFX_U32("fusion_assets/auralith/front.png", ".4bpp.smol");
-static const u32 sFusionBack_AURALITH[] = INCGFX_U32("fusion_assets/auralith/back.png", ".4bpp.smol");
-static const u16 sFusionPal_AURALITH[] = {0x0000, 0x1022, 0x2464, 0x30A7, 0x4082, 0x54E4, 0x6548, 0x186B, 0x2093, 0x28F6, 0x1553, 0x263A, 0x2EDF, 0x4EBB, 0x7720, 0x7FEF};
+static const u32 sFusionFront_AURALITH[] = INCGFX_U32("fusion_assets/roster155/auralith/front.png", ".4bpp.smol");
+static const u32 sFusionBack_AURALITH[] = INCGFX_U32("fusion_assets/roster155/auralith/back.png", ".4bpp.smol");
+static const u16 sFusionPal_AURALITH[] = {0x0000, 0x0C21, 0x1C63, 0x2CA5, 0x30E8, 0x3CC3, 0x54E4, 0x6589, 0x1C6A, 0x208D, 0x2093, 0x24F6, 0x1DF7, 0x2AFF, 0x5E60, 0x7FA1};
 static const struct LevelUpMove sFusionLearn_AURALITH[] = {
     LEVEL_UP_MOVE(1, MOVE_METAL_CLAW),
     LEVEL_UP_MOVE(1, MOVE_BRICK_BREAK),
@@ -226,8 +227,8 @@ static const struct LevelUpMove sFusionLearn_AURALITH[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_AURALITH[] = {MOVE_PROTECT, MOVE_FLASH_CANNON, MOVE_IRON_HEAD, MOVE_AURA_SPHERE, MOVE_BRICK_BREAK, MOVE_SHADOW_CLAW, MOVE_ROCK_SLIDE, MOVE_SWORDS_DANCE, MOVE_POISON_JAB, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_FENROTH[] = INCGFX_U32("fusion_assets/fenroth/front.png", ".4bpp.smol");
-static const u32 sFusionBack_FENROTH[] = INCGFX_U32("fusion_assets/fenroth/back.png", ".4bpp.smol");
+static const u32 sFusionFront_FENROTH[] = INCGFX_U32("fusion_assets/roster155/fenroth/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FENROTH[] = INCGFX_U32("fusion_assets/roster155/fenroth/back.png", ".4bpp.smol");
 static const u16 sFusionPal_FENROTH[] = {0x0000, 0x0C42, 0x1484, 0x1CC6, 0x20E8, 0x290A, 0x2D6D, 0x35D1, 0x4676, 0x52D9, 0x5F5D, 0x6BDF, 0x104B, 0x1892, 0x20D6, 0x20DF};
 static const struct LevelUpMove sFusionLearn_FENROTH[] = {
     LEVEL_UP_MOVE(1, MOVE_CRUNCH),
@@ -241,8 +242,8 @@ static const struct LevelUpMove sFusionLearn_FENROTH[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_FENROTH[] = {MOVE_PROTECT, MOVE_ROCK_SLIDE, MOVE_STONE_EDGE, MOVE_CRUNCH, MOVE_FACADE, MOVE_BRICK_BREAK, MOVE_EARTHQUAKE, MOVE_ROCK_TOMB, MOVE_TAUNT, MOVE_BULK_UP, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_TERRALIDON[] = INCGFX_U32("fusion_assets/terralidon/front.png", ".4bpp.smol");
-static const u32 sFusionBack_TERRALIDON[] = INCGFX_U32("fusion_assets/terralidon/back.png", ".4bpp.smol");
+static const u32 sFusionFront_TERRALIDON[] = INCGFX_U32("fusion_assets/roster155/terralidon/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TERRALIDON[] = INCGFX_U32("fusion_assets/roster155/terralidon/back.png", ".4bpp.smol");
 static const u16 sFusionPal_TERRALIDON[] = {0x0000, 0x1443, 0x18A4, 0x24E6, 0x28A4, 0x4106, 0x1C8D, 0x1CB4, 0x293A, 0x35DE, 0x1DF7, 0x1EBF, 0x379F, 0x31B1, 0x4ABA, 0x639F};
 static const struct LevelUpMove sFusionLearn_TERRALIDON[] = {
     LEVEL_UP_MOVE(1, MOVE_EARTH_POWER),
@@ -256,8 +257,8 @@ static const struct LevelUpMove sFusionLearn_TERRALIDON[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_TERRALIDON[] = {MOVE_PROTECT, MOVE_EARTHQUAKE, MOVE_EARTH_POWER, MOVE_DRAGON_PULSE, MOVE_DRACO_METEOR, MOVE_SURF, MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_FLAMETHROWER, MOVE_HURRICANE, MOVE_ROCK_SLIDE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_CINDLET[] = INCGFX_U32("fusion_assets/starters/cindlet_line/cindlet/front.png", ".4bpp.smol");
-static const u32 sFusionBack_CINDLET[] = INCGFX_U32("fusion_assets/starters/cindlet_line/cindlet/back.png", ".4bpp.smol");
+static const u32 sFusionFront_CINDLET[] = INCGFX_U32("fusion_assets/roster155/cindlet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CINDLET[] = INCGFX_U32("fusion_assets/roster155/cindlet/back.png", ".4bpp.smol");
 static const u16 sFusionPal_CINDLET[] = {0x0000, 0x1042, 0x0869, 0x10D2, 0x0919, 0x0D9D, 0x163F, 0x275F, 0x53DF, 0x3EDF, 0x2E19, 0x24C4, 0x3948, 0x51ED, 0x6B16, 0x7BBE};
 static const struct LevelUpMove sFusionLearn_CINDLET[] = {
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -274,8 +275,8 @@ static const struct LevelUpMove sFusionLearn_CINDLET[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_CINDLET[] = {MOVE_FLAMETHROWER, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_PROTECT, MOVE_WILL_O_WISP, MOVE_SWORDS_DANCE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_PYROCLAST[] = INCGFX_U32("fusion_assets/starters/cindlet_line/pyroclast/front.png", ".4bpp.smol");
-static const u32 sFusionBack_PYROCLAST[] = INCGFX_U32("fusion_assets/starters/cindlet_line/pyroclast/back.png", ".4bpp.smol");
+static const u32 sFusionFront_PYROCLAST[] = INCGFX_U32("fusion_assets/roster155/pyroclast/front.png", ".4bpp.smol");
+static const u32 sFusionBack_PYROCLAST[] = INCGFX_U32("fusion_assets/roster155/pyroclast/back.png", ".4bpp.smol");
 static const u16 sFusionPal_PYROCLAST[] = {0x0000, 0x1042, 0x0869, 0x10D2, 0x0919, 0x0D9D, 0x163F, 0x275F, 0x53DF, 0x3EDF, 0x2E19, 0x24C4, 0x3948, 0x51ED, 0x6B16, 0x7BBE};
 static const struct LevelUpMove sFusionLearn_PYROCLAST[] = {
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -292,8 +293,8 @@ static const struct LevelUpMove sFusionLearn_PYROCLAST[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_PYROCLAST[] = {MOVE_FLAMETHROWER, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_PROTECT, MOVE_WILL_O_WISP, MOVE_SWORDS_DANCE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_MAGMARAUD[] = INCGFX_U32("fusion_assets/starters/cindlet_line/magmaraud/front.png", ".4bpp.smol");
-static const u32 sFusionBack_MAGMARAUD[] = INCGFX_U32("fusion_assets/starters/cindlet_line/magmaraud/back.png", ".4bpp.smol");
+static const u32 sFusionFront_MAGMARAUD[] = INCGFX_U32("fusion_assets/roster155/magmaraud/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MAGMARAUD[] = INCGFX_U32("fusion_assets/roster155/magmaraud/back.png", ".4bpp.smol");
 static const u16 sFusionPal_MAGMARAUD[] = {0x0000, 0x1042, 0x0869, 0x10D2, 0x0919, 0x0D9D, 0x163F, 0x275F, 0x53DF, 0x3EDF, 0x2E19, 0x24C4, 0x3948, 0x51ED, 0x6B16, 0x7BBE};
 static const struct LevelUpMove sFusionLearn_MAGMARAUD[] = {
     LEVEL_UP_MOVE(5, MOVE_EMBER),
@@ -310,8 +311,8 @@ static const struct LevelUpMove sFusionLearn_MAGMARAUD[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_MAGMARAUD[] = {MOVE_FLAMETHROWER, MOVE_BRICK_BREAK, MOVE_ROCK_SLIDE, MOVE_EARTHQUAKE, MOVE_PROTECT, MOVE_WILL_O_WISP, MOVE_SWORDS_DANCE, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_WISPLET[] = INCGFX_U32("fusion_assets/starters/wisplet_line/wisplet/front.png", ".4bpp.smol");
-static const u32 sFusionBack_WISPLET[] = INCGFX_U32("fusion_assets/starters/wisplet_line/wisplet/back.png", ".4bpp.smol");
+static const u32 sFusionFront_WISPLET[] = INCGFX_U32("fusion_assets/roster155/wisplet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_WISPLET[] = INCGFX_U32("fusion_assets/roster155/wisplet/back.png", ".4bpp.smol");
 static const u16 sFusionPal_WISPLET[] = {0x0000, 0x1C44, 0x2886, 0x34C9, 0x490C, 0x5950, 0x6593, 0x6E37, 0x76DA, 0x777C, 0x456E, 0x31A7, 0x572C, 0x67D4, 0x7BFC, 0x567D};
 static const struct LevelUpMove sFusionLearn_WISPLET[] = {
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -328,8 +329,8 @@ static const struct LevelUpMove sFusionLearn_WISPLET[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_WISPLET[] = {MOVE_ICE_BEAM, MOVE_SCALD, MOVE_SLUDGE_BOMB, MOVE_U_TURN, MOVE_TAUNT, MOVE_PROTECT, MOVE_CALM_MIND, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_MURKWISP[] = INCGFX_U32("fusion_assets/starters/wisplet_line/murkwisp/front.png", ".4bpp.smol");
-static const u32 sFusionBack_MURKWISP[] = INCGFX_U32("fusion_assets/starters/wisplet_line/murkwisp/back.png", ".4bpp.smol");
+static const u32 sFusionFront_MURKWISP[] = INCGFX_U32("fusion_assets/roster155/murkwisp/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MURKWISP[] = INCGFX_U32("fusion_assets/roster155/murkwisp/back.png", ".4bpp.smol");
 static const u16 sFusionPal_MURKWISP[] = {0x0000, 0x1C44, 0x2886, 0x34C9, 0x490C, 0x5950, 0x6593, 0x6E37, 0x76DA, 0x777C, 0x456E, 0x31A7, 0x572C, 0x67D4, 0x7BFC, 0x567D};
 static const struct LevelUpMove sFusionLearn_MURKWISP[] = {
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
@@ -346,9 +347,9 @@ static const struct LevelUpMove sFusionLearn_MURKWISP[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_MURKWISP[] = {MOVE_ICE_BEAM, MOVE_SCALD, MOVE_SLUDGE_BOMB, MOVE_U_TURN, MOVE_TAUNT, MOVE_PROTECT, MOVE_CALM_MIND, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_SPECTRANTIS[] = INCGFX_U32("fusion_assets/starters/wisplet_line/spectrantis/front.png", ".4bpp.smol");
-static const u32 sFusionBack_SPECTRANTIS[] = INCGFX_U32("fusion_assets/starters/wisplet_line/spectrantis/back.png", ".4bpp.smol");
-static const u16 sFusionPal_SPECTRANTIS[] = {0x0000, 0x1C44, 0x2886, 0x34C9, 0x490C, 0x5950, 0x6593, 0x6E37, 0x76DA, 0x777C, 0x456E, 0x31A7, 0x572C, 0x67D4, 0x7BFC, 0x567D};
+static const u32 sFusionFront_SPECTRANTIS[] = INCGFX_U32("fusion_assets/roster155/spectrantis/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SPECTRANTIS[] = INCGFX_U32("fusion_assets/roster155/spectrantis/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SPECTRANTIS[] = {0x0000, 0x1443, 0x2486, 0x34C9, 0x452C, 0x5970, 0x69B4, 0x6E57, 0x7AFB, 0x7B7D, 0x394B, 0x2986, 0x4269, 0x574D, 0x6BD5, 0x77FD};
 static const struct LevelUpMove sFusionLearn_SPECTRANTIS[] = {
     LEVEL_UP_MOVE(5, MOVE_WATER_GUN),
     LEVEL_UP_MOVE(8, MOVE_QUICK_ATTACK),
@@ -364,9 +365,9 @@ static const struct LevelUpMove sFusionLearn_SPECTRANTIS[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_SPECTRANTIS[] = {MOVE_ICE_BEAM, MOVE_SCALD, MOVE_SLUDGE_BOMB, MOVE_U_TURN, MOVE_TAUNT, MOVE_PROTECT, MOVE_CALM_MIND, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_SPROUTAIL[] = INCGFX_U32("fusion_assets/starters/sproutail_line/sproutail/front.png", ".4bpp.smol");
-static const u32 sFusionBack_SPROUTAIL[] = INCGFX_U32("fusion_assets/starters/sproutail_line/sproutail/back.png", ".4bpp.smol");
-static const u16 sFusionPal_SPROUTAIL[] = {0x0000, 0x10E2, 0x1964, 0x2206, 0x1A6A, 0x1F30, 0x3376, 0x479A, 0x539E, 0x5B9F, 0x0E37, 0x235D, 0x35E4, 0x4EEA, 0x6BB2, 0x7BFA};
+static const u32 sFusionFront_SPROUTAIL[] = INCGFX_U32("fusion_assets/roster155/sproutail/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SPROUTAIL[] = INCGFX_U32("fusion_assets/roster155/sproutail/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SPROUTAIL[] = {0x0000, 0x0CA2, 0x1964, 0x2206, 0x1A6A, 0x1F30, 0x3376, 0x479A, 0x539E, 0x5B9F, 0x0E37, 0x235D, 0x35E4, 0x4EEA, 0x6BB2, 0x7BFA};
 static const struct LevelUpMove sFusionLearn_SPROUTAIL[] = {
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
     LEVEL_UP_MOVE(8, MOVE_GROWTH),
@@ -382,9 +383,9 @@ static const struct LevelUpMove sFusionLearn_SPROUTAIL[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_SPROUTAIL[] = {MOVE_AIR_SLASH, MOVE_SOLAR_BEAM, MOVE_PROTECT, MOVE_EARTH_POWER, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_FLORAVINE[] = INCGFX_U32("fusion_assets/starters/sproutail_line/floravine/front.png", ".4bpp.smol");
-static const u32 sFusionBack_FLORAVINE[] = INCGFX_U32("fusion_assets/starters/sproutail_line/floravine/back.png", ".4bpp.smol");
-static const u16 sFusionPal_FLORAVINE[] = {0x0000, 0x10E2, 0x1964, 0x2206, 0x1A6A, 0x1F30, 0x3376, 0x479A, 0x539E, 0x5B9F, 0x0E37, 0x235D, 0x35E4, 0x4EEA, 0x6BB2, 0x7BFA};
+static const u32 sFusionFront_FLORAVINE[] = INCGFX_U32("fusion_assets/roster155/floravine/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FLORAVINE[] = INCGFX_U32("fusion_assets/roster155/floravine/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FLORAVINE[] = {0x0000, 0x0861, 0x1102, 0x1584, 0x1647, 0x1AEF, 0x3375, 0x4BFD, 0x53DF, 0x371D, 0x0DF6, 0x0ADD, 0x337F, 0x35E3, 0x4AA7, 0x73B4};
 static const struct LevelUpMove sFusionLearn_FLORAVINE[] = {
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
     LEVEL_UP_MOVE(8, MOVE_GROWTH),
@@ -400,9 +401,9 @@ static const struct LevelUpMove sFusionLearn_FLORAVINE[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_FLORAVINE[] = {MOVE_AIR_SLASH, MOVE_SOLAR_BEAM, MOVE_PROTECT, MOVE_EARTH_POWER, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_VERDAFROST[] = INCGFX_U32("fusion_assets/starters/sproutail_line/verdafrost/front.png", ".4bpp.smol");
-static const u32 sFusionBack_VERDAFROST[] = INCGFX_U32("fusion_assets/starters/sproutail_line/verdafrost/back.png", ".4bpp.smol");
-static const u16 sFusionPal_VERDAFROST[] = {0x0000, 0x10E2, 0x1964, 0x2206, 0x1A6A, 0x1F30, 0x3376, 0x479A, 0x539E, 0x5B9F, 0x0E37, 0x235D, 0x35E4, 0x4EEA, 0x6BB2, 0x7BFA};
+static const u32 sFusionFront_VERDAFROST[] = INCGFX_U32("fusion_assets/roster155/verdafrost/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VERDAFROST[] = INCGFX_U32("fusion_assets/roster155/verdafrost/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VERDAFROST[] = {0x0000, 0x0861, 0x1102, 0x1584, 0x1647, 0x1AEF, 0x3375, 0x4BFD, 0x53DF, 0x371D, 0x0DF6, 0x0ADD, 0x337F, 0x35E3, 0x4AA7, 0x73B4};
 static const struct LevelUpMove sFusionLearn_VERDAFROST[] = {
     LEVEL_UP_MOVE(5, MOVE_ABSORB),
     LEVEL_UP_MOVE(8, MOVE_GROWTH),
@@ -418,8 +419,8 @@ static const struct LevelUpMove sFusionLearn_VERDAFROST[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_VERDAFROST[] = {MOVE_AIR_SLASH, MOVE_SOLAR_BEAM, MOVE_PROTECT, MOVE_EARTH_POWER, MOVE_REFLECT, MOVE_LIGHT_SCREEN, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_SHADELET[] = INCGFX_U32("fusion_assets/starters/shadelet_line/shadelet/front.png", ".4bpp.smol");
-static const u32 sFusionBack_SHADELET[] = INCGFX_U32("fusion_assets/starters/shadelet_line/shadelet/back.png", ".4bpp.smol");
+static const u32 sFusionFront_SHADELET[] = INCGFX_U32("fusion_assets/roster155/shadelet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SHADELET[] = INCGFX_U32("fusion_assets/roster155/shadelet/back.png", ".4bpp.smol");
 static const u16 sFusionPal_SHADELET[] = {0x0000, 0x0C22, 0x1064, 0x1C86, 0x2D0A, 0x3D6E, 0x1449, 0x1C4F, 0x2475, 0x2C9C, 0x497F, 0x6531, 0x716A, 0x776C, 0x3F9F, 0x67DF};
 static const struct LevelUpMove sFusionLearn_SHADELET[] = {
     LEVEL_UP_MOVE(5, MOVE_PURSUIT),
@@ -435,8 +436,8 @@ static const struct LevelUpMove sFusionLearn_SHADELET[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_SHADELET[] = {MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_FLAMETHROWER, MOVE_ENERGY_BALL, MOVE_TAUNT, MOVE_PROTECT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_NOCTYRON[] = INCGFX_U32("fusion_assets/starters/shadelet_line/noctyron/front.png", ".4bpp.smol");
-static const u32 sFusionBack_NOCTYRON[] = INCGFX_U32("fusion_assets/starters/shadelet_line/noctyron/back.png", ".4bpp.smol");
+static const u32 sFusionFront_NOCTYRON[] = INCGFX_U32("fusion_assets/roster155/noctyron/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NOCTYRON[] = INCGFX_U32("fusion_assets/roster155/noctyron/back.png", ".4bpp.smol");
 static const u16 sFusionPal_NOCTYRON[] = {0x0000, 0x0C22, 0x1064, 0x1C86, 0x2D0A, 0x3D6E, 0x1449, 0x1C4F, 0x2475, 0x2C9C, 0x497F, 0x6531, 0x716A, 0x776C, 0x3F9F, 0x67DF};
 static const struct LevelUpMove sFusionLearn_NOCTYRON[] = {
     LEVEL_UP_MOVE(5, MOVE_PURSUIT),
@@ -452,8 +453,8 @@ static const struct LevelUpMove sFusionLearn_NOCTYRON[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_NOCTYRON[] = {MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_FLAMETHROWER, MOVE_ENERGY_BALL, MOVE_TAUNT, MOVE_PROTECT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_OBLIVYRE[] = INCGFX_U32("fusion_assets/starters/shadelet_line/oblivyre/front.png", ".4bpp.smol");
-static const u32 sFusionBack_OBLIVYRE[] = INCGFX_U32("fusion_assets/starters/shadelet_line/oblivyre/back.png", ".4bpp.smol");
+static const u32 sFusionFront_OBLIVYRE[] = INCGFX_U32("fusion_assets/roster155/oblivyre/front.png", ".4bpp.smol");
+static const u32 sFusionBack_OBLIVYRE[] = INCGFX_U32("fusion_assets/roster155/oblivyre/back.png", ".4bpp.smol");
 static const u16 sFusionPal_OBLIVYRE[] = {0x0000, 0x0C22, 0x1064, 0x1C86, 0x2D0A, 0x3D6E, 0x1449, 0x1C4F, 0x2475, 0x2C9C, 0x497F, 0x6531, 0x716A, 0x776C, 0x3F9F, 0x67DF};
 static const struct LevelUpMove sFusionLearn_OBLIVYRE[] = {
     LEVEL_UP_MOVE(5, MOVE_PURSUIT),
@@ -469,9 +470,9 @@ static const struct LevelUpMove sFusionLearn_OBLIVYRE[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_OBLIVYRE[] = {MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_FLAMETHROWER, MOVE_ENERGY_BALL, MOVE_TAUNT, MOVE_PROTECT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_PIXIT[] = INCGFX_U32("fusion_assets/starters/pixit_line/pixit/front.png", ".4bpp.smol");
-static const u32 sFusionBack_PIXIT[] = INCGFX_U32("fusion_assets/starters/pixit_line/pixit/back.png", ".4bpp.smol");
-static const u16 sFusionPal_PIXIT[] = {0x0000, 0x1087, 0x14A3, 0x2928, 0x14F5, 0x195B, 0x221F, 0x2EDF, 0x3A78, 0x4F5E, 0x63DF, 0x39A0, 0x4E60, 0x6300, 0x6FAA, 0x77F7};
+static const u32 sFusionFront_PIXIT[] = INCGFX_U32("fusion_assets/roster155/pixit/front.png", ".4bpp.smol");
+static const u32 sFusionBack_PIXIT[] = INCGFX_U32("fusion_assets/roster155/pixit/back.png", ".4bpp.smol");
+static const u16 sFusionPal_PIXIT[] = {0x0000, 0x14A3, 0x14A7, 0x2928, 0x14F5, 0x195B, 0x1E1E, 0x2EFF, 0x3215, 0x4B3E, 0x63BF, 0x3581, 0x4A41, 0x5EE1, 0x6B8A, 0x77F7};
 static const struct LevelUpMove sFusionLearn_PIXIT[] = {
     LEVEL_UP_MOVE(5, MOVE_TACKLE),
     LEVEL_UP_MOVE(8, MOVE_SWIFT),
@@ -487,9 +488,9 @@ static const struct LevelUpMove sFusionLearn_PIXIT[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_PIXIT[] = {MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_SURF, MOVE_ENERGY_BALL, MOVE_EARTH_POWER, MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_FLASH_CANNON, MOVE_AURA_SPHERE, MOVE_DRAGON_PULSE, MOVE_DAZZLING_GLEAM, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_BITRIX[] = INCGFX_U32("fusion_assets/starters/pixit_line/bitrix/front.png", ".4bpp.smol");
-static const u32 sFusionBack_BITRIX[] = INCGFX_U32("fusion_assets/starters/pixit_line/bitrix/back.png", ".4bpp.smol");
-static const u16 sFusionPal_BITRIX[] = {0x0000, 0x1087, 0x14A3, 0x2928, 0x14F5, 0x195B, 0x221F, 0x2EDF, 0x3A78, 0x4F5E, 0x63DF, 0x39A0, 0x4E60, 0x6300, 0x6FAA, 0x77F7};
+static const u32 sFusionFront_BITRIX[] = INCGFX_U32("fusion_assets/roster155/bitrix/front.png", ".4bpp.smol");
+static const u32 sFusionBack_BITRIX[] = INCGFX_U32("fusion_assets/roster155/bitrix/back.png", ".4bpp.smol");
+static const u16 sFusionPal_BITRIX[] = {0x0000, 0x14A3, 0x14A7, 0x2928, 0x14F5, 0x195B, 0x1E1E, 0x2EFF, 0x3215, 0x4B3E, 0x63BF, 0x3581, 0x4A41, 0x5EE1, 0x6B8A, 0x77F7};
 static const struct LevelUpMove sFusionLearn_BITRIX[] = {
     LEVEL_UP_MOVE(5, MOVE_TACKLE),
     LEVEL_UP_MOVE(8, MOVE_SWIFT),
@@ -505,9 +506,9 @@ static const struct LevelUpMove sFusionLearn_BITRIX[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_BITRIX[] = {MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_SURF, MOVE_ENERGY_BALL, MOVE_EARTH_POWER, MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_FLASH_CANNON, MOVE_AURA_SPHERE, MOVE_DRAGON_PULSE, MOVE_DAZZLING_GLEAM, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_UNAVAILABLE};
-static const u32 sFusionFront_PRISMORPH[] = INCGFX_U32("fusion_assets/starters/pixit_line/prismorph/front.png", ".4bpp.smol");
-static const u32 sFusionBack_PRISMORPH[] = INCGFX_U32("fusion_assets/starters/pixit_line/prismorph/back.png", ".4bpp.smol");
-static const u16 sFusionPal_PRISMORPH[] = {0x0000, 0x1087, 0x14A3, 0x2928, 0x14F5, 0x195B, 0x221F, 0x2EDF, 0x3A78, 0x4F5E, 0x63DF, 0x39A0, 0x4E60, 0x6300, 0x6FAA, 0x77F7};
+static const u32 sFusionFront_PRISMORPH[] = INCGFX_U32("fusion_assets/roster155/prismorph/front.png", ".4bpp.smol");
+static const u32 sFusionBack_PRISMORPH[] = INCGFX_U32("fusion_assets/roster155/prismorph/back.png", ".4bpp.smol");
+static const u16 sFusionPal_PRISMORPH[] = {0x0000, 0x14A3, 0x14A7, 0x2928, 0x14F5, 0x195B, 0x1E1E, 0x2EFF, 0x3215, 0x4B3E, 0x63BF, 0x3581, 0x4A41, 0x5EE1, 0x6B8A, 0x77F7};
 static const struct LevelUpMove sFusionLearn_PRISMORPH[] = {
     LEVEL_UP_MOVE(5, MOVE_TACKLE),
     LEVEL_UP_MOVE(8, MOVE_SWIFT),
@@ -523,3 +524,1934 @@ static const struct LevelUpMove sFusionLearn_PRISMORPH[] = {
     LEVEL_UP_END
 };
 static const u16 sFusionTeach_PRISMORPH[] = {MOVE_FLAMETHROWER, MOVE_ICE_BEAM, MOVE_THUNDERBOLT, MOVE_SURF, MOVE_ENERGY_BALL, MOVE_EARTH_POWER, MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_FLASH_CANNON, MOVE_AURA_SPHERE, MOVE_DRAGON_PULSE, MOVE_DAZZLING_GLEAM, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_UNAVAILABLE};
+
+/* Additional approved original roster. */
+static const u32 sFusionFront_ABYSSFANG[] = INCGFX_U32("fusion_assets/roster155/abyssfang/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ABYSSFANG[] = INCGFX_U32("fusion_assets/roster155/abyssfang/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ABYSSFANG[] = {0x0000, 0x1043, 0x2064, 0x30A6, 0x40E7, 0x4D4A, 0x59AC, 0x49A2, 0x6684, 0x7349, 0x7FF3, 0x7FFD, 0x4A34, 0x56FA, 0x679E, 0x2B3E};
+static const struct LevelUpMove sFusionLearn_ABYSSFANG[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SNARL),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_DARK_PULSE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ABYSSFANG[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_ASSURANCE, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SNARL, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_AEROKICK[] = INCGFX_U32("fusion_assets/roster155/aerokick/front.png", ".4bpp.smol");
+static const u32 sFusionBack_AEROKICK[] = INCGFX_U32("fusion_assets/roster155/aerokick/back.png", ".4bpp.smol");
+static const u16 sFusionPal_AEROKICK[] = {0x0000, 0x1C63, 0x679E, 0x1CFE, 0x7607, 0x1EBD, 0x4633, 0x5168, 0x6ED3, 0x1477, 0x2D4D, 0x1DF8, 0x42BB, 0x38C5, 0x533D, 0x7AAA};
+static const struct LevelUpMove sFusionLearn_AEROKICK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_PECK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_DRILL_PECK),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_AEROKICK[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_AEROMANTA[] = INCGFX_U32("fusion_assets/roster155/aeromanta/front.png", ".4bpp.smol");
+static const u32 sFusionBack_AEROMANTA[] = INCGFX_U32("fusion_assets/roster155/aeromanta/back.png", ".4bpp.smol");
+static const u16 sFusionPal_AEROMANTA[] = {0x0000, 0x1041, 0x53DF, 0x5D48, 0x7AD3, 0x7BD5, 0x73DE, 0x675A, 0x314A, 0x460F, 0x6E0D, 0x7B56, 0x0800, 0x5AB5, 0x28A4, 0x7B5E};
+static const struct LevelUpMove sFusionLearn_AEROMANTA[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_GUST),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_AIR_SLASH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_AEROMANTA[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_AEVORYN[] = INCGFX_U32("fusion_assets/roster155/aevoryn/front.png", ".4bpp.smol");
+static const u32 sFusionBack_AEVORYN[] = INCGFX_U32("fusion_assets/roster155/aevoryn/back.png", ".4bpp.smol");
+static const u16 sFusionPal_AEVORYN[] = {0x0000, 0x14A4, 0x73DE, 0x7366, 0x1E39, 0x4EB7, 0x77B1, 0x254B, 0x3943, 0x1593, 0x575D, 0x526C, 0x5644, 0x36DC, 0x39F2, 0x675A};
+static const struct LevelUpMove sFusionLearn_AEVORYN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_GUST),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(38, MOVE_AIR_SLASH),
+    LEVEL_UP_MOVE(46, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_AEVORYN[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_ARCFRILL[] = INCGFX_U32("fusion_assets/roster155/arcfrill/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ARCFRILL[] = INCGFX_U32("fusion_assets/roster155/arcfrill/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ARCFRILL[] = {0x0000, 0x0C41, 0x135F, 0x4602, 0x77DE, 0x112C, 0x4271, 0x35BC, 0x3F5C, 0x35CC, 0x5BDF, 0x0E56, 0x2D22, 0x6318, 0x06DE, 0x0400};
+static const struct LevelUpMove sFusionLearn_ARCFRILL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ARCFRILL[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_AUREVANT[] = INCGFX_U32("fusion_assets/roster155/aurevant/front.png", ".4bpp.smol");
+static const u32 sFusionBack_AUREVANT[] = INCGFX_U32("fusion_assets/roster155/aurevant/back.png", ".4bpp.smol");
+static const u16 sFusionPal_AUREVANT[] = {0x0000, 0x1C85, 0x20C6, 0x2D08, 0x356B, 0x41AF, 0x5213, 0x5E96, 0x6F3A, 0x739D, 0x7BDF, 0x7BFF, 0x1DF5, 0x269B, 0x375F, 0x5B9F};
+static const struct LevelUpMove sFusionLearn_AUREVANT[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_DISARMING_VOICE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(35, MOVE_PLAY_ROUGH),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_AUREVANT[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_BLINDRAKE[] = INCGFX_U32("fusion_assets/roster155/blindrake/front.png", ".4bpp.smol");
+static const u32 sFusionBack_BLINDRAKE[] = INCGFX_U32("fusion_assets/roster155/blindrake/back.png", ".4bpp.smol");
+static const u16 sFusionPal_BLINDRAKE[] = {0x0000, 0x1045, 0x4F1E, 0x39B5, 0x77BD, 0x35FE, 0x210F, 0x5275, 0x0822, 0x3171, 0x429C, 0x5BBF, 0x673A, 0x18AA, 0x3218, 0x535F};
+static const struct LevelUpMove sFusionLearn_BLINDRAKE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_BLINDRAKE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_BOUGHMUNK[] = INCGFX_U32("fusion_assets/roster155/boughmunk/front.png", ".4bpp.smol");
+static const u32 sFusionBack_BOUGHMUNK[] = INCGFX_U32("fusion_assets/roster155/boughmunk/back.png", ".4bpp.smol");
+static const u16 sFusionPal_BOUGHMUNK[] = {0x0000, 0x0C86, 0x10CA, 0x192F, 0x1D73, 0x2219, 0x36BD, 0x4B3E, 0x5B9F, 0x6BDF, 0x1569, 0x160D, 0x1E91, 0x2715, 0x3779, 0x2DF3};
+static const struct LevelUpMove sFusionLearn_BOUGHMUNK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_VINE_WHIP),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_RAZOR_LEAF),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_SEED_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_BOUGHMUNK[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_MEGA_DRAIN, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_BURROWBIT[] = INCGFX_U32("fusion_assets/roster155/burrowbit/front.png", ".4bpp.smol");
+static const u32 sFusionBack_BURROWBIT[] = INCGFX_U32("fusion_assets/roster155/burrowbit/back.png", ".4bpp.smol");
+static const u16 sFusionPal_BURROWBIT[] = {0x0000, 0x1485, 0x535E, 0x29F7, 0x7999, 0x356D, 0x7ABD, 0x68D1, 0x56B8, 0x2172, 0x0C22, 0x1CEA, 0x3A9A, 0x6B9E, 0x30A9, 0x45F1};
+static const struct LevelUpMove sFusionLearn_BURROWBIT[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_BURROWBIT[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CARRIONYX[] = INCGFX_U32("fusion_assets/roster155/carrionyx/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CARRIONYX[] = INCGFX_U32("fusion_assets/roster155/carrionyx/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CARRIONYX[] = {0x0000, 0x0C43, 0x679F, 0x2959, 0x312C, 0x1CF2, 0x4E74, 0x1887, 0x0401, 0x52DB, 0x77DE, 0x39D0, 0x6739, 0x24EA, 0x4258, 0x148D};
+static const struct LevelUpMove sFusionLearn_CARRIONYX[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_BITE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_PECK),
+    LEVEL_UP_MOVE(16, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(46, MOVE_DRILL_PECK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CARRIONYX[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CHAMIN[] = INCGFX_U32("fusion_assets/roster155/chamin/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CHAMIN[] = INCGFX_U32("fusion_assets/roster155/chamin/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CHAMIN[] = {0x0000, 0x0823, 0x76BE, 0x273F, 0x5DB5, 0x11B2, 0x6A19, 0x4BBF, 0x1E9B, 0x20C8, 0x777E, 0x5695, 0x0001, 0x04A9, 0x7AF2, 0x3D6F};
+static const struct LevelUpMove sFusionLearn_CHAMIN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CHAMIN[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CHAOSSAL[] = INCGFX_U32("fusion_assets/roster155/chaossal/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CHAOSSAL[] = INCGFX_U32("fusion_assets/roster155/chaossal/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CHAOSSAL[] = {0x0000, 0x14A7, 0x171F, 0x3DD0, 0x055D, 0x673C, 0x292B, 0x5276, 0x0C43, 0x08D7, 0x0A3E, 0x1D59, 0x323B, 0x1552, 0x42FE, 0x0CAE};
+static const struct LevelUpMove sFusionLearn_CHAOSSAL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_EMBER),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_FIRE_FANG),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_FIRE_PUNCH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CHAOSSAL[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CHITTER[] = INCGFX_U32("fusion_assets/roster155/chitter/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CHITTER[] = INCGFX_U32("fusion_assets/roster155/chitter/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CHITTER[] = {0x0000, 0x10A5, 0x2B9F, 0x39F0, 0x6BDF, 0x294A, 0x1A55, 0x0842, 0x5F7B, 0x47BE, 0x3B5A, 0x19AF, 0x1EFC, 0x22F8, 0x1509, 0x4695};
+static const struct LevelUpMove sFusionLearn_CHITTER[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_X_SCISSOR),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CHITTER[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BUG_BITE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SIGNAL_BEAM, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CHROMANCE[] = INCGFX_U32("fusion_assets/roster155/chromance/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CHROMANCE[] = INCGFX_U32("fusion_assets/roster155/chromance/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CHROMANCE[] = {0x0000, 0x0822, 0x7ADE, 0x2F5F, 0x68ED, 0x6B8E, 0x5695, 0x20C8, 0x779D, 0x723A, 0x53DD, 0x7754, 0x3D8F, 0x6779, 0x61B4, 0x0000};
+static const struct LevelUpMove sFusionLearn_CHROMANCE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CHROMANCE[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CHROMAPOD[] = INCGFX_U32("fusion_assets/roster155/chromapod/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CHROMAPOD[] = INCGFX_U32("fusion_assets/roster155/chromapod/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CHROMAPOD[] = {0x0000, 0x2084, 0x7B7B, 0x71AC, 0x331F, 0x5DFD, 0x7AF5, 0x416C, 0x5529, 0x5E10, 0x6ABC, 0x30E8, 0x65F6, 0x7A51, 0x4EBE, 0x41B2};
+static const struct LevelUpMove sFusionLearn_CHROMAPOD[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_PSYCHIC),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CHROMAPOD[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CINDROCK[] = INCGFX_U32("fusion_assets/roster155/cindrock/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CINDROCK[] = INCGFX_U32("fusion_assets/roster155/cindrock/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CINDROCK[] = {0x0000, 0x10A7, 0x673B, 0x099D, 0x41F1, 0x133F, 0x316C, 0x08F7, 0x42FE, 0x29B8, 0x0C43, 0x125E, 0x4E55, 0x1532, 0x08AE, 0x2109};
+static const struct LevelUpMove sFusionLearn_CINDROCK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_EMBER),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_FIRE_FANG),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_FIRE_PUNCH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CINDROCK[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CLAMPOD[] = INCGFX_U32("fusion_assets/roster155/clampod/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CLAMPOD[] = INCGFX_U32("fusion_assets/roster155/clampod/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CLAMPOD[] = {0x0000, 0x0422, 0x575E, 0x298E, 0x2A1C, 0x18E9, 0x4298, 0x1D76, 0x0F9F, 0x6FBE, 0x3ABE, 0x3255, 0x56F8, 0x0C85, 0x31F1, 0x0000};
+static const struct LevelUpMove sFusionLearn_CLAMPOD[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(38, MOVE_X_SCISSOR),
+    LEVEL_UP_MOVE(46, MOVE_IRON_HEAD),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CLAMPOD[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BUG_BITE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SIGNAL_BEAM, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CRABLET[] = INCGFX_U32("fusion_assets/roster155/crablet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CRABLET[] = INCGFX_U32("fusion_assets/roster155/crablet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CRABLET[] = {0x0000, 0x14C6, 0x192A, 0x1D91, 0x2A36, 0x3ABB, 0x471E, 0x577F, 0x67BF, 0x2966, 0x3E29, 0x4AAD, 0x5733, 0x5B79, 0x2DF9, 0x429D};
+static const struct LevelUpMove sFusionLearn_CRABLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_AQUA_JET),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(16, MOVE_AQUA_TAIL),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(38, MOVE_LIQUIDATION),
+    LEVEL_UP_MOVE(46, MOVE_ROCK_SLIDE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CRABLET[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_CRAGKID[] = INCGFX_U32("fusion_assets/roster155/cragkid/front.png", ".4bpp.smol");
+static const u32 sFusionBack_CRAGKID[] = INCGFX_U32("fusion_assets/roster155/cragkid/back.png", ".4bpp.smol");
+static const u16 sFusionPal_CRAGKID[] = {0x0000, 0x0822, 0x6BBF, 0x3DD1, 0x4ABB, 0x250B, 0x067D, 0x3A18, 0x2552, 0x0000, 0x5B3D, 0x1487, 0x4A54, 0x5AF8, 0x77DE, 0x316D};
+static const struct LevelUpMove sFusionLearn_CRAGKID[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_CRAGKID[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_DRIFTOTTER[] = INCGFX_U32("fusion_assets/roster155/driftotter/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DRIFTOTTER[] = INCGFX_U32("fusion_assets/roster155/driftotter/back.png", ".4bpp.smol");
+static const u16 sFusionPal_DRIFTOTTER[] = {0x0000, 0x1863, 0x24C6, 0x3107, 0x456A, 0x4DCD, 0x5A51, 0x62D6, 0x18EA, 0x2DF2, 0x4297, 0x533C, 0x639F, 0x6BDF, 0x2970, 0x467A};
+static const struct LevelUpMove sFusionLearn_DRIFTOTTER[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_DRIFTOTTER[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_DUALTHANE[] = INCGFX_U32("fusion_assets/roster155/dualthane/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DUALTHANE[] = INCGFX_U32("fusion_assets/roster155/dualthane/back.png", ".4bpp.smol");
+static const u16 sFusionPal_DUALTHANE[] = {0x0000, 0x1886, 0x737B, 0x11FE, 0x7666, 0x45CE, 0x0C94, 0x5E95, 0x1EFE, 0x7F70, 0x4925, 0x290A, 0x29D6, 0x111A, 0x0C43, 0x433D};
+static const struct LevelUpMove sFusionLearn_DUALTHANE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_EMBER),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(16, MOVE_FLAME_BURST),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(38, MOVE_FLAMETHROWER),
+    LEVEL_UP_MOVE(46, MOVE_SURF),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_DUALTHANE[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_DUNERIB[] = INCGFX_U32("fusion_assets/roster155/dunerib/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DUNERIB[] = INCGFX_U32("fusion_assets/roster155/dunerib/back.png", ".4bpp.smol");
+static const u16 sFusionPal_DUNERIB[] = {0x0000, 0x10A7, 0x190B, 0x2191, 0x2A37, 0x267B, 0x32FE, 0x473F, 0x579F, 0x67DF, 0x35F8, 0x4ADD, 0x1D2D, 0x3575, 0x2651, 0x36F7};
+static const struct LevelUpMove sFusionLearn_DUNERIB[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ACID),
+    LEVEL_UP_MOVE(16, MOVE_MUD_BOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(38, MOVE_EARTH_POWER),
+    LEVEL_UP_MOVE(46, MOVE_SLUDGE_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_DUNERIB[] = {MOVE_AGILITY, MOVE_BULLDOZE, MOVE_MUD_BOMB, MOVE_POISON_FANG, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_DUNESLITH[] = INCGFX_U32("fusion_assets/roster155/duneslith/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DUNESLITH[] = INCGFX_U32("fusion_assets/roster155/duneslith/back.png", ".4bpp.smol");
+static const u16 sFusionPal_DUNESLITH[] = {0x0000, 0x0423, 0x4F5F, 0x1D12, 0x3259, 0x73DE, 0x3ABC, 0x10AA, 0x29D5, 0x5B9F, 0x2D8D, 0x4A74, 0x135D, 0x0401, 0x1110, 0x5F1A};
+static const struct LevelUpMove sFusionLearn_DUNESLITH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_TWISTER),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DRAGON_TAIL),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_DRAGON_CLAW),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_DUNESLITH[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_DRAGON_BREATH, MOVE_DRAGON_TAIL, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_DUSKCHICK[] = INCGFX_U32("fusion_assets/roster155/duskchick/front.png", ".4bpp.smol");
+static const u32 sFusionBack_DUSKCHICK[] = INCGFX_U32("fusion_assets/roster155/duskchick/back.png", ".4bpp.smol");
+static const u16 sFusionPal_DUSKCHICK[] = {0x0000, 0x0823, 0x679F, 0x297A, 0x2D2C, 0x4E75, 0x18AF, 0x39D2, 0x1487, 0x631A, 0x0401, 0x73DE, 0x4EBA, 0x2115, 0x31BC, 0x24EA};
+static const struct LevelUpMove sFusionLearn_DUSKCHICK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_BITE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_PECK),
+    LEVEL_UP_MOVE(16, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(46, MOVE_DRILL_PECK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_DUSKCHICK[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_ECHORYN[] = INCGFX_U32("fusion_assets/roster155/echoryn/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ECHORYN[] = INCGFX_U32("fusion_assets/roster155/echoryn/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ECHORYN[] = {0x0000, 0x18A6, 0x77DE, 0x2237, 0x4E85, 0x479E, 0x56D8, 0x39AE, 0x1570, 0x271D, 0x675C, 0x6F55, 0x4234, 0x2D29, 0x1063, 0x3ADA};
+static const struct LevelUpMove sFusionLearn_ECHORYN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_GUST),
+    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE(38, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE(46, MOVE_AIR_SLASH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ECHORYN[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_ECHOVANE[] = INCGFX_U32("fusion_assets/roster155/echovane/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ECHOVANE[] = INCGFX_U32("fusion_assets/roster155/echovane/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ECHOVANE[] = {0x0000, 0x1043, 0x6ADB, 0x55AB, 0x30EB, 0x6271, 0x4B1F, 0x77BD, 0x3D50, 0x59F7, 0x0801, 0x24A7, 0x4212, 0x3E9D, 0x390E, 0x5E0E};
+static const struct LevelUpMove sFusionLearn_ECHOVANE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_BITE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_PECK),
+    LEVEL_UP_MOVE(16, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(46, MOVE_DRILL_PECK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ECHOVANE[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_ENTROVAR[] = INCGFX_U32("fusion_assets/roster155/entrovar/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ENTROVAR[] = INCGFX_U32("fusion_assets/roster155/entrovar/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ENTROVAR[] = {0x0000, 0x1868, 0x6F5A, 0x143A, 0x6CFA, 0x45AF, 0x39DB, 0x5E95, 0x3C8D, 0x1030, 0x1443, 0x2CE8, 0x75BD, 0x20FB, 0x54B4, 0x2911};
+static const struct LevelUpMove sFusionLearn_ENTROVAR[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_BITE),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_TWISTER),
+    LEVEL_UP_MOVE(16, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DRAGON_TAIL),
+    LEVEL_UP_MOVE(38, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(46, MOVE_DRAGON_CLAW),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ENTROVAR[] = {MOVE_AGILITY, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_DRAGON_BREATH, MOVE_DRAGON_TAIL, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FERNODON[] = INCGFX_U32("fusion_assets/roster155/fernodon/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FERNODON[] = INCGFX_U32("fusion_assets/roster155/fernodon/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FERNODON[] = {0x0000, 0x0843, 0x2E1D, 0x73DE, 0x1AF7, 0x1D33, 0x471F, 0x4E95, 0x35CE, 0x579F, 0x10C8, 0x0001, 0x1672, 0x25D9, 0x6739, 0x156C};
+static const struct LevelUpMove sFusionLearn_FERNODON[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_VINE_WHIP),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_RAZOR_LEAF),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_SEED_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FERNODON[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_MEGA_DRAIN, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FERROSTAG[] = INCGFX_U32("fusion_assets/roster155/ferrostag/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FERROSTAG[] = INCGFX_U32("fusion_assets/roster155/ferrostag/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FERROSTAG[] = {0x0000, 0x0842, 0x6FBE, 0x496A, 0x271F, 0x28C6, 0x5254, 0x62F9, 0x0000, 0x21D5, 0x4B7E, 0x41F1, 0x2D4C, 0x14A6, 0x3A9A, 0x3D08};
+static const struct LevelUpMove sFusionLearn_FERROSTAG[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(38, MOVE_X_SCISSOR),
+    LEVEL_UP_MOVE(46, MOVE_IRON_HEAD),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FERROSTAG[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BUG_BITE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SIGNAL_BEAM, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FLEECELYN[] = INCGFX_U32("fusion_assets/roster155/fleecelyn/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FLEECELYN[] = INCGFX_U32("fusion_assets/roster155/fleecelyn/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FLEECELYN[] = {0x0000, 0x14A6, 0x290B, 0x3DB1, 0x5257, 0x5EBB, 0x671E, 0x6B7F, 0x6FBF, 0x73DF, 0x4EFA, 0x4298, 0x373D, 0x4F9F, 0x45CF, 0x5254};
+static const struct LevelUpMove sFusionLearn_FLEECELYN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_SWIFT),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_ROUND),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(38, MOVE_HYPER_VOICE),
+    LEVEL_UP_MOVE(46, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FLEECELYN[] = {MOVE_AGILITY, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FLICKERLET[] = INCGFX_U32("fusion_assets/roster155/flickerlet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FLICKERLET[] = INCGFX_U32("fusion_assets/roster155/flickerlet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FLICKERLET[] = {0x0000, 0x1485, 0x1CE7, 0x258C, 0x25EF, 0x2A93, 0x3717, 0x539A, 0x5FBC, 0x67DF, 0x19D3, 0x1E79, 0x26BD, 0x2B5F, 0x37BF, 0x5FDF};
+static const struct LevelUpMove sFusionLearn_FLICKERLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_SIGNAL_BEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_BUG_BUZZ),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FLICKERLET[] = {MOVE_AGILITY, MOVE_BUG_BITE, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SIGNAL_BEAM, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FLOEPUFF[] = INCGFX_U32("fusion_assets/roster155/floepuff/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FLOEPUFF[] = INCGFX_U32("fusion_assets/roster155/floepuff/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FLOEPUFF[] = {0x0000, 0x1021, 0x73DF, 0x7ECE, 0x3D07, 0x41BE, 0x633B, 0x4E31, 0x2917, 0x59A6, 0x24A5, 0x5AB6, 0x0800, 0x3D8C, 0x726A, 0x6F7C};
+static const struct LevelUpMove sFusionLearn_FLOEPUFF[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FLOEPUFF[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FLUFFLET[] = INCGFX_U32("fusion_assets/roster155/flufflet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FLUFFLET[] = INCGFX_U32("fusion_assets/roster155/flufflet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FLUFFLET[] = {0x0000, 0x1C85, 0x73DF, 0x59F2, 0x76B9, 0x335F, 0x2991, 0x2D09, 0x4A55, 0x1442, 0x673E, 0x6697, 0x458E, 0x733D, 0x4B9F, 0x269C};
+static const struct LevelUpMove sFusionLearn_FLUFFLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_SWIFT),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_VACUUM_WAVE),
+    LEVEL_UP_MOVE(16, MOVE_ROUND),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_AURA_SPHERE),
+    LEVEL_UP_MOVE(38, MOVE_HYPER_VOICE),
+    LEVEL_UP_MOVE(46, MOVE_FOCUS_BLAST),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FLUFFLET[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_FULGHEIST[] = INCGFX_U32("fusion_assets/roster155/fulgheist/front.png", ".4bpp.smol");
+static const u32 sFusionBack_FULGHEIST[] = INCGFX_U32("fusion_assets/roster155/fulgheist/back.png", ".4bpp.smol");
+static const u16 sFusionPal_FULGHEIST[] = {0x0000, 0x1845, 0x1B7F, 0x77D3, 0x510F, 0x0401, 0x77BE, 0x2487, 0x0E9B, 0x5273, 0x33DF, 0x40CC, 0x1590, 0x39AE, 0x0C23, 0x6739};
+static const struct LevelUpMove sFusionLearn_FULGHEIST[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_HEX),
+    LEVEL_UP_MOVE(38, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE(46, MOVE_SHADOW_BALL),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_FULGHEIST[] = {MOVE_AGILITY, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GALECREST[] = INCGFX_U32("fusion_assets/roster155/galecrest/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GALECREST[] = INCGFX_U32("fusion_assets/roster155/galecrest/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GALECREST[] = {0x0000, 0x1C63, 0x67BF, 0x7A47, 0x0E7B, 0x3DAF, 0x4507, 0x4299, 0x7ACD, 0x1B1E, 0x7185, 0x5DCC, 0x5E94, 0x34C5, 0x531D, 0x6B38};
+static const struct LevelUpMove sFusionLearn_GALECREST[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_PECK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_DRILL_PECK),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GALECREST[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GEMSTING[] = INCGFX_U32("fusion_assets/roster155/gemsting/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GEMSTING[] = INCGFX_U32("fusion_assets/roster155/gemsting/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GEMSTING[] = {0x0000, 0x1443, 0x7F9E, 0x48F0, 0x07BE, 0x79FC, 0x30AA, 0x5674, 0x64D4, 0x7E9E, 0x0C01, 0x0E55, 0x3DCE, 0x5554, 0x6B39, 0x7158};
+static const struct LevelUpMove sFusionLearn_GEMSTING[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_POISON_STING),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_POISON_FANG),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_POISON_JAB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GEMSTING[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POISON_FANG, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GLACIROX[] = INCGFX_U32("fusion_assets/roster155/glacirox/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GLACIROX[] = INCGFX_U32("fusion_assets/roster155/glacirox/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GLACIROX[] = {0x0000, 0x1864, 0x24C7, 0x2D2A, 0x398E, 0x4634, 0x56D7, 0x5F3B, 0x6B9E, 0x7FBD, 0x7B37, 0x7AF1, 0x6E4A, 0x5585, 0x7F6C, 0x7FFF};
+static const struct LevelUpMove sFusionLearn_GLACIROX[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ICE_SHARD),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(16, MOVE_ICE_FANG),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(38, MOVE_ICE_PUNCH),
+    LEVEL_UP_MOVE(46, MOVE_EARTHQUAKE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GLACIROX[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_ICE_FANG, MOVE_ICY_WIND, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GLACISEAL[] = INCGFX_U32("fusion_assets/roster155/glaciseal/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GLACISEAL[] = INCGFX_U32("fusion_assets/roster155/glaciseal/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GLACISEAL[] = {0x0000, 0x1441, 0x73DF, 0x7F11, 0x38E5, 0x6319, 0x69E6, 0x7FB8, 0x4E0F, 0x0800, 0x7AAC, 0x7FFC, 0x24A3, 0x7F74, 0x3D8A, 0x5A93};
+static const struct LevelUpMove sFusionLearn_GLACISEAL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_POWDER_SNOW),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ICY_WIND),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_ICE_BEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GLACISEAL[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_ICE_FANG, MOVE_ICY_WIND, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GLIMPEBBLE[] = INCGFX_U32("fusion_assets/roster155/glimpebble/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GLIMPEBBLE[] = INCGFX_U32("fusion_assets/roster155/glimpebble/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GLIMPEBBLE[] = {0x0000, 0x0C23, 0x677F, 0x3970, 0x4A78, 0x73F4, 0x7E1A, 0x2889, 0x41F4, 0x7175, 0x44CD, 0x77DE, 0x7EDE, 0x0401, 0x312D, 0x5F3D};
+static const struct LevelUpMove sFusionLearn_GLIMPEBBLE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_DISARMING_VOICE),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_PLAY_ROUGH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GLIMPEBBLE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GORGONUB[] = INCGFX_U32("fusion_assets/roster155/gorgonub/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GORGONUB[] = INCGFX_U32("fusion_assets/roster155/gorgonub/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GORGONUB[] = {0x0000, 0x0843, 0x3E9C, 0x2D6E, 0x77BD, 0x29D5, 0x1CE9, 0x6318, 0x4631, 0x0001, 0x433F, 0x252C, 0x10A6, 0x5FBF, 0x3639, 0x56B5};
+static const struct LevelUpMove sFusionLearn_GORGONUB[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_BITE),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_CRUNCH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GORGONUB[] = {MOVE_AGILITY, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GRAVARYN[] = INCGFX_U32("fusion_assets/roster155/gravaryn/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GRAVARYN[] = INCGFX_U32("fusion_assets/roster155/gravaryn/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GRAVARYN[] = {0x0000, 0x20A5, 0x6BBD, 0x7F8A, 0x2A16, 0x60EA, 0x5A72, 0x4B3C, 0x3DB0, 0x61C8, 0x2570, 0x75D1, 0x7311, 0x390A, 0x6319, 0x3E98};
+static const struct LevelUpMove sFusionLearn_GRAVARYN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_TWISTER),
+    LEVEL_UP_MOVE(16, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DRAGON_TAIL),
+    LEVEL_UP_MOVE(38, MOVE_IRON_HEAD),
+    LEVEL_UP_MOVE(46, MOVE_DRAGON_CLAW),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GRAVARYN[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLET_PUNCH, MOVE_DRAGON_BREATH, MOVE_DRAGON_TAIL, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_GUSTAVORE[] = INCGFX_U32("fusion_assets/roster155/gustavore/front.png", ".4bpp.smol");
+static const u32 sFusionBack_GUSTAVORE[] = INCGFX_U32("fusion_assets/roster155/gustavore/back.png", ".4bpp.smol");
+static const u16 sFusionPal_GUSTAVORE[] = {0x0000, 0x1087, 0x67BF, 0x34DD, 0x3371, 0x5A7F, 0x1A7B, 0x1D4C, 0x1C73, 0x3E77, 0x1566, 0x4B3C, 0x29B3, 0x0883, 0x49BE, 0x1E6A};
+static const struct LevelUpMove sFusionLearn_GUSTAVORE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_POISON_STING),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_POISON_FANG),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_POISON_JAB),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_GUSTAVORE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POISON_FANG, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_HITMONORRIS[] = INCGFX_U32("fusion_assets/roster155/hitmonorris/front.png", ".4bpp.smol");
+static const u32 sFusionBack_HITMONORRIS[] = INCGFX_U32("fusion_assets/roster155/hitmonorris/back.png", ".4bpp.smol");
+static const u16 sFusionPal_HITMONORRIS[] = {0x0000, 0x0843, 0x577F, 0x1D9B, 0x10CF, 0x4632, 0x3A9B, 0x739C, 0x10C8, 0x5EF7, 0x0001, 0x296D, 0x1936, 0x1EDA, 0x2214, 0x14F2};
+static const struct LevelUpMove sFusionLearn_HITMONORRIS[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_BRICK_BREAK),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_HITMONORRIS[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_INKWISP[] = INCGFX_U32("fusion_assets/roster155/inkwisp/front.png", ".4bpp.smol");
+static const u32 sFusionBack_INKWISP[] = INCGFX_U32("fusion_assets/roster155/inkwisp/back.png", ".4bpp.smol");
+static const u16 sFusionPal_INKWISP[] = {0x0000, 0x1C84, 0x7FBC, 0x79EB, 0x61DF, 0x7EF0, 0x45AD, 0x5E50, 0x59AA, 0x7B37, 0x4D30, 0x3508, 0x6E3B, 0x7EAD, 0x1422, 0x7234};
+static const struct LevelUpMove sFusionLearn_INKWISP[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_HEX),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_SHADOW_BALL),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_INKWISP[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_JELLUME[] = INCGFX_U32("fusion_assets/roster155/jellume/front.png", ".4bpp.smol");
+static const u32 sFusionBack_JELLUME[] = INCGFX_U32("fusion_assets/roster155/jellume/back.png", ".4bpp.smol");
+static const u16 sFusionPal_JELLUME[] = {0x0000, 0x1442, 0x637F, 0x76B7, 0x3D8D, 0x629C, 0x77DE, 0x71D4, 0x48EA, 0x7B3C, 0x3DDF, 0x20B5, 0x52FF, 0x5655, 0x24C7, 0x0C00};
+static const struct LevelUpMove sFusionLearn_JELLUME[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ACID),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_SLUDGE_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_JELLUME[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_POISON_FANG, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_VENOSHOCK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_KICKLET[] = INCGFX_U32("fusion_assets/roster155/kicklet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_KICKLET[] = INCGFX_U32("fusion_assets/roster155/kicklet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_KICKLET[] = {0x0000, 0x0843, 0x537F, 0x265D, 0x1D36, 0x39F0, 0x252A, 0x5AD6, 0x73BD, 0x0001, 0x1DB8, 0x14EF, 0x36BD, 0x6B5A, 0x0CA8, 0x3656};
+static const struct LevelUpMove sFusionLearn_KICKLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_BRICK_BREAK),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_KICKLET[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_LAMBELLE[] = INCGFX_U32("fusion_assets/roster155/lambelle/front.png", ".4bpp.smol");
+static const u32 sFusionBack_LAMBELLE[] = INCGFX_U32("fusion_assets/roster155/lambelle/back.png", ".4bpp.smol");
+static const u16 sFusionPal_LAMBELLE[] = {0x0000, 0x14A6, 0x290B, 0x3DB1, 0x5257, 0x5EBB, 0x671E, 0x6B7F, 0x6FBF, 0x73DF, 0x4EFA, 0x4298, 0x373D, 0x4F9F, 0x45CF, 0x5254};
+static const struct LevelUpMove sFusionLearn_LAMBELLE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_SWIFT),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_ROUND),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(38, MOVE_HYPER_VOICE),
+    LEVEL_UP_MOVE(46, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_LAMBELLE[] = {MOVE_AGILITY, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_LUMIFLY[] = INCGFX_U32("fusion_assets/roster155/lumifly/front.png", ".4bpp.smol");
+static const u32 sFusionBack_LUMIFLY[] = INCGFX_U32("fusion_assets/roster155/lumifly/back.png", ".4bpp.smol");
+static const u16 sFusionPal_LUMIFLY[] = {0x0000, 0x1485, 0x1CE7, 0x258C, 0x25EF, 0x2A93, 0x3717, 0x539A, 0x5FBC, 0x67DF, 0x19D3, 0x1E79, 0x26BD, 0x2B5F, 0x37BF, 0x5FDF};
+static const struct LevelUpMove sFusionLearn_LUMIFLY[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_SIGNAL_BEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_BUG_BUZZ),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_LUMIFLY[] = {MOVE_AGILITY, MOVE_BUG_BITE, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SIGNAL_BEAM, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_LURKLUME[] = INCGFX_U32("fusion_assets/roster155/lurklume/front.png", ".4bpp.smol");
+static const u32 sFusionBack_LURKLUME[] = INCGFX_U32("fusion_assets/roster155/lurklume/back.png", ".4bpp.smol");
+static const u16 sFusionPal_LURKLUME[] = {0x0000, 0x1863, 0x2484, 0x34C6, 0x4508, 0x516A, 0x61EB, 0x4184, 0x5E44, 0x6F27, 0x7BB1, 0x7FFD, 0x49F0, 0x633B, 0x6B9D, 0x2B3F};
+static const struct LevelUpMove sFusionLearn_LURKLUME[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SNARL),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_DARK_PULSE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_LURKLUME[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_ASSURANCE, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SNARL, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MANTLET[] = INCGFX_U32("fusion_assets/roster155/mantlet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MANTLET[] = INCGFX_U32("fusion_assets/roster155/mantlet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MANTLET[] = {0x0000, 0x1041, 0x6FDF, 0x6608, 0x7B0F, 0x423F, 0x316A, 0x635C, 0x7FB5, 0x4A30, 0x186A, 0x6E6A, 0x28C4, 0x55A6, 0x5ED6, 0x2D38};
+static const struct LevelUpMove sFusionLearn_MANTLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MANTLET[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MEADOWMUNCH[] = INCGFX_U32("fusion_assets/roster155/meadowmunch/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MEADOWMUNCH[] = INCGFX_U32("fusion_assets/roster155/meadowmunch/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MEADOWMUNCH[] = {0x0000, 0x0C65, 0x14CA, 0x192F, 0x1D74, 0x2619, 0x36BC, 0x4B1E, 0x5B9F, 0x6BDF, 0x2553, 0x3E5A, 0x52FE, 0x29B0, 0x3257, 0x63BF};
+static const struct LevelUpMove sFusionLearn_MEADOWMUNCH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MEADOWMUNCH[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO[] = INCGFX_U32("fusion_assets/roster155/mimiko/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO[] = INCGFX_U32("fusion_assets/roster155/mimiko/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO[] = {0x0000, 0x1065, 0x14CB, 0x1111, 0x1577, 0x1DFB, 0x2A9D, 0x433E, 0x5B9F, 0x6BDF, 0x1D11, 0x29BB, 0x3E5E, 0x4ADF, 0x337F, 0x73DF};
+static const struct LevelUpMove sFusionLearn_MIMIKO[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_SWIFT),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_VACUUM_WAVE),
+    LEVEL_UP_MOVE(16, MOVE_ROUND),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_AURA_SPHERE),
+    LEVEL_UP_MOVE(38, MOVE_HYPER_VOICE),
+    LEVEL_UP_MOVE(46, MOVE_FOCUS_BLAST),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_BUG[] = INCGFX_U32("fusion_assets/roster155/mimiko_bug/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_BUG[] = INCGFX_U32("fusion_assets/roster155/mimiko_bug/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_BUG[] = {0x0000, 0x14C4, 0x1D46, 0x25C9, 0x2E6D, 0x3734, 0x4777, 0x5BBC, 0x1170, 0x1637, 0x1EDD, 0x2B5F, 0x63BF, 0x3ABB, 0x363D, 0x1D32};
+static const struct LevelUpMove sFusionLearn_MIMIKO_BUG[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_X_SCISSOR),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_BUG[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BUG_BITE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SIGNAL_BEAM, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_DARK[] = INCGFX_U32("fusion_assets/roster155/mimiko_dark/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_DARK[] = INCGFX_U32("fusion_assets/roster155/mimiko_dark/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_DARK[] = {0x0000, 0x1864, 0x20A7, 0x28EA, 0x312D, 0x24AE, 0x28D4, 0x3519, 0x41DD, 0x29D4, 0x3A99, 0x577E, 0x6BDF, 0x361B, 0x467D, 0x22DF};
+static const struct LevelUpMove sFusionLearn_MIMIKO_DARK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_BITE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_DARK[] = {MOVE_AGILITY, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_DRAGON[] = INCGFX_U32("fusion_assets/roster155/mimiko_dragon/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_DRAGON[] = INCGFX_U32("fusion_assets/roster155/mimiko_dragon/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_DRAGON[] = {0x0000, 0x1085, 0x14AA, 0x1D11, 0x2555, 0x31FB, 0x2965, 0x3E48, 0x530D, 0x6395, 0x5BBB, 0x2E9A, 0x3F3F, 0x63BF, 0x6BDF, 0x3A1B};
+static const struct LevelUpMove sFusionLearn_MIMIKO_DRAGON[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_TWISTER),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_DRAGON_TAIL),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_DRAGON_CLAW),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_DRAGON[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_DRAGON_BREATH, MOVE_DRAGON_TAIL, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_ELECTRIC[] = INCGFX_U32("fusion_assets/roster155/mimiko_electric/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_ELECTRIC[] = INCGFX_U32("fusion_assets/roster155/mimiko_electric/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_ELECTRIC[] = {0x0000, 0x1064, 0x18C9, 0x1D0B, 0x256F, 0x2A15, 0x167B, 0x131E, 0x1F7F, 0x37BF, 0x63BF, 0x6BDF, 0x1D34, 0x29FC, 0x369E, 0x433E};
+static const struct LevelUpMove sFusionLearn_MIMIKO_ELECTRIC[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_ELECTRIC[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_FAIRY[] = INCGFX_U32("fusion_assets/roster155/mimiko_fairy/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_FAIRY[] = INCGFX_U32("fusion_assets/roster155/mimiko_fairy/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_FAIRY[] = {0x0000, 0x20A7, 0x390C, 0x4D92, 0x6237, 0x6E9C, 0x731F, 0x5A3D, 0x495B, 0x5F9F, 0x6FDF, 0x5279, 0x530D, 0x6395, 0x73FB, 0x3B7E};
+static const struct LevelUpMove sFusionLearn_MIMIKO_FAIRY[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_FAIRY[] = {MOVE_AGILITY, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_FIGHTING[] = INCGFX_U32("fusion_assets/roster155/mimiko_fighting/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_FIGHTING[] = INCGFX_U32("fusion_assets/roster155/mimiko_fighting/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_FIGHTING[] = {0x0000, 0x1065, 0x14AB, 0x18F0, 0x2156, 0x25BB, 0x321D, 0x2171, 0x3259, 0x473E, 0x579F, 0x6BDF, 0x3E5B, 0x4ADF, 0x1E9B, 0x2F5F};
+static const struct LevelUpMove sFusionLearn_MIMIKO_FIGHTING[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_BRICK_BREAK),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_FIGHTING[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_FIRE[] = INCGFX_U32("fusion_assets/roster155/mimiko_fire/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_FIRE[] = INCGFX_U32("fusion_assets/roster155/mimiko_fire/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_FIRE[] = {0x0000, 0x1065, 0x14AB, 0x18D1, 0x1D36, 0x1D5C, 0x15FE, 0x1ABF, 0x279F, 0x5B9F, 0x6BDF, 0x1D0F, 0x2573, 0x3946, 0x5E6A, 0x3A3F};
+static const struct LevelUpMove sFusionLearn_MIMIKO_FIRE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_EMBER),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_FIRE_FANG),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_FIRE_PUNCH),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_FIRE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_FLYING[] = INCGFX_U32("fusion_assets/roster155/mimiko_flying/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_FLYING[] = INCGFX_U32("fusion_assets/roster155/mimiko_flying/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_FLYING[] = {0x0000, 0x20A3, 0x3CE5, 0x5967, 0x69EA, 0x728D, 0x7731, 0x7BB6, 0x6BBE, 0x6FDF, 0x46DC, 0x3A5D, 0x1D53, 0x271F, 0x4B3D, 0x498D};
+static const struct LevelUpMove sFusionLearn_MIMIKO_FLYING[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_PECK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_DRILL_PECK),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_FLYING[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_GHOST[] = INCGFX_U32("fusion_assets/roster155/mimiko_ghost/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_GHOST[] = INCGFX_U32("fusion_assets/roster155/mimiko_ghost/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_GHOST[] = {0x0000, 0x2085, 0x30A8, 0x452C, 0x5970, 0x65F4, 0x76B9, 0x7B5C, 0x7FBE, 0x6BDF, 0x571D, 0x463B, 0x62DD, 0x4133, 0x5597, 0x6E9E};
+static const struct LevelUpMove sFusionLearn_MIMIKO_GHOST[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_HEX),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_GHOST[] = {MOVE_AGILITY, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_GRASS[] = INCGFX_U32("fusion_assets/roster155/mimiko_grass/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_GRASS[] = INCGFX_U32("fusion_assets/roster155/mimiko_grass/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_GRASS[] = {0x0000, 0x10A4, 0x1127, 0x1569, 0x1A0D, 0x22B1, 0x2735, 0x379A, 0x4FBC, 0x1D4E, 0x3679, 0x4F5E, 0x67BF, 0x29FB, 0x46BD, 0x1D33};
+static const struct LevelUpMove sFusionLearn_MIMIKO_GRASS[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ABSORB),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_GRASS[] = {MOVE_AGILITY, MOVE_MEGA_DRAIN, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_GROUND[] = INCGFX_U32("fusion_assets/roster155/mimiko_ground/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_GROUND[] = INCGFX_U32("fusion_assets/roster155/mimiko_ground/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_GROUND[] = {0x0000, 0x1086, 0x14EC, 0x1950, 0x21D5, 0x2A39, 0x329D, 0x431F, 0x577F, 0x6BDF, 0x14F1, 0x2178, 0x2E3C, 0x25D4, 0x2E9B, 0x36BD};
+static const struct LevelUpMove sFusionLearn_MIMIKO_GROUND[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_GROUND[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_ICE[] = INCGFX_U32("fusion_assets/roster155/mimiko_ice/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_ICE[] = INCGFX_U32("fusion_assets/roster155/mimiko_ice/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_ICE[] = {0x0000, 0x1C84, 0x3128, 0x49AC, 0x5A31, 0x6AF6, 0x735B, 0x77BE, 0x73DF, 0x3945, 0x5608, 0x6EED, 0x7B94, 0x3510, 0x4DF9, 0x5EBC};
+static const struct LevelUpMove sFusionLearn_MIMIKO_ICE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ICE_SHARD),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_ICE_FANG),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_ICE_PUNCH),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_ICE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_ICE_FANG, MOVE_ICY_WIND, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_NORMAL[] = INCGFX_U32("fusion_assets/roster155/mimiko_normal/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_NORMAL[] = INCGFX_U32("fusion_assets/roster155/mimiko_normal/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_NORMAL[] = {0x0000, 0x1064, 0x18C9, 0x1D0D, 0x2571, 0x1DB6, 0x263A, 0x32BD, 0x4B5F, 0x5F9F, 0x6BBF, 0x1D13, 0x2DDB, 0x3A7E, 0x1E9B, 0x3F9F};
+static const struct LevelUpMove sFusionLearn_MIMIKO_NORMAL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_NORMAL[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_POISON[] = INCGFX_U32("fusion_assets/roster155/mimiko_poison/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_POISON[] = INCGFX_U32("fusion_assets/roster155/mimiko_poison/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_POISON[] = {0x0000, 0x1464, 0x28A8, 0x34CB, 0x410F, 0x5153, 0x59F8, 0x66DD, 0x158C, 0x1AB4, 0x235A, 0x2FBC, 0x43FE, 0x5B7F, 0x6BDF, 0x3A3C};
+static const struct LevelUpMove sFusionLearn_MIMIKO_POISON[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ACID),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SLUDGE_BOMB),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_POISON[] = {MOVE_AGILITY, MOVE_POISON_FANG, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_PSYCHIC[] = INCGFX_U32("fusion_assets/roster155/mimiko_psychic/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_PSYCHIC[] = INCGFX_U32("fusion_assets/roster155/mimiko_psychic/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_PSYCHIC[] = {0x0000, 0x1C85, 0x30E9, 0x454D, 0x59B1, 0x6635, 0x72DB, 0x7B9E, 0x5978, 0x6A7D, 0x7237, 0x273F, 0x1EBD, 0x67BF, 0x4AFD, 0x363D};
+static const struct LevelUpMove sFusionLearn_MIMIKO_PSYCHIC[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_PSYCHIC[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_ROCK[] = INCGFX_U32("fusion_assets/roster155/mimiko_rock/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_ROCK[] = INCGFX_U32("fusion_assets/roster155/mimiko_rock/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_ROCK[] = {0x0000, 0x1065, 0x18A9, 0x1CEE, 0x2533, 0x2DD6, 0x2D4B, 0x41F0, 0x52B6, 0x1D91, 0x2637, 0x2EBD, 0x435F, 0x5B9F, 0x6BBF, 0x361B};
+static const struct LevelUpMove sFusionLearn_MIMIKO_ROCK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_ROCK[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_STEEL[] = INCGFX_U32("fusion_assets/roster155/mimiko_steel/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_STEEL[] = INCGFX_U32("fusion_assets/roster155/mimiko_steel/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_STEEL[] = {0x0000, 0x1C84, 0x2D07, 0x3D8A, 0x562F, 0x66F5, 0x6F59, 0x1D4F, 0x2217, 0x2EBD, 0x435F, 0x5F9F, 0x6FDF, 0x2112, 0x3619, 0x4ABE};
+static const struct LevelUpMove sFusionLearn_MIMIKO_STEEL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_IRON_HEAD),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_STEEL[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIMIKO_WATER[] = INCGFX_U32("fusion_assets/roster155/mimiko_water/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIMIKO_WATER[] = INCGFX_U32("fusion_assets/roster155/mimiko_water/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIMIKO_WATER[] = {0x0000, 0x1883, 0x30E5, 0x4567, 0x55C9, 0x624A, 0x5246, 0x66EA, 0x7370, 0x77D6, 0x6BBF, 0x4B1D, 0x321A, 0x4AFE, 0x1E7B, 0x337F};
+static const struct LevelUpMove sFusionLearn_MIMIKO_WATER[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIMIKO_WATER[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MIRRATH[] = INCGFX_U32("fusion_assets/roster155/mirrath/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MIRRATH[] = INCGFX_U32("fusion_assets/roster155/mirrath/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MIRRATH[] = {0x0000, 0x1066, 0x7BBD, 0x722D, 0x3699, 0x5EF7, 0x31B0, 0x737A, 0x76B2, 0x4654, 0x354A, 0x7B16, 0x5B5C, 0x25F5, 0x55EE, 0x46DA};
+static const struct LevelUpMove sFusionLearn_MIRRATH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MIRRATH[] = {MOVE_AGILITY, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MUDPUP[] = INCGFX_U32("fusion_assets/roster155/mudpup/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MUDPUP[] = INCGFX_U32("fusion_assets/roster155/mudpup/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MUDPUP[] = {0x0000, 0x1085, 0x18EA, 0x1D2D, 0x2991, 0x31F5, 0x4299, 0x4AFD, 0x575F, 0x63BF, 0x2972, 0x39F7, 0x467B, 0x254E, 0x252B, 0x67BF};
+static const struct LevelUpMove sFusionLearn_MUDPUP[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MUDPUP[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_MYCOVOID[] = INCGFX_U32("fusion_assets/roster155/mycovoid/front.png", ".4bpp.smol");
+static const u32 sFusionBack_MYCOVOID[] = INCGFX_U32("fusion_assets/roster155/mycovoid/back.png", ".4bpp.smol");
+static const u16 sFusionPal_MYCOVOID[] = {0x0000, 0x1443, 0x42BE, 0x4150, 0x6EFA, 0x5767, 0x2CC8, 0x6BCF, 0x4606, 0x73BD, 0x4F7F, 0x55B2, 0x0801, 0x3DF6, 0x5E75, 0x390D};
+static const struct LevelUpMove sFusionLearn_MYCOVOID[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ABSORB),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(16, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_HEX),
+    LEVEL_UP_MOVE(38, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(46, MOVE_SHADOW_BALL),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_MYCOVOID[] = {MOVE_AGILITY, MOVE_HEX, MOVE_MEGA_DRAIN, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIBLET[] = INCGFX_U32("fusion_assets/roster155/niblet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIBLET[] = INCGFX_U32("fusion_assets/roster155/niblet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIBLET[] = {0x0000, 0x0C65, 0x14CA, 0x192F, 0x1D74, 0x2619, 0x36BC, 0x4B1E, 0x5B9F, 0x6BDF, 0x2553, 0x3E5A, 0x52FE, 0x29B0, 0x3257, 0x63BF};
+static const struct LevelUpMove sFusionLearn_NIBLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIBLET[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIGHFANG[] = INCGFX_U32("fusion_assets/roster155/nighfang/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIGHFANG[] = INCGFX_U32("fusion_assets/roster155/nighfang/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIGHFANG[] = {0x0000, 0x0C64, 0x3E9C, 0x2D6F, 0x73BD, 0x2535, 0x210B, 0x0000, 0x6739, 0x3217, 0x14A7, 0x3DF1, 0x4B3F, 0x25B3, 0x0422, 0x56B5};
+static const struct LevelUpMove sFusionLearn_NIGHFANG[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_BITE),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_CRUNCH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIGHFANG[] = {MOVE_AGILITY, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIMBLO[] = INCGFX_U32("fusion_assets/roster155/nimblo/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIMBLO[] = INCGFX_U32("fusion_assets/roster155/nimblo/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIMBLO[] = {0x0000, 0x20A4, 0x6F3A, 0x49F0, 0x5E95, 0x3149, 0x7BDF, 0x5652, 0x739C, 0x398C, 0x2D07, 0x62D7, 0x1862, 0x6718, 0x24C5, 0x41AD};
+static const struct LevelUpMove sFusionLearn_NIMBLO[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIMBLO[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIMBLO_RAIN[] = INCGFX_U32("fusion_assets/roster155/nimblo_rain/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIMBLO_RAIN[] = INCGFX_U32("fusion_assets/roster155/nimblo_rain/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIMBLO_RAIN[] = {0x0000, 0x1882, 0x7338, 0x79E7, 0x49AA, 0x7F4B, 0x6692, 0x7F23, 0x5D44, 0x4126, 0x7F72, 0x7A8B, 0x7E43, 0x7BB9, 0x560D, 0x34E4};
+static const struct LevelUpMove sFusionLearn_NIMBLO_RAIN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIMBLO_RAIN[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIMBLO_SAND[] = INCGFX_U32("fusion_assets/roster155/nimblo_sand/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIMBLO_SAND[] = INCGFX_U32("fusion_assets/roster155/nimblo_sand/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIMBLO_SAND[] = {0x0000, 0x14A6, 0x6B3B, 0x2D6E, 0x3ADB, 0x5675, 0x210A, 0x473D, 0x56DA, 0x3A56, 0x7FFF, 0x3DF0, 0x1064, 0x577E, 0x31F3, 0x6F9D};
+static const struct LevelUpMove sFusionLearn_NIMBLO_SAND[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIMBLO_SAND[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIMBLO_SNOW[] = INCGFX_U32("fusion_assets/roster155/nimblo_snow/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIMBLO_SNOW[] = INCGFX_U32("fusion_assets/roster155/nimblo_snow/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIMBLO_SNOW[] = {0x0000, 0x1483, 0x7739, 0x79CB, 0x4589, 0x7ED1, 0x5E50, 0x44E4, 0x5D46, 0x3D27, 0x7F34, 0x6AB4, 0x7F99, 0x30C3, 0x7E4E, 0x51EC};
+static const struct LevelUpMove sFusionLearn_NIMBLO_SNOW[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIMBLO_SNOW[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NIMBLO_SUN[] = INCGFX_U32("fusion_assets/roster155/nimblo_sun/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NIMBLO_SUN[] = INCGFX_U32("fusion_assets/roster155/nimblo_sun/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NIMBLO_SUN[] = {0x0000, 0x0886, 0x6B7E, 0x0A5E, 0x23BF, 0x4236, 0x0519, 0x199B, 0x56B9, 0x2571, 0x2EDE, 0x0EFF, 0x477F, 0x097C, 0x0CD2, 0x261C};
+static const struct LevelUpMove sFusionLearn_NIMBLO_SUN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NIMBLO_SUN[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NOCTOVIS[] = INCGFX_U32("fusion_assets/roster155/noctovis/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NOCTOVIS[] = INCGFX_U32("fusion_assets/roster155/noctovis/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NOCTOVIS[] = {0x0000, 0x1444, 0x6FBE, 0x3CF0, 0x73D4, 0x2488, 0x0401, 0x5253, 0x6717, 0x4D74, 0x2D4A, 0x0822, 0x34CD, 0x41EF, 0x52BB, 0x5EF1};
+static const struct LevelUpMove sFusionLearn_NOCTOVIS[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_GUST),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_AIR_SLASH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NOCTOVIS[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_NUTCHIP[] = INCGFX_U32("fusion_assets/roster155/nutchip/front.png", ".4bpp.smol");
+static const u32 sFusionBack_NUTCHIP[] = INCGFX_U32("fusion_assets/roster155/nutchip/back.png", ".4bpp.smol");
+static const u16 sFusionPal_NUTCHIP[] = {0x0000, 0x0C86, 0x10CA, 0x192F, 0x1D73, 0x2219, 0x36BD, 0x4B3E, 0x5B9F, 0x6BDF, 0x1569, 0x160D, 0x1E91, 0x2715, 0x3779, 0x2DF3};
+static const struct LevelUpMove sFusionLearn_NUTCHIP[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_VINE_WHIP),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_RAZOR_LEAF),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_SEED_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_NUTCHIP[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_MEGA_DRAIN, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_OCULYRA[] = INCGFX_U32("fusion_assets/roster155/oculyra/front.png", ".4bpp.smol");
+static const u32 sFusionBack_OCULYRA[] = INCGFX_U32("fusion_assets/roster155/oculyra/back.png", ".4bpp.smol");
+static const u16 sFusionPal_OCULYRA[] = {0x0000, 0x2086, 0x6FBE, 0x7594, 0x2E9B, 0x7A59, 0x45D1, 0x475D, 0x44A8, 0x5E13, 0x56B7, 0x610E, 0x1D4E, 0x3D4C, 0x2A15, 0x771B};
+static const struct LevelUpMove sFusionLearn_OCULYRA[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_OCULYRA[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_OLFACTYR[] = INCGFX_U32("fusion_assets/roster155/olfactyr/front.png", ".4bpp.smol");
+static const u32 sFusionBack_OLFACTYR[] = INCGFX_U32("fusion_assets/roster155/olfactyr/back.png", ".4bpp.smol");
+static const u16 sFusionPal_OLFACTYR[] = {0x0000, 0x2086, 0x533D, 0x7138, 0x35D3, 0x506E, 0x1CB7, 0x6B9D, 0x5698, 0x1043, 0x75DC, 0x292D, 0x4D30, 0x3E59, 0x6C75, 0x38AA};
+static const struct LevelUpMove sFusionLearn_OLFACTYR[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_OLFACTYR[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_ONEIRATH[] = INCGFX_U32("fusion_assets/roster155/oneirath/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ONEIRATH[] = INCGFX_U32("fusion_assets/roster155/oneirath/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ONEIRATH[] = {0x0000, 0x2086, 0x779D, 0x7174, 0x2A58, 0x6A36, 0x5D0F, 0x79F9, 0x535D, 0x396E, 0x55D2, 0x6B19, 0x7ADB, 0x40A9, 0x2043, 0x5296};
+static const struct LevelUpMove sFusionLearn_ONEIRATH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_HEX),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_SHADOW_BALL),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ONEIRATH[] = {MOVE_AGILITY, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_OTTLET[] = INCGFX_U32("fusion_assets/roster155/ottlet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_OTTLET[] = INCGFX_U32("fusion_assets/roster155/ottlet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_OTTLET[] = {0x0000, 0x1863, 0x24C6, 0x3107, 0x456A, 0x4DCD, 0x5A51, 0x62D6, 0x18EA, 0x2DF2, 0x4297, 0x533C, 0x639F, 0x6BDF, 0x2970, 0x467A};
+static const struct LevelUpMove sFusionLearn_OTTLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_AQUA_JET),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_AQUA_TAIL),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_LIQUIDATION),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_OTTLET[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_OWLUME[] = INCGFX_U32("fusion_assets/roster155/owlume/front.png", ".4bpp.smol");
+static const u32 sFusionBack_OWLUME[] = INCGFX_U32("fusion_assets/roster155/owlume/back.png", ".4bpp.smol");
+static const u16 sFusionPal_OWLUME[] = {0x0000, 0x0C23, 0x6BBF, 0x61F7, 0x38ED, 0x4931, 0x4EBB, 0x0401, 0x6B52, 0x2088, 0x3DF1, 0x673B, 0x5696, 0x5594, 0x77DE, 0x290B};
+static const struct LevelUpMove sFusionLearn_OWLUME[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_GUST),
+    LEVEL_UP_MOVE(16, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE(38, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(46, MOVE_AIR_SLASH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_OWLUME[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_PIPRUFF[] = INCGFX_U32("fusion_assets/roster155/pipruff/front.png", ".4bpp.smol");
+static const u32 sFusionBack_PIPRUFF[] = INCGFX_U32("fusion_assets/roster155/pipruff/back.png", ".4bpp.smol");
+static const u16 sFusionPal_PIPRUFF[] = {0x0000, 0x1C63, 0x6BBE, 0x7EA9, 0x129B, 0x4D27, 0x4698, 0x531D, 0x7733, 0x1D1B, 0x15D6, 0x1B3E, 0x6A2B, 0x41CF, 0x38C5, 0x71C5};
+static const struct LevelUpMove sFusionLearn_PIPRUFF[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_PECK),
+    LEVEL_UP_MOVE(16, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_BODY_SLAM),
+    LEVEL_UP_MOVE(46, MOVE_DRILL_PECK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_PIPRUFF[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_PRISMAPH[] = INCGFX_U32("fusion_assets/roster155/prismaph/front.png", ".4bpp.smol");
+static const u32 sFusionBack_PRISMAPH[] = INCGFX_U32("fusion_assets/roster155/prismaph/back.png", ".4bpp.smol");
+static const u16 sFusionPal_PRISMAPH[] = {0x0000, 0x0C22, 0x63FF, 0x5930, 0x7EBE, 0x7FD5, 0x71D4, 0x7B5E, 0x28C8, 0x4242, 0x5ED7, 0x7B2F, 0x41CF, 0x0400, 0x7E59, 0x7BDD};
+static const struct LevelUpMove sFusionLearn_PRISMAPH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_DISARMING_VOICE),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_PLAY_ROUGH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_PRISMAPH[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_RAMMIR[] = INCGFX_U32("fusion_assets/roster155/rammir/front.png", ".4bpp.smol");
+static const u32 sFusionBack_RAMMIR[] = INCGFX_U32("fusion_assets/roster155/rammir/back.png", ".4bpp.smol");
+static const u16 sFusionPal_RAMMIR[] = {0x0000, 0x0823, 0x5F9F, 0x1DBA, 0x28EA, 0x4634, 0x1912, 0x3E9B, 0x73BE, 0x1CA7, 0x0401, 0x13BF, 0x5AF9, 0x35D1, 0x10AD, 0x314D};
+static const struct LevelUpMove sFusionLearn_RAMMIR[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_RAMMIR[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_RESONARCH[] = INCGFX_U32("fusion_assets/roster155/resonarch/front.png", ".4bpp.smol");
+static const u32 sFusionBack_RESONARCH[] = INCGFX_U32("fusion_assets/roster155/resonarch/back.png", ".4bpp.smol");
+static const u16 sFusionPal_RESONARCH[] = {0x0000, 0x10A5, 0x6FBF, 0x273F, 0x39F0, 0x294B, 0x6319, 0x21F3, 0x575E, 0x0842, 0x3AFB, 0x4E95, 0x198E, 0x229A, 0x379F, 0x1CE8};
+static const struct LevelUpMove sFusionLearn_RESONARCH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_SIGNAL_BEAM),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_BUG_BUZZ),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_RESONARCH[] = {MOVE_AGILITY, MOVE_BUG_BITE, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SIGNAL_BEAM, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_RIBBUL[] = INCGFX_U32("fusion_assets/roster155/ribbul/front.png", ".4bpp.smol");
+static const u32 sFusionBack_RIBBUL[] = INCGFX_U32("fusion_assets/roster155/ribbul/back.png", ".4bpp.smol");
+static const u16 sFusionPal_RIBBUL[] = {0x0000, 0x10A7, 0x190B, 0x2191, 0x2A37, 0x267B, 0x32FE, 0x473F, 0x579F, 0x67DF, 0x35F8, 0x4ADD, 0x1D2D, 0x3575, 0x2651, 0x36F7};
+static const struct LevelUpMove sFusionLearn_RIBBUL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ACID),
+    LEVEL_UP_MOVE(16, MOVE_MUD_BOMB),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(38, MOVE_EARTH_POWER),
+    LEVEL_UP_MOVE(46, MOVE_SLUDGE_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_RIBBUL[] = {MOVE_AGILITY, MOVE_BULLDOZE, MOVE_MUD_BOMB, MOVE_POISON_FANG, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_RIVETGRUB[] = INCGFX_U32("fusion_assets/roster155/rivetgrub/front.png", ".4bpp.smol");
+static const u32 sFusionBack_RIVETGRUB[] = INCGFX_U32("fusion_assets/roster155/rivetgrub/back.png", ".4bpp.smol");
+static const u16 sFusionPal_RIVETGRUB[] = {0x0000, 0x0422, 0x6FDF, 0x296D, 0x4AB9, 0x137F, 0x5F5D, 0x14C8, 0x2A1C, 0x3A12, 0x0000, 0x1555, 0x679F, 0x210B, 0x4676, 0x0C65};
+static const struct LevelUpMove sFusionLearn_RIVETGRUB[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_X_SCISSOR),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_RIVETGRUB[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BUG_BITE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SIGNAL_BEAM, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_RIVETIDE[] = INCGFX_U32("fusion_assets/roster155/rivetide/front.png", ".4bpp.smol");
+static const u32 sFusionBack_RIVETIDE[] = INCGFX_U32("fusion_assets/roster155/rivetide/back.png", ".4bpp.smol");
+static const u16 sFusionPal_RIVETIDE[] = {0x0000, 0x1042, 0x73DF, 0x4205, 0x5EF7, 0x354A, 0x570D, 0x3164, 0x673A, 0x45EF, 0x4E88, 0x20C5, 0x0800, 0x6394, 0x739C, 0x5693};
+static const struct LevelUpMove sFusionLearn_RIVETIDE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_METAL_SOUND),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_MIRROR_SHOT),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_FLASH_CANNON),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_RIVETIDE[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_BULLET_PUNCH, MOVE_MIRROR_SHOT, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_RIVFIN[] = INCGFX_U32("fusion_assets/roster155/rivfin/front.png", ".4bpp.smol");
+static const u32 sFusionBack_RIVFIN[] = INCGFX_U32("fusion_assets/roster155/rivfin/back.png", ".4bpp.smol");
+static const u16 sFusionPal_RIVFIN[] = {0x0000, 0x1041, 0x6FDF, 0x4A47, 0x5B73, 0x2D58, 0x56EC, 0x3165, 0x635B, 0x1CA5, 0x3DEE, 0x3E1F, 0x56B3, 0x0800, 0x67B7, 0x4EA9};
+static const struct LevelUpMove sFusionLearn_RIVFIN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_RIVFIN[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_SENSARITH[] = INCGFX_U32("fusion_assets/roster155/sensarith/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SENSARITH[] = INCGFX_U32("fusion_assets/roster155/sensarith/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SENSARITH[] = {0x0000, 0x1CA5, 0x73DE, 0x6E68, 0x4233, 0x7B72, 0x675A, 0x51A5, 0x3A78, 0x3129, 0x5E8F, 0x31B0, 0x4F1B, 0x49CD, 0x770C, 0x56B6};
+static const struct LevelUpMove sFusionLearn_SENSARITH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(16, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(38, MOVE_BRICK_BREAK),
+    LEVEL_UP_MOVE(46, MOVE_ROCK_SLIDE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_SENSARITH[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_SILTANDER[] = INCGFX_U32("fusion_assets/roster155/siltander/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SILTANDER[] = INCGFX_U32("fusion_assets/roster155/siltander/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SILTANDER[] = {0x0000, 0x1085, 0x18EA, 0x1D2D, 0x2991, 0x31F5, 0x4299, 0x4AFD, 0x575F, 0x63BF, 0x2972, 0x39F7, 0x467B, 0x254E, 0x252B, 0x67BF};
+static const struct LevelUpMove sFusionLearn_SILTANDER[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_SILTANDER[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_SOMNIMBUS[] = INCGFX_U32("fusion_assets/roster155/somnimbus/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SOMNIMBUS[] = INCGFX_U32("fusion_assets/roster155/somnimbus/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SOMNIMBUS[] = {0x0000, 0x2085, 0x739F, 0x61D1, 0x333F, 0x72B9, 0x394B, 0x39F5, 0x6656, 0x369C, 0x30C8, 0x479F, 0x49AF, 0x731C, 0x512A, 0x1C43};
+static const struct LevelUpMove sFusionLearn_SOMNIMBUS[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_GUST),
+    LEVEL_UP_MOVE(16, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_AIR_CUTTER),
+    LEVEL_UP_MOVE(38, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_MOVE(46, MOVE_AIR_SLASH),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_SOMNIMBUS[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_SONIBAT[] = INCGFX_U32("fusion_assets/roster155/sonibat/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SONIBAT[] = INCGFX_U32("fusion_assets/roster155/sonibat/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SONIBAT[] = {0x0000, 0x1044, 0x46DF, 0x392F, 0x779D, 0x3A3A, 0x4DB4, 0x28AA, 0x0401, 0x5ED6, 0x539F, 0x2DB8, 0x4571, 0x2CED, 0x0C22, 0x1C87};
+static const struct LevelUpMove sFusionLearn_SONIBAT[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_BITE),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_PECK),
+    LEVEL_UP_MOVE(16, MOVE_ASSURANCE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_WING_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(46, MOVE_DRILL_PECK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_SONIBAT[] = {MOVE_AGILITY, MOVE_AIR_CUTTER, MOVE_ASSURANCE, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SNARL, MOVE_WING_ATTACK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_SPARKFRY[] = INCGFX_U32("fusion_assets/roster155/sparkfry/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SPARKFRY[] = INCGFX_U32("fusion_assets/roster155/sparkfry/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SPARKFRY[] = {0x0000, 0x0821, 0x77F3, 0x5A43, 0x2FBE, 0x67BD, 0x2517, 0x39ED, 0x4ED5, 0x62C6, 0x2105, 0x5B5A, 0x47DF, 0x6B6D, 0x35FF, 0x77DD};
+static const struct LevelUpMove sFusionLearn_SPARKFRY[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_SPARKFRY[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_SPORELET[] = INCGFX_U32("fusion_assets/roster155/sporelet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_SPORELET[] = INCGFX_U32("fusion_assets/roster155/sporelet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_SPORELET[] = {0x0000, 0x1043, 0x733C, 0x4994, 0x535F, 0x28CA, 0x5E56, 0x6FF2, 0x0801, 0x4ACA, 0x3A37, 0x4E18, 0x7BBE, 0x392E, 0x59D4, 0x4ADD};
+static const struct LevelUpMove sFusionLearn_SPORELET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ABSORB),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(16, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_HEX),
+    LEVEL_UP_MOVE(38, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(46, MOVE_SHADOW_BALL),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_SPORELET[] = {MOVE_AGILITY, MOVE_HEX, MOVE_MEGA_DRAIN, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_STEEPIRIT[] = INCGFX_U32("fusion_assets/roster155/steepirit/front.png", ".4bpp.smol");
+static const u32 sFusionBack_STEEPIRIT[] = INCGFX_U32("fusion_assets/roster155/steepirit/back.png", ".4bpp.smol");
+static const u16 sFusionPal_STEEPIRIT[] = {0x0000, 0x1864, 0x2CE9, 0x414D, 0x59D2, 0x6A76, 0x76FA, 0x7F7D, 0x7BDF, 0x4DD1, 0x5A35, 0x6ABB, 0x3E97, 0x573C, 0x5F9F, 0x6FDF};
+static const struct LevelUpMove sFusionLearn_STEEPIRIT[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_HEX),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_STEEPIRIT[] = {MOVE_AGILITY, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_STRIDUNE[] = INCGFX_U32("fusion_assets/roster155/stridune/front.png", ".4bpp.smol");
+static const u32 sFusionBack_STRIDUNE[] = INCGFX_U32("fusion_assets/roster155/stridune/back.png", ".4bpp.smol");
+static const u16 sFusionPal_STRIDUNE[] = {0x0000, 0x10A5, 0x73DF, 0x2B5F, 0x3E11, 0x294A, 0x2213, 0x5AF7, 0x477E, 0x0842, 0x26BA, 0x156D, 0x3E96, 0x1CE8, 0x2D8E, 0x6B5B};
+static const struct LevelUpMove sFusionLearn_STRIDUNE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_X_SCISSOR),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_STRIDUNE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BUG_BITE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_SIGNAL_BEAM, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TERRAFROND[] = INCGFX_U32("fusion_assets/roster155/terrafrond/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TERRAFROND[] = INCGFX_U32("fusion_assets/roster155/terrafrond/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TERRAFROND[] = {0x0000, 0x0863, 0x2E7E, 0x6FBD, 0x1AF7, 0x2155, 0x4F5F, 0x1108, 0x4652, 0x1630, 0x25BB, 0x0421, 0x29F7, 0x2D8D, 0x5EF7, 0x14EE};
+static const struct LevelUpMove sFusionLearn_TERRAFROND[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_VINE_WHIP),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_RAZOR_LEAF),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_SEED_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TERRAFROND[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_MEGA_DRAIN, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TERRAMOLE[] = INCGFX_U32("fusion_assets/roster155/terramole/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TERRAMOLE[] = INCGFX_U32("fusion_assets/roster155/terramole/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TERRAMOLE[] = {0x0000, 0x1485, 0x679E, 0x7DBA, 0x294D, 0x3679, 0x431D, 0x7ABE, 0x4E12, 0x0C42, 0x7136, 0x56D8, 0x34CA, 0x4D30, 0x31F2, 0x20E8};
+static const struct LevelUpMove sFusionLearn_TERRAMOLE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(16, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(38, MOVE_EARTHQUAKE),
+    LEVEL_UP_MOVE(46, MOVE_IRON_HEAD),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TERRAMOLE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_THANORVE[] = INCGFX_U32("fusion_assets/roster155/thanorve/front.png", ".4bpp.smol");
+static const u32 sFusionBack_THANORVE[] = INCGFX_U32("fusion_assets/roster155/thanorve/back.png", ".4bpp.smol");
+static const u16 sFusionPal_THANORVE[] = {0x0000, 0x1884, 0x677D, 0x4D50, 0x6FA8, 0x4223, 0x73D0, 0x318C, 0x56D8, 0x5B05, 0x24E8, 0x0C42, 0x2942, 0x3D0C, 0x4231, 0x5DB5};
+static const struct LevelUpMove sFusionLearn_THANORVE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_HEX),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_THANORVE[] = {MOVE_AGILITY, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TIDECLASP[] = INCGFX_U32("fusion_assets/roster155/tideclasp/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TIDECLASP[] = INCGFX_U32("fusion_assets/roster155/tideclasp/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TIDECLASP[] = {0x0000, 0x14C6, 0x192A, 0x1D91, 0x2A36, 0x3ABB, 0x471E, 0x577F, 0x67BF, 0x2966, 0x3E29, 0x4AAD, 0x5733, 0x5B79, 0x2DF9, 0x429D};
+static const struct LevelUpMove sFusionLearn_TIDECLASP[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_AQUA_JET),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(16, MOVE_AQUA_TAIL),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(38, MOVE_LIQUIDATION),
+    LEVEL_UP_MOVE(46, MOVE_ROCK_SLIDE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TIDECLASP[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TRIAVON[] = INCGFX_U32("fusion_assets/roster155/triavon/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TRIAVON[] = INCGFX_U32("fusion_assets/roster155/triavon/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TRIAVON[] = {0x0000, 0x1464, 0x20A6, 0x2CE8, 0x394C, 0x5212, 0x5EB7, 0x6F3B, 0x77BE, 0x7BDF, 0x1C6E, 0x2495, 0x2CFB, 0x51E2, 0x7726, 0x7FD3};
+static const struct LevelUpMove sFusionLearn_TRIAVON[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_IRON_HEAD),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TRIAVON[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TRIAVON_HERO[] = INCGFX_U32("fusion_assets/roster155/triavon_hero/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TRIAVON_HERO[] = INCGFX_U32("fusion_assets/roster155/triavon_hero/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TRIAVON_HERO[] = {0x0000, 0x1464, 0x20A6, 0x2CE8, 0x394C, 0x5212, 0x5EB7, 0x6F3B, 0x77BE, 0x7BDF, 0x1C6E, 0x2495, 0x2CFB, 0x51E2, 0x7726, 0x7FD3};
+static const struct LevelUpMove sFusionLearn_TRIAVON_HERO[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_ROCK_SMASH),
+    LEVEL_UP_MOVE(16, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_LOW_SWEEP),
+    LEVEL_UP_MOVE(38, MOVE_IRON_HEAD),
+    LEVEL_UP_MOVE(46, MOVE_BRICK_BREAK),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TRIAVON_HERO[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TUFTSEED[] = INCGFX_U32("fusion_assets/roster155/tuftseed/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TUFTSEED[] = INCGFX_U32("fusion_assets/roster155/tuftseed/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TUFTSEED[] = {0x0000, 0x0CA5, 0x1149, 0x160D, 0x1EB1, 0x2B35, 0x3F79, 0x539B, 0x29CF, 0x3675, 0x3ED9, 0x535C, 0x5F9E, 0x6BDF, 0x16BB, 0x2F5F};
+static const struct LevelUpMove sFusionLearn_TUFTSEED[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ABSORB),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(38, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(46, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TUFTSEED[] = {MOVE_AGILITY, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_MEGA_DRAIN, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_TUSKLET[] = INCGFX_U32("fusion_assets/roster155/tusklet/front.png", ".4bpp.smol");
+static const u32 sFusionBack_TUSKLET[] = INCGFX_U32("fusion_assets/roster155/tusklet/back.png", ".4bpp.smol");
+static const u16 sFusionPal_TUSKLET[] = {0x0000, 0x1884, 0x24C7, 0x312A, 0x398D, 0x4211, 0x56B7, 0x5F3B, 0x6F9E, 0x7FBD, 0x7757, 0x7AF1, 0x6E49, 0x5585, 0x7F6C, 0x7FFF};
+static const struct LevelUpMove sFusionLearn_TUSKLET[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ICE_SHARD),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_MUD_SLAP),
+    LEVEL_UP_MOVE(16, MOVE_ICE_FANG),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_BULLDOZE),
+    LEVEL_UP_MOVE(38, MOVE_ICE_PUNCH),
+    LEVEL_UP_MOVE(46, MOVE_EARTHQUAKE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_TUSKLET[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLDOZE, MOVE_ICE_FANG, MOVE_ICY_WIND, MOVE_LOW_SWEEP, MOVE_MUD_BOMB, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VENOMELLA[] = INCGFX_U32("fusion_assets/roster155/venomella/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VENOMELLA[] = INCGFX_U32("fusion_assets/roster155/venomella/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VENOMELLA[] = {0x0000, 0x1843, 0x667E, 0x44D3, 0x73CD, 0x7BDD, 0x4D88, 0x6293, 0x308B, 0x553A, 0x62AA, 0x0C21, 0x6F3D, 0x7BD4, 0x61B6, 0x3D8D};
+static const struct LevelUpMove sFusionLearn_VENOMELLA[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_ACID),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_VENOSHOCK),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_SLUDGE_BOMB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VENOMELLA[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_POISON_FANG, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_VENOSHOCK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VIREGARDE[] = INCGFX_U32("fusion_assets/roster155/viregarde/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VIREGARDE[] = INCGFX_U32("fusion_assets/roster155/viregarde/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VIREGARDE[] = {0x0000, 0x1C86, 0x6F7C, 0x60B3, 0x0B97, 0x358D, 0x79DD, 0x5ED8, 0x11CB, 0x3F79, 0x3CAD, 0x2909, 0x1063, 0x78D9, 0x4A32, 0x0EB1};
+static const struct LevelUpMove sFusionLearn_VIREGARDE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_POISON_STING),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(16, MOVE_POISON_FANG),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(38, MOVE_POISON_JAB),
+    LEVEL_UP_MOVE(46, MOVE_IRON_HEAD),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VIREGARDE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POISON_FANG, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VIREMITE[] = INCGFX_U32("fusion_assets/roster155/viremite/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VIREMITE[] = INCGFX_U32("fusion_assets/roster155/viremite/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VIREMITE[] = {0x0000, 0x1C86, 0x735C, 0x7CFB, 0x41F0, 0x177D, 0x3C6C, 0x5EB7, 0x2D09, 0x2FDE, 0x1AB6, 0x7A1C, 0x1063, 0x58D2, 0x116D, 0x7096};
+static const struct LevelUpMove sFusionLearn_VIREMITE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_POISON_STING),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(16, MOVE_POISON_FANG),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(38, MOVE_POISON_JAB),
+    LEVEL_UP_MOVE(46, MOVE_BODY_SLAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VIREMITE[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POISON_FANG, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VIREXAL[] = INCGFX_U32("fusion_assets/roster155/virexal/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VIREXAL[] = INCGFX_U32("fusion_assets/roster155/virexal/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VIREXAL[] = {0x0000, 0x1C86, 0x6F3B, 0x68B5, 0x0B97, 0x3DD0, 0x5A96, 0x290A, 0x79DD, 0x126F, 0x23DC, 0x4C8F, 0x1063, 0x3AD5, 0x78DA, 0x156A};
+static const struct LevelUpMove sFusionLearn_VIREXAL[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_POISON_STING),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_METAL_CLAW),
+    LEVEL_UP_MOVE(16, MOVE_POISON_FANG),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_BULLET_PUNCH),
+    LEVEL_UP_MOVE(38, MOVE_POISON_JAB),
+    LEVEL_UP_MOVE(46, MOVE_IRON_HEAD),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VIREXAL[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_BULLET_PUNCH, MOVE_LOW_SWEEP, MOVE_MIRROR_SHOT, MOVE_POISON_FANG, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VITRISCORP[] = INCGFX_U32("fusion_assets/roster155/vitriscorp/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VITRISCORP[] = INCGFX_U32("fusion_assets/roster155/vitriscorp/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VITRISCORP[] = {0x0000, 0x1443, 0x7EFF, 0x60D3, 0x0BDB, 0x34EB, 0x5A36, 0x6D58, 0x1E72, 0x3FBE, 0x7A1D, 0x0C21, 0x4992, 0x24A7, 0x66FA, 0x7B9E};
+static const struct LevelUpMove sFusionLearn_VITRISCORP[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ROCK_THROW),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_POISON_STING),
+    LEVEL_UP_MOVE(16, MOVE_ROCK_TOMB),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_POISON_FANG),
+    LEVEL_UP_MOVE(38, MOVE_ROCK_SLIDE),
+    LEVEL_UP_MOVE(46, MOVE_POISON_JAB),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VITRISCORP[] = {MOVE_AGILITY, MOVE_AURA_SPHERE, MOVE_LOW_SWEEP, MOVE_POISON_FANG, MOVE_POWER_GEM, MOVE_PROTECT, MOVE_QUICK_ATTACK, MOVE_ROCK_TOMB, MOVE_ROUND, MOVE_VENOSHOCK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VOLTFLARE[] = INCGFX_U32("fusion_assets/roster155/voltflare/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VOLTFLARE[] = INCGFX_U32("fusion_assets/roster155/voltflare/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VOLTFLARE[] = {0x0000, 0x14A7, 0x6B9E, 0x0D5E, 0x1FBF, 0x3E12, 0x252A, 0x1510, 0x0E5E, 0x3BDF, 0x2DDD, 0x1A15, 0x56D9, 0x0C64, 0x1518, 0x1EFE};
+static const struct LevelUpMove sFusionLearn_VOLTFLARE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_EMBER),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_FLAME_BURST),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_FLAMETHROWER),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VOLTFLARE[] = {MOVE_AGILITY, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VOLTICK[] = INCGFX_U32("fusion_assets/roster155/voltick/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VOLTICK[] = INCGFX_U32("fusion_assets/roster155/voltick/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VOLTICK[] = {0x0000, 0x1084, 0x6FBE, 0x215D, 0x179F, 0x318E, 0x4A75, 0x2509, 0x1637, 0x0E3F, 0x1D12, 0x361E, 0x631B, 0x0D5E, 0x2BFF, 0x35D5};
+static const struct LevelUpMove sFusionLearn_VOLTICK[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_EMBER),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_FLAME_BURST),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_FLAMETHROWER),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VOLTICK[] = {MOVE_AGILITY, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VOLTRAZE[] = INCGFX_U32("fusion_assets/roster155/voltraze/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VOLTRAZE[] = INCGFX_U32("fusion_assets/roster155/voltraze/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VOLTRAZE[] = {0x0000, 0x14A7, 0x6B9E, 0x117E, 0x177F, 0x35D0, 0x31FD, 0x1910, 0x19F5, 0x52B8, 0x0E5F, 0x37BF, 0x2509, 0x1519, 0x1EDA, 0x0C64};
+static const struct LevelUpMove sFusionLearn_VOLTRAZE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_EMBER),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_FLAME_BURST),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_FLAMETHROWER),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VOLTRAZE[] = {MOVE_AGILITY, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_VOLTSTREAM[] = INCGFX_U32("fusion_assets/roster155/voltstream/front.png", ".4bpp.smol");
+static const u32 sFusionBack_VOLTSTREAM[] = INCGFX_U32("fusion_assets/roster155/voltstream/back.png", ".4bpp.smol");
+static const u16 sFusionPal_VOLTSTREAM[] = {0x0000, 0x0C41, 0x3BDF, 0x3D05, 0x77D1, 0x6A90, 0x0974, 0x73DD, 0x420E, 0x5EA6, 0x0400, 0x1D29, 0x6359, 0x26BA, 0x6B6C, 0x7BF4};
+static const struct LevelUpMove sFusionLearn_VOLTSTREAM[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(16, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(22, MOVE_RECOVER),
+    LEVEL_UP_MOVE(28, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(38, MOVE_SURF),
+    LEVEL_UP_MOVE(46, MOVE_THUNDERBOLT),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_VOLTSTREAM[] = {MOVE_AGILITY, MOVE_AQUA_TAIL, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_WATER_PULSE, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_WICKWRAITH[] = INCGFX_U32("fusion_assets/roster155/wickwraith/front.png", ".4bpp.smol");
+static const u32 sFusionBack_WICKWRAITH[] = INCGFX_U32("fusion_assets/roster155/wickwraith/back.png", ".4bpp.smol");
+static const u16 sFusionPal_WICKWRAITH[] = {0x0000, 0x1044, 0x7BBC, 0x396E, 0x139F, 0x7DF0, 0x7F2E, 0x20C9, 0x225A, 0x0421, 0x49F2, 0x1533, 0x4866, 0x331E, 0x612B, 0x66F7};
+static const struct LevelUpMove sFusionLearn_WICKWRAITH[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ASTONISH),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_EMBER),
+    LEVEL_UP_MOVE(16, MOVE_HEX),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_FLAME_BURST),
+    LEVEL_UP_MOVE(38, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(46, MOVE_FLAMETHROWER),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_WICKWRAITH[] = {MOVE_AGILITY, MOVE_FIRE_FANG, MOVE_FLAME_BURST, MOVE_HEX, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHADOW_SNEAK, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_WISPOLLEN[] = INCGFX_U32("fusion_assets/roster155/wispollen/front.png", ".4bpp.smol");
+static const u32 sFusionBack_WISPOLLEN[] = INCGFX_U32("fusion_assets/roster155/wispollen/back.png", ".4bpp.smol");
+static const u16 sFusionPal_WISPOLLEN[] = {0x0000, 0x0CA5, 0x1149, 0x160D, 0x1EB1, 0x2B35, 0x3F79, 0x539B, 0x29CF, 0x3675, 0x3ED9, 0x535C, 0x5F9E, 0x6BDF, 0x16BB, 0x2F5F};
+static const struct LevelUpMove sFusionLearn_WISPOLLEN[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_ABSORB),
+    LEVEL_UP_MOVE(5, MOVE_PROTECT),
+    LEVEL_UP_MOVE(10, MOVE_FAIRY_WIND),
+    LEVEL_UP_MOVE(16, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_DRAINING_KISS),
+    LEVEL_UP_MOVE(38, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(46, MOVE_DAZZLING_GLEAM),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_WISPOLLEN[] = {MOVE_AGILITY, MOVE_DISARMING_VOICE, MOVE_DRAINING_KISS, MOVE_MEGA_DRAIN, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_RAZOR_LEAF, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
+static const u32 sFusionFront_ZIPTOE[] = INCGFX_U32("fusion_assets/roster155/ziptoe/front.png", ".4bpp.smol");
+static const u32 sFusionBack_ZIPTOE[] = INCGFX_U32("fusion_assets/roster155/ziptoe/back.png", ".4bpp.smol");
+static const u16 sFusionPal_ZIPTOE[] = {0x0000, 0x0C21, 0x175F, 0x4E43, 0x5FDF, 0x3DFF, 0x3E2F, 0x1908, 0x2BFE, 0x1254, 0x433B, 0x3DA2, 0x62F7, 0x2939, 0x0BDC, 0x73BD};
+static const struct LevelUpMove sFusionLearn_ZIPTOE[] = {
+    LEVEL_UP_MOVE(1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(1, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(5, MOVE_AGILITY),
+    LEVEL_UP_MOVE(10, MOVE_SWIFT),
+    LEVEL_UP_MOVE(16, MOVE_SHOCK_WAVE),
+    LEVEL_UP_MOVE(22, MOVE_WORK_UP),
+    LEVEL_UP_MOVE(28, MOVE_ROUND),
+    LEVEL_UP_MOVE(38, MOVE_THUNDERBOLT),
+    LEVEL_UP_MOVE(46, MOVE_HYPER_VOICE),
+    LEVEL_UP_END
+};
+static const u16 sFusionTeach_ZIPTOE[] = {MOVE_AGILITY, MOVE_PROTECT, MOVE_PSYBEAM, MOVE_PSYCHO_CUT, MOVE_QUICK_ATTACK, MOVE_ROUND, MOVE_SHOCK_WAVE, MOVE_SPARK, MOVE_UNAVAILABLE};
