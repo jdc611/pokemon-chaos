@@ -170,15 +170,15 @@
 #define VAR_CONTEST_TYPE                                 0x4088
 #define VAR_SECRET_BASE_INITIALIZED                      0x4089
 #define VAR_CONTEST_PRIZE_PICKUP                         0x408A
-#define VAR_FUSION_RELIC_BALANCE                                0x408B // Unused Var
-#define VAR_UNUSED_0x408B VAR_FUSION_RELIC_BALANCE
+
+#define VAR_UNUSED_0x408B 0x408B // Legacy slot; not Fusion storage.
 #define VAR_LITTLEROOT_HOUSES_STATE_BRENDAN              0x408C
 #define VAR_LITTLEROOT_RIVAL_STATE                       0x408D
 #define VAR_BOARD_BRINEY_BOAT_STATE                      0x408E
 #define VAR_DEVON_CORP_3F_STATE                          0x408F
 #define VAR_BRINEY_HOUSE_STATE                           0x4090
-#define VAR_FUSION_ROAMER_CAUGHT 0x4091
-#define VAR_UNUSED_0x4091 VAR_FUSION_ROAMER_CAUGHT
+
+#define VAR_UNUSED_0x4091 0x4091 // Legacy slot; not Fusion storage.
 #define VAR_LITTLEROOT_INTRO_STATE                       0x4092
 #define VAR_MAUVILLE_GYM_STATE                           0x4093
 #define VAR_LILYCOVE_MUSEUM_2F_STATE                     0x4094
@@ -188,8 +188,8 @@
 #define VAR_PETALBURG_WOODS_STATE                        0x4098
 #define VAR_LILYCOVE_CONTEST_LOBBY_STATE                 0x4099
 #define VAR_RUSTURF_TUNNEL_STATE                         0x409A
-#define VAR_FUSION_RELIC_REWARDS                                0x409B // Unused Var
-#define VAR_UNUSED_0x409B VAR_FUSION_RELIC_REWARDS
+
+#define VAR_UNUSED_0x409B 0x409B // Legacy slot; not Fusion storage.
 #define VAR_ELITE_4_STATE                                0x409C
 #define VAR_DEXNAV_CHAIN_SPECIES                         0x409D // Species currently being chained
 #define VAR_MOSSDEEP_SPACE_CENTER_STAIR_GUARD_STATE      0x409E
@@ -202,8 +202,8 @@
 #define VAR_TRICK_HOUSE_BEING_WATCHED_STATE              0x40A5
 #define VAR_TRICK_HOUSE_FOUND_TRICK_MASTER               0x40A6
 #define VAR_TRICK_HOUSE_ENTRANCE_STATE                   0x40A7
-#define VAR_FUSION_RELIC_PROGRESS                                0x40A8 // Unused Var
-#define VAR_UNUSED_0x40A8 VAR_FUSION_RELIC_PROGRESS
+
+#define VAR_UNUSED_0x40A8 0x40A8 // Legacy slot; not Fusion storage.
 #define VAR_CYCLING_CHALLENGE_STATE                      0x40A9
 #define VAR_SLATEPORT_MUSEUM_1F_STATE                    0x40AA
 #define VAR_TRICK_HOUSE_PUZZLE_1_STATE                   0x40AB
@@ -219,12 +219,12 @@
 #define VAR_TRICK_HOUSE_ENTER_FROM_CORRIDOR              0x40B5
 #define VAR_TRICK_HOUSE_PUZZLE_7_STATE_2                 0x40B6 // Leftover from RS, never set
 #define VAR_SLATEPORT_FAN_CLUB_STATE                     0x40B7
-#define VAR_FUSION_POSTGAME_GYMS 0x40B8
-#define VAR_UNUSED_0x40B8 VAR_FUSION_POSTGAME_GYMS
+
+#define VAR_UNUSED_0x40B8 0x40B8 // Legacy slot; not Fusion storage.
 #define VAR_MT_PYRE_STATE                                0x40B9
 #define VAR_NEW_MAUVILLE_STATE                           0x40BA
-#define VAR_FUSION_OAK_ACE 0x40BB
-#define VAR_UNUSED_0x40BB VAR_FUSION_OAK_ACE
+
+#define VAR_UNUSED_0x40BB 0x40BB // Legacy slot; not Fusion storage.
 #define VAR_BRAVO_TRAINER_BATTLE_TOWER_ON                0x40BC
 #define VAR_JAGGED_PASS_ASH_WEATHER                      0x40BD
 #define VAR_GLASS_WORKSHOP_STATE                         0x40BE
@@ -256,10 +256,10 @@
 #define VAR_SOOTOPOLIS_WALLACE_STATE                     0x40D8
 #define VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT 0x40D9
 #define VAR_REGISTER_BIRCH_STATE                         0x40DA
-#define VAR_FUSION_TOWER_CLEARS 0x40DB
-#define VAR_UNUSED_0x40DB VAR_FUSION_TOWER_CLEARS
-#define VAR_FUSION_TOWER_FLOORS 0x40DC
-#define VAR_UNUSED_0x40DC VAR_FUSION_TOWER_FLOORS
+
+#define VAR_UNUSED_0x40DB 0x40DB // Legacy slot; not Fusion storage.
+
+#define VAR_UNUSED_0x40DC 0x40DC // Legacy slot; not Fusion storage.
 #define VAR_GIFT_PICHU_SLOT                              0x40DD
 #define VAR_GIFT_UNUSED_1                                0x40DE // Var is written to, but never read
 #define VAR_GIFT_UNUSED_2                                0x40DF // Var is written to, but never read
@@ -269,8 +269,8 @@
 #define VAR_GIFT_UNUSED_6                                0x40E3 // Var is written to, but never read
 #define VAR_GIFT_UNUSED_7                                0x40E4 // var is written to, but never read
 #define VAR_CHAOS_STRANGE_FOSSIL                         0x40E5 // 0=unfound, 1=held, 2=identified.
-#define VAR_FUSION_ORIGIN_PROGRESS 0x40E5
-#define VAR_UNUSED_0x40E5 VAR_FUSION_ORIGIN_PROGRESS
+
+#define VAR_UNUSED_0x40E5 0x40E5 // Legacy slot; not Fusion storage.
 #define VAR_DAILY_SLOTS                                  0x40E6
 #define VAR_DAILY_WILDS                                  0x40E7
 #define VAR_DAILY_BLENDER                                0x40E8
@@ -306,6 +306,21 @@
 
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
+
+// Dedicated Fusion progression variables, mapped by GetVarPointer to SaveBlock3.
+#define FUSION_VARS_START 0x4100
+#define VAR_FUSION_RELIC_BALANCE 0x4100
+#define VAR_FUSION_ROAMER_CAUGHT 0x4101
+#define VAR_FUSION_RELIC_REWARDS 0x4102
+#define VAR_FUSION_RELIC_PROGRESS 0x4103
+#define VAR_FUSION_POSTGAME_GYMS 0x4104
+#define VAR_FUSION_OAK_ACE 0x4105
+#define VAR_FUSION_TOWER_CLEARS 0x4106
+#define VAR_FUSION_TOWER_FLOORS 0x4107
+#define VAR_FUSION_ORIGIN_PROGRESS 0x4108
+#define VAR_FUSION_GIFTS 0x4109
+#define FUSION_VARS_END 0x4109
+#define FUSION_VARS_COUNT (FUSION_VARS_END - FUSION_VARS_START + 1)
 
 #define SPECIAL_VARS_START            0x8000
 // special vars

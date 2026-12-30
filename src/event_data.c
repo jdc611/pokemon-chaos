@@ -53,6 +53,8 @@ void InitEventData(void)
     memset(gSaveBlock1Ptr->flags, 0, sizeof(gSaveBlock1Ptr->flags));
     memset(gSaveBlock1Ptr->vars, 0, sizeof(gSaveBlock1Ptr->vars));
     memset(sSpecialFlags, 0, sizeof(sSpecialFlags));
+    gSaveBlock3Ptr->fusionProgressMagic = 0xF731;
+    memset(gSaveBlock3Ptr->fusionProgressVars, 0, sizeof(gSaveBlock3Ptr->fusionProgressVars));
 }
 
 void ClearTempFieldEventData(void)
@@ -164,8 +166,19 @@ u16 *GetVarPointer(u16 id)
 {
     if (id < VARS_START)
         return NULL;
-    else if (id < SPECIAL_VARS_START)
+    else if (id <= VARS_END)
         return &gSaveBlock1Ptr->vars[id - VARS_START];
+    else if (id >= FUSION_VARS_START && id <= FUSION_VARS_END)
+    {
+        if (gSaveBlock3Ptr->fusionProgressMagic != 0xF731)
+        {
+            memset(gSaveBlock3Ptr->fusionProgressVars, 0, sizeof(gSaveBlock3Ptr->fusionProgressVars));
+            gSaveBlock3Ptr->fusionProgressMagic = 0xF731;
+        }
+        return &gSaveBlock3Ptr->fusionProgressVars[id - FUSION_VARS_START];
+    }
+    else if (id < SPECIAL_VARS_START)
+        return NULL;
 #if TESTING
     else if (id >= TESTING_VARS_START)
         return &sTestVars[id - TESTING_VARS_START];

@@ -41,7 +41,10 @@ bool32 ChaosAbilityIsFallback(u32 battler, enum Ability ability)
     enum Species native;
     switch (ability)
     {
-    case ABILITY_ZERO_TO_HERO: native = SPECIES_PALAFIN_ZERO; break;
+    case ABILITY_ZERO_TO_HERO:
+        if (gBattleMons[battler].species == SPECIES_TRIAVON || gBattleMons[battler].species == SPECIES_TRIAVON_HERO)
+            return FALSE;
+        native = SPECIES_PALAFIN_ZERO; break;
     case ABILITY_BATTLE_BOND: native = SPECIES_GRENINJA; break;
     case ABILITY_SCHOOLING: native = SPECIES_WISHIWASHI_SOLO; break;
     case ABILITY_SHIELDS_DOWN: native = SPECIES_MINIOR_METEOR_RED; break;

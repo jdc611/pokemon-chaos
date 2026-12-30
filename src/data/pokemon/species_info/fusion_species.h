@@ -1869,6 +1869,7 @@
         .palette = sFusionPal_NIMBLO, .shinyPalette = sFusionPal_NIMBLO, .iconSprite = sFusionIcon_NIMBLO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO, .teachableLearnset = sFusionTeach_NIMBLO, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
     },
     [SPECIES_NIMBLO_RAIN] = {
         .baseHP = 80, .baseAttack = 65, .baseDefense = 75,
@@ -1886,6 +1887,7 @@
         .palette = sFusionPal_NIMBLO_RAIN, .shinyPalette = sFusionPal_NIMBLO_RAIN, .iconSprite = sFusionIcon_NIMBLO_RAIN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_RAIN, .teachableLearnset = sFusionTeach_NIMBLO_RAIN, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
     },
     [SPECIES_NIMBLO_SAND] = {
         .baseHP = 80, .baseAttack = 105, .baseDefense = 135,
@@ -1903,6 +1905,7 @@
         .palette = sFusionPal_NIMBLO_SAND, .shinyPalette = sFusionPal_NIMBLO_SAND, .iconSprite = sFusionIcon_NIMBLO_SAND, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_SAND, .teachableLearnset = sFusionTeach_NIMBLO_SAND, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
     },
     [SPECIES_NIMBLO_SNOW] = {
         .baseHP = 80, .baseAttack = 70, .baseDefense = 100,
@@ -1920,6 +1923,7 @@
         .palette = sFusionPal_NIMBLO_SNOW, .shinyPalette = sFusionPal_NIMBLO_SNOW, .iconSprite = sFusionIcon_NIMBLO_SNOW, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_SNOW, .teachableLearnset = sFusionTeach_NIMBLO_SNOW, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
     },
     [SPECIES_NIMBLO_SUN] = {
         .baseHP = 80, .baseAttack = 70, .baseDefense = 65,
@@ -1937,6 +1941,7 @@
         .palette = sFusionPal_NIMBLO_SUN, .shinyPalette = sFusionPal_NIMBLO_SUN, .iconSprite = sFusionIcon_NIMBLO_SUN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_SUN, .teachableLearnset = sFusionTeach_NIMBLO_SUN, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
     },
     [SPECIES_NOCTOVIS] = {
         .baseHP = 75, .baseAttack = 50, .baseDefense = 70,
@@ -2413,7 +2418,7 @@
         .types = MON_TYPES(TYPE_STEEL, TYPE_FIGHTING), .catchRate = 120, .expYield = 130,
         .evYield_HP = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_NONE, ABILITY_NONE, ABILITY_NONE },
+        .abilities = { ABILITY_ZERO_TO_HERO, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Triavon"), .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NONE, .categoryName = _("Original"), .height = 10, .weight = 100,
         .description = COMPOUND_STRING("A rare native creature from the fusion region."), .pokemonScale = 256, .trainerScale = 256,
@@ -2423,6 +2428,7 @@
         .palette = sFusionPal_TRIAVON, .shinyPalette = sFusionPal_TRIAVON, .iconSprite = sFusionIcon_TRIAVON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TRIAVON, .teachableLearnset = sFusionTeach_TRIAVON, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionTriavonForms, .formChangeTable = sFusionTriavonChanges,
     },
     [SPECIES_TRIAVON_HERO] = {
         .baseHP = 75, .baseAttack = 145, .baseDefense = 100,
@@ -2430,7 +2436,7 @@
         .types = MON_TYPES(TYPE_STEEL, TYPE_FIGHTING), .catchRate = 120, .expYield = 310,
         .evYield_Attack = 3, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_NONE, ABILITY_NONE, ABILITY_NONE },
+        .abilities = { ABILITY_ZERO_TO_HERO, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Triavon"), .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NONE, .categoryName = _("Variant"), .height = 10, .weight = 100,
         .description = COMPOUND_STRING("A rare native creature from the fusion region."), .pokemonScale = 256, .trainerScale = 256,
@@ -2440,6 +2446,7 @@
         .palette = sFusionPal_TRIAVON_HERO, .shinyPalette = sFusionPal_TRIAVON_HERO, .iconSprite = sFusionIcon_TRIAVON_HERO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TRIAVON_HERO, .teachableLearnset = sFusionTeach_TRIAVON_HERO, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .formSpeciesIdTable = sFusionTriavonForms, .formChangeTable = sFusionTriavonChanges,
     },
     [SPECIES_TUFTSEED] = {
         .baseHP = 40, .baseAttack = 25, .baseDefense = 40,
