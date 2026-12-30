@@ -8342,11 +8342,47 @@ void UpdateMoveResultFlags(uq4_12_t modifier, u32 *resultFlags)
     }
 }
 
-static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageContext *ctx, uq4_12_t modifier)
+// A deterministic half-damage resistance, rather than an automatic immunity.
+// Damage previews use the same predicted type without mutating battle state.
+static enum Type AdaptiveGuardType(struct DamageContext *ctx)
+{
+    static const enum Type ordinaryTypes[] = {
+        TYPE_NORMAL, TYPE_FIRE, TYPE_WATER, TYPE_ELECTRIC, TYPE_GRASS, TYPE_ICE,
+        TYPE_FIGHTING, TYPE_POISON, TYPE_GROUND, TYPE_FLYING, TYPE_PSYCHIC,
+        TYPE_BUG, TYPE_ROCK, TYPE_GHOST, TYPE_DRAGON, TYPE_DARK, TYPE_STEEL, TYPE_FAIRY,
+    };
+    if (ctx->abilities[ctx->battlerDef] != ABILITY_ADAPTIVE_GUARD
+     || ctx->isAnticipation || ctx->isSelfInflicted || IsBattleMoveStatus(ctx->move)
+     || ctx->move == MOVE_STRUGGLE || GetBattlerSide(ctx->battlerAtk) == GetBattlerSide(ctx->battlerDef)
+     || GetActiveGimmick(ctx->battlerDef) == GIMMICK_TERA)
+        return TYPE_NONE;
+    bool32 standardMove = FALSE;
+    for (u32 i = 0; i < ARRAY_COUNT(ordinaryTypes); i++)
+        if (ctx->moveType == ordinaryTypes[i]) standardMove = TRUE;
+    if (!standardMove) return TYPE_NONE;
+    enum Type current[3];
+    GetBattlerTypes(ctx->battlerDef, FALSE, current);
+    if (current[0] == current[1] && current[2] == TYPE_MYSTERY
+     && GetTypeModifier(ctx->moveType, current[0]) == UQ_4_12(0.5))
+        return current[0];
+    if (GetTypeModifier(ctx->moveType, ctx->moveType) == UQ_4_12(0.5))
+        return ctx->moveType;
+    for (u32 i = 0; i < ARRAY_COUNT(ordinaryTypes); i++)
+        if (GetTypeModifier(ctx->moveType, ordinaryTypes[i]) == UQ_4_12(0.5))
+            return ordinaryTypes[i];
+    return TYPE_NONE;
+}
+
+static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageContext *ctx, uq4_12_t modifier, enum Type adaptiveType)
 {
     enum Species illusionSpecies;
     enum Type types[3];
     GetBattlerTypes(ctx->battlerDef, FALSE, types);
+    if (adaptiveType != TYPE_NONE)
+    {
+        types[0] = types[1] = adaptiveType;
+        types[2] = TYPE_MYSTERY;
+    }
 
     MulByTypeEffectiveness(ctx, &modifier, types[0]);
     if (types[1] != types[0])
@@ -8463,13 +8499,22 @@ uq4_12_t CalcTypeEffectivenessMultiplier(struct DamageContext *ctx)
 
     if (!MoveIgnoresType(ctx))
     {
-        modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
+        enum Type adaptiveType = AdaptiveGuardType(ctx);
+        if (adaptiveType != TYPE_NONE && ctx->updateFlags && !ctx->aiCalc
+         && (gBattleMons[ctx->battlerDef].types[0] != adaptiveType
+          || gBattleMons[ctx->battlerDef].types[1] != adaptiveType
+          || gBattleMons[ctx->battlerDef].types[2] != TYPE_MYSTERY))
+        {
+            SET_BATTLER_TYPE(ctx->battlerDef, adaptiveType);
+            RecordAbilityBattle(ctx->battlerDef, ABILITY_ADAPTIVE_GUARD);
+        }
+        modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier, adaptiveType);
         if (GetMoveEffect(ctx->move) == EFFECT_TWO_TYPED_MOVE && !ctx->isAnticipation)
         {
             enum Type primaryType = ctx->moveType;
 
             ctx->moveType = GetMoveArgType(ctx->move);
-            modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier);
+            modifier = CalcTypeEffectivenessMultiplierInternal(ctx, modifier, adaptiveType);
             ctx->moveType = primaryType;
         }
     }

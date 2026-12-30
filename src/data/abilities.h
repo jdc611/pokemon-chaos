@@ -2581,4 +2581,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 8,
         .breakable = TRUE,
     },
+    [ABILITY_ADAPTIVE_GUARD] =
+    {
+        .name = _("Adaptive Guard"),
+        .description = COMPOUND_STRING("Adapts to resist incoming attacks."),
+        .aiRating = 10,
+        .breakable = TRUE,
+        .cantBeCopied = TRUE,
+        .cantBeSwapped = TRUE,
+        .cantBeTraced = TRUE,
+    },
 };
