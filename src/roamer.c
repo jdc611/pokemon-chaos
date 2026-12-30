@@ -1,4 +1,8 @@
 #include "global.h"
+#include "ironmon.h"
+#include "constants/vars.h"
+#include "constants/flags.h"
+#include "fusion/relics.h"
 #include "event_data.h"
 #include "ow_abilities.h"
 #include "pokemon.h"
@@ -63,6 +67,61 @@ static const u8 sRoamerLocations[][6] =
 #define NUM_LOCATION_SETS (ARRAY_COUNT(sRoamerLocations) - 1)
 #define NUM_LOCATIONS_PER_SET (ARRAY_COUNT(sRoamerLocations[0]))
 
+
+#if IS_FRLG
+static const u16 sFusionKantoRoamerRoutes[] = {
+    MAP_ROUTE2, MAP_ROUTE4, MAP_ROUTE6, MAP_ROUTE9, MAP_ROUTE10,
+    MAP_ROUTE11, MAP_ROUTE12, MAP_ROUTE13, MAP_ROUTE14, MAP_ROUTE15,
+    MAP_ROUTE16, MAP_ROUTE17, MAP_ROUTE18, MAP_ROUTE22, MAP_ROUTE24, MAP_ROUTE25
+};
+static const enum Species sFusionGuardians[] = {
+    SPECIES_OCULYRA, SPECIES_ECHORYN, SPECIES_OLFACTYR, SPECIES_GUSTAVORE, SPECIES_SENSARITH
+};
+static void FusionMoveRoamer(u32 index)
+{
+    u16 route = sFusionKantoRoamerRoutes[Random() % ARRAY_COUNT(sFusionKantoRoamerRoutes)];
+    sRoamerLocation[index][MAP_GRP] = MAP_GROUP(route);
+    sRoamerLocation[index][MAP_NUM] = MAP_NUM(route);
+}
+// Existing saves have a single persistent roamer slot. Release the five
+// guardians successively; a defeated guardian returns on the next map change.
+static void FusionRefreshRoamer(void)
+{
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || !VarGet(VAR_FUSION_ORIGIN_PROGRESS) || IsIronmonRun())
+        return;
+    if (ROAMER(0)->active)
+    {
+        for (u32 i = 0; i < ARRAY_COUNT(sFusionGuardians); i++)
+            if (ROAMER(0)->species == sFusionGuardians[i])
+                return;
+        SetRoamerInactive(0);
+    }
+    u16 caught = VarGet(VAR_FUSION_ROAMER_CAUGHT);
+    for (u32 i = 0; i < ARRAY_COUNT(sFusionGuardians); i++)
+    {
+        if (!(caught & (1u << i)))
+        {
+            TryAddRoamer(sFusionGuardians[i], 70 + i * 2);
+            return;
+        }
+    }
+}
+void FusionRoamerCaught(void)
+{
+    u16 caught = VarGet(VAR_FUSION_ROAMER_CAUGHT);
+    enum Species species = ROAMER(gEncounteredRoamerIndex)->species;
+    for (u32 i = 0; i < ARRAY_COUNT(sFusionGuardians); i++)
+    {
+        if (species == sFusionGuardians[i] && !(caught & (1u << i)))
+        {
+            VarSet(VAR_FUSION_ROAMER_CAUGHT, caught | (1u << i));
+            FusionRelicAward(1);
+            return;
+        }
+    }
+}
+#endif
+
 void DeactivateAllRoamers(void)
 {
     u32 i;
@@ -84,6 +143,9 @@ static void ClearRoamerLocationHistory(u32 roamerIndex)
 
 void MoveAllRoamersToOtherLocationSets(void)
 {
+#if IS_FRLG
+    FusionRefreshRoamer();
+#endif
     u32 i;
 
     for (i = 0; i < ROAMER_COUNT; i++)
@@ -92,6 +154,9 @@ void MoveAllRoamersToOtherLocationSets(void)
 
 void MoveAllRoamers(void)
 {
+#if IS_FRLG
+    FusionRefreshRoamer();
+#endif
     u32 i;
 
     for (i = 0; i < ROAMER_COUNT; i++)
@@ -121,8 +186,12 @@ static void CreateInitialRoamerMon(u8 index, enum Species species, u8 level)
     ROAMER(index)->tough = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_TOUGH);
     ROAMER(index)->shiny = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_IS_SHINY);
     ROAMER(index)->active = TRUE;
+#if IS_FRLG
+    FusionMoveRoamer(index);
+#else
     sRoamerLocation[index][MAP_GRP] = ROAMER_MAP_GROUP;
     sRoamerLocation[index][MAP_NUM] = sRoamerLocations[Random() % NUM_LOCATION_SETS][0];
+#endif
 }
 
 static u8 GetFirstInactiveRoamerIndex(void)
@@ -180,6 +249,10 @@ void UpdateLocationHistoryForRoamer(void)
 
 void RoamerMoveToOtherLocationSet(u32 roamerIndex)
 {
+#if IS_FRLG
+    if (ROAMER(roamerIndex)->active) FusionMoveRoamer(roamerIndex);
+    return;
+#endif
     u8 mapNum = 0;
 
     if (!ROAMER(roamerIndex)->active)
@@ -203,6 +276,10 @@ void RoamerMoveToOtherLocationSet(u32 roamerIndex)
 
 void RoamerMove(u32 roamerIndex)
 {
+#if IS_FRLG
+    if (ROAMER(roamerIndex)->active) FusionMoveRoamer(roamerIndex);
+    return;
+#endif
     u8 locSet = 0;
 
     if ((Random() % 16) == 0)

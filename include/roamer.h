@@ -3,6 +3,9 @@
 
 void DeactivateAllRoamers(void);
 void InitRoamer(void);
+#if IS_FRLG
+void FusionRoamerCaught(void);
+#endif
 void UpdateLocationHistoryForRoamer(void);
 void RoamerMoveToOtherLocationSet(u32 roamerIndex);
 void RoamerMove(u32 roamerIndex);

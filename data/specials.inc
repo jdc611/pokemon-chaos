@@ -727,3 +727,5 @@ gSpecials::
 	def_special FusionPostgameGymWin
 	def_special FusionOakChampionAce
 	def_special FusionTowerRecords
+	def_special FusionOriginCaptured
+	def_special FusionOriginCompletion

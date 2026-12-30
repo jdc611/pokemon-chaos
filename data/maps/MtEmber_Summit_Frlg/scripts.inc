@@ -24,10 +24,13 @@ MtEmber_Summit_EventScript_ShowMoltres::
 MtEmber_Summit_EventScript_Moltres::
 	lock
 	faceplayer
-	setwildbattle SPECIES_MOLTRES, 50
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, MtEmber_Summit_FusionShrine_Dormant
+	msgbox MtEmber_Summit_FusionShrine_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtEmber_Summit_FusionShrine_Leave
+	setwildbattle SPECIES_AEVORYN, 80
 	waitse
-	playmoncry SPECIES_MOLTRES, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
+	playmoncry SPECIES_AEVORYN, CRY_MODE_ENCOUNTER
+	message MtEmber_Summit_FusionShrine_Awakens
 	waitmessage
 	waitmoncry
 	delay 10
@@ -40,16 +43,38 @@ MtEmber_Summit_EventScript_Moltres::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, MtEmber_Summit_EventScript_DefeatedMoltres
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, MtEmber_Summit_EventScript_RanFromMoltres
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, MtEmber_Summit_EventScript_RanFromMoltres
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, MtEmber_Summit_FusionShrine_Leave
 	setflag FLAG_FOUGHT_MOLTRES
+	setvar VAR_0x8004, 2
+	special FusionOriginCaptured
 	release
 	end
 
 MtEmber_Summit_EventScript_DefeatedMoltres::
-	setflag FLAG_FOUGHT_MOLTRES
-	goto EventScript_RemoveStaticMon
+	msgbox MtEmber_Summit_FusionShrine_Retreat
+	release
 	end
 
 MtEmber_Summit_EventScript_RanFromMoltres::
-	setvar VAR_0x8004, SPECIES_MOLTRES
+	setvar VAR_0x8004, SPECIES_AEVORYN
 	goto EventScript_MonFlewAway
 	end
+
+MtEmber_Summit_FusionShrine_Dormant::
+	msgbox MtEmber_Summit_FusionShrine_DormantText
+	goto MtEmber_Summit_FusionShrine_Leave
+	end
+MtEmber_Summit_FusionShrine_Leave::
+	release
+	end
+MtEmber_Summit_FusionShrine_DormantText::
+	.string "An ancient shrine. Its energy\n"
+	.string "seems to be dormant.$"
+MtEmber_Summit_FusionShrine_Intro::
+	.string "Light radiates from this shrine.\p"
+	.string "Awaken AEVORYN?$"
+MtEmber_Summit_FusionShrine_Awakens::
+	.string "The shrine awakens!$"
+MtEmber_Summit_FusionShrine_Retreat::
+	.string "Its energy returns to the shrine.\n"
+	.string "You may challenge it again.$"

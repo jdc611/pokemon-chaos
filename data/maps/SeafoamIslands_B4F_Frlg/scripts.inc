@@ -154,10 +154,13 @@ SeafoamIslands_B4F_Movement_WalkUp::
 SeafoamIslands_B4F_EventScript_Articuno::
 	lock
 	faceplayer
-	setwildbattle SPECIES_ARTICUNO, 50
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, SeafoamIslands_B4F_FusionShrine_Dormant
+	msgbox SeafoamIslands_B4F_FusionShrine_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SeafoamIslands_B4F_FusionShrine_Leave
+	setwildbattle SPECIES_SOMNIMBUS, 75
 	waitse
-	playmoncry SPECIES_ARTICUNO, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
+	playmoncry SPECIES_SOMNIMBUS, CRY_MODE_ENCOUNTER
+	message SeafoamIslands_B4F_FusionShrine_Awakens
 	waitmessage
 	waitmoncry
 	delay 10
@@ -170,17 +173,20 @@ SeafoamIslands_B4F_EventScript_Articuno::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, SeafoamIslands_B4F_EventScript_DefeatedArticuno
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SeafoamIslands_B4F_EventScript_RanFromArticuno
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SeafoamIslands_B4F_EventScript_RanFromArticuno
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SeafoamIslands_B4F_FusionShrine_Leave
 	setflag FLAG_FOUGHT_ARTICUNO
+	setvar VAR_0x8004, 1
+	special FusionOriginCaptured
 	release
 	end
 
 SeafoamIslands_B4F_EventScript_DefeatedArticuno::
-	setflag FLAG_FOUGHT_ARTICUNO
-	goto EventScript_RemoveStaticMon
+	msgbox SeafoamIslands_B4F_FusionShrine_Retreat
+	release
 	end
 
 SeafoamIslands_B4F_EventScript_RanFromArticuno::
-	setvar VAR_0x8004, SPECIES_ARTICUNO
+	setvar VAR_0x8004, SPECIES_SOMNIMBUS
 	goto EventScript_MonFlewAway
 	end
 
@@ -223,3 +229,22 @@ SeafoamIslands_B4F_Text_DangerFastCurrent::
 	.string "DANGER\n"
 	.string "Fast current!$"
 
+
+SeafoamIslands_B4F_FusionShrine_Dormant::
+	msgbox SeafoamIslands_B4F_FusionShrine_DormantText
+	goto SeafoamIslands_B4F_FusionShrine_Leave
+	end
+SeafoamIslands_B4F_FusionShrine_Leave::
+	release
+	end
+SeafoamIslands_B4F_FusionShrine_DormantText::
+	.string "An ancient shrine. Its energy\n"
+	.string "seems to be dormant.$"
+SeafoamIslands_B4F_FusionShrine_Intro::
+	.string "A dormant cloud spirit rests within.\p"
+	.string "Awaken SOMNIMBUS?$"
+SeafoamIslands_B4F_FusionShrine_Awakens::
+	.string "The shrine awakens!$"
+SeafoamIslands_B4F_FusionShrine_Retreat::
+	.string "Its energy returns to the shrine.\n"
+	.string "You may challenge it again.$"

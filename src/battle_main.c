@@ -5445,6 +5445,9 @@ static void ReturnFromBattleToOverworld(void)
     if (gBattleTypeFlags & BATTLE_TYPE_ROAMER)
     {
         UpdateRoamerHPStatus(&gParties[B_TRAINER_OPPONENT_A][0]);
+#if IS_FRLG
+        if (gBattleOutcome == B_OUTCOME_CAUGHT) FusionRoamerCaught();
+#endif
         ZeroEnemyPartyMons();
 
 #ifndef BUGFIX

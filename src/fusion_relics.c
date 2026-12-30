@@ -240,3 +240,19 @@ void FusionTowerRecords(void)
     ConvertIntToDecimalStringN(gStringVar1, VarGet(VAR_FUSION_TOWER_CLEARS), STR_CONV_MODE_LEFT_ALIGN, 4);
     ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_FUSION_TOWER_FLOORS), STR_CONV_MODE_LEFT_ALIGN, 4);
 }
+
+void FusionOriginCaptured(void)
+{
+    u16 index = gSpecialVar_0x8004;
+    u16 progress = VarGet(VAR_FUSION_ORIGIN_PROGRESS);
+    if (index >= 4 || progress == 0 || (progress & (1u << index))) return;
+    VarSet(VAR_FUSION_ORIGIN_PROGRESS, progress | (1u << index));
+    FusionRelicAward(1);
+}
+
+void FusionOriginCompletion(void)
+{
+    if (VarGet(VAR_FUSION_ORIGIN_PROGRESS) != 271 || VarGet(VAR_FUSION_ROAMER_CAUGHT) != 31) return;
+    VarSet(VAR_FUSION_ORIGIN_PROGRESS, 783);
+    FusionRelicAward(10);
+}

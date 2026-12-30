@@ -35,10 +35,13 @@ PowerPlant_EventScript_ShowElectrode2::
 PowerPlant_EventScript_Zapdos::
 	lock
 	faceplayer
-	setwildbattle SPECIES_ZAPDOS, 50
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, PowerPlant_FusionShrine_Dormant
+	msgbox PowerPlant_FusionShrine_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PowerPlant_FusionShrine_Leave
+	setwildbattle SPECIES_MIRRATH, 75
 	waitse
-	playmoncry SPECIES_ZAPDOS, CRY_MODE_ENCOUNTER
-	message Text_Gyaoo
+	playmoncry SPECIES_MIRRATH, CRY_MODE_ENCOUNTER
+	message PowerPlant_FusionShrine_Awakens
 	waitmessage
 	waitmoncry
 	delay 10
@@ -51,17 +54,20 @@ PowerPlant_EventScript_Zapdos::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PowerPlant_EventScript_DefeatedZapdos
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, PowerPlant_EventScript_RanFromZapdos
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, PowerPlant_EventScript_RanFromZapdos
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, PowerPlant_FusionShrine_Leave
 	setflag FLAG_FOUGHT_ZAPDOS
+	setvar VAR_0x8004, 0
+	special FusionOriginCaptured
 	release
 	end
 
 PowerPlant_EventScript_DefeatedZapdos::
-	setflag FLAG_FOUGHT_ZAPDOS
-	goto EventScript_RemoveStaticMon
+	msgbox PowerPlant_FusionShrine_Retreat
+	release
 	end
 
 PowerPlant_EventScript_RanFromZapdos::
-	setvar VAR_0x8004, SPECIES_ZAPDOS
+	setvar VAR_0x8004, SPECIES_MIRRATH
 	goto EventScript_MonFlewAway
 	end
 
@@ -112,3 +118,22 @@ PowerPlant_EventScript_FoughtElectrode2::
 	setflag FLAG_FOUGHT_POWER_PLANT_ELECTRODE_2
 	goto EventScript_RemoveStaticMon
 	end
+
+PowerPlant_FusionShrine_Dormant::
+	msgbox PowerPlant_FusionShrine_DormantText
+	goto PowerPlant_FusionShrine_Leave
+	end
+PowerPlant_FusionShrine_Leave::
+	release
+	end
+PowerPlant_FusionShrine_DormantText::
+	.string "An ancient shrine. Its energy\n"
+	.string "seems to be dormant.$"
+PowerPlant_FusionShrine_Intro::
+	.string "A forgotten mirror guardian awaits.\p"
+	.string "Awaken MIRRATH?$"
+PowerPlant_FusionShrine_Awakens::
+	.string "The shrine awakens!$"
+PowerPlant_FusionShrine_Retreat::
+	.string "Its energy returns to the shrine.\n"
+	.string "You may challenge it again.$"

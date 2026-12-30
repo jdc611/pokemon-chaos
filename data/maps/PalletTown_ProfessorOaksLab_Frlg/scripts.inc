@@ -569,6 +569,7 @@ PalletTown_ProfessorOaksLab_EventScript_RivalChoseStarter::
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
+	call_if_set FLAG_SYS_GAME_CLEAR, FusionOriginOakBrief
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
@@ -1701,3 +1702,33 @@ PalletTown_ProfessorOaksLab_EventScript_IronmonAssigned::
 Text_IronmonStarterAssigned::
     .string "OAK: Your IRONMON partner is\n"
     .string "{STR_VAR_1}! Best of luck!$"
+
+FusionOriginOakBrief::
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, FusionOriginOakStart
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 271, FusionOriginOakCheck
+	return
+FusionOriginOakStart::
+	msgbox FusionOriginOakStartText
+	setvar VAR_FUSION_ORIGIN_PROGRESS, 256
+	return
+FusionOriginOakCheck::
+	goto_if_ne VAR_FUSION_ROAMER_CAUGHT, 31, Common_EventScript_NopReturn
+	special FusionOriginCompletion
+	msgbox FusionOriginOakFinishText
+	return
+FusionOriginOakStartText::
+	.string "PROJECT ORIGIN begins here.\p"
+	.string "Four dormant shrines have awakened\n"
+	.string "across KANTO and the islands.\p"
+	.string "Explore the power plant, Seafoam,\n"
+	.string "Mt. Ember and Cerulean Cave.\p"
+	.string "Five guardians are also roaming\n"
+	.string "the mainland routes, one by one.\p"
+	.string "Capture them and learn what these\n"
+	.string "new bonds mean for our world.$"
+FusionOriginOakFinishText::
+	.string "All nine guardians are accounted\n"
+	.string "for! Your research is extraordinary.\p"
+	.string "We have learned fusion is natural,\n"
+	.string "not merely a machine's creation.\p"
+	.string "Accept ten relics for your work.$"

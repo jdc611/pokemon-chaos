@@ -1,0 +1,3 @@
+# Project Origin
+
+After the first Champion victory, speak to Oak at his lab. Four existing shrine sites become interactive and awaken Mirrath, Somnimbus, Aevoryn and Entrovar. Generic existing statue graphics are temporary overworld representations. The five sense guardians use the native persistent roamer slot in sequence (Oculyra, Echoryn, Olfactyr, Gustavore, Sensarith). They move among 16 verified Kanto routes, and a defeated guardian may be encountered again on the next map change. This preserves the save layout rather than adding five slots. Each capture awards a relic, and all nine award ten more from Oak. Other original encounter scripts, remaining legendary gifts, Kai and further custom abilities/form work are not included in this pass.

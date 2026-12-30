@@ -24,15 +24,18 @@ CeruleanCave_B1F_EventScript_ShowMewtwo::
 CeruleanCave_B1F_EventScript_Mewtwo::
 	lock
 	faceplayer
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, CeruleanCave_B1F_FusionShrine_Dormant
+	msgbox CeruleanCave_B1F_FusionShrine_Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeruleanCave_B1F_FusionShrine_Leave
 	waitse
-	playmoncry SPECIES_MEWTWO, CRY_MODE_ENCOUNTER
-	message CeruleanCave_B1F_Text_Mew
+	playmoncry SPECIES_ENTROVAR, CRY_MODE_ENCOUNTER
+	message CeruleanCave_B1F_FusionShrine_Awakens
 	waitmessage
 	waitmoncry
 	delay 20
 	playbgm MUS_RG_ENCOUNTER_GYM_LEADER, 0
 	waitbuttonpress
-	setwildbattle SPECIES_MEWTWO, 70
+	setwildbattle SPECIES_ENTROVAR, 80
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -40,20 +43,42 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	goto_if_eq VAR_RESULT, B_OUTCOME_WON, CeruleanCave_B1F_EventScript_DefeatedMewtwo
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, CeruleanCave_B1F_EventScript_RanFromMewtwo
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, CeruleanCave_B1F_EventScript_RanFromMewtwo
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, CeruleanCave_B1F_FusionShrine_Leave
 	setflag FLAG_FOUGHT_MEWTWO
+	setvar VAR_0x8004, 3
+	special FusionOriginCaptured
 	release
 	end
 
 CeruleanCave_B1F_EventScript_DefeatedMewtwo::
-	setflag FLAG_FOUGHT_MEWTWO
-	goto EventScript_RemoveStaticMon
+	msgbox CeruleanCave_B1F_FusionShrine_Retreat
+	release
 	end
 
 CeruleanCave_B1F_EventScript_RanFromMewtwo::
-	setvar VAR_0x8004, SPECIES_MEWTWO
+	setvar VAR_0x8004, SPECIES_ENTROVAR
 	goto EventScript_MonFlewAway
 	end
 
 CeruleanCave_B1F_Text_Mew::
 	.string "Mew!$"
 
+
+CeruleanCave_B1F_FusionShrine_Dormant::
+	msgbox CeruleanCave_B1F_FusionShrine_DormantText
+	goto CeruleanCave_B1F_FusionShrine_Leave
+	end
+CeruleanCave_B1F_FusionShrine_Leave::
+	release
+	end
+CeruleanCave_B1F_FusionShrine_DormantText::
+	.string "An ancient shrine. Its energy\n"
+	.string "seems to be dormant.$"
+CeruleanCave_B1F_FusionShrine_Intro::
+	.string "Darkness pulses inside this shrine.\p"
+	.string "Awaken ENTROVAR?$"
+CeruleanCave_B1F_FusionShrine_Awakens::
+	.string "The shrine awakens!$"
+CeruleanCave_B1F_FusionShrine_Retreat::
+	.string "Its energy returns to the shrine.\n"
+	.string "You may challenge it again.$"
