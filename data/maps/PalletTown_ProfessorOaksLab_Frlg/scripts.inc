@@ -1258,6 +1258,9 @@ PalletTown_ProfessorOaksLab_EventScript_LastPokeBall::
 PalletTown_ProfessorOaksLab_EventScript_Aide1::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 0
+	special FusionResearchGiftPreview
+	goto_if_eq VAR_RESULT, TRUE, FusionResearchGiftOffer
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_Aide1GameClear
 	msgbox PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide
 	release
@@ -1272,6 +1275,9 @@ PalletTown_ProfessorOaksLab_EventScript_Aide1GameClear::
 PalletTown_ProfessorOaksLab_EventScript_Aide2::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 1
+	special FusionResearchGiftPreview
+	goto_if_eq VAR_RESULT, TRUE, FusionResearchGiftOffer
 	goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_Aide2GameClear
 	msgbox PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide
 	release
@@ -1286,6 +1292,9 @@ PalletTown_ProfessorOaksLab_EventScript_Aide2GameClear::
 PalletTown_ProfessorOaksLab_EventScript_Aide3::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 2
+	special FusionResearchGiftPreview
+	goto_if_eq VAR_RESULT, TRUE, FusionResearchGiftOffer
 	famechecker FAMECHECKER_OAK, 2
 	msgbox PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons
 	release
@@ -1732,3 +1741,35 @@ FusionOriginOakFinishText::
 	.string "We have learned fusion is natural,\n"
 	.string "not merely a machine's creation.\p"
 	.string "Accept ten relics for your work.$"
+
+FusionResearchGiftOffer::
+	msgbox FusionResearchGiftOfferText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionResearchGiftDone
+	special FusionResearchGiftClaim
+	goto_if_eq VAR_RESULT, 0, FusionResearchGiftAccepted
+	goto_if_eq VAR_RESULT, 2, FusionResearchGiftNoRoom
+	goto_if_eq VAR_RESULT, 4, FusionResearchGiftFilter
+	goto FusionResearchGiftDone
+FusionResearchGiftAccepted::
+	msgbox FusionResearchGiftReceivedText
+	goto FusionResearchGiftDone
+FusionResearchGiftNoRoom::
+	msgbox FusionResearchGiftNoRoomText
+	goto FusionResearchGiftDone
+FusionResearchGiftFilter::
+	msgbox FusionResearchGiftFilterText
+FusionResearchGiftDone::
+	release
+	end
+FusionResearchGiftOfferText::
+	.string "Our research partner, {STR_VAR_1},\n"
+	.string "is ready to explore the world.\p"
+	.string "Will you take it on your journey?$"
+FusionResearchGiftReceivedText::
+	.string "{PLAYER} received {STR_VAR_1}!$"
+FusionResearchGiftNoRoomText::
+	.string "Your team and storage are full.\n"
+	.string "Come back when you have room.$"
+FusionResearchGiftFilterText::
+	.string "This partner does not match the\n"
+	.string "rules of your current run.$"

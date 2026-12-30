@@ -256,3 +256,54 @@ void FusionOriginCompletion(void)
     VarSet(VAR_FUSION_ORIGIN_PROGRESS, 783);
     FusionRelicAward(10);
 }
+
+// Aides rehome research partners only once, at their appropriate milestones.
+// Stable native IDs and a separate claim ledger avoid randomizer substitutions.
+struct FusionResearchGift { enum Species species; u16 requiredFlag; u8 aide; u8 level; };
+static const struct FusionResearchGift sResearchGifts[] = {
+    {SPECIES_NIMBLO, FLAG_BADGE03_GET, 0, 22},
+    {SPECIES_TRIAVON, FLAG_BADGE05_GET, 1, 30},
+    {SPECIES_SHADELET, FLAG_BADGE06_GET, 2, 25},
+    {SPECIES_AUREVANT, FLAG_SYS_GAME_CLEAR, 0, 50},
+    {SPECIES_PIXIT, FLAG_SYS_GAME_CLEAR, 1, 20},
+    {SPECIES_GRAVARYN, FLAG_SYS_GAME_CLEAR, 2, 50},
+};
+static EWRAM_DATA u8 sGiftSelection;
+
+void FusionResearchGiftPreview(void)
+{
+    u16 claimed = VarGet(VAR_FUSION_GIFTS);
+    u16 aide = gSpecialVar_0x8004;
+    sGiftSelection = 0;
+    gSpecialVar_Result = FALSE;
+    if (IsIronmonRun()) return;
+    for (u32 i = 0; i < ARRAY_COUNT(sResearchGifts); i++)
+    {
+        const struct FusionResearchGift *gift = &sResearchGifts[i];
+        if (gift->aide != aide || !FlagGet(gift->requiredFlag) || (claimed & (1u << i))) continue;
+        sGiftSelection = i + 1;
+        StringCopy(gStringVar1, GetSpeciesName(gift->species));
+        gSpecialVar_Result = TRUE;
+        return;
+    }
+}
+
+void FusionResearchGiftClaim(void)
+{
+    u32 i = sGiftSelection ? sGiftSelection - 1 : ARRAY_COUNT(sResearchGifts);
+    sGiftSelection = 0;
+    gSpecialVar_Result = 3;
+    if (i >= ARRAY_COUNT(sResearchGifts) || IsIronmonRun()) return;
+    const struct FusionResearchGift *gift = &sResearchGifts[i];
+    u16 claimed = VarGet(VAR_FUSION_GIFTS);
+    if (!FlagGet(gift->requiredFlag) || (claimed & (1u << i))) return;
+    struct Pokemon mon;
+    CreateMonWithIVs(&mon, gift->species, min(gift->level, GetCurrentLevelCap()), Random32(), OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
+    GiveMonInitialMoveset(&mon);
+    TrySetMonAbilityToActiveRunFilter(&mon);
+    if (!DoesMonMatchActiveRunFilter(&mon)) {gSpecialVar_Result = 4; return;}
+    if (GiveScriptedMonToPlayer(&mon, PARTY_SIZE) == MON_CANT_GIVE) {gSpecialVar_Result = 2; return;}
+    VarSet(VAR_FUSION_GIFTS, claimed | (1u << i));
+    StringCopy(gStringVar1, GetSpeciesName(gift->species));
+    gSpecialVar_Result = 0;
+}

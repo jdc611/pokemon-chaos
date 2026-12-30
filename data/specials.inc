@@ -729,3 +729,5 @@ gSpecials::
 	def_special FusionTowerRecords
 	def_special FusionOriginCaptured
 	def_special FusionOriginCompletion
+	def_special FusionResearchGiftPreview
+	def_special FusionResearchGiftClaim
