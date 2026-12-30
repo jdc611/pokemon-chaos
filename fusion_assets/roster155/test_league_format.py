@@ -41,3 +41,5 @@ for name in members:
 champ = (ROOT / "data/maps/PokemonLeague_ChampionsRoom_Frlg/scripts.inc").read_text()
 assert "call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_Rematch" in champ
 print("League format static checks passed.")
+
+# Room layout floor and script checks are separate from live gameplay testing.

@@ -216,8 +216,8 @@ PokemonLeague_LancesRoom_FusionPairAcknowledgement::
 	release
 	end
 PokemonLeague_LancesRoom_FusionPairDoneText::
-	.string "Our duel is finished.\p"
+	.string "Our duel is finished.\n"
 	.string "Oak is waiting in the next room.$"
 PokemonLeague_LancesRoom_FusionPairMissingText::
-	.string "The paired challenge is incomplete.\p"
+	.string "The paired challenge is incomplete.\n"
 	.string "Return to the lobby and restart?$"

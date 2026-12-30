@@ -159,17 +159,17 @@ PokemonLeague_LoreleisRoom_FusionPairRetreat::
 	end
 
 PokemonLeague_LoreleisRoom_FusionTextPairIntro::
-	.string "LORELEI: Welcome back, Champion.\p"
-	.string "BRUNO and I fight as one team now.\n"
+	.string "LORELEI: Welcome back, Champion.\n"
+	.string "BRUNO and I fight as one team now.\p"
 	.string "My snow will shield his power.\n"
-	.string "Show us how well your partners\n"
+	.string "Show us how well your partners\p"
 	.string "work together!$"
 PokemonLeague_LoreleisRoom_FusionTextPairWon::
-	.string "BRUNO: A fine display of teamwork!\p"
-	.string "LORELEI: Both of us concede.\n"
+	.string "BRUNO: A fine display of teamwork!\n"
+	.string "LORELEI: Both of us concede.\p"
 	.string "The next pair is waiting.$"
 PokemonLeague_LoreleisRoom_FusionTextPairNeedTwo::
 	.string "You need two healthy partners.$"
 PokemonLeague_LoreleisRoom_FusionTextPairRetreat::
-	.string "You need two healthy partners.\p"
+	.string "You need two healthy partners.\n"
 	.string "Return to the lobby and restart?$"

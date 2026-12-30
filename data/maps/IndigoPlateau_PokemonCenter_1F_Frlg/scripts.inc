@@ -136,6 +136,6 @@ IndigoPlateau_FusionMasterGateText::
 	.string "rematches to enter Oak's last exam.$"
 
 IndigoPlateau_FusionPairGateText::
-	.string "The master's exam is now open.\p"
-	.string "Two pairs stand between you and OAK.\n"
+	.string "The master's exam is now open.\n"
+	.string "Two pairs stand between you and OAK.\p"
 	.string "Bring a team ready for doubles!$"

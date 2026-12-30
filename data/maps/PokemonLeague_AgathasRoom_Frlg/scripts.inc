@@ -167,17 +167,17 @@ PokemonLeague_AgathasRoom_FusionPairRetreat::
 	end
 
 PokemonLeague_AgathasRoom_FusionTextPairIntro::
-	.string "AGATHA: You passed the first pair.\p"
-	.string "LANCE and I will test your nerve.\n"
+	.string "AGATHA: You passed the first pair.\n"
+	.string "LANCE and I will test your nerve.\p"
 	.string "My shadows and his dragons\n"
-	.string "will fight side by side.\n"
+	.string "will fight side by side.\p"
 	.string "Ready, Champion?$"
 PokemonLeague_AgathasRoom_FusionTextPairWon::
-	.string "LANCE: We concede, Champion.\p"
-	.string "AGATHA: OAK is waiting for you.\n"
+	.string "LANCE: We concede, Champion.\n"
+	.string "AGATHA: OAK is waiting for you.\p"
 	.string "Go on. Show him what you learned.$"
 PokemonLeague_AgathasRoom_FusionTextPairNeedTwo::
 	.string "You need two healthy partners.$"
 PokemonLeague_AgathasRoom_FusionTextPairRetreat::
-	.string "You need two healthy partners.\p"
+	.string "You need two healthy partners.\n"
 	.string "Return to the lobby and restart?$"

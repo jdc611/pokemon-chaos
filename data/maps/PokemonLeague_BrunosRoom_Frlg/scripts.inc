@@ -155,8 +155,8 @@ PokemonLeague_BrunosRoom_FusionPairAcknowledgement::
 	release
 	end
 PokemonLeague_BrunosRoom_FusionPairDoneText::
-	.string "You defeated us as a team.\p"
+	.string "You defeated us as a team.\n"
 	.string "The next pair is ahead.$"
 PokemonLeague_BrunosRoom_FusionPairMissingText::
-	.string "The paired challenge is incomplete.\p"
+	.string "The paired challenge is incomplete.\n"
 	.string "Return to the lobby and restart?$"
