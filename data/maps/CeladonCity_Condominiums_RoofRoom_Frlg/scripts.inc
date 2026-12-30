@@ -2,7 +2,7 @@ CeladonCity_Condominiums_RoofRoom_Frlg_MapScripts::
 	.byte 0
 
 CeladonCity_Condominiums_RoofRoom_EventScript_BlackBelt::
-	msgbox CeladonCity_Condominiums_RoofRoom_Text_TheresNothingIDontKnow, MSGBOX_NPC
+	msgbox FusionMimikoResearchText, MSGBOX_NPC
 	end
 
 CeladonCity_Condominiums_RoofRoom_EventScript_EeveeBall::
@@ -10,8 +10,8 @@ CeladonCity_Condominiums_RoofRoom_EventScript_EeveeBall::
 	goto_if_eq VAR_RESULT, TRUE, Ironmon_EventScript_ServiceBlocked
 	lock
 	faceplayer
-	setvar VAR_TEMP_1, SPECIES_EEVEE
-	givemon SPECIES_EEVEE, 25
+	setvar VAR_TEMP_1, SPECIES_MIMIKO
+	givemon SPECIES_MIMIKO, 25
 	goto_if_eq VAR_RESULT, 0, CeladonCity_Condominiums_RoofRoom_EventScript_GetEeveeParty
 	goto_if_eq VAR_RESULT, 1, CeladonCity_Condominiums_RoofRoom_EventScript_GetEeveePC
 	goto_if_eq VAR_RESULT, 2, Common_EventScript_NoMoreRoomForPokemon
@@ -161,3 +161,9 @@ CeladonCity_Condominiums_RoofRoom_Text_PamphletOnTMs::
 	.string "can be used repeatedly.\p"
 	.string "SILPH CO.$"
 
+
+FusionMimikoResearchText::
+	.string "MIMIKO reacts to every type of\n"
+	.string "evolution stone!\p"
+	.string "You can choose only one evolution.\n"
+	.string "Stones are sold at the store.$"

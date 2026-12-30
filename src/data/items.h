@@ -4131,6 +4131,150 @@ const struct ItemInfo gItemsInfo[] =
 
 // Evolution items
 
+    [ITEM_MIMIKO_BUG_STONE] =
+    {
+        .name = ITEM_NAME("Bug Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_LeafStone,
+        .iconPalette = gItemIconPalette_LeafStone,
+    },
+
+    [ITEM_MIMIKO_DRAGON_STONE] =
+    {
+        .name = ITEM_NAME("Wyrm Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_ThunderStone,
+        .iconPalette = gItemIconPalette_ThunderStone,
+    },
+
+    [ITEM_MIMIKO_FLYING_STONE] =
+    {
+        .name = ITEM_NAME("Sky Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_ShinyStone,
+        .iconPalette = gItemIconPalette_ShinyStone,
+    },
+
+    [ITEM_MIMIKO_GHOST_STONE] =
+    {
+        .name = ITEM_NAME("Shade Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_DuskStone,
+        .iconPalette = gItemIconPalette_DuskStone,
+    },
+
+    [ITEM_MIMIKO_GROUND_STONE] =
+    {
+        .name = ITEM_NAME("Terra Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_SunStone,
+        .iconPalette = gItemIconPalette_SunStone,
+    },
+
+    [ITEM_MIMIKO_POISON_STONE] =
+    {
+        .name = ITEM_NAME("Venom Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_DawnStone,
+        .iconPalette = gItemIconPalette_DawnStone,
+    },
+
+    [ITEM_MIMIKO_ROCK_STONE] =
+    {
+        .name = ITEM_NAME("Crag Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_MoonStone,
+        .iconPalette = gItemIconPalette_MoonStone,
+    },
+
+    [ITEM_MIMIKO_STEEL_STONE] =
+    {
+        .name = ITEM_NAME("Alloy Stone"),
+        .price = (I_PRICE >= GEN_7) ? 3000 : 2100,
+        .description = COMPOUND_STRING(
+            "Changes Mimiko\n"
+            "to a new elemental\n"
+            "form."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_EVOLUTION_STONE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_EvolutionStone,
+        .effect = gItemEffect_EvoItem,
+        .flingPower = 30,
+        .iconPic = gItemIcon_IceStone,
+        .iconPalette = gItemIconPalette_IceStone,
+    },
+
     [ITEM_FIRE_STONE] =
     {
         .name = ITEM_NAME("Fire Stone"),
