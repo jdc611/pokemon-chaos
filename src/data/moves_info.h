@@ -23779,4 +23779,23 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .ignoresProtect = TRUE,
         .battleAnimScript = gBattleAnimMove_GMaxRapidFlow,
     },
+    [MOVE_ECLIPSE_BURST] =
+    {
+        .name = COMPOUND_STRING("Eclipse Burst"),
+        .description = COMPOUND_STRING(
+            "Blasts a random type.\n"
+            "Oblivyre gets STAB."),
+        .effect = EFFECT_HIT,
+        .power = 105,
+        .type = TYPE_DARK,
+        .accuracy = 100,
+        .pp = 10,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_COOL,
+        .battleAnimScript = gBattleAnimMove_DarkPulse,
+    },
+
 };

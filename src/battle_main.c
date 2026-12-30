@@ -5775,7 +5775,8 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, enum Move move, enum BattlerId
     return TYPE_NONE;
 }
 
-void SetTypeBeforeUsingMove(enum Move move, enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect)
+// Only actual execution may consume a random type roll; AI previews use Dark.
+static void SetMoveTypeInternal(enum Move move, enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, bool32 executing)
 {
     enum Item heldItem = gBattleMons[battler].item;
 
@@ -5792,6 +5793,15 @@ void SetTypeBeforeUsingMove(enum Move move, enum BattlerId battler, enum Ability
                               MON_IN_BATTLE
                             );
 
+    if (move == MOVE_ECLIPSE_BURST)
+    {
+        static const enum Type types[] = {
+            TYPE_NORMAL, TYPE_FIRE, TYPE_WATER, TYPE_ELECTRIC, TYPE_GRASS, TYPE_ICE,
+            TYPE_FIGHTING, TYPE_POISON, TYPE_GROUND, TYPE_FLYING, TYPE_PSYCHIC,
+            TYPE_BUG, TYPE_ROCK, TYPE_GHOST, TYPE_DRAGON, TYPE_DARK, TYPE_STEEL, TYPE_FAIRY,
+        };
+        moveType = executing ? types[RandomUniform(RNG_ECLIPSE_BURST, 0, ARRAY_COUNT(types) - 1)] : TYPE_DARK;
+    }
     if (moveType != TYPE_NONE)
         gBattleStruct->dynamicMoveType = moveType;
 
@@ -5810,6 +5820,16 @@ void SetTypeBeforeUsingMove(enum Move move, enum BattlerId battler, enum Ability
         gSpecialStatuses[battler].gemParam = GetBattlerHoldEffectParam(battler);
         gSpecialStatuses[battler].gemBoost = TRUE;
     }
+}
+
+void SetTypeBeforeUsingMove(enum Move move, enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect)
+{
+    SetMoveTypeInternal(move, battler, ability, holdEffect, FALSE);
+}
+
+void SetTypeBeforeExecutingMove(enum Move move, enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect)
+{
+    SetMoveTypeInternal(move, battler, ability, holdEffect, TRUE);
 }
 
 // Queues stat boosts for a given battler for totem battles

@@ -546,7 +546,7 @@ void HandleAction_UseMove(void)
             gBattleResults.lastUsedMoveOpponent = gCurrentMove;
     }
 
-    SetTypeBeforeUsingMove(gChosenMove, gBattlerAttacker, GetBattlerAbility(gBattlerAttacker), GetBattlerHoldEffect(gBattlerAttacker));
+    SetTypeBeforeExecutingMove(gChosenMove, gBattlerAttacker, GetBattlerAbility(gBattlerAttacker), GetBattlerHoldEffect(gBattlerAttacker));
     gBattleStruct->baseMove = gCurrentMove;
 
     // check Z-Move used
@@ -7424,6 +7424,10 @@ static inline uq4_12_t GetParentalBondModifier(enum BattlerId battlerAtk)
 
 static inline uq4_12_t GetSameTypeAttackBonusModifier(struct DamageContext *ctx)
 {
+    // Eclipse Burst grants its own STAB only to its intended final-stage partner.
+    if (ctx->move == MOVE_ECLIPSE_BURST && gBattleMons[ctx->battlerAtk].species == SPECIES_OBLIVYRE)
+        return UQ_4_12(1.5);
+
     if (ctx->moveType == TYPE_WATER && ctx->abilities[ctx->battlerAtk] == ABILITY_PRIMORDIAL_BALANCE)
         return UQ_4_12(1.5);
 
