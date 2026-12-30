@@ -46,6 +46,7 @@ CinnabarIsland_Gym_OnLoadOpenDoor6::
 	return
 
 CinnabarIsland_Gym_EventScript_Blaine::
+	goto_if_set FLAG_SYS_GAME_CLEAR, CinnabarIsland_Gym_FusionPostgame
 	call_if_set FLAG_BADGE07_GET, CinnabarIsland_Gym_EventScript_ClaimChaosStone
 	famechecker FAMECHECKER_BLAINE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_BLAINE, CinnabarIsland_Gym_Text_BlaineIntro, CinnabarIsland_Gym_Text_BlaineDefeat, CinnabarIsland_Gym_EventScript_DefeatedBlaine, NO_MUSIC
@@ -917,3 +918,43 @@ CinnabarIsland_Gym_EventScript_GiveTM38Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+CinnabarIsland_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox CinnabarIsland_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_FusionPostgame_Leave
+	trainerbattle_single TRAINER_FUSION_POSTGYM_BLAINE, CinnabarIsland_Gym_FusionPostgame_Intro, CinnabarIsland_Gym_FusionPostgame_Defeat, CinnabarIsland_Gym_FusionPostgame_Won, NO_MUSIC
+	goto CinnabarIsland_Gym_FusionPostgame_Leave
+	end
+
+CinnabarIsland_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 6
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_BLAINE
+	goto_if_eq VAR_RESULT, 0, CinnabarIsland_Gym_FusionPostgame_RepeatWin
+	msgbox CinnabarIsland_Gym_FusionPostgame_Reward
+	goto CinnabarIsland_Gym_FusionPostgame_Leave
+	end
+
+CinnabarIsland_Gym_FusionPostgame_RepeatWin::
+	msgbox CinnabarIsland_Gym_FusionPostgame_Again
+	goto CinnabarIsland_Gym_FusionPostgame_Leave
+	end
+
+CinnabarIsland_Gym_FusionPostgame_Leave::
+	release
+	end
+
+CinnabarIsland_Gym_FusionPostgame_Challenge::
+	.string "The professor's research has\nopened new possibilities.\p"
+	.string "Ready for a master's challenge?$"
+CinnabarIsland_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+CinnabarIsland_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+CinnabarIsland_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+CinnabarIsland_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"

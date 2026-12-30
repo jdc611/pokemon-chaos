@@ -1734,7 +1734,14 @@ void BattleSetup_StartTrainerBattle(void)
 
         SetHillTrainerFlag();
     }
-    else if (!IsIronmonRun() && GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES)
+    else if (!IsIronmonRun() && GetTrainerBattleType(TRAINER_BATTLE_PARAM.opponentA) == TRAINER_BATTLE_TYPE_DOUBLES
+#if IS_FRLG
+        /* League no-intro scripts have no party-count guard. Do not start an
+         * invalid double battle when only one usable party member remains. */
+        && ((TRAINER_BATTLE_PARAM.opponentA < TRAINER_ELITE_FOUR_LORELEI_2 || TRAINER_BATTLE_PARAM.opponentA > TRAINER_ELITE_FOUR_LANCE_2)
+            || HasEnoughMonsForDoubleBattle2())
+#endif
+    )
     {
         gBattleTypeFlags |= BATTLE_TYPE_DOUBLE;
     }

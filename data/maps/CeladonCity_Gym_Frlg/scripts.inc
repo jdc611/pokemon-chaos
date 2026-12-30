@@ -2,6 +2,7 @@ CeladonCity_Gym_Frlg_MapScripts::
 	.byte 0
 
 CeladonCity_Gym_EventScript_Erika::
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeladonCity_Gym_FusionPostgame
 	famechecker FAMECHECKER_ERIKA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_ERIKA, CeladonCity_Gym_Text_ErikaIntro, CeladonCity_Gym_Text_ErikaDefeat, CeladonCity_Gym_EventScript_DefeatedErika, NO_MUSIC
 	goto_if_unset FLAG_GOT_TM19_FROM_ERIKA, CeladonCity_Gym_EventScript_GiveTM19
@@ -245,3 +246,43 @@ CeladonCity_Gym_EventScript_GiveTM19Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+CeladonCity_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox CeladonCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_FusionPostgame_Leave
+	trainerbattle_single TRAINER_FUSION_POSTGYM_ERIKA, CeladonCity_Gym_FusionPostgame_Intro, CeladonCity_Gym_FusionPostgame_Defeat, CeladonCity_Gym_FusionPostgame_Won, NO_MUSIC
+	goto CeladonCity_Gym_FusionPostgame_Leave
+	end
+
+CeladonCity_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 3
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_ERIKA
+	goto_if_eq VAR_RESULT, 0, CeladonCity_Gym_FusionPostgame_RepeatWin
+	msgbox CeladonCity_Gym_FusionPostgame_Reward
+	goto CeladonCity_Gym_FusionPostgame_Leave
+	end
+
+CeladonCity_Gym_FusionPostgame_RepeatWin::
+	msgbox CeladonCity_Gym_FusionPostgame_Again
+	goto CeladonCity_Gym_FusionPostgame_Leave
+	end
+
+CeladonCity_Gym_FusionPostgame_Leave::
+	release
+	end
+
+CeladonCity_Gym_FusionPostgame_Challenge::
+	.string "Our partners are adapting to the\nchanging world.\p"
+	.string "Ready for a master's challenge?$"
+CeladonCity_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+CeladonCity_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+CeladonCity_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+CeladonCity_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"

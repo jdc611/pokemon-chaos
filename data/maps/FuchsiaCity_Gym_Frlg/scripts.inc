@@ -2,6 +2,7 @@ FuchsiaCity_Gym_Frlg_MapScripts::
 	.byte 0
 
 FuchsiaCity_Gym_EventScript_Koga::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FuchsiaCity_Gym_FusionPostgame
 	call_if_set FLAG_BADGE05_GET, FuchsiaCity_Gym_EventScript_ClaimChaosStone
 	goto_if_unset FLAG_BADGE06_GET, EventScript_ChaosKogaLocked
 	specialvar VAR_RESULT, ChaosAllGymRematchesCleared
@@ -285,3 +286,43 @@ FuchsiaCity_Gym_EventScript_GiveTM06Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+FuchsiaCity_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox FuchsiaCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_FusionPostgame_Leave
+	trainerbattle_double TRAINER_FUSION_POSTGYM_KOGA, FuchsiaCity_Gym_FusionPostgame_Intro, FuchsiaCity_Gym_FusionPostgame_Defeat, Text_ChaosKogaNeedTwo, FuchsiaCity_Gym_FusionPostgame_Won, NO_MUSIC
+	goto FuchsiaCity_Gym_FusionPostgame_Leave
+	end
+
+FuchsiaCity_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 5
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_KOGA
+	goto_if_eq VAR_RESULT, 0, FuchsiaCity_Gym_FusionPostgame_RepeatWin
+	msgbox FuchsiaCity_Gym_FusionPostgame_Reward
+	goto FuchsiaCity_Gym_FusionPostgame_Leave
+	end
+
+FuchsiaCity_Gym_FusionPostgame_RepeatWin::
+	msgbox FuchsiaCity_Gym_FusionPostgame_Again
+	goto FuchsiaCity_Gym_FusionPostgame_Leave
+	end
+
+FuchsiaCity_Gym_FusionPostgame_Leave::
+	release
+	end
+
+FuchsiaCity_Gym_FusionPostgame_Challenge::
+	.string "A true master adapts to danger.\nLet us test your coordination.\p"
+	.string "Ready for a master's challenge?$"
+FuchsiaCity_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+FuchsiaCity_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+FuchsiaCity_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+FuchsiaCity_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"

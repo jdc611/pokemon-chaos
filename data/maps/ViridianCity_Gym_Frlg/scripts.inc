@@ -2,6 +2,7 @@ ViridianCity_Gym_Frlg_MapScripts::
 	.byte 0
 
 ViridianCity_Gym_EventScript_Giovanni::
+	goto_if_set FLAG_SYS_GAME_CLEAR, ViridianCity_Gym_FusionPostgame
 	call_if_set FLAG_BADGE08_GET, ViridianCity_Gym_EventScript_ClaimChaosStone
 	famechecker FAMECHECKER_GIOVANNI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_GIOVANNI, ViridianCity_Gym_Text_GiovanniIntro, ViridianCity_Gym_Text_GiovanniDefeat, ViridianCity_Gym_EventScript_DefeatedGiovanni, NO_MUSIC
@@ -293,3 +294,43 @@ ViridianCity_Gym_EventScript_GiveTM26Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+ViridianCity_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox ViridianCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_FusionPostgame_Leave
+	trainerbattle_single TRAINER_FUSION_POSTGYM_GIOVANNI, ViridianCity_Gym_FusionPostgame_Intro, ViridianCity_Gym_FusionPostgame_Defeat, ViridianCity_Gym_FusionPostgame_Won, NO_MUSIC
+	goto ViridianCity_Gym_FusionPostgame_Leave
+	end
+
+ViridianCity_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 7
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_GIOVANNI
+	goto_if_eq VAR_RESULT, 0, ViridianCity_Gym_FusionPostgame_RepeatWin
+	msgbox ViridianCity_Gym_FusionPostgame_Reward
+	goto ViridianCity_Gym_FusionPostgame_Leave
+	end
+
+ViridianCity_Gym_FusionPostgame_RepeatWin::
+	msgbox ViridianCity_Gym_FusionPostgame_Again
+	goto ViridianCity_Gym_FusionPostgame_Leave
+	end
+
+ViridianCity_Gym_FusionPostgame_Leave::
+	release
+	end
+
+ViridianCity_Gym_FusionPostgame_Challenge::
+	.string "Power alone proves nothing.\nShow me what your bonds have built.\p"
+	.string "Ready for a master's challenge?$"
+ViridianCity_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+ViridianCity_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+ViridianCity_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+ViridianCity_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"

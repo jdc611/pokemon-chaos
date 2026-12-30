@@ -6645,57 +6645,43 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / HP Aware / Ace Pokemon
 
-Excadrill @ Focus Sash
-Ability: Mold Breaker
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Iron Head
-- Rock Slide
-- Swords Dance
+SPECIES_SILTANDER @ ITEM_SITRUS_BERRY
+Level: 56
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_EARTHQUAKE
+- MOVE_BODY_SLAM
+- MOVE_RECOVER
 
-Krookodile @ Yache Berry
-Ability: Intimidate
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Crunch
-- Brick Break
-- Stone Edge
+SPECIES_TERRAMOLE
+Level: 56
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_EARTHQUAKE
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_RECOVER
 
-Ursaluna @ Flame Orb
-Ability: Guts
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Headlong Rush
-- Facade
-- Crunch
-- Ice Punch
+SPECIES_BLINDRAKE @ ITEM_SOFT_SAND
+Level: 57
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_EARTHQUAKE
+- MOVE_BODY_SLAM
+- MOVE_RECOVER
 
-Gastrodon West @ Leftovers
-Level: 58
-Ability: Storm Drain
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earth Power
-- Muddy Water
-- Ice Beam
-- Recover
+SPECIES_GLACIROX @ ITEM_YACHE_BERRY
+Level: 57
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_EARTHQUAKE
+- MOVE_ICE_PUNCH
+- MOVE_ICE_SHARD
+- MOVE_RECOVER
 
-Great Tusk @ Assault Vest
+SPECIES_DUNESLITH @ ITEM_SITRUS_BERRY
 Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Headlong Rush
-- Close Combat
-- Knock Off
-- Rapid Spin
-
-Nidoking @ Nidokingite
-Level: 58
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Poison Jab
-- Ice Beam
-- Megahorn
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_EARTHQUAKE
+- MOVE_DRAGON_CLAW
+- MOVE_DRAGON_TAIL
+- MOVE_RECOVER
 
 === TRAINER_TEAM_ROCKET_GRUNT ===
 Name: GRUNT
@@ -9140,41 +9126,33 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Geodude @ Oran Berry
-Ability: Sturdy
-Level: 15
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Tomb
-- Bulldoze
-- Defense Curl
-- Rollout
+SPECIES_GLIMPEBBLE @ ITEM_ORAN_BERRY
+Level: 13
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_ROCK_THROW
+- MOVE_FAIRY_WIND
+- MOVE_TACKLE
 
-Lileep @ Oran Berry
-Ability: Storm Drain
-Level: 15
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Tomb
-- Mega Drain
-- Confuse Ray
-- Recover
+SPECIES_CRAGKID
+Level: 14
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_ROCK_THROW
+- MOVE_TACKLE
+- MOVE_PROTECT
 
-Nacli
-Ability: Purifying Salt
-Level: 15
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Smack Down
-- Mud Shot
-- Recover
-- Headbutt
+SPECIES_GEMSTING
+Level: 14
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_ROCK_THROW
+- MOVE_POISON_STING
+- MOVE_PROTECT
 
-Onix @ Oran Berry
-Ability: Sturdy
+SPECIES_CINDROCK @ ITEM_ORAN_BERRY
 Level: 15
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Tomb
-- Bulldoze
-- Dragon Breath
-- Screech
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_ROCK_THROW
+- MOVE_EMBER
+- MOVE_TACKLE
 
 === TRAINER_LEADER_MISTY ===
 Name: MISTY
@@ -9185,40 +9163,33 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Dewott
-Level: 22
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Razor Shell
-- Aqua Jet
-- Fury Cutter
-- Focus Energy
+SPECIES_CRABLET @ ITEM_ORAN_BERRY
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AQUA_TAIL
+- MOVE_ROCK_THROW
+- MOVE_AQUA_JET
 
-Lombre @ Damp Rock
-Ability: Swift Swim
-Level: 22
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bubble Beam
-- Mega Drain
-- Fake Out
-- Rain Dance
+SPECIES_OTTLET
+Level: 20
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_AQUA_TAIL
+- MOVE_AQUA_JET
+- MOVE_TACKLE
 
-Chinchou @ Oran Berry
-Ability: Volt Absorb
-Level: 22
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Spark
-- Water Pulse
-- Icy Wind
-- Confuse Ray
+SPECIES_INKWISP @ ITEM_ORAN_BERRY
+Level: 21
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_WATER_PULSE
+- MOVE_ASTONISH
+- MOVE_WATER_GUN
 
-Starmie @ Sitrus Berry
-Ability: Natural Cure
+SPECIES_DRIFTOTTER @ ITEM_ORAN_BERRY
 Level: 22
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Psybeam
-- Swift
-- Recover
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_WATER_PULSE
+- MOVE_SWIFT
+- MOVE_RECOVER
 
 === TRAINER_LEADER_LT_SURGE ===
 Name: LT. SURGE
@@ -9229,40 +9200,34 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Charjabug
-Level: 28
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Spark
-- Bug Bite
-- Mud Slap
-- Thunder Wave
+SPECIES_LUMIFLY @ ITEM_SITRUS_BERRY
+Level: 26
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_SIGNAL_BEAM
+- MOVE_THUNDER_SHOCK
+- MOVE_AGILITY
 
-Luxio @ Sitrus Berry
-Ability: Intimidate
-Level: 28
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Spark
-- Bite
-- Ice Fang
-- Thunder Wave
+SPECIES_VOLTRAZE
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_FLAME_BURST
+- MOVE_THUNDER_SHOCK
+- MOVE_WORK_UP
 
-Rotom Mow @ Sitrus Berry
-Ability: Levitate
-Level: 28
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shock Wave
-- Mega Drain
-- Will O Wisp
-- Light Screen
+SPECIES_SPARKFRY @ ITEM_ORAN_BERRY
+Level: 27
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_WATER_PULSE
+- MOVE_THUNDER_SHOCK
+- MOVE_PROTECT
 
-Raichu @ Shuca Berry
-Ability: Static
+SPECIES_ARCFRILL @ ITEM_SITRUS_BERRY
 Level: 28
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Punch
-- Brick Break
-- Quick Attack
-- Double Team
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_SHOCK_WAVE
+- MOVE_ROUND
+- MOVE_WORK_UP
+- MOVE_SWIFT
 
 === TRAINER_LEADER_ERIKA ===
 Name: ERIKA
@@ -9273,48 +9238,27 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Roserade @ Coba Berry
-Ability: Natural Cure
-Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Venoshock
-- Stun Spore
-- Leech Seed
+SPECIES_BOUGHMUNK @ ITEM_SITRUS_BERRY
+Level: 32
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_RAZOR_LEAF
+- MOVE_QUICK_ATTACK
+- MOVE_WORK_UP
 
-Lurantis
-Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Leaf Blade
-- X Scissor
-- Brick Break
-- Synthesis
+SPECIES_WISPOLLEN
+Level: 33
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_MEGA_DRAIN
+- MOVE_DRAINING_KISS
+- MOVE_WORK_UP
 
-Arboliva @ Sitrus Berry
-Ability: Seed Sower
+SPECIES_MYCOVOID @ ITEM_SITRUS_BERRY
 Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Earth Power
-- Dazzling Gleam
-- Safeguard
-
-Vileplume
-Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Sludge Bomb
-- Sleep Powder
-- Moonlight
-
-Tsareena @ Occa Berry
-Ability: Queenly Majesty
-Level: 34
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Trop Kick
-- Stomp
-- Low Sweep
-- Rapid Spin
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_MEGA_DRAIN
+- MOVE_HEX
+- MOVE_RECOVER
+- MOVE_PROTECT
 
 === TRAINER_LEADER_KOGA ===
 Name: KOGA
@@ -9325,58 +9269,37 @@ Music: Male
 Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Glimmora @ Air Balloon
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Toxic Debris
-- Sludge Bomb
-- Power Gem
-- Earth Power
-- Protect
+SPECIES_DUNERIB @ ITEM_SITRUS_BERRY
+Level: 44
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_EARTH_POWER
+- MOVE_VENOSHOCK
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Crobat
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Inner Focus
-- Cross Poison
-- Acrobatics
-- U Turn
-- Tailwind
+SPECIES_VITRISCORP
+Level: 44
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_POISON_FANG
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Toxicroak @ Black Sludge
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Dry Skin
-- Drain Punch
-- Poison Jab
-- Sucker Punch
-- Protect
+SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
+Level: 45
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_SURF
+- MOVE_VENOSHOCK
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Revavroom @ Shuca Berry
+SPECIES_VIREXAL @ ITEM_SITRUS_BERRY
 Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Filter
-- Gunk Shot
-- Iron Head
-- High Horsepower
-- Protect
-
-Weezing Galar
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Levitate
-- Sludge Bomb
-- Strange Steam
-- Flamethrower
-- Protect
-
-Beedrill @ Beedrillite
-Level: 46
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Poison Jab
-- X Scissor
-- Drill Run
-- Protect
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_POISON_JAB
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_PROTECT
 
 === TRAINER_LEADER_BLAINE ===
 Name: BLAINE
@@ -9387,57 +9310,35 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / HP Aware / Ace Pokemon
 
-Torkoal @ Heat Rock
-Level: 52
-Ability: Drought
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Lava Plume
-- Solar Beam
-- Body Press
-- Stealth Rock
+SPECIES_DUALTHANE @ ITEM_SITRUS_BERRY
+Level: 50
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_FLAMETHROWER
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Ceruledge @ Sitrus Berry
-Ability: Flash Fire
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bitter Blade
-- Shadow Claw
-- Psycho Cut
-- Swords Dance
+SPECIES_WICKWRAITH @ ITEM_CHARCOAL
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_FLAMETHROWER
+- MOVE_SHADOW_BALL
+- MOVE_WORK_UP
 
-Skeledirge @ Leftovers
-Ability: Unaware
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Torch Song
-- Shadow Ball
-- Earth Power
-- Slack Off
+SPECIES_VOLTFLARE @ ITEM_MAGNET
+Level: 51
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_THUNDERBOLT
+- MOVE_FLAMETHROWER
+- MOVE_AGILITY
 
-Volcarona @ Charti Berry
+SPECIES_CHAOSSAL @ ITEM_PASSHO_BERRY
 Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Bug Buzz
-- Giga Drain
-- Quiver Dance
-
-Houndoom @ Shuca Berry
-Ability: Flash Fire
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flamethrower
-- Dark Pulse
-- Solar Beam
-- Nasty Plot
-
-Arcanine Mega
-Level: 52
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flare Blitz
-- Extreme Speed
-- Crunch
-- Wild Charge
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_FIRE_PUNCH
+- MOVE_RECOVER
+- MOVE_PROTECT
 
 === TRAINER_LEADER_SABRINA ===
 Name: SABRINA
@@ -9448,50 +9349,33 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Indeedee F @ Light Clay
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Psychic Surge
-- Psychic
-- Dazzling Gleam
-- Hyper Voice
-- Reflect
+SPECIES_CHROMANCE @ ITEM_TWISTED_SPOON
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_PSYCHIC
+- MOVE_SWIFT
+- MOVE_WORK_UP
 
-Malamar
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Contrary
-- Psycho Cut
-- Night Slash
-- Superpower
-- Topsy Turvy
+SPECIES_STEEPIRIT
+Level: 38
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_SHADOW_BALL
+- MOVE_ROUND
+- MOVE_WORK_UP
 
-Hatterene
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Magic Bounce
-- Psychic
-- Dazzling Gleam
-- Mystical Fire
-- Calm Mind
+SPECIES_CHROMAPOD @ ITEM_SITRUS_BERRY
+Level: 39
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_SURF
+- MOVE_PSYBEAM
+- MOVE_RECOVER
 
-Espeon @ Light Clay
+SPECIES_NOCTOVIS @ ITEM_SITRUS_BERRY
 Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Magic Bounce
-- Psychic
-- Shadow Ball
-- Light Screen
-- Morning Sun
-
-Alakazam @ Focus Sash
-Ability: Magic Guard
-Level: 40
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Shadow Ball
-- Focus Blast
-- Recover
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- MOVE_PSYCHIC
+- MOVE_AIR_CUTTER
+- MOVE_WORK_UP
 
 === TRAINER_GENTLEMAN_THOMAS ===
 Name: THOMAS
@@ -17847,49 +17731,57 @@ Pic: Elite Four Lorelei Frlg
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Purple
 
-Dewgong
-Level: 64
+SPECIES_NIMBLO_SNOW @ ITEM_LIGHT_CLAY
+Level: 94
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Surf
-- Signal Beam
-- Double Team
+- MOVE_AURORA_VEIL
+- MOVE_BLIZZARD
+- MOVE_PROTECT
+- MOVE_HAIL
 
-Cloyster
-Level: 63
+SPECIES_GLACISEAL @ ITEM_SITRUS_BERRY
+Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Surf
-- Supersonic
-- Rain Dance
+- MOVE_BLIZZARD
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Piloswine
-Level: 63
+SPECIES_GLACIROX @ ITEM_ASSAULT_VEST
+Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Blizzard
-- Earthquake
-- Double Edge
-- Rock Slide
+- MOVE_EARTHQUAKE
+- MOVE_ICE_PUNCH
+- MOVE_ICE_SHARD
+- MOVE_ROCK_SLIDE
 
-Jynx
-Level: 66
+SPECIES_AEROMANTA @ ITEM_LIFE_ORB
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Psychic
-- Lovely Kiss
-- Attract
+- MOVE_AIR_SLASH
+- MOVE_SURF
+- MOVE_TAILWIND
+- MOVE_PROTECT
 
-Lapras @ Cheri Berry
-Level: 66
+SPECIES_AQUALYSS @ ITEM_LEFTOVERS
+Level: 97
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Surf
-- Psychic
-- Thunder
+- MOVE_DRAGON_PULSE
+- MOVE_ICE_BEAM
+- MOVE_SURF
+- MOVE_PROTECT
+
+SPECIES_GLACIEMBER @ ITEM_CHARCOAL
+Level: 98
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BLIZZARD
+- MOVE_FLAMETHROWER
+- MOVE_PROTECT
+- MOVE_WILL_O_WISP
 
 === TRAINER_ELITE_FOUR_BRUNO_2 ===
 Name: BRUNO
@@ -17898,49 +17790,57 @@ Pic: Elite Four Bruno Frlg
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Green
 
-Steelix
-Level: 65
+SPECIES_HITMONORRIS @ ITEM_FOCUS_SASH
+Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Iron Tail
-- Crunch
-- Rock Tomb
+- MOVE_CLOSE_COMBAT
+- MOVE_MACH_PUNCH
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
 
-Hitmonchan
-Level: 65
+SPECIES_RAMMIR @ ITEM_LIFE_ORB
+Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sky Uppercut
-- Mach Punch
-- Rock Slide
-- Counter
+- MOVE_CLOSE_COMBAT
+- MOVE_ROCK_SLIDE
+- MOVE_STONE_EDGE
+- MOVE_PROTECT
 
-Hitmonlee
-Level: 65
+SPECIES_AEROKICK @ ITEM_SHARP_BEAK
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Mega Kick
-- Foresight
-- Earthquake
-- Rock Slide
+- MOVE_CLOSE_COMBAT
+- MOVE_BRAVE_BIRD
+- MOVE_TAILWIND
+- MOVE_PROTECT
 
-Steelix
-Level: 66
+SPECIES_IGNISAPER @ ITEM_CHARCOAL
+Level: 97
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Earthquake
-- Iron Tail
-- Crunch
-- Dragon Breath
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_MACH_PUNCH
+- MOVE_PROTECT
 
-Machamp @ Persim Berry
-Level: 68
+SPECIES_DREADMAUL @ ITEM_LEFTOVERS
+Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Cross Chop
-- Earthquake
-- Brick Break
-- Rock Slide
+- MOVE_SHADOW_CLAW
+- MOVE_CLOSE_COMBAT
+- MOVE_PROTECT
+- MOVE_BULK_UP
+
+SPECIES_AURALITH @ ITEM_SITRUS_BERRY
+Level: 99
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_PROTECT
 
 === TRAINER_ELITE_FOUR_AGATHA_2 ===
 Name: AGATHA
@@ -17949,49 +17849,57 @@ Pic: Elite Four Agatha Frlg
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Pink
 
-Gengar
-Level: 66
+SPECIES_MYCOVOID @ ITEM_SITRUS_BERRY
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Ball
-- Psychic
-- Confuse Ray
-- Hypnosis
+- MOVE_SHADOW_BALL
+- MOVE_ENERGY_BALL
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Crobat
-Level: 66
+SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Bomb
-- Air Cutter
-- Shadow Ball
-- Confuse Ray
+- MOVE_SLUDGE_BOMB
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Misdreavus
-Level: 65
+SPECIES_MALGRUM @ ITEM_LEFTOVERS
+Level: 97
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Ball
-- Psychic
-- Thunderbolt
-- Attract
+- MOVE_PLAY_ROUGH
+- MOVE_CRUNCH
+- MOVE_THUNDER_WAVE
+- MOVE_PROTECT
 
-Arbok
-Level: 68
+SPECIES_REVENYX @ ITEM_LIFE_ORB
+Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Bomb
-- Earthquake
-- Giga Drain
-- Double Team
+- MOVE_SHADOW_CLAW
+- MOVE_X_SCISSOR
+- MOVE_SWORDS_DANCE
+- MOVE_PROTECT
 
-Gengar @ Chesto Berry
-Level: 70
+SPECIES_NEXARION @ ITEM_SPELL_TAG
+Level: 99
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Ball
-- Psychic
-- Thunderbolt
-- Sludge Bomb
+- MOVE_PSYCHIC
+- MOVE_SHADOW_BALL
+- MOVE_PROTECT
+- MOVE_FOCUS_BLAST
+
+SPECIES_HYDREIGAR @ ITEM_EXPERT_BELT
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_DRAGON_PULSE
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
 
 === TRAINER_ELITE_FOUR_LANCE_2 ===
 Name: LANCE
@@ -18000,49 +17908,57 @@ Pic: Elite Four Lance Frlg
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 
-Gyarados
-Level: 68
+SPECIES_DUNESLITH @ ITEM_YACHE_BERRY
+Level: 97
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Dragon Dance
-- Earthquake
-- Thunder Wave
+- MOVE_EARTHQUAKE
+- MOVE_DRAGON_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
 
-Dragonite
-Level: 66
+SPECIES_GRAVARYN @ ITEM_ASSAULT_VEST
+Level: 97
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Earthquake
-- Dragon Claw
-- Flamethrower
+- MOVE_DRAGON_CLAW
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_ROCK_SLIDE
 
-Kingdra
-Level: 66
+SPECIES_VULTHERION @ ITEM_CHARCOAL
+Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Dragon Dance
-- Surf
-- Ice Beam
+- MOVE_FLAMETHROWER
+- MOVE_AIR_SLASH
+- MOVE_TAILWIND
+- MOVE_PROTECT
 
-Aerodactyl
-Level: 70
+SPECIES_AQUALYSS @ ITEM_LEFTOVERS
+Level: 99
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Ancient Power
-- Aerial Ace
-- Earthquake
+- MOVE_DRAGON_PULSE
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_PROTECT
 
-Dragonite @ Persim Berry
-Level: 72
+SPECIES_HYDREIGAR @ ITEM_LIFE_ORB
+Level: 99
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hyper Beam
-- Outrage
-- Thunderbolt
-- Ice Beam
+- MOVE_DRAGON_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
+
+SPECIES_ENTROVAR @ ITEM_SITRUS_BERRY
+Level: 100
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_PULSE
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
+- MOVE_NASTY_PLOT
 
 === TRAINER_CHAMPION_REMATCH_SQUIRTLE ===
 Name: TERRY
@@ -18247,32 +18163,29 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Glimmora @ Focus Sash
-Ability: Toxic Debris
+SPECIES_PRISMAPH @ ITEM_SITRUS_BERRY
 Level: 42
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Power Gem
-- Sludge Bomb
-- Stealth Rock
-- Earth Power
+- MOVE_ROCK_SLIDE
+- MOVE_PLAY_ROUGH
+- MOVE_WORK_UP
+- MOVE_PROTECT
 
-Lycanroc Dusk @ Life Orb
-Ability: Tough Claws
+SPECIES_CHAOSSAL @ ITEM_PASSHO_BERRY
 Level: 42
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Slide
-- Accelerock
-- Crunch
-- Brick Break
+- MOVE_ROCK_SLIDE
+- MOVE_FIRE_PUNCH
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Coalossal @ Passho Berry
-Ability: Steam Engine
+SPECIES_CRAGSTRIKE @ ITEM_HARD_STONE
 Level: 42
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Slide
-- Flamethrower
-- Body Press
-- Will O Wisp
+- MOVE_ROCK_SLIDE
+- MOVE_AERIAL_ACE
+- MOVE_EARTHQUAKE
+- MOVE_ROOST
 
 Steelix @ Steelixite
 Level: 42
@@ -18281,7 +18194,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Rock Slide
 - Dragon Tail
-
 
 === TRAINER_LEADER_MISTY_REMATCH ===
 Name: MISTY
@@ -18292,32 +18204,29 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Pelipper @ Damp Rock
-Ability: Drizzle
+SPECIES_VOLTSTREAM @ ITEM_MAGNET
 Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Hurricane
-- Roost
-- U Turn
+- MOVE_SURF
+- MOVE_THUNDERBOLT
+- MOVE_THUNDER_WAVE
+- MOVE_PROTECT
 
-Ludicolo @ Life Orb
-Ability: Swift Swim
+SPECIES_GLACISEAL @ ITEM_SITRUS_BERRY
 Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Giga Drain
-- Ice Beam
-- Fake Out
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Azumarill @ Sitrus Berry
+SPECIES_AQUALYSS @ ITEM_LEFTOVERS
 Level: 43
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-Ability: Huge Power
-- Aqua Tail
-- Play Rough
-- Ice Punch
-- Aqua Jet
+- MOVE_SURF
+- MOVE_DRAGON_PULSE
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
 
 Gyarados @ Gyaradosite
 Level: 43
@@ -18326,7 +18235,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Crunch
 - Ice Fang
 - Dragon Dance
-
 
 === TRAINER_LEADER_LT_SURGE_REMATCH ===
 Name: LT. SURGE
@@ -18337,32 +18245,29 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Kilowattrel @ Sitrus Berry
-Ability: Volt Absorb
+SPECIES_ARCFRILL @ ITEM_MAGNET
 Level: 44
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Discharge
-- Air Slash
-- Volt Switch
-- Roost
+- MOVE_THUNDERBOLT
+- MOVE_ROUND
+- MOVE_AGILITY
+- MOVE_WORK_UP
 
-Magnezone @ Air Balloon
-Ability: Sturdy
+SPECIES_VOLTFLARE @ ITEM_SITRUS_BERRY
 Level: 44
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunderbolt
-- Flash Cannon
-- Volt Switch
-- Thunder Wave
+- MOVE_THUNDERBOLT
+- MOVE_FLAMETHROWER
+- MOVE_AGILITY
+- MOVE_WORK_UP
 
-Electivire @ Expert Belt
-Ability: Motor Drive
+SPECIES_CINDERWING @ ITEM_LEFTOVERS
 Level: 44
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Thunder Punch
-- Ice Punch
-- Brick Break
-- Earthquake
+- MOVE_FLAMETHROWER
+- MOVE_FLASH_CANNON
+- MOVE_ROOST
+- MOVE_U_TURN
 
 Manectric @ Manectite
 Level: 44
@@ -18593,3 +18498,467 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Head
 - Extreme Speed
 - Crunch
+
+
+=== TRAINER_FUSION_POSTGYM_BROCK ===
+Name: BROCK
+Class: Leader Frlg
+Pic: Leader Brock Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SPECIES_PRISMAPH @ ITEM_SITRUS_BERRY
+Level: 82
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_PLAY_ROUGH
+- MOVE_WORK_UP
+- MOVE_PROTECT
+
+SPECIES_RAMMIR @ ITEM_LIFE_ORB
+Level: 83
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_CLOSE_COMBAT
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
+
+SPECIES_VITRISCORP @ ITEM_BLACK_SLUDGE
+Level: 83
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_POISON_JAB
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_CHAOSSAL @ ITEM_PASSHO_BERRY
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_FIRE_PUNCH
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_CRAGSTRIKE @ ITEM_CHOICE_BAND
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_AERIAL_ACE
+- MOVE_EARTHQUAKE
+- MOVE_STONE_EDGE
+
+SPECIES_DREADDON @ ITEM_LEFTOVERS
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
+
+
+=== TRAINER_FUSION_POSTGYM_MISTY ===
+Name: MISTY
+Class: Leader Frlg
+Pic: Leader Misty Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SPECIES_VOLTSTREAM @ ITEM_MAGNET
+Level: 83
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_THUNDERBOLT
+- MOVE_THUNDER_WAVE
+- MOVE_PROTECT
+
+SPECIES_RIVETIDE @ ITEM_ASSAULT_VEST
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_LIQUIDATION
+- MOVE_IRON_HEAD
+- MOVE_AQUA_JET
+- MOVE_ROCK_SLIDE
+
+SPECIES_ABYSSFANG @ ITEM_LIFE_ORB
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_DARK_PULSE
+- MOVE_ICE_BEAM
+- MOVE_PROTECT
+
+SPECIES_GLACISEAL @ ITEM_SITRUS_BERRY
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_AQUALYSS @ ITEM_LEFTOVERS
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_DRAGON_PULSE
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
+
+SPECIES_GYARADOS @ ITEM_GYARADOSITE
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_WATERFALL
+- MOVE_CRUNCH
+- MOVE_ICE_FANG
+- MOVE_DRAGON_DANCE
+
+
+=== TRAINER_FUSION_POSTGYM_LT_SURGE ===
+Name: LT. SURGE
+Class: Leader Frlg
+Pic: Leader Lt Surge Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SPECIES_ARCFRILL @ ITEM_MAGNET
+Level: 84
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_HYPER_VOICE
+- MOVE_AGILITY
+- MOVE_WORK_UP
+
+SPECIES_RESONARCH @ ITEM_FOCUS_SASH
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_BUG_BUZZ
+- MOVE_THUNDERBOLT
+- MOVE_VOLT_SWITCH
+- MOVE_PROTECT
+
+SPECIES_FULGHEIST @ ITEM_SPELL_TAG
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_SHADOW_BALL
+- MOVE_WILL_O_WISP
+- MOVE_PROTECT
+
+SPECIES_VOLTFLARE @ ITEM_LIFE_ORB
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_FLAMETHROWER
+- MOVE_AGILITY
+- MOVE_WORK_UP
+
+SPECIES_CINDERWING @ ITEM_LEFTOVERS
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLAMETHROWER
+- MOVE_FLASH_CANNON
+- MOVE_ROOST
+- MOVE_U_TURN
+
+SPECIES_MANECTRIC @ ITEM_MANECTITE
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_FLAMETHROWER
+- MOVE_VOLT_SWITCH
+- MOVE_SNARL
+
+
+=== TRAINER_FUSION_POSTGYM_ERIKA ===
+Name: ERIKA
+Class: Leader Frlg
+Pic: Leader Erika Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SPECIES_BOUGHMUNK @ ITEM_CHOICE_BAND
+Level: 85
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SEED_BOMB
+- MOVE_BODY_SLAM
+- MOVE_QUICK_ATTACK
+- MOVE_ROCK_SLIDE
+
+SPECIES_WISPOLLEN @ ITEM_LEFTOVERS
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ENERGY_BALL
+- MOVE_DAZZLING_GLEAM
+- MOVE_DRAINING_KISS
+- MOVE_PROTECT
+
+SPECIES_MYCOVOID @ ITEM_SITRUS_BERRY
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ENERGY_BALL
+- MOVE_SHADOW_BALL
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_TERRAFROND @ ITEM_ASSAULT_VEST
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_SEED_BOMB
+- MOVE_EARTHQUAKE
+- MOVE_BODY_SLAM
+
+SPECIES_MIMIKO_GRASS @ ITEM_LIFE_ORB
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ENERGY_BALL
+- MOVE_GIGA_DRAIN
+- MOVE_PROTECT
+- MOVE_WORK_UP
+
+SPECIES_VYRNOX @ ITEM_SPELL_TAG
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_ENERGY_BALL
+- MOVE_WILL_O_WISP
+- MOVE_PROTECT
+
+
+=== TRAINER_FUSION_POSTGYM_SABRINA ===
+Name: SABRINA
+Class: Leader Frlg
+Pic: Leader Sabrina Frlg
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SPECIES_CHROMANCE @ ITEM_TWISTED_SPOON
+Level: 86
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_HYPER_VOICE
+- MOVE_WORK_UP
+- MOVE_PROTECT
+
+SPECIES_NOCTOVIS @ ITEM_LIFE_ORB
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_AIR_SLASH
+- MOVE_TAILWIND
+- MOVE_PROTECT
+
+SPECIES_CHROMAPOD @ ITEM_SITRUS_BERRY
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_VEXYRON @ ITEM_CHOICE_SPECS
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
+
+SPECIES_MIRRATH @ ITEM_LEFTOVERS
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_DAZZLING_GLEAM
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_NEXARION @ ITEM_SPELL_TAG
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PSYCHIC
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
+- MOVE_PROTECT
+
+
+=== TRAINER_FUSION_POSTGYM_KOGA ===
+Name: KOGA
+Class: Leader Frlg
+Pic: Leader Koga Frlg
+Gender: Male
+Music: Male
+Double Battle: Yes
+AI: Check Bad Move / Try To Faint / Check Viability
+
+SPECIES_DUNERIB @ ITEM_SITRUS_BERRY
+Level: 87
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTH_POWER
+- MOVE_SLUDGE_BOMB
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_VITRISCORP @ ITEM_BLACK_SLUDGE
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_POISON_JAB
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_VIREXAL @ ITEM_LEFTOVERS
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_POISON_JAB
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_PROTECT
+
+SPECIES_VENOMELLA @ ITEM_MYSTIC_WATER
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_SLUDGE_BOMB
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_GUSTAVORE @ ITEM_LIFE_ORB
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SLUDGE_BOMB
+- MOVE_PROTECT
+- MOVE_DARK_PULSE
+- MOVE_TOXIC
+
+SPECIES_REVENYX @ ITEM_FOCUS_SASH
+Level: 91
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_X_SCISSOR
+- MOVE_SHADOW_CLAW
+- MOVE_PROTECT
+- MOVE_SWORDS_DANCE
+
+
+=== TRAINER_FUSION_POSTGYM_BLAINE ===
+Name: BLAINE
+Class: Leader Frlg
+Pic: Leader Blaine Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / HP Aware / Ace Pokemon
+
+SPECIES_CHAOSSAL @ ITEM_PASSHO_BERRY
+Level: 88
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_FIRE_PUNCH
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_DUALTHANE @ ITEM_LEFTOVERS
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLAMETHROWER
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_VOLTFLARE @ ITEM_MAGNET
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_THUNDERBOLT
+- MOVE_FLAMETHROWER
+- MOVE_AGILITY
+- MOVE_WORK_UP
+
+SPECIES_WICKWRAITH @ ITEM_SPELL_TAG
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_FLAMETHROWER
+- MOVE_WILL_O_WISP
+- MOVE_PROTECT
+
+SPECIES_IGNISAPER @ ITEM_LIFE_ORB
+Level: 91
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_MACH_PUNCH
+- MOVE_PROTECT
+
+SPECIES_VULTHERION @ ITEM_CHARCOAL
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLAMETHROWER
+- MOVE_AIR_SLASH
+- MOVE_ROOST
+- MOVE_PROTECT
+
+
+=== TRAINER_FUSION_POSTGYM_GIOVANNI ===
+Name: GIOVANNI
+Class: Leader Frlg
+Pic: Leader Giovanni Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Smart Switching / HP Aware / Ace Pokemon
+
+SPECIES_SILTANDER @ ITEM_SOFT_SAND
+Level: 89
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_BODY_SLAM
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_TERRAMOLE @ ITEM_ASSAULT_VEST
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_ROCK_SLIDE
+
+SPECIES_GLACIROX @ ITEM_YACHE_BERRY
+Level: 90
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_ICE_PUNCH
+- MOVE_ICE_SHARD
+- MOVE_RECOVER
+
+SPECIES_BLINDRAKE @ ITEM_LIFE_ORB
+Level: 91
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_BODY_SLAM
+- MOVE_RECOVER
+- MOVE_PROTECT
+
+SPECIES_DUNESLITH @ ITEM_LEFTOVERS
+Level: 92
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_DRAGON_CLAW
+- MOVE_DRAGON_TAIL
+- MOVE_RECOVER
+
+SPECIES_OLFACTYR @ ITEM_SITRUS_BERRY
+Level: 93
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
+- MOVE_CRUNCH

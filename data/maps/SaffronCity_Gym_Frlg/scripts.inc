@@ -2,6 +2,7 @@ SaffronCity_Gym_Frlg_MapScripts::
 	.byte 0
 
 SaffronCity_Gym_EventScript_Sabrina::
+	goto_if_set FLAG_SYS_GAME_CLEAR, SaffronCity_Gym_FusionPostgame
 	call_if_set FLAG_BADGE06_GET, SaffronCity_Gym_EventScript_ClaimChaosStone
 	famechecker FAMECHECKER_SABRINA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	trainerbattle_single TRAINER_LEADER_SABRINA, SaffronCity_Gym_Text_SabrinaIntro, SaffronCity_Gym_Text_SabrinaDefeat, SaffronCity_Gym_EventScript_DefeatedSabrina, NO_MUSIC
@@ -278,3 +279,43 @@ SaffronCity_Gym_EventScript_GiveTM04Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+SaffronCity_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox SaffronCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_FusionPostgame_Leave
+	trainerbattle_single TRAINER_FUSION_POSTGYM_SABRINA, SaffronCity_Gym_FusionPostgame_Intro, SaffronCity_Gym_FusionPostgame_Defeat, SaffronCity_Gym_FusionPostgame_Won, NO_MUSIC
+	goto SaffronCity_Gym_FusionPostgame_Leave
+	end
+
+SaffronCity_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 4
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_SABRINA
+	goto_if_eq VAR_RESULT, 0, SaffronCity_Gym_FusionPostgame_RepeatWin
+	msgbox SaffronCity_Gym_FusionPostgame_Reward
+	goto SaffronCity_Gym_FusionPostgame_Leave
+	end
+
+SaffronCity_Gym_FusionPostgame_RepeatWin::
+	msgbox SaffronCity_Gym_FusionPostgame_Again
+	goto SaffronCity_Gym_FusionPostgame_Leave
+	end
+
+SaffronCity_Gym_FusionPostgame_Leave::
+	release
+	end
+
+SaffronCity_Gym_FusionPostgame_Challenge::
+	.string "I sense a deeper power awakening\nbeneath the region.\p"
+	.string "Ready for a master's challenge?$"
+SaffronCity_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+SaffronCity_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+SaffronCity_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+SaffronCity_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"

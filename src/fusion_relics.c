@@ -205,3 +205,16 @@ void FusionRelicBuy(void)
     StringCopy(gStringVar1, GetSpeciesName(parent->species));
     gSpecialVar_Result = 0;
 }
+
+/* First master victory awards two relics; later wins remain repeatable. */
+void FusionPostgameGymWin(void)
+{
+    u16 index = gSpecialVar_0x8004;
+    u16 completed = VarGet(VAR_FUSION_POSTGAME_GYMS);
+    gSpecialVar_Result = 0;
+    if (index >= 8 || !FlagGet(FLAG_SYS_GAME_CLEAR) || (completed & (1u << index)))
+        return;
+    VarSet(VAR_FUSION_POSTGAME_GYMS, completed | (1u << index));
+    FusionRelicAward(2);
+    gSpecialVar_Result = 1;
+}

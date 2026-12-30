@@ -200,6 +200,7 @@ VermilionCity_Gym_EventScript_SetBeamsOn::
 	return
 
 VermilionCity_Gym_EventScript_LtSurge::
+	goto_if_set FLAG_SYS_GAME_CLEAR, VermilionCity_Gym_FusionPostgame
 	goto_if_unset FLAG_BADGE03_GET, VermilionCity_Gym_EventScript_LtSurgeOriginal
 	goto_if_eq VAR_CHAOS_OAK_MEGA_REWARD, 2, VermilionCity_Gym_EventScript_LtSurgeChaosRematch
 VermilionCity_Gym_EventScript_LtSurgeOriginal::
@@ -453,3 +454,43 @@ VermilionCity_Gym_EventScript_GiveTM34Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+VermilionCity_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox VermilionCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_FusionPostgame_Leave
+	trainerbattle_single TRAINER_FUSION_POSTGYM_LT_SURGE, VermilionCity_Gym_FusionPostgame_Intro, VermilionCity_Gym_FusionPostgame_Defeat, VermilionCity_Gym_FusionPostgame_Won, NO_MUSIC
+	goto VermilionCity_Gym_FusionPostgame_Leave
+	end
+
+VermilionCity_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 2
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_LT_SURGE
+	goto_if_eq VAR_RESULT, 0, VermilionCity_Gym_FusionPostgame_RepeatWin
+	msgbox VermilionCity_Gym_FusionPostgame_Reward
+	goto VermilionCity_Gym_FusionPostgame_Leave
+	end
+
+VermilionCity_Gym_FusionPostgame_RepeatWin::
+	msgbox VermilionCity_Gym_FusionPostgame_Again
+	goto VermilionCity_Gym_FusionPostgame_Leave
+	end
+
+VermilionCity_Gym_FusionPostgame_Leave::
+	release
+	end
+
+VermilionCity_Gym_FusionPostgame_Challenge::
+	.string "New energy readings keep coming\nfrom the old fusion sites.\p"
+	.string "Ready for a master's challenge?$"
+VermilionCity_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+VermilionCity_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+VermilionCity_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+VermilionCity_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"

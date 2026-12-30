@@ -724,3 +724,4 @@ gSpecials::
 	def_special FusionRelicPreview
 	def_special FusionRelicBuy
 	def_special FusionRelicCache
+	def_special FusionPostgameGymWin

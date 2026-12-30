@@ -2,6 +2,7 @@ PewterCity_Gym_Frlg_MapScripts::
 	.byte 0
 
 PewterCity_Gym_EventScript_Brock::
+	goto_if_set FLAG_SYS_GAME_CLEAR, PewterCity_Gym_FusionPostgame
 	goto_if_unset FLAG_BADGE01_GET, PewterCity_Gym_EventScript_BrockOriginal
 	goto_if_eq VAR_CHAOS_OAK_MEGA_REWARD, 2, PewterCity_Gym_EventScript_BrockChaosRematch
 PewterCity_Gym_EventScript_BrockOriginal::
@@ -231,3 +232,43 @@ PewterCity_Gym_EventScript_GiveTM39Ironmon::
     msgbox Ironmon_Text_RandomGymTM
     release
     end
+
+PewterCity_Gym_FusionPostgame::
+	lock
+	faceplayer
+	msgbox PewterCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_FusionPostgame_Leave
+	trainerbattle_single TRAINER_FUSION_POSTGYM_BROCK, PewterCity_Gym_FusionPostgame_Intro, PewterCity_Gym_FusionPostgame_Defeat, PewterCity_Gym_FusionPostgame_Won, NO_MUSIC
+	goto PewterCity_Gym_FusionPostgame_Leave
+	end
+
+PewterCity_Gym_FusionPostgame_Won::
+	setvar VAR_0x8004, 0
+	special FusionPostgameGymWin
+	cleartrainerflag TRAINER_FUSION_POSTGYM_BROCK
+	goto_if_eq VAR_RESULT, 0, PewterCity_Gym_FusionPostgame_RepeatWin
+	msgbox PewterCity_Gym_FusionPostgame_Reward
+	goto PewterCity_Gym_FusionPostgame_Leave
+	end
+
+PewterCity_Gym_FusionPostgame_RepeatWin::
+	msgbox PewterCity_Gym_FusionPostgame_Again
+	goto PewterCity_Gym_FusionPostgame_Leave
+	end
+
+PewterCity_Gym_FusionPostgame_Leave::
+	release
+	end
+
+PewterCity_Gym_FusionPostgame_Challenge::
+	.string "The relics beneath this region are\nmore than stones.\p"
+	.string "Ready for a master's challenge?$"
+PewterCity_Gym_FusionPostgame_Intro::
+	.string "Let's see how far you have come!$"
+PewterCity_Gym_FusionPostgame_Defeat::
+	.string "You've surpassed my expectations!$"
+PewterCity_Gym_FusionPostgame_Reward::
+	.string "You've earned two Fusion Relics.\p"
+	.string "Keep challenging the other masters!$"
+PewterCity_Gym_FusionPostgame_Again::
+	.string "Excellent. Come back anytime.$"
