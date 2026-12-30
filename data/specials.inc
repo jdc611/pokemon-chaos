@@ -715,3 +715,6 @@ gSpecials::
 	def_special IsIronmonHardcore
 
 	def_special IsIronmonRun
+
+	def_special FusionMachinePreview
+	def_special FusionMachineCommit

@@ -41,3 +41,120 @@ CeladonCity_PokemonCenter_1F_Text_GoToCyclingRoadIfIHadBike::
 	.string "If I had a BIKE, I would go to\n"
 	.string "CYCLING ROAD!$"
 
+
+@ New Fusion terminal. Uses the existing party picker and confirms irreversible consumption.
+EventScript_FusionMachine::
+	lockall
+	msgbox FusionMachine_TextIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMachine_Cancel
+	setvar VAR_0x8008, 2
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMachine_SelectFirst
+	msgbox FusionMachine_TextTriple, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMachine_SelectFirst
+	setvar VAR_0x8008, 3
+FusionMachine_SelectFirst::
+	msgbox FusionMachine_TextFirst
+	closemessage
+	special ChoosePartyMon
+	waitstate
+	goto_if_eq VAR_0x8004, 0xFF, FusionMachine_Cancel
+	copyvar VAR_0x8005, VAR_0x8004
+	msgbox FusionMachine_TextSecond
+	closemessage
+	special ChoosePartyMon
+	waitstate
+	goto_if_eq VAR_0x8004, 0xFF, FusionMachine_Cancel
+	copyvar VAR_0x8006, VAR_0x8004
+	goto_if_eq VAR_0x8008, 2, FusionMachine_Preview
+	msgbox FusionMachine_TextThird
+	closemessage
+	special ChoosePartyMon
+	waitstate
+	goto_if_eq VAR_0x8004, 0xFF, FusionMachine_Cancel
+	copyvar VAR_0x8007, VAR_0x8004
+FusionMachine_Preview::
+	special FusionMachinePreview
+	goto_if_eq VAR_RESULT, 0, FusionMachine_Confirm
+	goto_if_eq VAR_RESULT, 2, FusionMachine_Duplicate
+	goto_if_eq VAR_RESULT, 3, FusionMachine_Eligibility
+	goto_if_eq VAR_RESULT, 4, FusionMachine_NoRecipe
+	goto_if_eq VAR_RESULT, 5, FusionMachine_Locked
+	goto_if_eq VAR_RESULT, 8, FusionMachine_Items
+	goto FusionMachine_Cancel
+FusionMachine_Confirm::
+	msgbox FusionMachine_TextConfirm, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMachine_Cancel
+	closemessage
+	special FusionMachineCommit
+	goto_if_ne VAR_RESULT, 0, FusionMachine_Cancel
+	msgbox FusionMachine_TextSuccess
+	releaseall
+	end
+FusionMachine_Duplicate::
+	msgbox FusionMachine_TextDuplicate
+	releaseall
+	end
+FusionMachine_Eligibility::
+	msgbox FusionMachine_TextEligibility
+	releaseall
+	end
+FusionMachine_NoRecipe::
+	msgbox FusionMachine_TextNoRecipe
+	releaseall
+	end
+FusionMachine_Locked::
+	msgbox FusionMachine_TextLocked
+	releaseall
+	end
+FusionMachine_Items::
+	msgbox FusionMachine_TextItems
+	releaseall
+	end
+FusionMachine_Cancel::
+	msgbox FusionMachine_TextCancel
+	releaseall
+	end
+
+FusionMachine_TextIntro::
+	.string "This terminal combines compatible\n"
+	.string "partners into a new creature.\p"
+	.string "Both parents must be fully evolved,\n"
+	.string "level 40 or higher, and have acted\l"
+	.string "in 15 battles you won.\p"
+	.string "The original parents are permanently\n"
+	.string "consumed. Begin a fusion?$"
+FusionMachine_TextTriple::
+	.string "The Champion can attempt a rare\n"
+	.string "three-parent fusion. Try that?$"
+FusionMachine_TextFirst::
+	.string "Select the first parent.$"
+FusionMachine_TextSecond::
+	.string "Select a different second parent.$"
+FusionMachine_TextThird::
+	.string "Select a different third parent.$"
+FusionMachine_TextConfirm::
+	.string "The result will be {STR_VAR_1}.\p"
+	.string "The selected parents will be gone\n"
+	.string "forever. Proceed with fusion?$"
+FusionMachine_TextSuccess::
+	.string "Fusion successful!\p"
+	.string "{STR_VAR_1} joined your party.$"
+FusionMachine_TextDuplicate::
+	.string "Choose different individuals.$"
+FusionMachine_TextEligibility::
+	.string "A parent is not ready.\p"
+	.string "Each must be healthy, fully evolved,\n"
+	.string "level 40 or higher, and have acted\l"
+	.string "in 15 battles you won.$"
+FusionMachine_TextNoRecipe::
+	.string "These partners do not have a\n"
+	.string "compatible fusion recipe.$"
+FusionMachine_TextLocked::
+	.string "Triple fusion is available only\n"
+	.string "after defeating the Champion.$"
+FusionMachine_TextItems::
+	.string "Take the parents' held items\n"
+	.string "before starting a fusion.$"
+FusionMachine_TextCancel::
+	.string "Fusion canceled. Your party and\n"
+	.string "partners are unchanged.$"

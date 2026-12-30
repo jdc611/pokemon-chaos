@@ -10,7 +10,7 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_Scientist::
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_EventScript_Computer::
-	msgbox CinnabarIsland_PokemonLab_ResearchRoom_Text_LegendaryBirdEmail, MSGBOX_SIGN
+	goto EventScript_FusionMachine
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_EventScript_AmberPipe::

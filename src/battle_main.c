@@ -1,5 +1,6 @@
 #include "global.h"
 #include "chaos_observations.h"
+#include "fusion/machine.h"
 #include "chaos_abilities.h"
 #include "chaos_mega.h"
 #include "battle.h"
@@ -2833,6 +2834,7 @@ static void BattleStartClearSetData(void)
     }
 
     gMultiHitCounter = 0;
+    FusionBattleBegin();
     gBattleOutcome = 0;
     gBattleControllerExecFlags = 0;
     gPaydayMoney = 0;
@@ -5325,6 +5327,7 @@ static void FreeResetData_ReturnToOvOrDoEvolutions(void)
 {
     if (!gPaletteFade.active)
     {
+        FusionBattleFinish();
         ChaosObserveBattleEnd();
         memset(&gBattleMons, 0, sizeof(struct BattlePokemon) * MAX_BATTLERS_COUNT);
         gIsFishingEncounter = FALSE;

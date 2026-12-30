@@ -1,4 +1,5 @@
 #include "global.h"
+#include "fusion/machine.h"
 #include "ironmon.h"
 #include "chaos_records.h"
 #include "chaos_abilities.h"
@@ -1041,6 +1042,7 @@ static void Cmd_printattackstring(void)
         return;
 
     ChaosRecordMove();
+    FusionBattleNoteMove();
     PrepareStringBattle(STRINGID_USEDMOVE, gBattlerAttacker);
     gBattleCommunication[MSG_DISPLAY] = MSG_DISPLAY_CONTINUE;
     gBattlescriptCurrInstr = cmd->nextInstr;

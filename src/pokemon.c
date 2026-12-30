@@ -2251,6 +2251,9 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
         case MON_DATA_IS_EGG:
             retVal = IsEggOrBadEgg(boxMon);
             break;
+        case MON_DATA_FUSION_VICTORIES:
+            retVal = GetSubstruct1(boxMon)->fusionActiveVictories;
+            break;
         case MON_DATA_CHAOS_STARTER_ABILITY:
             retVal = GetSubstruct0(boxMon)->chaosStarterAbilityLow
                    | (GetSubstruct0(boxMon)->chaosStarterAbilityHigh << 6);
@@ -2773,6 +2776,13 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
             SET8(GetSubstruct3(boxMon)->isEgg);
             SET8(boxMon->isEgg);
             break;
+        case MON_DATA_FUSION_VICTORIES:
+        {
+            u8 victories;
+            SET8(victories);
+            GetSubstruct1(boxMon)->fusionActiveVictories = min(victories, 15);
+            break;
+        }
         case MON_DATA_CHAOS_STARTER_ABILITY:
         {
             u16 ability;
