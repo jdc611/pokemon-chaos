@@ -7,9 +7,10 @@ PokemonLeague_ChampionsRoom_Frlg_MapScripts::
 PokemonLeague_ChampionsRoom_OnResume::
 	setvar VAR_0x8004, 4
 	call PokemonLeague_EventScript_DoLightingEffect
-	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerSquirtle
-	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerBulbasaur
-	call_if_eq VAR_STARTER_MON, 0, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerCharmander
+	specialvar VAR_RESULT, FusionOakChampionAce
+	call_if_eq VAR_RESULT, 3, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerSquirtle
+	call_if_eq VAR_RESULT, 2, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerBulbasaur
+	call_if_eq VAR_RESULT, 1, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerCharmander
 	end
 
 PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerSquirtle::
@@ -45,6 +46,7 @@ PokemonLeague_ChampionsRoom_OnFrame::
 
 PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	lockall
+	removeobject LOCALID_CHAMPIONS_ROOM_PROF_OAK
 	textcolor NPC_TEXT_COLOR_MALE
 	setflag FLAG_TEMP_2
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerEnter
@@ -61,31 +63,9 @@ PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_CHAMP
 	setflag FLAG_TEMP_4
-	msgbox PokemonLeague_ChampionsRoom_Text_PostBattle
-	playbgm MUS_RG_SLOW_PALLET, 0
-	addobject LOCALID_CHAMPIONS_ROOM_PROF_OAK
-	msgbox PokemonLeague_ChampionsRoom_Text_OakPlayer
+	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_FusionFirstWin
+	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_FusionMasterWin
 	closemessage
-	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerWatchOakEnter
-	applymovement LOCALID_KANTO_CHAMPIONS_ROOM_RIVAL, PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter
-	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakEnter
-	waitmovement 0
-	delay 25
-	specialvar VAR_RESULT, GetStarterPokemon
-	bufferspeciesname STR_VAR_1, VAR_RESULT
-	msgbox PokemonLeague_ChampionsRoom_Text_OakCongratulations
-	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterRight
-	applymovement LOCALID_KANTO_CHAMPIONS_ROOM_RIVAL, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	msgbox PokemonLeague_ChampionsRoom_Text_OakImDisappointedRival
-	closemessage
-	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, Common_Movement_WalkInPlaceFasterDown
-	waitmovement 0
-	delay 20
-	msgbox PokemonLeague_ChampionsRoom_Text_OakPlayerComeWithMe
-	closemessage
-	delay 13
-	applymovement LOCALID_CHAMPIONS_ROOM_PROF_OAK, PokemonLeague_ChampionsRoom_Movement_OakExit
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerExit
 	waitmovement 0
 	setvar VAR_TEMP_1, 1
@@ -100,15 +80,17 @@ PokemonLeague_ChampionsRoom_EventScript_QuestLogEnd::
 	end
 
 PokemonLeague_ChampionsRoom_EventScript_Battle::
-	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_BattleSquirtle
-	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_BattleBulbasaur
-	call_if_eq VAR_STARTER_MON, 0, PokemonLeague_ChampionsRoom_EventScript_BattleCharmander
+	specialvar VAR_RESULT, FusionOakChampionAce
+	goto_if_eq VAR_RESULT, 3, PokemonLeague_ChampionsRoom_EventScript_BattleSquirtle
+	goto_if_eq VAR_RESULT, 2, PokemonLeague_ChampionsRoom_EventScript_BattleBulbasaur
+	goto PokemonLeague_ChampionsRoom_EventScript_BattleCharmander
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Rematch::
-	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_RematchSquirtle
-	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_RematchBulbasaur
-	call_if_eq VAR_STARTER_MON, 0, PokemonLeague_ChampionsRoom_EventScript_RematchCharmander
+	specialvar VAR_RESULT, FusionOakChampionAce
+	goto_if_eq VAR_RESULT, 3, PokemonLeague_ChampionsRoom_EventScript_RematchSquirtle
+	goto_if_eq VAR_RESULT, 2, PokemonLeague_ChampionsRoom_EventScript_RematchBulbasaur
+	goto PokemonLeague_ChampionsRoom_EventScript_RematchCharmander
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Intro::
@@ -225,49 +207,21 @@ PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter::
 	step_end
 
 PokemonLeague_ChampionsRoom_Text_Intro::
-	.string "{RIVAL}: Hey, {PLAYER}!\p"
-	.string "I was looking forward to seeing\n"
-	.string "you, {PLAYER}.\p"
-	.string "My rival should be strong to keep\n"
-	.string "me sharp.\p"
-	.string "While working on my POKéDEX, I\n"
-	.string "looked all over for POKéMON.\p"
-	.string "Not only that, I assembled teams\n"
-	.string "that would beat any POKéMON type.\p"
-	.string "And now…\p"
-	.string "I'm the POKéMON LEAGUE CHAMPION!\p"
-	.string "{PLAYER}!\n"
-	.string "Do you know what that means?\p"
-	.string "I'll tell you.\p"
-	.string "I am the most powerful TRAINER in\n"
-	.string "the world!$"
+	.string "OAK: I have been waiting, {PLAYER}.\p"
+	.string "I raised the starter left at my lab.\n"
+	.string "Together we explored fusion bonds.\p"
+	.string "Now I stand before you as Champion.\n"
+	.string "Show me what your journey taught you!$"
 
 PokemonLeague_ChampionsRoom_Text_RematchIntro::
-	.string "{RIVAL}: Hey, {PLAYER}!\p"
-	.string "You came back, {PLAYER}!\n"
-	.string "Hahah, that is so great!\p"
-	.string "My rival should be strong to keep\n"
-	.string "me sharp.\p"
-	.string "While working on my POKéDEX, I\n"
-	.string "looked all over for POKéMON.\p"
-	.string "Not only that, I assembled teams\n"
-	.string "that would beat any POKéMON type.\p"
-	.string "And now…\p"
-	.string "I'm the POKéMON LEAGUE CHAMPION!\p"
-	.string "{PLAYER}!\n"
-	.string "Do you know what that means?\p"
-	.string "I'll tell you.\p"
-	.string "I am the most powerful TRAINER in\n"
-	.string "the world!$"
+	.string "OAK: You returned after the masters.\p"
+	.string "Project Origin is still unfolding.\n"
+	.string "Today, let our partners decide\l"
+	.string "who is truly worthy of the title.$"
 
 PokemonLeague_ChampionsRoom_Text_Defeat::
-	.string "NO!\n"
-	.string "That can't be!\l"
-	.string "You beat me at my best!\p"
-	.string "After all that work to become\n"
-	.string "the LEAGUE CHAMP?\p"
-	.string "My reign is over already?\n"
-	.string "It's not fair!$"
+	.string "Remarkable! Your partners have\n"
+	.string "surpassed even my greatest hopes.$"
 
 PokemonLeague_ChampionsRoom_Text_Victory::
 	.string "はーはッ！\n"
@@ -325,3 +279,20 @@ PokemonLeague_ChampionsRoom_Text_OakPlayerComeWithMe::
 	.string "{PLAYER}!\n"
 	.string "Come with me!$"
 
+
+PokemonLeague_ChampionsRoom_FusionFirstWin::
+	msgbox PokemonLeague_ChampionsRoom_Text_FusionFirstWin
+	return
+PokemonLeague_ChampionsRoom_FusionMasterWin::
+	msgbox PokemonLeague_ChampionsRoom_Text_FusionMasterWin
+	return
+PokemonLeague_ChampionsRoom_Text_FusionFirstWin::
+	.string "OAK: Congratulations, Champion!\p"
+	.string "Relic readings are growing stronger.\n"
+	.string "I call this mystery Project Origin.\p"
+	.string "Challenge all eight masters again.\n"
+	.string "Then return for our ultimate exam.$"
+PokemonLeague_ChampionsRoom_Text_FusionMasterWin::
+	.string "OAK: You have mastered the bond\n"
+	.string "between trainer and partner.\p"
+	.string "The future of fusion is yours.$"

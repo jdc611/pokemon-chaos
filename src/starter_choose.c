@@ -602,6 +602,11 @@ void GiveChaosOakStarter(void)
     if (IsIronmonRun()) { IronmonGiveStarter(gSpecialVar_0x8004); return; }
     struct PokemonTemplate starter = {0};
     starter.species = gSpecialVar_0x8004;
+    // 1 = fire, 2 = grass, 3 = water; Oak raises the starter left behind.
+    if (starter.species == SPECIES_CINDLET) VarSet(VAR_FUSION_OAK_ACE, 2);
+    else if (starter.species == SPECIES_SPROUTAIL) VarSet(VAR_FUSION_OAK_ACE, 3);
+    else if (starter.species == SPECIES_WISPLET) VarSet(VAR_FUSION_OAK_ACE, 1);
+    else VarSet(VAR_FUSION_OAK_ACE, 1);
     starter.level = 5;
     starter.heldItem = ITEM_NONE;
     starter.nature = NATURE_RANDOM;
@@ -626,7 +631,13 @@ void ResolveChaosOakStarters(void)
 
     GenerateRandomStarters();
     gSpecialVar_0x8005 = GetStarterPokemon(slot);
-    if (gSaveBlock3Ptr->starterMode == RUN_STARTER_KANTO && gSaveBlock3Ptr->filterMode == RUN_FILTER_NONE)
+    if (gSpecialVar_0x8005 == SPECIES_CINDLET)
+        gSpecialVar_0x8006 = SPECIES_WISPLET;
+    else if (gSpecialVar_0x8005 == SPECIES_SPROUTAIL)
+        gSpecialVar_0x8006 = SPECIES_CINDLET;
+    else if (gSpecialVar_0x8005 == SPECIES_WISPLET)
+        gSpecialVar_0x8006 = SPECIES_SPROUTAIL;
+    else if (gSaveBlock3Ptr->starterMode == RUN_STARTER_KANTO && gSaveBlock3Ptr->filterMode == RUN_FILTER_NONE)
         gSpecialVar_0x8006 = kantoRivals[ball];
     else
         gSpecialVar_0x8006 = ChooseChaosCounterStarter(gSpecialVar_0x8005);

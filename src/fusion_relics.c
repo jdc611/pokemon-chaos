@@ -55,7 +55,8 @@ static const struct LegacyParent sLegacyParents[] = {
     {SPECIES_MEWTWO, 5, TRUE},
     {SPECIES_RAYQUAZA, 5, TRUE},
 };
-static EWRAM_DATA u16 sSelected = RELIC_CANCEL;
+// Zero is the unselected state (EWRAM is zero-initialized).
+static EWRAM_DATA u16 sSelected;
 
 void FusionRelicAward(u16 amount)
 {
@@ -141,7 +142,7 @@ static bool32 Unlocked(u32 index)
 void FusionRelicMenu(void)
 {
     u32 count = 0, n = 0;
-    sSelected = RELIC_CANCEL;
+    sSelected = 0;
     if (IsIronmonRun()) {CreateTask(MenuFailed, 0); return;}
     SyncRewards();
     for (u32 i = 0; i < ARRAY_COUNT(sLegacyParents); i++)
@@ -173,11 +174,11 @@ void FusionRelicMenu(void)
 void FusionRelicPreview(void)
 {
     u16 choice = gSpecialVar_Result;
-    sSelected = RELIC_CANCEL;
+    sSelected = 0;
     gSpecialVar_Result = 1;
     if (!Unlocked(choice) || IsIronmonRun())
         return;
-    sSelected = choice;
+    sSelected = choice + 1;
     StringCopy(gStringVar1, GetSpeciesName(sLegacyParents[choice].species));
     ConvertIntToDecimalStringN(gStringVar2, sLegacyParents[choice].price, STR_CONV_MODE_LEFT_ALIGN, 1);
     gSpecialVar_Result = 0;
@@ -185,8 +186,8 @@ void FusionRelicPreview(void)
 
 void FusionRelicBuy(void)
 {
-    u16 choice = sSelected;
-    sSelected = RELIC_CANCEL;
+    u16 choice = sSelected ? sSelected - 1 : RELIC_CANCEL;
+    sSelected = 0;
     gSpecialVar_Result = 3;
     if (!Unlocked(choice) || IsIronmonRun())
         return;
@@ -217,4 +218,19 @@ void FusionPostgameGymWin(void)
     VarSet(VAR_FUSION_POSTGAME_GYMS, completed | (1u << index));
     FusionRelicAward(2);
     gSpecialVar_Result = 1;
+}
+
+u16 FusionOakChampionAce(void)
+{
+    u16 ace = VarGet(VAR_FUSION_OAK_ACE);
+    if (ace >= 1 && ace <= 3)
+        return ace;
+    // Compatibility for existing saves without the new selection record.
+    switch (VarGet(VAR_CHAOS_RIVAL_STARTER))
+    {
+    case SPECIES_CINDLET: return 3;
+    case SPECIES_WISPLET: return 2;
+    case SPECIES_SPROUTAIL: return 1;
+    default: return (VarGet(VAR_STARTER_MON) % 3) + 1;
+    }
 }

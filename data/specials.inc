@@ -725,3 +725,4 @@ gSpecials::
 	def_special FusionRelicBuy
 	def_special FusionRelicCache
 	def_special FusionPostgameGymWin
+	def_special FusionOakChampionAce

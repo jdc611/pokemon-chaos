@@ -8924,45 +8924,45 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Purple
 
-Dewgong
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Ice Beam
-- Surf
-- Hail
-- Safeguard
+SPECIES_GLACISEAL @ ITEM_SITRUS_BERRY
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Cloyster
-Level: 51
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Spikes
-- Protect
-- Hail
-- Dive
+SPECIES_GLACIROX @ ITEM_YACHE_BERRY
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_ICE_PUNCH
+- MOVE_ICE_SHARD
+- MOVE_ROCK_SLIDE
 
-Slowbro
-Level: 52
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Ice Beam
-- Surf
-- Amnesia
-- Yawn
+SPECIES_RIVETIDE @ ITEM_ASSAULT_VEST
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_LIQUIDATION
+- MOVE_IRON_HEAD
+- MOVE_AQUA_JET
+- MOVE_ROCK_SLIDE
 
-Jynx
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Ice Punch
-- Double Slap
-- Lovely Kiss
-- Attract
+SPECIES_AEROMANTA @ ITEM_SHARP_BEAK
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SURF
+- MOVE_AIR_SLASH
+- MOVE_TAILWIND
+- MOVE_PROTECT
 
-Lapras @ Sitrus Berry
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Confuse Ray
-- Ice Beam
-- Surf
-- Body Slam
+SPECIES_AQUALYSS @ ITEM_LEFTOVERS
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_PULSE
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
 
 === TRAINER_ELITE_FOUR_BRUNO ===
 Name: BRUNO
@@ -8975,45 +8975,45 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Green
 
-Onix
-Level: 51
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Earthquake
-- Rock Tomb
-- Iron Tail
-- Roar
+SPECIES_HITMONORRIS @ ITEM_FOCUS_SASH
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_MACH_PUNCH
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
 
-Hitmonchan
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sky Uppercut
-- Mach Punch
-- Rock Tomb
-- Counter
+SPECIES_RAMMIR @ ITEM_HARD_STONE
+Level: 63
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_ROCK_SLIDE
+- MOVE_STONE_EDGE
+- MOVE_PROTECT
 
-Hitmonlee
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Mega Kick
-- Foresight
-- Brick Break
-- Facade
+SPECIES_AEROKICK @ ITEM_SHARP_BEAK
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_CLOSE_COMBAT
+- MOVE_BRAVE_BIRD
+- MOVE_TAILWIND
+- MOVE_PROTECT
 
-Onix
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Double Edge
-- Earthquake
-- Iron Tail
-- Sand Tomb
+SPECIES_IGNISAPER @ ITEM_CHARCOAL
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLARE_BLITZ
+- MOVE_CLOSE_COMBAT
+- MOVE_MACH_PUNCH
+- MOVE_PROTECT
 
-Machamp @ Sitrus Berry
-Level: 56
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Cross Chop
-- Bulk Up
-- Scary Face
-- Rock Tomb
+SPECIES_AURALITH @ ITEM_SITRUS_BERRY
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_IRON_HEAD
+- MOVE_CLOSE_COMBAT
+- MOVE_BULLET_PUNCH
+- MOVE_PROTECT
 
 === TRAINER_ELITE_FOUR_AGATHA ===
 Name: AGATHA
@@ -9026,45 +9026,45 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Pink
 
-Gengar
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Punch
-- Confuse Ray
-- Toxic
-- Double Team
+SPECIES_MYCOVOID @ ITEM_SITRUS_BERRY
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_ENERGY_BALL
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Golbat
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Confuse Ray
-- Poison Fang
-- Air Cutter
-- Bite
+SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SLUDGE_BOMB
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Haunter
-Level: 53
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hypnosis
-- Dream Eater
-- Curse
-- Mean Look
+SPECIES_THANORVE @ ITEM_SPELL_TAG
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_BALL
+- MOVE_DARK_PULSE
+- MOVE_WILL_O_WISP
+- MOVE_PROTECT
 
-Arbok
-Level: 56
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Sludge Bomb
-- Screech
-- Iron Tail
-- Bite
+SPECIES_MALGRUM @ ITEM_LEFTOVERS
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_PLAY_ROUGH
+- MOVE_CRUNCH
+- MOVE_THUNDER_WAVE
+- MOVE_PROTECT
 
-Gengar @ Sitrus Berry
-Level: 58
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Shadow Ball
-- Sludge Bomb
-- Hypnosis
-- Nightmare
+SPECIES_REVENYX @ ITEM_LIFE_ORB
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_SHADOW_CLAW
+- MOVE_X_SCISSOR
+- MOVE_SWORDS_DANCE
+- MOVE_PROTECT
 
 === TRAINER_ELITE_FOUR_LANCE ===
 Name: LANCE
@@ -9077,45 +9077,45 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 
-Gyarados
-Level: 56
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hyper Beam
-- Dragon Rage
-- Twister
-- Bite
+SPECIES_DUNESLITH @ ITEM_YACHE_BERRY
+Level: 64
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_EARTHQUAKE
+- MOVE_DRAGON_CLAW
+- MOVE_ROCK_SLIDE
+- MOVE_PROTECT
 
-Dragonair
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hyper Beam
-- Safeguard
-- Dragon Rage
-- Outrage
+SPECIES_CRAGSTRIKE @ ITEM_HARD_STONE
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_ROCK_SLIDE
+- MOVE_AERIAL_ACE
+- MOVE_EARTHQUAKE
+- MOVE_ROOST
 
-Dragonair
-Level: 54
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hyper Beam
-- Safeguard
-- Thunder Wave
-- Outrage
+SPECIES_VULTHERION @ ITEM_CHARCOAL
+Level: 65
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_FLAMETHROWER
+- MOVE_AIR_SLASH
+- MOVE_ROOST
+- MOVE_PROTECT
 
-Aerodactyl
-Level: 58
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hyper Beam
-- Ancient Power
-- Wing Attack
-- Scary Face
+SPECIES_AQUALYSS @ ITEM_SITRUS_BERRY
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_PULSE
+- MOVE_SURF
+- MOVE_ICE_BEAM
+- MOVE_RECOVER
 
-Dragonite @ Sitrus Berry
-Level: 60
-IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
-- Hyper Beam
-- Safeguard
-- Outrage
-- Wing Attack
+SPECIES_HYDREIGAR @ ITEM_SPELL_TAG
+Level: 66
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- MOVE_DRAGON_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
 
 === TRAINER_LEADER_BROCK ===
 Name: BROCK
@@ -9883,181 +9883,178 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Scary Face
 
 === TRAINER_CHAMPION_FIRST_SQUIRTLE ===
-Name: TERRY
+Name: OAK
 Class: Champion Frlg
-Pic: Champion Rival Frlg
+Pic: Professor Oak Frlg
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: Yellow
 
-Pidgeot
-Level: 59
+SPECIES_ARCFRILL @ ITEM_MAGNET
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Feather Dance
-- Sand Attack
-- Whirlwind
+- MOVE_THUNDERBOLT
+- MOVE_HYPER_VOICE
+- MOVE_AGILITY
+- MOVE_WORK_UP
 
-Alakazam
-Level: 57
+SPECIES_VIREXAL @ ITEM_BLACK_SLUDGE
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Future Sight
-- Recover
-- Reflect
+- MOVE_POISON_JAB
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_RECOVER
 
-Rhydon
-Level: 59
+SPECIES_DREADDON @ ITEM_SITRUS_BERRY
+Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Take Down
-- Earthquake
-- Rock Tomb
-- Scary Face
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
 
-Arcanine
-Level: 59
+SPECIES_WISPOLLEN @ ITEM_SITRUS_BERRY
+Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Extreme Speed
-- Flamethrower
-- Roar
-- Bite
+- MOVE_ENERGY_BALL
+- MOVE_DAZZLING_GLEAM
+- MOVE_DRAINING_KISS
+- MOVE_PROTECT
 
-Exeggutor
-Level: 61
+SPECIES_VEXYRON @ ITEM_TWISTED_SPOON
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Egg Bomb
-- Sleep Powder
-- Light Screen
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
 
-Blastoise @ Sitrus Berry
-Level: 63
+SPECIES_SPECTRANTIS @ ITEM_LEFTOVERS
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Rain Dance
-- Skull Bash
-- Bite
+- MOVE_SURF
+- MOVE_SHADOW_BALL
+- MOVE_WATER_SHURIKEN
+- MOVE_PROTECT
 
 === TRAINER_CHAMPION_FIRST_BULBASAUR ===
-Name: TERRY
+Name: OAK
 Class: Champion Frlg
-Pic: Champion Rival Frlg
+Pic: Professor Oak Frlg
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: Yellow
 
-Pidgeot
-Level: 59
+SPECIES_ARCFRILL @ ITEM_MAGNET
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Feather Dance
-- Sand Attack
-- Whirlwind
+- MOVE_THUNDERBOLT
+- MOVE_HYPER_VOICE
+- MOVE_AGILITY
+- MOVE_WORK_UP
 
-Alakazam
-Level: 57
+SPECIES_VIREXAL @ ITEM_BLACK_SLUDGE
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Future Sight
-- Recover
-- Reflect
+- MOVE_POISON_JAB
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_RECOVER
 
-Rhydon
-Level: 59
+SPECIES_DREADDON @ ITEM_SITRUS_BERRY
+Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Take Down
-- Earthquake
-- Rock Tomb
-- Scary Face
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
 
-Gyarados
-Level: 59
+SPECIES_WISPOLLEN @ ITEM_SITRUS_BERRY
+Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Dragon Rage
-- Bite
-- Thrash
+- MOVE_ENERGY_BALL
+- MOVE_DAZZLING_GLEAM
+- MOVE_DRAINING_KISS
+- MOVE_PROTECT
 
-Arcanine
-Level: 61
+SPECIES_VEXYRON @ ITEM_TWISTED_SPOON
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Extreme Speed
-- Flamethrower
-- Roar
-- Bite
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
 
-Venusaur @ Sitrus Berry
-Level: 63
+SPECIES_VERDAFROST @ ITEM_LEFTOVERS
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Solar Beam
-- Synthesis
-- Sunny Day
-- Growth
+- MOVE_ENERGY_BALL
+- MOVE_DRAGON_PULSE
+- MOVE_GIGA_DRAIN
+- MOVE_PROTECT
 
 === TRAINER_CHAMPION_FIRST_CHARMANDER ===
-Name: TERRY
+Name: OAK
 Class: Champion Frlg
-Pic: Champion Rival Frlg
+Pic: Professor Oak Frlg
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: Yellow
 
-Pidgeot
-Level: 59
+SPECIES_ARCFRILL @ ITEM_MAGNET
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aerial Ace
-- Feather Dance
-- Sand Attack
-- Whirlwind
+- MOVE_THUNDERBOLT
+- MOVE_HYPER_VOICE
+- MOVE_AGILITY
+- MOVE_WORK_UP
 
-Alakazam
-Level: 57
+SPECIES_VIREXAL @ ITEM_BLACK_SLUDGE
+Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Future Sight
-- Recover
-- Reflect
+- MOVE_POISON_JAB
+- MOVE_IRON_HEAD
+- MOVE_BULLET_PUNCH
+- MOVE_RECOVER
 
-Rhydon
-Level: 59
+SPECIES_DREADDON @ ITEM_SITRUS_BERRY
+Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Take Down
-- Earthquake
-- Rock Tomb
-- Scary Face
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
 
-Exeggutor
-Level: 59
+SPECIES_WISPOLLEN @ ITEM_SITRUS_BERRY
+Level: 65
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Egg Bomb
-- Sleep Powder
-- Light Screen
+- MOVE_ENERGY_BALL
+- MOVE_DAZZLING_GLEAM
+- MOVE_DRAINING_KISS
+- MOVE_PROTECT
 
-Gyarados
-Level: 61
+SPECIES_VEXYRON @ ITEM_TWISTED_SPOON
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Dragon Rage
-- Bite
-- Thrash
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
 
-Charizard @ Sitrus Berry
-Level: 63
+SPECIES_MAGMARAUD @ ITEM_LEFTOVERS
+Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fire Blast
-- Aerial Ace
-- Slash
-- Fire Spin
+- MOVE_FLARE_BLITZ
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_PROTECT
 
 === TRAINER_CHANNELER_PATRICIA ===
 Name: PATRICIA
@@ -17961,181 +17958,178 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_NASTY_PLOT
 
 === TRAINER_CHAMPION_REMATCH_SQUIRTLE ===
-Name: TERRY
+Name: OAK
 Class: Champion Frlg
-Pic: Champion Rival Frlg
+Pic: Professor Oak Frlg
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: Yellow
 
-Heracross
-Level: 72
+SPECIES_AUREVANT @ ITEM_LIFE_ORB
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Megahorn
-- Earthquake
-- Counter
-- Rock Tomb
+- MOVE_PLAY_ROUGH
+- MOVE_CLOSE_COMBAT
+- MOVE_SWORDS_DANCE
+- MOVE_PROTECT
 
-Alakazam
-Level: 73
+SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Shadow Ball
-- Calm Mind
-- Reflect
+- MOVE_SLUDGE_BOMB
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Tyranitar
-Level: 72
+SPECIES_DREADDON @ ITEM_SITRUS_BERRY
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Earthquake
-- Thunderbolt
-- Aerial Ace
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
 
-Arcanine
-Level: 73
+SPECIES_VEXYRON @ ITEM_CHOICE_SPECS
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Extreme Speed
-- Overheat
-- Aerial Ace
-- Iron Tail
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
 
-Exeggutor
-Level: 73
+SPECIES_HYDREIGAR @ ITEM_EXPERT_BELT
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Psychic
-- Sleep Powder
-- Light Screen
+- MOVE_DRAGON_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
 
-Blastoise @ Sitrus Berry
-Level: 75
+SPECIES_SPECTRANTIS @ ITEM_LEFTOVERS
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Ice Beam
-- Earthquake
-- Rain Dance
+- MOVE_SURF
+- MOVE_SHADOW_BALL
+- MOVE_WATER_SHURIKEN
+- MOVE_PROTECT
 
 === TRAINER_CHAMPION_REMATCH_BULBASAUR ===
-Name: TERRY
+Name: OAK
 Class: Champion Frlg
-Pic: Champion Rival Frlg
+Pic: Professor Oak Frlg
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: Yellow
 
-Heracross
-Level: 72
+SPECIES_AUREVANT @ ITEM_LIFE_ORB
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Megahorn
-- Earthquake
-- Counter
-- Rock Tomb
+- MOVE_PLAY_ROUGH
+- MOVE_CLOSE_COMBAT
+- MOVE_SWORDS_DANCE
+- MOVE_PROTECT
 
-Alakazam
-Level: 73
+SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Shadow Ball
-- Calm Mind
-- Reflect
+- MOVE_SLUDGE_BOMB
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Tyranitar
-Level: 72
+SPECIES_DREADDON @ ITEM_SITRUS_BERRY
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Earthquake
-- Thunderbolt
-- Aerial Ace
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
 
-Gyarados
-Level: 73
+SPECIES_VEXYRON @ ITEM_CHOICE_SPECS
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Dragon Dance
-- Earthquake
-- Hyper Beam
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
 
-Arcanine
-Level: 73
+SPECIES_HYDREIGAR @ ITEM_EXPERT_BELT
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Extreme Speed
-- Overheat
-- Aerial Ace
-- Iron Tail
+- MOVE_DRAGON_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
 
-Venusaur @ Sitrus Berry
-Level: 75
+SPECIES_VERDAFROST @ ITEM_LEFTOVERS
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Solar Beam
-- Sludge Bomb
-- Earthquake
-- Sunny Day
+- MOVE_ENERGY_BALL
+- MOVE_DRAGON_PULSE
+- MOVE_GIGA_DRAIN
+- MOVE_PROTECT
 
 === TRAINER_CHAMPION_REMATCH_CHARMANDER ===
-Name: TERRY
+Name: OAK
 Class: Champion Frlg
-Pic: Champion Rival Frlg
+Pic: Professor Oak Frlg
 Gender: Male
 Music: Male
-Items: Full Restore / Full Restore / Full Restore / Full Restore
+Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
-Mugshot: Yellow
 
-Heracross
-Level: 72
+SPECIES_AUREVANT @ ITEM_LIFE_ORB
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Megahorn
-- Earthquake
-- Counter
-- Rock Tomb
+- MOVE_PLAY_ROUGH
+- MOVE_CLOSE_COMBAT
+- MOVE_SWORDS_DANCE
+- MOVE_PROTECT
 
-Alakazam
-Level: 73
+SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psychic
-- Shadow Ball
-- Calm Mind
-- Reflect
+- MOVE_SLUDGE_BOMB
+- MOVE_SURF
+- MOVE_RECOVER
+- MOVE_PROTECT
 
-Tyranitar
-Level: 72
+SPECIES_DREADDON @ ITEM_SITRUS_BERRY
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Earthquake
-- Thunderbolt
-- Aerial Ace
+- MOVE_STONE_EDGE
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_STEALTH_ROCK
 
-Exeggutor
-Level: 73
+SPECIES_VEXYRON @ ITEM_CHOICE_SPECS
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Giga Drain
-- Psychic
-- Sleep Powder
-- Light Screen
+- MOVE_PSYCHIC
+- MOVE_DARK_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_FOCUS_BLAST
 
-Gyarados
-Level: 73
+SPECIES_HYDREIGAR @ ITEM_EXPERT_BELT
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hydro Pump
-- Dragon Dance
-- Earthquake
-- Hyper Beam
+- MOVE_DRAGON_PULSE
+- MOVE_SHADOW_BALL
+- MOVE_DARK_PULSE
+- MOVE_PROTECT
 
-Charizard @ Sitrus Berry
-Level: 75
+SPECIES_MAGMARAUD @ ITEM_LEFTOVERS
+Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fire Blast
-- Dragon Claw
-- Aerial Ace
-- Earthquake
+- MOVE_FLARE_BLITZ
+- MOVE_IRON_HEAD
+- MOVE_EARTHQUAKE
+- MOVE_PROTECT
 
 === TRAINER_CUE_BALL_PAXTON ===
 Name: PAXTON
