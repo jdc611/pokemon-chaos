@@ -141,6 +141,7 @@ TrainerTower_Lobby_Mart_Items::
 
 TrainerTower_Lobby_EventScript_EntryTrigger::
 	lockall
+	call_if_set FLAG_SYS_GAME_CLEAR, TrainerTower_FusionIntro
 	applymovement LOCALID_PLAYER, TrainerTower_Lobby_Movement_FaceReceptionist
 	textcolor NPC_TEXT_COLOR_FEMALE
 	msgbox TrainerTower_Lobby_Text_WelcomeToTrainerTower
@@ -205,6 +206,7 @@ TrainerTower_Lobby_Movement_WalkDown::
 
 TrainerTower_Lobby_EventScript_ShowRecords::
 	lockall
+	call_if_set FLAG_SYS_GAME_CLEAR, TrainerTower_FusionShowRecords
 	fadescreen FADE_TO_BLACK
 	setvar VAR_0x8004, 1
 	special ShowTrainerHillRecords
@@ -339,3 +341,21 @@ TrainerTower_Lobby_Text_StairsTougherThanAnyBattle::
 	.string "Never mind battling! These stairs…\n"
 	.string "They're tougher than any battle…$"
 
+
+TrainerTower_FusionShowRecords::
+	special FusionTowerRecords
+	msgbox TrainerTower_FusionRecordsText
+	return
+TrainerTower_FusionIntro::
+	msgbox TrainerTower_FusionIntroText
+	return
+TrainerTower_FusionRecordsText::
+	.string "Fusion Tower records\p"
+	.string "Full clears: {STR_VAR_1}\n"
+	.string "Total floors won: {STR_VAR_2}\p"
+	.string "Your best times follow.$"
+TrainerTower_FusionIntroText::
+	.string "Our toughest custom teams await!\p"
+	.string "Complete all eight floors to earn\n"
+	.string "three Fusion Relics.\p"
+	.string "Your records will be saved.$"

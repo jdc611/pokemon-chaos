@@ -726,3 +726,4 @@ gSpecials::
 	def_special FusionRelicCache
 	def_special FusionPostgameGymWin
 	def_special FusionOakChampionAce
+	def_special FusionTowerRecords

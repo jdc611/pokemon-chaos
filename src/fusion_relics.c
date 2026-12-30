@@ -234,3 +234,9 @@ u16 FusionOakChampionAce(void)
     default: return (VarGet(VAR_STARTER_MON) % 3) + 1;
     }
 }
+
+void FusionTowerRecords(void)
+{
+    ConvertIntToDecimalStringN(gStringVar1, VarGet(VAR_FUSION_TOWER_CLEARS), STR_CONV_MODE_LEFT_ALIGN, 4);
+    ConvertIntToDecimalStringN(gStringVar2, VarGet(VAR_FUSION_TOWER_FLOORS), STR_CONV_MODE_LEFT_ALIGN, 4);
+}

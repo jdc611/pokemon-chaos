@@ -1,5 +1,10 @@
 #include "global.h"
 #include "ironmon.h"
+#include "pokemon.h"
+#include "random.h"
+#include "constants/flags.h"
+#include "constants/vars.h"
+#include "fusion/relics.h"
 #include "battle.h"
 #include "battle_main.h"
 #include "battle_setup.h"
@@ -682,6 +687,11 @@ static void TrainerTowerAddFloorCleared(void)
 {
 #if FREE_TRAINER_TOWER == FALSE && IS_FRLG
     TRAINER_TOWER.floorsCleared++;
+    if (FlagGet(FLAG_SYS_GAME_CLEAR) && !IsIronmonRun())
+    {
+        u16 total = VarGet(VAR_FUSION_TOWER_FLOORS);
+        if (total < 9999) VarSet(VAR_FUSION_TOWER_FLOORS, total + 1);
+    }
 #endif //FREE_TRAINER_TOWER
 }
 
@@ -774,6 +784,13 @@ static void CheckFinalTime(void)
         gSpecialVar_Result = 1;
     }
 
+    if (!TRAINER_TOWER.checkedFinalTime && FlagGet(FLAG_SYS_GAME_CLEAR) && !IsIronmonRun()
+        && TRAINER_TOWER.floorsCleared >= sTrainerTowerState->data.numFloors)
+    {
+        u16 clears = VarGet(VAR_FUSION_TOWER_CLEARS);
+        if (clears < 9999) VarSet(VAR_FUSION_TOWER_CLEARS, clears + 1);
+        FusionRelicAward(3);
+    }
     TRAINER_TOWER.checkedFinalTime = TRUE;
 #else
     gSpecialVar_Result = 0;
@@ -950,6 +967,84 @@ static void HasSpokenToOwner(void)
 #endif //FREE_TRAINER_TOWER
 }
 
+
+#if IS_FRLG
+/* Native tower encounters retain the original floor flow, timed records and
+ * mode selection but use the custom roster in the postgame. */
+struct FusionTowerMon
+{
+    enum Species species;
+    u16 item;
+    enum Move moves[4];
+};
+
+static const struct FusionTowerMon sFusionTowerTeams[8][4] = {
+    {
+        {SPECIES_MEADOWMUNCH, ITEM_SITRUS_BERRY, {MOVE_BODY_SLAM, MOVE_QUICK_ATTACK, MOVE_WORK_UP, MOVE_PROTECT}},
+        {SPECIES_BOUGHMUNK, ITEM_MIRACLE_SEED, {MOVE_SEED_BOMB, MOVE_BODY_SLAM, MOVE_QUICK_ATTACK, MOVE_PROTECT}},
+        {SPECIES_FLEECELYN, ITEM_LEFTOVERS, {MOVE_PLAY_ROUGH, MOVE_BODY_SLAM, MOVE_PROTECT, MOVE_WORK_UP}},
+        {SPECIES_AEROKICK, ITEM_SHARP_BEAK, {MOVE_BRAVE_BIRD, MOVE_CLOSE_COMBAT, MOVE_TAILWIND, MOVE_PROTECT}},
+    },
+    {
+        {SPECIES_ARCFRILL, ITEM_MAGNET, {MOVE_THUNDERBOLT, MOVE_HYPER_VOICE, MOVE_AGILITY, MOVE_PROTECT}},
+        {SPECIES_VOLTSTREAM, ITEM_MYSTIC_WATER, {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_PROTECT}},
+        {SPECIES_FULGHEIST, ITEM_SPELL_TAG, {MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_WILL_O_WISP, MOVE_PROTECT}},
+        {SPECIES_VOLTFLARE, ITEM_CHARCOAL, {MOVE_FLAMETHROWER, MOVE_THUNDERBOLT, MOVE_WORK_UP, MOVE_PROTECT}},
+    },
+    {
+        {SPECIES_PRISMAPH, ITEM_HARD_STONE, {MOVE_ROCK_SLIDE, MOVE_PLAY_ROUGH, MOVE_WORK_UP, MOVE_PROTECT}},
+        {SPECIES_VITRISCORP, ITEM_BLACK_SLUDGE, {MOVE_ROCK_SLIDE, MOVE_POISON_JAB, MOVE_RECOVER, MOVE_PROTECT}},
+        {SPECIES_CHAOSSAL, ITEM_PASSHO_BERRY, {MOVE_ROCK_SLIDE, MOVE_FIRE_PUNCH, MOVE_RECOVER, MOVE_PROTECT}},
+        {SPECIES_TERRAMOLE, ITEM_SOFT_SAND, {MOVE_EARTHQUAKE, MOVE_IRON_HEAD, MOVE_BULLET_PUNCH, MOVE_PROTECT}},
+    },
+    {
+        {SPECIES_GLACISEAL, ITEM_NEVER_MELT_ICE, {MOVE_ICE_BEAM, MOVE_SURF, MOVE_RECOVER, MOVE_PROTECT}},
+        {SPECIES_RIVETIDE, ITEM_MYSTIC_WATER, {MOVE_LIQUIDATION, MOVE_IRON_HEAD, MOVE_AQUA_JET, MOVE_PROTECT}},
+        {SPECIES_ABYSSFANG, ITEM_BLACK_GLASSES, {MOVE_DARK_PULSE, MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT}},
+        {SPECIES_AQUALYSS, ITEM_LEFTOVERS, {MOVE_DRAGON_PULSE, MOVE_SURF, MOVE_ICE_BEAM, MOVE_PROTECT}},
+    },
+    {
+        {SPECIES_MYCOVOID, ITEM_SITRUS_BERRY, {MOVE_SHADOW_BALL, MOVE_ENERGY_BALL, MOVE_RECOVER, MOVE_PROTECT}},
+        {SPECIES_VENOMELLA, ITEM_BLACK_SLUDGE, {MOVE_SLUDGE_BOMB, MOVE_SURF, MOVE_RECOVER, MOVE_PROTECT}},
+        {SPECIES_VIREXAL, ITEM_ASSAULT_VEST, {MOVE_POISON_JAB, MOVE_IRON_HEAD, MOVE_BULLET_PUNCH, MOVE_ROCK_SLIDE}},
+        {SPECIES_REVENYX, ITEM_LIFE_ORB, {MOVE_SHADOW_CLAW, MOVE_X_SCISSOR, MOVE_SWORDS_DANCE, MOVE_PROTECT}},
+    },
+    {
+        {SPECIES_HITMONORRIS, ITEM_FOCUS_SASH, {MOVE_CLOSE_COMBAT, MOVE_MACH_PUNCH, MOVE_ROCK_SLIDE, MOVE_PROTECT}},
+        {SPECIES_RAMMIR, ITEM_HARD_STONE, {MOVE_STONE_EDGE, MOVE_CLOSE_COMBAT, MOVE_ROCK_SLIDE, MOVE_PROTECT}},
+        {SPECIES_IGNISAPER, ITEM_CHARCOAL, {MOVE_FLARE_BLITZ, MOVE_CLOSE_COMBAT, MOVE_MACH_PUNCH, MOVE_PROTECT}},
+        {SPECIES_AURALITH, ITEM_SITRUS_BERRY, {MOVE_IRON_HEAD, MOVE_CLOSE_COMBAT, MOVE_BULLET_PUNCH, MOVE_PROTECT}},
+    },
+    {
+        {SPECIES_VYRNOX, ITEM_SPELL_TAG, {MOVE_SHADOW_BALL, MOVE_ENERGY_BALL, MOVE_WILL_O_WISP, MOVE_PROTECT}},
+        {SPECIES_NEXARION, ITEM_TWISTED_SPOON, {MOVE_PSYCHIC, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST, MOVE_PROTECT}},
+        {SPECIES_VEXYRON, ITEM_CHOICE_SPECS, {MOVE_PSYCHIC, MOVE_DARK_PULSE, MOVE_SHADOW_BALL, MOVE_FOCUS_BLAST}},
+        {SPECIES_DREADDON, ITEM_LEFTOVERS, {MOVE_STONE_EDGE, MOVE_IRON_HEAD, MOVE_EARTHQUAKE, MOVE_STEALTH_ROCK}},
+    },
+    {
+        {SPECIES_GLACIEMBER, ITEM_NEVER_MELT_ICE, {MOVE_ICE_BEAM, MOVE_FLAMETHROWER, MOVE_WILL_O_WISP, MOVE_PROTECT}},
+        {SPECIES_VULTHERION, ITEM_CHARCOAL, {MOVE_FLAMETHROWER, MOVE_AIR_SLASH, MOVE_ROOST, MOVE_PROTECT}},
+        {SPECIES_HYDREIGAR, ITEM_LIFE_ORB, {MOVE_DRAGON_PULSE, MOVE_SHADOW_BALL, MOVE_DARK_PULSE, MOVE_PROTECT}},
+        {SPECIES_AUREVANT, ITEM_SITRUS_BERRY, {MOVE_PLAY_ROUGH, MOVE_CLOSE_COMBAT, MOVE_SWORDS_DANCE, MOVE_PROTECT}},
+    },
+};
+
+static void BuildFusionTowerParty(u8 floorIdx, u8 trainerIdx, u8 level)
+{
+    u32 floor = min(floorIdx, 7);
+    u32 count = CURR_FLOOR.challengeType == CHALLENGE_TYPE_KNOCKOUT ? 1 : (floor < 4 ? 2 : 4);
+    for (u32 i = 0; i < count; i++)
+    {
+        const struct FusionTowerMon *entry = &sFusionTowerTeams[floor][(i + trainerIdx + sTrainerTowerState->data.id) % 4];
+        struct Pokemon *mon = &gParties[B_TRAINER_OPPONENT_A][i];
+        CreateMonWithIVs(mon, entry->species, max(50, level), Random32(), OTID_STRUCT_RANDOM_NO_SHINY, 31);
+        SetMonData(mon, MON_DATA_HELD_ITEM, &entry->item);
+        for (u32 slot = 0; slot < 4; slot++)
+            SetMonMoveSlot(mon, entry->moves[slot], slot);
+    }
+}
+#endif
+
 static void BuildEnemyParty(void)
 {
     u16 trainerIdx = VarGet(VAR_TEMP_1);
@@ -988,6 +1083,14 @@ static void BuildEnemyParty(void)
         }
         return;
     }
+
+#if IS_FRLG
+    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+    {
+        BuildFusionTowerParty(floorIdx, trainerIdx, level);
+        return;
+    }
+#endif
 
     switch (CURR_FLOOR.challengeType)
     {
