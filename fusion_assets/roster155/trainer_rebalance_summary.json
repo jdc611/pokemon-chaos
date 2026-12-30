@@ -1,0 +1,18 @@
+{
+  "trainers_rebalanced": 604,
+  "slots_replaced": 1526,
+  "custom_family_species_used": 81,
+  "explicit_move_sets_rebuilt": 1214,
+  "manual_type_match_corrections": 9,
+  "late_basic_moves_polished": 343,
+  "starter_template_slots_preserved": 21,
+  "initial_elite_four_double": true,
+  "postgame_elite_four_double": true,
+  "validation": {
+    "trainer_ids_unchanged": true,
+    "level_sequence_unchanged": true,
+    "native_species_constants_valid": true,
+    "native_moves_constants_valid": true
+  },
+  "notes": "Native battles and full campaign difficulty still require emulator playtesting."
+}
