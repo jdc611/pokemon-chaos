@@ -6,7 +6,7 @@
   "manual_type_match_corrections": 9,
   "late_basic_moves_polished": 343,
   "starter_template_slots_preserved": 21,
-  "initial_elite_four_double": true,
+  "initial_elite_four_double": false,
   "postgame_elite_four_double": true,
   "validation": {
     "trainer_ids_unchanged": true,
@@ -14,5 +14,16 @@
     "native_species_constants_valid": true,
     "native_moves_constants_valid": true
   },
-  "notes": "Native battles and full campaign difficulty still require emulator playtesting."
+  "notes": "Native battles and full campaign difficulty still require emulator playtesting.",
+  "postgame_elite_four_pairs": [
+    [
+      "Lorelei",
+      "Bruno"
+    ],
+    [
+      "Agatha",
+      "Lance"
+    ]
+  ],
+  "postgame_elite_four_party_size_per_trainer": 3
 }

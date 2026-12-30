@@ -7,26 +7,8 @@ PokemonLeague_ChampionsRoom_Frlg_MapScripts::
 PokemonLeague_ChampionsRoom_OnResume::
 	setvar VAR_0x8004, 4
 	call PokemonLeague_EventScript_DoLightingEffect
-	specialvar VAR_RESULT, FusionOakChampionAce
-	call_if_eq VAR_RESULT, 3, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerSquirtle
-	call_if_eq VAR_RESULT, 2, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerBulbasaur
-	call_if_eq VAR_RESULT, 1, PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerCharmander
+	call_if_set FLAG_DEFEATED_CHAMP, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
 	end
-
-PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerSquirtle::
-	goto_if_defeated TRAINER_CHAMPION_FIRST_SQUIRTLE, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
-	goto_if_defeated TRAINER_CHAMPION_REMATCH_SQUIRTLE, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
-	return
-
-PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerBulbasaur::
-	goto_if_defeated TRAINER_CHAMPION_FIRST_BULBASAUR, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
-	goto_if_defeated TRAINER_CHAMPION_REMATCH_BULBASAUR, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
-	return
-
-PokemonLeague_ChampionsRoom_EventScript_CheckStopTriggerCharmander::
-	goto_if_defeated TRAINER_CHAMPION_FIRST_CHARMANDER, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
-	goto_if_defeated TRAINER_CHAMPION_REMATCH_CHARMANDER, PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger
-	return
 
 PokemonLeague_ChampionsRoom_EventScript_StopSceneTrigger::
 	setvar VAR_TEMP_1, 1
@@ -57,8 +39,8 @@ PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
 	savebgm MUS_VICTORY_GYM_LEADER
-	call_if_unset FLAG_IS_CHAMPION, PokemonLeague_ChampionsRoom_EventScript_Battle
-	call_if_set FLAG_IS_CHAMPION, PokemonLeague_ChampionsRoom_EventScript_Rematch
+	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_Battle
+	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_Rematch
 	setflag FLAG_TEMP_4
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_CHAMP
@@ -214,7 +196,7 @@ PokemonLeague_ChampionsRoom_Text_Intro::
 	.string "Show me what your journey taught you!$"
 
 PokemonLeague_ChampionsRoom_Text_RematchIntro::
-	.string "OAK: You returned after the masters.\p"
+	.string "OAK: You overcame both pairs.\p"
 	.string "Project Origin is still unfolding.\n"
 	.string "Today, let our partners decide\l"
 	.string "who is truly worthy of the title.$"

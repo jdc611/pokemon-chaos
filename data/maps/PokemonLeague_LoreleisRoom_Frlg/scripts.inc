@@ -26,6 +26,7 @@ PokemonLeague_LoreleisRoom_EventScript_SetDoorOpen::
 
 PokemonLeague_LoreleisRoom_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_POKEMON_LEAGUE_LORELEIS_ROOM
+	call PokemonLeague_LoreleisRoom_FusionPartnerVisibility
 	end
 
 PokemonLeague_LoreleisRoom_OnWarp::
@@ -52,14 +53,13 @@ PokemonLeague_LoreleisRoom_EventScript_Lorelei::
 	faceplayer
 	famechecker FAMECHECKER_LORELEI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_LORELEI, PokemonLeague_LoreleisRoom_EventScript_PostBattle
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_FusionPairBattle
 	famechecker FAMECHECKER_LORELEI, 0
 	famechecker FAMECHECKER_LORELEI, 1
-	call_if_unset FLAG_IS_CHAMPION, PokemonLeague_LoreleisRoom_EventScript_Intro
-	call_if_set FLAG_IS_CHAMPION, PokemonLeague_LoreleisRoom_EventScript_RematchIntro
+	call PokemonLeague_LoreleisRoom_EventScript_Intro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	call_if_unset FLAG_IS_CHAMPION, PokemonLeague_LoreleisRoom_EventScript_Battle
-	call_if_set FLAG_IS_CHAMPION, PokemonLeague_LoreleisRoom_EventScript_Rematch
+	call PokemonLeague_LoreleisRoom_EventScript_Battle
 	clearflag FLAG_TEMP_5
 	goto PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei
 	end
@@ -68,16 +68,8 @@ PokemonLeague_LoreleisRoom_EventScript_Intro::
 	msgbox PokemonLeague_LoreleisRoom_Text_Intro
 	return
 
-PokemonLeague_LoreleisRoom_EventScript_RematchIntro::
-	msgbox PokemonLeague_LoreleisRoom_Text_RematchIntro
-	return
-
 PokemonLeague_LoreleisRoom_EventScript_Battle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI, PokemonLeague_LoreleisRoom_Text_Defeat
-	return
-
-PokemonLeague_LoreleisRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI_2, PokemonLeague_LoreleisRoom_Text_Defeat
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_PostBattle::
@@ -125,3 +117,59 @@ PokemonLeague_LoreleisRoom_Text_PostBattle::
 	.string "You only got a taste of the\n"
 	.string "POKéMON LEAGUE's power.$"
 
+
+PokemonLeague_LoreleisRoom_FusionPartnerVisibility::
+	clearflag FLAG_TEMP_6
+	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_FusionHidePartner
+	return
+
+PokemonLeague_LoreleisRoom_FusionHidePartner::
+	setflag FLAG_TEMP_6
+	return
+
+PokemonLeague_LoreleisRoom_FusionPairBattle::
+	specialvar VAR_RESULT, IsIronmonRun
+	goto_if_eq VAR_RESULT, TRUE, PokemonLeague_LoreleisRoom_FusionPairReady
+	special HasEnoughMonsForDoubleBattle
+	goto_if_ne VAR_RESULT, PLAYER_HAS_TWO_USABLE_MONS, PokemonLeague_LoreleisRoom_FusionPairNotReady
+PokemonLeague_LoreleisRoom_FusionPairReady::
+	msgbox PokemonLeague_LoreleisRoom_FusionTextPairIntro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle LOCALID_NONE, TRAINER_ELITE_FOUR_LORELEI_2, NULL, PokemonLeague_LoreleisRoom_Text_Defeat, NULL, LOCALID_NONE, TRAINER_ELITE_FOUR_BRUNO_2, NULL, PokemonLeague_BrunosRoom_Text_Defeat, NULL, NULL, PokemonLeague_LoreleisRoom_FusionTextPairNeedTwo, TRUE, TRUE, FALSE, FALSE, TRUE, FALSE, FALSE, TRUE
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_LORELEI
+	setflag FLAG_DEFEATED_BRUNO
+	call PokemonLeague_EventScript_OpenDoor
+	msgbox PokemonLeague_LoreleisRoom_FusionTextPairWon
+	release
+	end
+
+PokemonLeague_LoreleisRoom_FusionPairNotReady::
+	msgbox PokemonLeague_LoreleisRoom_FusionTextPairRetreat, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PokemonLeague_LoreleisRoom_FusionPairRetreat
+	release
+	end
+
+PokemonLeague_LoreleisRoom_FusionPairRetreat::
+	closemessage
+	warp MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F, 4, 3
+	waitstate
+	release
+	end
+
+PokemonLeague_LoreleisRoom_FusionTextPairIntro::
+	.string "LORELEI: Welcome back, Champion.\p"
+	.string "BRUNO and I fight as one team now.\n"
+	.string "My snow will shield his power.\n"
+	.string "Show us how well your partners\n"
+	.string "work together!$"
+PokemonLeague_LoreleisRoom_FusionTextPairWon::
+	.string "BRUNO: A fine display of teamwork!\p"
+	.string "LORELEI: Both of us concede.\n"
+	.string "The next pair is waiting.$"
+PokemonLeague_LoreleisRoom_FusionTextPairNeedTwo::
+	.string "You need two healthy partners.$"
+PokemonLeague_LoreleisRoom_FusionTextPairRetreat::
+	.string "You need two healthy partners.\p"
+	.string "Return to the lobby and restart?$"

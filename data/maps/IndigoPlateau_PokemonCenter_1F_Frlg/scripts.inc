@@ -5,9 +5,14 @@ IndigoPlateau_PokemonCenter_1F_Frlg_MapScripts::
 
 IndigoPlateau_PokemonCenter_1F_OnTransition::
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
+	setvar VAR_MAP_SCENE_POKEMON_LEAGUE, 0
+	clearflag FLAG_DEFEATED_LORELEI
+	clearflag FLAG_DEFEATED_BRUNO
+	clearflag FLAG_DEFEATED_AGATHA
+	clearflag FLAG_DEFEATED_LANCE
+	clearflag FLAG_DEFEATED_CHAMP
+	setobjectxyperm LOCALID_LEAGUE_DOOR_GUARD, 5, 3
 	call_if_set FLAG_SYS_GAME_CLEAR, IndigoPlateau_FusionMasterGate
-	specialvar VAR_RESULT, IsNationalPokedexEnabled
-	call_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor
 	end
 
 IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
@@ -20,9 +25,10 @@ IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	faceplayer
 	goto_if_unset FLAG_SYS_GAME_CLEAR, IndigoPlateau_FusionOriginalGuard
 	goto_if_ne VAR_FUSION_POSTGAME_GYMS, 255, IndigoPlateau_FusionMasterGateTalk
+	msgbox IndigoPlateau_FusionPairGateText
+	release
+	end
 IndigoPlateau_FusionOriginalGuard::
-	specialvar VAR_RESULT, IsNationalPokedexEnabled
-	goto_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck
 	release
 	end
@@ -128,3 +134,8 @@ IndigoPlateau_FusionMasterGateText::
 	.string "The masters are waiting, Champion.\p"
 	.string "Defeat all eight in their final\n"
 	.string "rematches to enter Oak's last exam.$"
+
+IndigoPlateau_FusionPairGateText::
+	.string "The master's exam is now open.\p"
+	.string "Two pairs stand between you and OAK.\n"
+	.string "Bring a team ready for doubles!$"

@@ -20,3 +20,8 @@ Save layout note: the 10 new campaign variables occupy four former observation-l
 Kai's native optional research-rival battles are now scripted on Route 3, Route 10, Fuchsia City and Cinnabar Island, with a repeatable post-League master challenge on Cinnabar. His partner evolves from Pixit to Bitrix to Prismorph. These use existing safe NPC placements and temporary native trainer/overworld sprite references; bespoke Kai graphics are pending. Lab dialogue introduces him and the research premise.
 
 Ordinary Kanto trainer rebalance: 1526 original roster slots across 604 trainer teams replaced with the custom wild families and their level-appropriate evolutions. Original level sequence, trainer IDs, party sizes, IVs, items, story flags, AI settings and special boss/rematch teams retained. Selected explicit move sets rebuilt using the custom level-up and teachable move lists. The rival's original starter-family template slots are intentionally preserved so Chaos's existing runtime custom-starter counter selection can evolve the correct partner. All four initial Elite Four teams now use doubles, as do postgame rematches; single usable party member and Ironmon retain the native safe singles fallback.
+
+### League format (revised)
+- First League: four individual singles battles, then Oak.
+- After Hall of Fame and all eight gym rematches: Lorelei + Bruno, then Agatha + Lance, each a native two-opponent double battle with three monsters per opponent. Ironmon retains its existing sequential singles compatibility.
+- Lobby begins a fresh challenge; paired victories unlock both rooms. A trainer with fewer than two healthy partners may retreat to the lobby and restart.

@@ -46,15 +46,14 @@ PokemonLeague_BrunosRoom_EventScript_Bruno::
 	lock
 	faceplayer
 	famechecker FAMECHECKER_BRUNO, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_BrunosRoom_FusionPairAlreadyFought
 	goto_if_set FLAG_DEFEATED_BRUNO, PokemonLeague_BrunosRoom_EventScript_PostBattle
 	famechecker FAMECHECKER_BRUNO, 0
 	famechecker FAMECHECKER_BRUNO, 1
-	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_BrunosRoom_EventScript_Intro
-	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_BrunosRoom_EventScript_RematchIntro
+	call PokemonLeague_BrunosRoom_EventScript_Intro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	call_if_unset FLAG_IS_CHAMPION, PokemonLeague_BrunosRoom_EventScript_Battle
-	call_if_set FLAG_IS_CHAMPION, PokemonLeague_BrunosRoom_EventScript_Rematch
+	call PokemonLeague_BrunosRoom_EventScript_Battle
 	clearflag FLAG_TEMP_5
 	goto PokemonLeague_BrunosRoom_EventScript_DefeatedBruno
 	end
@@ -63,16 +62,8 @@ PokemonLeague_BrunosRoom_EventScript_Intro::
 	msgbox PokemonLeague_BrunosRoom_Text_Intro
 	return
 
-PokemonLeague_BrunosRoom_EventScript_RematchIntro::
-	msgbox PokemonLeague_BrunosRoom_Text_RematchIntro
-	return
-
 PokemonLeague_BrunosRoom_EventScript_Battle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_BRUNO, PokemonLeague_BrunosRoom_Text_Defeat
-	return
-
-PokemonLeague_BrunosRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_BRUNO_2, PokemonLeague_BrunosRoom_Text_Defeat
 	return
 
 PokemonLeague_BrunosRoom_EventScript_PostBattle::
@@ -146,3 +137,26 @@ PokemonLeague_BrunosRoom_Text_PostBattle::
 	.string "My job is done.\n"
 	.string "Go face your next challenge.$"
 
+
+PokemonLeague_BrunosRoom_FusionPairAlreadyFought::
+	goto_if_set FLAG_DEFEATED_BRUNO, PokemonLeague_BrunosRoom_FusionPairAcknowledgement
+	msgbox PokemonLeague_BrunosRoom_FusionPairMissingText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PokemonLeague_BrunosRoom_FusionPairRestart
+	release
+	end
+PokemonLeague_BrunosRoom_FusionPairRestart::
+	closemessage
+	warp MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F, 4, 3
+	waitstate
+	release
+	end
+PokemonLeague_BrunosRoom_FusionPairAcknowledgement::
+	msgbox PokemonLeague_BrunosRoom_FusionPairDoneText
+	release
+	end
+PokemonLeague_BrunosRoom_FusionPairDoneText::
+	.string "You defeated us as a team.\p"
+	.string "The next pair is ahead.$"
+PokemonLeague_BrunosRoom_FusionPairMissingText::
+	.string "The paired challenge is incomplete.\p"
+	.string "Return to the lobby and restart?$"

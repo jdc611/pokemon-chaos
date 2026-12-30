@@ -100,15 +100,14 @@ PokemonLeague_LancesRoom_EventScript_Lance::
 	lock
 	faceplayer
 	famechecker FAMECHECKER_LANCE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
+	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LancesRoom_FusionPairAlreadyFought
 	goto_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_PostBattle
 	famechecker FAMECHECKER_LANCE, 0
 	famechecker FAMECHECKER_LANCE, 1
-	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_LancesRoom_EventScript_Intro
-	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LancesRoom_EventScript_RematchIntro
+	call PokemonLeague_LancesRoom_EventScript_Intro
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	call_if_unset FLAG_IS_CHAMPION, PokemonLeague_LancesRoom_EventScript_Battle
-	call_if_set FLAG_IS_CHAMPION, PokemonLeague_LancesRoom_EventScript_Rematch
+	call PokemonLeague_LancesRoom_EventScript_Battle
 	clearflag FLAG_TEMP_5
 	goto PokemonLeague_LancesRoom_EventScript_DefeatedLance
 	end
@@ -117,16 +116,8 @@ PokemonLeague_LancesRoom_EventScript_Intro::
 	msgbox PokemonLeague_LancesRoom_Text_Intro
 	return
 
-PokemonLeague_LancesRoom_EventScript_RematchIntro::
-	msgbox PokemonLeague_LancesRoom_Text_RematchIntro
-	return
-
 PokemonLeague_LancesRoom_EventScript_Battle::
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_LANCE, PokemonLeague_LancesRoom_Text_Defeat
-	return
-
-PokemonLeague_LancesRoom_EventScript_Rematch::
-	trainerbattle_no_intro TRAINER_ELITE_FOUR_LANCE_2, PokemonLeague_LancesRoom_Text_Defeat
 	return
 
 PokemonLeague_LancesRoom_EventScript_PostBattle::
@@ -202,17 +193,31 @@ PokemonLeague_LancesRoom_Text_Defeat::
 	.string "POKéMON master!$"
 
 PokemonLeague_LancesRoom_Text_PostBattle::
-	.string "I still can't believe my dragons\n"
-	.string "lost to you, {PLAYER}.\p"
-	.string "You are now the POKéMON LEAGUE\n"
-	.string "CHAMPION!\p"
-	.string "…Or, you would have been, but\n"
-	.string "you have one more challenge left.\p"
-	.string "There is one more TRAINER to face!\n"
-	.string "His name is…\p"
-	.string "{RIVAL}!\p"
-	.string "He beat the ELITE FOUR before\n"
-	.string "you.\p"
-	.string "He is the real POKéMON LEAGUE\n"
-	.string "CHAMPION.$"
+	.string "You defeated all four of us!\p"
+	.string "Yet one challenge remains.\n"
+	.string "Professor OAK is the Champion.\n"
+	.string "Go show him your strength.$"
 
+
+PokemonLeague_LancesRoom_FusionPairAlreadyFought::
+	goto_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_FusionPairAcknowledgement
+	msgbox PokemonLeague_LancesRoom_FusionPairMissingText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PokemonLeague_LancesRoom_FusionPairRestart
+	release
+	end
+PokemonLeague_LancesRoom_FusionPairRestart::
+	closemessage
+	warp MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F, 4, 3
+	waitstate
+	release
+	end
+PokemonLeague_LancesRoom_FusionPairAcknowledgement::
+	msgbox PokemonLeague_LancesRoom_FusionPairDoneText
+	release
+	end
+PokemonLeague_LancesRoom_FusionPairDoneText::
+	.string "Our duel is finished.\p"
+	.string "Oak is waiting in the next room.$"
+PokemonLeague_LancesRoom_FusionPairMissingText::
+	.string "The paired challenge is incomplete.\p"
+	.string "Return to the lobby and restart?$"

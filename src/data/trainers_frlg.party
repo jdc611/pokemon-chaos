@@ -8917,10 +8917,10 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Name: LORELEI
 Class: Elite Four Frlg
 Pic: Elite Four Lorelei Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Purple
 
@@ -8971,7 +8971,7 @@ Pic: Elite Four Bruno Frlg
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Green
 
@@ -9019,10 +9019,10 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Name: AGATHA
 Class: Elite Four Frlg
 Pic: Elite Four Agatha Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Pink
 
@@ -9073,7 +9073,7 @@ Pic: Elite Four Lance Frlg
 Gender: Male
 Music: Elite Four
 Items: Full Restore / Full Restore
-Double Battle: Yes
+Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 
@@ -17725,60 +17725,37 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Name: LORELEI
 Class: Elite Four Frlg
 Pic: Elite Four Lorelei Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Purple
 
-SPECIES_NIMBLO_SNOW @ ITEM_LIGHT_CLAY
+SPECIES_GLACIEMBER @ ITEM_LIGHT_CLAY
 Level: 94
+Ability: Snow Warning
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AURORA_VEIL
 - MOVE_BLIZZARD
+- MOVE_FLAMETHROWER
 - MOVE_PROTECT
-- MOVE_HAIL
 
 SPECIES_GLACISEAL @ ITEM_SITRUS_BERRY
-Level: 95
+Level: 96
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BLIZZARD
-- MOVE_SURF
+- MOVE_HYDRO_PUMP
 - MOVE_RECOVER
 - MOVE_PROTECT
 
-SPECIES_GLACIROX @ ITEM_ASSAULT_VEST
-Level: 95
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_EARTHQUAKE
-- MOVE_ICE_PUNCH
-- MOVE_ICE_SHARD
-- MOVE_ROCK_SLIDE
-
-SPECIES_AEROMANTA @ ITEM_LIFE_ORB
-Level: 96
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_AIR_SLASH
-- MOVE_SURF
-- MOVE_TAILWIND
-- MOVE_PROTECT
-
 SPECIES_AQUALYSS @ ITEM_LEFTOVERS
-Level: 97
+Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAGON_PULSE
 - MOVE_ICE_BEAM
-- MOVE_SURF
+- MOVE_HYDRO_PUMP
 - MOVE_PROTECT
-
-SPECIES_GLACIEMBER @ ITEM_CHARCOAL
-Level: 98
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_BLIZZARD
-- MOVE_FLAMETHROWER
-- MOVE_PROTECT
-- MOVE_WILL_O_WISP
 
 === TRAINER_ELITE_FOUR_BRUNO_2 ===
 Name: BRUNO
@@ -17791,45 +17768,21 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Green
 
-SPECIES_HITMONORRIS @ ITEM_FOCUS_SASH
+SPECIES_AEROKICK @ ITEM_FOCUS_SASH
 Level: 95
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_CLOSE_COMBAT
-- MOVE_MACH_PUNCH
-- MOVE_ROCK_SLIDE
-- MOVE_PROTECT
-
-SPECIES_RAMMIR @ ITEM_LIFE_ORB
-Level: 95
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_CLOSE_COMBAT
-- MOVE_ROCK_SLIDE
-- MOVE_STONE_EDGE
-- MOVE_PROTECT
-
-SPECIES_AEROKICK @ ITEM_SHARP_BEAK
-Level: 96
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_CLOSE_COMBAT
-- MOVE_BRAVE_BIRD
 - MOVE_TAILWIND
-- MOVE_PROTECT
-
-SPECIES_IGNISAPER @ ITEM_CHARCOAL
-Level: 97
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_FLARE_BLITZ
+- MOVE_BRAVE_BIRD
 - MOVE_CLOSE_COMBAT
-- MOVE_MACH_PUNCH
 - MOVE_PROTECT
 
-SPECIES_DREADMAUL @ ITEM_LEFTOVERS
+SPECIES_DREADMAUL @ ITEM_LIFE_ORB
 Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_CLAW
 - MOVE_CLOSE_COMBAT
-- MOVE_PROTECT
 - MOVE_BULK_UP
+- MOVE_PROTECT
 
 SPECIES_AURALITH @ ITEM_SITRUS_BERRY
 Level: 99
@@ -17843,7 +17796,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Name: AGATHA
 Class: Elite Four Frlg
 Pic: Elite Four Agatha Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: Yes
@@ -17851,27 +17804,11 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Pink
 
 SPECIES_MYCOVOID @ ITEM_SITRUS_BERRY
-Level: 96
+Level: 97
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_SHADOW_BALL
 - MOVE_ENERGY_BALL
-- MOVE_RECOVER
-- MOVE_PROTECT
-
-SPECIES_VENOMELLA @ ITEM_BLACK_SLUDGE
-Level: 96
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_SLUDGE_BOMB
-- MOVE_SURF
-- MOVE_RECOVER
-- MOVE_PROTECT
-
-SPECIES_MALGRUM @ ITEM_LEFTOVERS
-Level: 97
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_PLAY_ROUGH
-- MOVE_CRUNCH
-- MOVE_THUNDER_WAVE
+- MOVE_WILL_O_WISP
 - MOVE_PROTECT
 
 SPECIES_REVENYX @ ITEM_LIFE_ORB
@@ -17881,14 +17818,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_X_SCISSOR
 - MOVE_SWORDS_DANCE
 - MOVE_PROTECT
-
-SPECIES_NEXARION @ ITEM_SPELL_TAG
-Level: 99
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_PSYCHIC
-- MOVE_SHADOW_BALL
-- MOVE_PROTECT
-- MOVE_FOCUS_BLAST
 
 SPECIES_HYDREIGAR @ ITEM_EXPERT_BELT
 Level: 100
@@ -17909,22 +17838,6 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 
-SPECIES_DUNESLITH @ ITEM_YACHE_BERRY
-Level: 97
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_EARTHQUAKE
-- MOVE_DRAGON_CLAW
-- MOVE_ROCK_SLIDE
-- MOVE_PROTECT
-
-SPECIES_GRAVARYN @ ITEM_ASSAULT_VEST
-Level: 97
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_DRAGON_CLAW
-- MOVE_IRON_HEAD
-- MOVE_EARTHQUAKE
-- MOVE_ROCK_SLIDE
-
 SPECIES_VULTHERION @ ITEM_CHARCOAL
 Level: 98
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -17933,29 +17846,21 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_TAILWIND
 - MOVE_PROTECT
 
-SPECIES_AQUALYSS @ ITEM_LEFTOVERS
+SPECIES_GRAVARYN @ ITEM_ASSAULT_VEST
 Level: 99
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_DRAGON_PULSE
-- MOVE_SURF
-- MOVE_ICE_BEAM
-- MOVE_PROTECT
-
-SPECIES_HYDREIGAR @ ITEM_LIFE_ORB
-Level: 99
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- MOVE_DRAGON_PULSE
-- MOVE_SHADOW_BALL
-- MOVE_DARK_PULSE
-- MOVE_PROTECT
+- MOVE_DRAGON_CLAW
+- MOVE_IRON_HEAD
+- MOVE_HIGH_HORSEPOWER
+- MOVE_ROCK_SLIDE
 
 SPECIES_ENTROVAR @ ITEM_SITRUS_BERRY
 Level: 100
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_DRAGON_PULSE
 - MOVE_DARK_PULSE
-- MOVE_PROTECT
 - MOVE_NASTY_PLOT
+- MOVE_PROTECT
 
 === TRAINER_CHAMPION_REMATCH_SQUIRTLE ===
 Name: OAK
