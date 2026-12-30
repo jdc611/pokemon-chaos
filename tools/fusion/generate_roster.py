@@ -103,8 +103,50 @@ for x in all_species:
     if starter and x['evolvesTo']:
         info.append(f'        .evolutions = EVOLUTION({{EVO_LEVEL, {x["evolveLevel"]}, SPECIES_{ident(x["evolvesTo"])}}}),')
     info.append('    },')
-write('src/data/pokemon/species_info/fusion_graphics_learnsets.h','\n'.join(defs)+'\n')
-write('src/data/pokemon/species_info/fusion_species.h','\n'.join(info)+'\n')
+# Expanded roster tables are versioned separately; the legacy generator still
+# checks the original species, IDs and recipes, but must not overwrite these.
+manifest_path=ROOT/'fusion_assets/roster155/native_manifest.json'
+if manifest_path.exists():
+    import hashlib
+    manifest=json.loads(manifest_path.read_text())
+    species=read('src/data/pokemon/species_info/fusion_species.h')
+    graphics=read('src/data/pokemon/species_info/fusion_graphics_learnsets.h')
+    icons=read('src/data/pokemon/species_info/fusion_icons.h')
+    registered=re.findall(r'\[(SPECIES_[A-Z0-9_]+)\]',species)
+    expected={'SPECIES_'+x for x in manifest['existing_ids']} | {'SPECIES_'+x.upper() for x in manifest['new_ids']}
+    assert len(registered)==len(set(registered))==manifest['count']==155
+    assert set(registered)==expected and expected <= species_constants
+    assert len(manifest['asset_manifest'])==310
+    checked={}
+    for asset in manifest['asset_manifest']:
+        path=ROOT/asset['path']
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==asset['sha256'],path
+        image=verify_sprite(path)
+        key=str(path.parent)
+        if key in checked:
+            assert image.getpalette()==checked[key],path
+        else:
+            checked[key]=image.getpalette()
+    for tag in expected:
+        suffix=tag.removeprefix('SPECIES_')
+        assert f'sFusionIcon_{suffix}[]' in icons
+        assert f'sFusionIcon_{suffix},' in species
+        for kind in ('Front','Back','Pal','Learn','Teach'):
+            assert f'sFusion{kind}_{suffix}[]' in graphics, (suffix,kind)
+    for record in manifest['native_records']:
+        assert record['ability_native'] in ability_constants
+        assert all(move in move_constants for _,move in record['learnset'])
+        assert all(move in move_constants for move in record['tm'])
+    wild=json.loads(read('src/data/wild_encounters.json'))['wild_encounter_groups'][0]['encounters']
+    native=[r for r in wild if r.get('base_label','').endswith(('_FireRed','_LeafGreen'))]
+    for row in native:
+        for slot in ('land_mons','water_mons','fishing_mons','rock_smash_mons'):
+            for mon in row.get(slot,{}).get('mons',[]):
+                assert mon['species'] in expected, (row['map'],mon['species'])
+    print('Validated expanded native roster, 310 graphics, icons, move and wild encounter references.')
+else:
+    write('src/data/pokemon/species_info/fusion_graphics_learnsets.h','\n'.join(defs)+'\n')
+    write('src/data/pokemon/species_info/fusion_species.h','\n'.join(info)+'\n')
 write('include/fusion/species_ids.inc','\n'.join(ids)+'\n')
 write('include/fusion/recipes.inc','\n'.join(recipes)+'\n')
 print(f'Validated {len(all_species)} species and {len(all_species)*2} original sprites; generated {len(d["fusions"])} recipes.')
