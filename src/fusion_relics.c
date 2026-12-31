@@ -307,3 +307,47 @@ void FusionResearchGiftClaim(void)
     StringCopy(gStringVar1, GetSpeciesName(gift->species));
     gSpecialVar_Result = 0;
 }
+
+/* Repeatable adoption opens only after the first League victory.
+ * Preserve the initial starter choice and the single rooftop Mimiko.
+ */
+void FusionResearchAdoptPartner(void)
+{
+    enum Species species = gSpecialVar_0x8004;
+    u8 level;
+    gSpecialVar_Result = 3;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || IsIronmonRun())
+        return;
+    switch (species)
+    {
+    case SPECIES_CINDLET:
+    case SPECIES_WISPLET:
+    case SPECIES_SPROUTAIL:
+        level = 5;
+        break;
+    case SPECIES_MIMIKO:
+        if (!FlagGet(FLAG_GOT_EEVEE))
+            return;
+        level = 25;
+        break;
+    default:
+        return;
+    }
+
+    struct Pokemon mon;
+    CreateMonWithIVs(&mon, species, min(level, GetCurrentLevelCap()), Random32(), OTID_STRUCT_PLAYER_ID, USE_RANDOM_IVS);
+    GiveMonInitialMoveset(&mon);
+    TrySetMonAbilityToActiveRunFilter(&mon);
+    if (!DoesMonMatchActiveRunFilter(&mon))
+    {
+        gSpecialVar_Result = 4;
+        return;
+    }
+    if (GiveScriptedMonToPlayer(&mon, PARTY_SIZE) == MON_CANT_GIVE)
+    {
+        gSpecialVar_Result = 2;
+        return;
+    }
+    StringCopy(gStringVar1, GetSpeciesName(species));
+    gSpecialVar_Result = 0;
+}

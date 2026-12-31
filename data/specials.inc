@@ -731,3 +731,4 @@ gSpecials::
 	def_special FusionOriginCompletion
 	def_special FusionResearchGiftPreview
 	def_special FusionResearchGiftClaim
+	def_special FusionResearchAdoptPartner

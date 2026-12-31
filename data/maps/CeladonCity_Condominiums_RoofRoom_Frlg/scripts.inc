@@ -2,8 +2,24 @@ CeladonCity_Condominiums_RoofRoom_Frlg_MapScripts::
 	.byte 0
 
 CeladonCity_Condominiums_RoofRoom_EventScript_BlackBelt::
-	msgbox FusionMimikoResearchText, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMimikoResearchInfo
+	goto_if_unset FLAG_GOT_EEVEE, FusionMimikoResearchInfo
+	specialvar VAR_RESULT, IsIronmonRun
+	goto_if_eq VAR_RESULT, TRUE, FusionResearchAdoptionBlocked
+	msgbox FusionMimikoAdoptionText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionResearchGiftDone
+	setvar VAR_0x8004, SPECIES_MIMIKO
+	goto FusionResearchProcessAdoption
+FusionMimikoResearchInfo::
+	msgbox FusionMimikoResearchText
+	release
 	end
+FusionMimikoAdoptionText::
+	.string "Our MIMIKO nursery is thriving!\p"
+	.string "Would you like to adopt another\n"
+	.string "MIMIKO to explore a different form?$"
 
 CeladonCity_Condominiums_RoofRoom_EventScript_EeveeBall::
 	specialvar VAR_RESULT, IsIronmonRun

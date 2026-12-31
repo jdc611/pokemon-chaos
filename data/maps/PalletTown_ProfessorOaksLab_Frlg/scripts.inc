@@ -1268,9 +1268,17 @@ PalletTown_ProfessorOaksLab_EventScript_Aide1::
 
 PalletTown_ProfessorOaksLab_EventScript_Aide1GameClear::
 	famechecker FAMECHECKER_OAK, 5
-	msgbox PalletTown_ProfessorOaksLab_Text_OakIsGoingToHaveRadioShow
-	release
-	end
+	specialvar VAR_RESULT, IsIronmonRun
+	goto_if_eq VAR_RESULT, TRUE, FusionResearchAdoptionBlocked
+	msgbox FusionResearchAdoptionIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionResearchGiftDone
+	msgbox FusionResearchCindletText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, FusionResearchAdoptCindlet
+	msgbox FusionResearchWispletText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, FusionResearchAdoptWisplet
+	msgbox FusionResearchSproutailText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, FusionResearchAdoptSproutail
+	goto FusionResearchGiftDone
 
 PalletTown_ProfessorOaksLab_EventScript_Aide2::
 	lock
@@ -1295,6 +1303,7 @@ PalletTown_ProfessorOaksLab_EventScript_Aide3::
 	setvar VAR_0x8004, 2
 	special FusionResearchGiftPreview
 	goto_if_eq VAR_RESULT, TRUE, FusionResearchGiftOffer
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 783, FusionOneirathOffer
 	famechecker FAMECHECKER_OAK, 2
 	msgbox PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons
 	msgbox FusionKai_LabHint
@@ -1780,3 +1789,66 @@ FusionKai_LabHint::
 	.string "His PIXIT adapts its own typing\p"
 	.string "to resist incoming attacks.\n"
 	.string "You may meet him near MT. MOON.$"
+
+FusionResearchAdoptCindlet::
+	setvar VAR_0x8004, SPECIES_CINDLET
+	goto FusionResearchProcessAdoption
+FusionResearchAdoptWisplet::
+	setvar VAR_0x8004, SPECIES_WISPLET
+	goto FusionResearchProcessAdoption
+FusionResearchAdoptSproutail::
+	setvar VAR_0x8004, SPECIES_SPROUTAIL
+	goto FusionResearchProcessAdoption
+FusionResearchProcessAdoption::
+	special FusionResearchAdoptPartner
+	goto_if_eq VAR_RESULT, 0, FusionResearchGiftAccepted
+	goto_if_eq VAR_RESULT, 2, FusionResearchGiftNoRoom
+	goto_if_eq VAR_RESULT, 4, FusionResearchGiftFilter
+	goto FusionResearchAdoptionBlocked
+FusionResearchAdoptionBlocked::
+	msgbox FusionResearchAdoptionBlockedText
+	goto FusionResearchGiftDone
+FusionResearchAdoptionIntro::
+	.string "Our research nursery is open now.\n"
+	.string "Would you like to adopt a starter?$"
+FusionResearchCindletText::
+	.string "Would you like CINDLET?$"
+FusionResearchWispletText::
+	.string "Would you like WISPLET instead?$"
+FusionResearchSproutailText::
+	.string "Would you like SPROUTAIL instead?$"
+FusionResearchAdoptionBlockedText::
+	.string "Adoption is not available under\n"
+	.string "your current run rules.$"
+
+FusionOneirathOffer::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionResearchGiftDone
+	specialvar VAR_RESULT, IsIronmonRun
+	goto_if_eq VAR_RESULT, TRUE, FusionResearchAdoptionBlocked
+	msgbox FusionOneirathIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionResearchGiftDone
+	setwildbattle SPECIES_ONEIRATH, 80
+	msgbox FusionOneirathAwakens
+	special BattleSetup_StartLegendaryBattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, FusionOneirathRetreat
+	setvar VAR_FUSION_ORIGIN_PROGRESS, 1807
+	msgbox FusionOneirathCaptured
+	goto FusionResearchGiftDone
+FusionOneirathRetreat::
+	msgbox FusionOneirathRetreatText
+	goto FusionResearchGiftDone
+FusionOneirathIntro::
+	.string "The nine guardians' energy revealed\n"
+	.string "a tenth presence in our dreams.\p"
+	.string "I can guide you into its realm.\n"
+	.string "Are you ready to meet ONEIRATH?$"
+FusionOneirathAwakens::
+	.string "The lab fades into a dream...\p"
+	.string "ONEIRATH appears!$"
+FusionOneirathCaptured::
+	.string "The dream realm falls silent.\p"
+	.string "You've uncovered the last guardian!$"
+FusionOneirathRetreatText::
+	.string "The vision dissolves.\n"
+	.string "We can try again when you're ready.$"
