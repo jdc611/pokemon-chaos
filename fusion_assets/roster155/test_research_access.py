@@ -54,7 +54,7 @@ def test_access():
             break
         reached = expanded
     assert reached == all_species, sorted(all_species - reached)
-    print(f"{len(wild)} wild roots, {len(recipes)} fusion recipes, {len(static)} static guardians, {len(roamers)} roamers; {len(reached)} reachable regional entries")
+    print(f"{len(wild)} wild species, {len(recipes)} fusion recipes, {len(static)} static guardians, {len(roamers)} roamers; {len(reached)} reachable regional entries")
 
 if __name__ == "__main__":
     test_access()

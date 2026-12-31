@@ -575,7 +575,7 @@
     [SPECIES_AEROKICK] = {
         .baseHP = 75, .baseAttack = 110, .baseDefense = 70,
         .baseSpeed = 115, .baseSpAttack = 55, .baseSpDefense = 70,
-        .types = MON_TYPES(TYPE_FLYING, TYPE_FIGHTING), .catchRate = 45, .expYield = 247,
+        .types = MON_TYPES(TYPE_FLYING, TYPE_FIGHTING), .catchRate = 85, .expYield = 247,
         .evYield_Speed = 3, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_GALE_WINGS, ABILITY_NONE, ABILITY_NONE },
@@ -660,7 +660,7 @@
     [SPECIES_BLINDRAKE] = {
         .baseHP = 95, .baseAttack = 120, .baseDefense = 100,
         .baseSpeed = 70, .baseSpAttack = 50, .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_GROUND), .catchRate = 120, .expYield = 255,
+        .types = MON_TYPES(TYPE_GROUND), .catchRate = 65, .expYield = 255,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -677,7 +677,7 @@
     [SPECIES_BOUGHMUNK] = {
         .baseHP = 75, .baseAttack = 85, .baseDefense = 65,
         .baseSpeed = 85, .baseSpAttack = 50, .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS), .catchRate = 45, .expYield = 212,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS), .catchRate = 85, .expYield = 212,
         .evYield_Attack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_CHEEK_POUCH, ABILITY_NONE, ABILITY_NONE },
@@ -694,7 +694,7 @@
     [SPECIES_BURROWBIT] = {
         .baseHP = 65, .baseAttack = 85, .baseDefense = 90,
         .baseSpeed = 65, .baseSpAttack = 30, .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GROUND), .catchRate = 120, .expYield = 195,
+        .types = MON_TYPES(TYPE_GROUND), .catchRate = 135, .expYield = 195,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_WATER_COMPACTION, ABILITY_NONE, ABILITY_NONE },
@@ -729,7 +729,7 @@
     [SPECIES_CHAMIN] = {
         .baseHP = 42, .baseAttack = 25, .baseDefense = 40,
         .baseSpeed = 50, .baseSpAttack = 65, .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_PSYCHIC), .catchRate = 120, .expYield = 138,
+        .types = MON_TYPES(TYPE_PSYCHIC), .catchRate = 160, .expYield = 138,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -764,7 +764,7 @@
     [SPECIES_CHITTER] = {
         .baseHP = 50, .baseAttack = 65, .baseDefense = 55,
         .baseSpeed = 75, .baseSpAttack = 40, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_BUG), .catchRate = 120, .expYield = 165,
+        .types = MON_TYPES(TYPE_BUG), .catchRate = 155, .expYield = 165,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -799,7 +799,7 @@
     [SPECIES_CHROMAPOD] = {
         .baseHP = 80, .baseAttack = 65, .baseDefense = 85,
         .baseSpeed = 90, .baseSpAttack = 110, .baseSpDefense = 85,
-        .types = MON_TYPES(TYPE_WATER, TYPE_PSYCHIC), .catchRate = 120, .expYield = 257,
+        .types = MON_TYPES(TYPE_WATER, TYPE_PSYCHIC), .catchRate = 65, .expYield = 257,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -816,7 +816,7 @@
     [SPECIES_CINDROCK] = {
         .baseHP = 60, .baseAttack = 75, .baseDefense = 80,
         .baseSpeed = 25, .baseSpAttack = 35, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_FIRE), .catchRate = 120, .expYield = 157,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_FIRE), .catchRate = 95, .expYield = 157,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_FLAME_BODY, ABILITY_NONE, ABILITY_NONE },
@@ -834,7 +834,7 @@
     [SPECIES_CLAMPOD] = {
         .baseHP = 57, .baseAttack = 75, .baseDefense = 67,
         .baseSpeed = 75, .baseSpAttack = 50, .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_BUG, TYPE_STEEL), .catchRate = 45, .expYield = 192,
+        .types = MON_TYPES(TYPE_BUG, TYPE_STEEL), .catchRate = 100, .expYield = 192,
         .evYield_Attack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -852,7 +852,7 @@
     [SPECIES_CRABLET] = {
         .baseHP = 40, .baseAttack = 55, .baseDefense = 65,
         .baseSpeed = 25, .baseSpAttack = 30, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_WATER, TYPE_ROCK), .catchRate = 120, .expYield = 125,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ROCK), .catchRate = 190, .expYield = 125,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SOLID_ROCK, ABILITY_NONE, ABILITY_NONE },
@@ -870,7 +870,7 @@
     [SPECIES_CRAGKID] = {
         .baseHP = 55, .baseAttack = 60, .baseDefense = 70,
         .baseSpeed = 30, .baseSpAttack = 30, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_ROCK), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_ROCK), .catchRate = 150, .expYield = 140,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -888,7 +888,7 @@
     [SPECIES_DRIFTOTTER] = {
         .baseHP = 95, .baseAttack = 60, .baseDefense = 80,
         .baseSpeed = 45, .baseSpAttack = 70, .baseSpDefense = 90,
-        .types = MON_TYPES(TYPE_WATER), .catchRate = 45, .expYield = 220,
+        .types = MON_TYPES(TYPE_WATER), .catchRate = 85, .expYield = 220,
         .evYield_HP = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_WATER_VEIL, ABILITY_NONE, ABILITY_NONE },
@@ -905,7 +905,7 @@
     [SPECIES_DUALTHANE] = {
         .baseHP = 90, .baseAttack = 85, .baseDefense = 90,
         .baseSpeed = 70, .baseSpAttack = 115, .baseSpDefense = 90,
-        .types = MON_TYPES(TYPE_FIRE, TYPE_WATER), .catchRate = 120, .expYield = 270,
+        .types = MON_TYPES(TYPE_FIRE, TYPE_WATER), .catchRate = 45, .expYield = 270,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_HEATPROOF, ABILITY_NONE, ABILITY_NONE },
@@ -922,7 +922,7 @@
     [SPECIES_DUNERIB] = {
         .baseHP = 95, .baseAttack = 60, .baseDefense = 100,
         .baseSpeed = 30, .baseSpAttack = 80, .baseSpDefense = 85,
-        .types = MON_TYPES(TYPE_GROUND, TYPE_POISON), .catchRate = 45, .expYield = 225,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_POISON), .catchRate = 85, .expYield = 225,
         .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_NONE, ABILITY_NONE },
@@ -939,7 +939,7 @@
     [SPECIES_DUNESLITH] = {
         .baseHP = 95, .baseAttack = 120, .baseDefense = 100,
         .baseSpeed = 70, .baseSpAttack = 50, .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_GROUND, TYPE_DRAGON), .catchRate = 120, .expYield = 255,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_DRAGON), .catchRate = 60, .expYield = 255,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -956,7 +956,7 @@
     [SPECIES_DUSKCHICK] = {
         .baseHP = 45, .baseAttack = 60, .baseDefense = 40,
         .baseSpeed = 60, .baseSpAttack = 35, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_DARK, TYPE_FLYING), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FLYING), .catchRate = 145, .expYield = 140,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1060,7 +1060,7 @@
     [SPECIES_FLEECELYN] = {
         .baseHP = 95, .baseAttack = 55, .baseDefense = 85,
         .baseSpeed = 40, .baseSpAttack = 75, .baseSpDefense = 110,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FAIRY), .catchRate = 45, .expYield = 230,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_FAIRY), .catchRate = 85, .expYield = 230,
         .evYield_SpDefense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_FLUFFY, ABILITY_NONE, ABILITY_NONE },
@@ -1077,7 +1077,7 @@
     [SPECIES_FLICKERLET] = {
         .baseHP = 30, .baseAttack = 30, .baseDefense = 30,
         .baseSpeed = 65, .baseSpAttack = 50, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC), .catchRate = 120, .expYield = 120,
+        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC), .catchRate = 200, .expYield = 120,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_ILLUMINATE, ABILITY_NONE, ABILITY_NONE },
@@ -1095,7 +1095,7 @@
     [SPECIES_FLOEPUFF] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 45, .baseSpAttack = 55, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_WATER), .catchRate = 120, .expYield = 142,
+        .types = MON_TYPES(TYPE_WATER), .catchRate = 135, .expYield = 142,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1113,7 +1113,7 @@
     [SPECIES_FLUFFLET] = {
         .baseHP = 75, .baseAttack = 55, .baseDefense = 60,
         .baseSpeed = 65, .baseSpAttack = 60, .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 120, .expYield = 195,
+        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 190, .expYield = 195,
         .evYield_HP = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1130,7 +1130,7 @@
     [SPECIES_FULGHEIST] = {
         .baseHP = 72, .baseAttack = 80, .baseDefense = 65,
         .baseSpeed = 115, .baseSpAttack = 113, .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_GHOST), .catchRate = 120, .expYield = 260,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_GHOST), .catchRate = 55, .expYield = 260,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_LEVITATE, ABILITY_NONE, ABILITY_NONE },
@@ -1147,7 +1147,7 @@
     [SPECIES_GALECREST] = {
         .baseHP = 60, .baseAttack = 70, .baseDefense = 50,
         .baseSpeed = 90, .baseSpAttack = 45, .baseSpDefense = 50,
-        .types = MON_TYPES(TYPE_FLYING), .catchRate = 45, .expYield = 182,
+        .types = MON_TYPES(TYPE_FLYING), .catchRate = 100, .expYield = 182,
         .evYield_Speed = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_GALE_WINGS, ABILITY_NONE, ABILITY_NONE },
@@ -1165,7 +1165,7 @@
     [SPECIES_GEMSTING] = {
         .baseHP = 55, .baseAttack = 60, .baseDefense = 70,
         .baseSpeed = 30, .baseSpAttack = 30, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_POISON), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_POISON), .catchRate = 145, .expYield = 140,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1217,7 +1217,7 @@
     [SPECIES_GLIMPEBBLE] = {
         .baseHP = 55, .baseAttack = 60, .baseDefense = 70,
         .baseSpeed = 30, .baseSpAttack = 30, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_ROCK, TYPE_FAIRY), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_FAIRY), .catchRate = 130, .expYield = 140,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1304,7 +1304,7 @@
     [SPECIES_INKWISP] = {
         .baseHP = 55, .baseAttack = 45, .baseDefense = 55,
         .baseSpeed = 65, .baseSpAttack = 85, .baseSpDefense = 70,
-        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST), .catchRate = 120, .expYield = 187,
+        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST), .catchRate = 135, .expYield = 187,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_INFILTRATOR, ABILITY_NONE, ABILITY_NONE },
@@ -1339,7 +1339,7 @@
     [SPECIES_KICKLET] = {
         .baseHP = 45, .baseAttack = 65, .baseDefense = 45,
         .baseSpeed = 55, .baseSpAttack = 25, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_FIGHTING), .catchRate = 120, .expYield = 137,
+        .types = MON_TYPES(TYPE_FIGHTING), .catchRate = 190, .expYield = 137,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1357,7 +1357,7 @@
     [SPECIES_LAMBELLE] = {
         .baseHP = 50, .baseAttack = 35, .baseDefense = 45,
         .baseSpeed = 30, .baseSpAttack = 45, .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FAIRY), .catchRate = 120, .expYield = 135,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_FAIRY), .catchRate = 200, .expYield = 135,
         .evYield_SpDefense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_FLUFFY, ABILITY_NONE, ABILITY_NONE },
@@ -1375,7 +1375,7 @@
     [SPECIES_LUMIFLY] = {
         .baseHP = 55, .baseAttack = 45, .baseDefense = 55,
         .baseSpeed = 115, .baseSpAttack = 95, .baseSpDefense = 70,
-        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC), .catchRate = 45, .expYield = 217,
+        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC), .catchRate = 85, .expYield = 217,
         .evYield_Speed = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_ILLUMINATE, ABILITY_NONE, ABILITY_NONE },
@@ -1392,7 +1392,7 @@
     [SPECIES_LURKLUME] = {
         .baseHP = 42, .baseAttack = 45, .baseDefense = 40,
         .baseSpeed = 48, .baseSpAttack = 60, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_WATER, TYPE_DARK), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_WATER, TYPE_DARK), .catchRate = 110, .expYield = 140,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_NONE },
@@ -1410,7 +1410,7 @@
     [SPECIES_MANTLET] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 45, .baseSpAttack = 55, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_WATER), .catchRate = 120, .expYield = 142,
+        .types = MON_TYPES(TYPE_WATER), .catchRate = 130, .expYield = 142,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -1428,7 +1428,7 @@
     [SPECIES_MEADOWMUNCH] = {
         .baseHP = 75, .baseAttack = 70, .baseDefense = 60,
         .baseSpeed = 100, .baseSpAttack = 40, .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 45, .expYield = 205,
+        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 85, .expYield = 205,
         .evYield_Speed = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_RUN_AWAY, ABILITY_NONE, ABILITY_NONE },
@@ -1786,7 +1786,7 @@
     [SPECIES_MUDPUP] = {
         .baseHP = 55, .baseAttack = 50, .baseDefense = 60,
         .baseSpeed = 25, .baseSpAttack = 25, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_GROUND), .catchRate = 120, .expYield = 125,
+        .types = MON_TYPES(TYPE_GROUND), .catchRate = 190, .expYield = 125,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_WATER_COMPACTION, ABILITY_NONE, ABILITY_NONE },
@@ -1821,7 +1821,7 @@
     [SPECIES_NIBLET] = {
         .baseHP = 45, .baseAttack = 40, .baseDefense = 35,
         .baseSpeed = 65, .baseSpAttack = 25, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 120, .expYield = 122,
+        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 255, .expYield = 122,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_RUN_AWAY, ABILITY_NONE, ABILITY_NONE },
@@ -1963,7 +1963,7 @@
     [SPECIES_NUTCHIP] = {
         .baseHP = 45, .baseAttack = 55, .baseDefense = 35,
         .baseSpeed = 55, .baseSpAttack = 30, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS), .catchRate = 120, .expYield = 130,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS), .catchRate = 220, .expYield = 130,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_CHEEK_POUCH, ABILITY_NONE, ABILITY_NONE },
@@ -2032,7 +2032,7 @@
     [SPECIES_OTTLET] = {
         .baseHP = 60, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 25, .baseSpAttack = 40, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_WATER), .catchRate = 120, .expYield = 130,
+        .types = MON_TYPES(TYPE_WATER), .catchRate = 190, .expYield = 130,
         .evYield_HP = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_WATER_VEIL, ABILITY_NONE, ABILITY_NONE },
@@ -2050,7 +2050,7 @@
     [SPECIES_OWLUME] = {
         .baseHP = 42, .baseAttack = 25, .baseDefense = 40,
         .baseSpeed = 50, .baseSpAttack = 65, .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING), .catchRate = 120, .expYield = 138,
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_FLYING), .catchRate = 170, .expYield = 138,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2068,7 +2068,7 @@
     [SPECIES_PIPRUFF] = {
         .baseHP = 40, .baseAttack = 45, .baseDefense = 35,
         .baseSpeed = 65, .baseSpAttack = 30, .baseSpDefense = 35,
-        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING), .catchRate = 120, .expYield = 125,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_FLYING), .catchRate = 220, .expYield = 125,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_GALE_WINGS, ABILITY_NONE, ABILITY_NONE },
@@ -2120,7 +2120,7 @@
     [SPECIES_RESONARCH] = {
         .baseHP = 75, .baseAttack = 90, .baseDefense = 75,
         .baseSpeed = 110, .baseSpAttack = 105, .baseSpDefense = 75,
-        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC), .catchRate = 120, .expYield = 265,
+        .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC), .catchRate = 45, .expYield = 265,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2137,7 +2137,7 @@
     [SPECIES_RIBBUL] = {
         .baseHP = 50, .baseAttack = 40, .baseDefense = 55,
         .baseSpeed = 20, .baseSpAttack = 45, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_GROUND, TYPE_POISON), .catchRate = 120, .expYield = 125,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_POISON), .catchRate = 155, .expYield = 125,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_CUTE_CHARM, ABILITY_NONE, ABILITY_NONE },
@@ -2155,7 +2155,7 @@
     [SPECIES_RIVETGRUB] = {
         .baseHP = 40, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 60, .baseSpAttack = 35, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_BUG), .catchRate = 120, .expYield = 132,
+        .types = MON_TYPES(TYPE_BUG), .catchRate = 180, .expYield = 132,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2190,7 +2190,7 @@
     [SPECIES_RIVFIN] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 45, .baseSpAttack = 55, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_WATER), .catchRate = 120, .expYield = 142,
+        .types = MON_TYPES(TYPE_WATER), .catchRate = 140, .expYield = 142,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2225,7 +2225,7 @@
     [SPECIES_SILTANDER] = {
         .baseHP = 90, .baseAttack = 85, .baseDefense = 115,
         .baseSpeed = 40, .baseSpAttack = 45, .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_GROUND), .catchRate = 45, .expYield = 220,
+        .types = MON_TYPES(TYPE_GROUND), .catchRate = 85, .expYield = 220,
         .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_WATER_COMPACTION, ABILITY_NONE, ABILITY_NONE },
@@ -2259,7 +2259,7 @@
     [SPECIES_SONIBAT] = {
         .baseHP = 45, .baseAttack = 60, .baseDefense = 40,
         .baseSpeed = 60, .baseSpAttack = 35, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_DARK, TYPE_FLYING), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_DARK, TYPE_FLYING), .catchRate = 175, .expYield = 140,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2277,7 +2277,7 @@
     [SPECIES_SPARKFRY] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 45, .baseSpAttack = 55, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC), .catchRate = 120, .expYield = 142,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC), .catchRate = 150, .expYield = 142,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2295,7 +2295,7 @@
     [SPECIES_SPORELET] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
         .baseSpeed = 35, .baseSpAttack = 55, .baseSpDefense = 50,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_GHOST), .catchRate = 120, .expYield = 140,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_GHOST), .catchRate = 150, .expYield = 140,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2313,7 +2313,7 @@
     [SPECIES_STEEPIRIT] = {
         .baseHP = 60, .baseAttack = 35, .baseDefense = 65,
         .baseSpeed = 60, .baseSpAttack = 90, .baseSpDefense = 95,
-        .types = MON_TYPES(TYPE_GHOST), .catchRate = 120, .expYield = 202,
+        .types = MON_TYPES(TYPE_GHOST), .catchRate = 100, .expYield = 202,
         .evYield_SpDefense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_NONE },
@@ -2330,7 +2330,7 @@
     [SPECIES_STRIDUNE] = {
         .baseHP = 50, .baseAttack = 55, .baseDefense = 45,
         .baseSpeed = 80, .baseSpAttack = 55, .baseSpDefense = 50,
-        .types = MON_TYPES(TYPE_BUG), .catchRate = 120, .expYield = 167,
+        .types = MON_TYPES(TYPE_BUG), .catchRate = 180, .expYield = 167,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2364,7 +2364,7 @@
     [SPECIES_TERRAMOLE] = {
         .baseHP = 95, .baseAttack = 115, .baseDefense = 120,
         .baseSpeed = 55, .baseSpAttack = 40, .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_GROUND, TYPE_STEEL), .catchRate = 120, .expYield = 245,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_STEEL), .catchRate = 85, .expYield = 245,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_BATTLE_ARMOR, ABILITY_NONE, ABILITY_NONE },
@@ -2381,7 +2381,7 @@
     [SPECIES_THANORVE] = {
         .baseHP = 70, .baseAttack = 95, .baseDefense = 70,
         .baseSpeed = 90, .baseSpAttack = 115, .baseSpDefense = 95,
-        .types = MON_TYPES(TYPE_GHOST), .catchRate = 120, .expYield = 267,
+        .types = MON_TYPES(TYPE_GHOST), .catchRate = 45, .expYield = 267,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SHARPNESS, ABILITY_NONE, ABILITY_NONE },
@@ -2398,7 +2398,7 @@
     [SPECIES_TIDECLASP] = {
         .baseHP = 75, .baseAttack = 105, .baseDefense = 125,
         .baseSpeed = 45, .baseSpAttack = 45, .baseSpDefense = 70,
-        .types = MON_TYPES(TYPE_WATER, TYPE_ROCK), .catchRate = 45, .expYield = 232,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ROCK), .catchRate = 85, .expYield = 232,
         .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SOLID_ROCK, ABILITY_NONE, ABILITY_NONE },
@@ -2451,7 +2451,7 @@
     [SPECIES_TUFTSEED] = {
         .baseHP = 40, .baseAttack = 25, .baseDefense = 40,
         .baseSpeed = 35, .baseSpAttack = 55, .baseSpDefense = 55,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_FAIRY), .catchRate = 120, .expYield = 125,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_FAIRY), .catchRate = 200, .expYield = 125,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_FLUFFY, ABILITY_NONE, ABILITY_NONE },
@@ -2469,7 +2469,7 @@
     [SPECIES_TUSKLET] = {
         .baseHP = 60, .baseAttack = 65, .baseDefense = 55,
         .baseSpeed = 35, .baseSpAttack = 30, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_ICE, TYPE_GROUND), .catchRate = 120, .expYield = 142,
+        .types = MON_TYPES(TYPE_ICE, TYPE_GROUND), .catchRate = 115, .expYield = 142,
         .evYield_Attack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_THICK_FAT, ABILITY_NONE, ABILITY_NONE },
@@ -2504,7 +2504,7 @@
     [SPECIES_VIREGARDE] = {
         .baseHP = 65, .baseAttack = 65, .baseDefense = 95,
         .baseSpeed = 45, .baseSpAttack = 55, .baseSpDefense = 65,
-        .types = MON_TYPES(TYPE_POISON, TYPE_STEEL), .catchRate = 45, .expYield = 195,
+        .types = MON_TYPES(TYPE_POISON, TYPE_STEEL), .catchRate = 100, .expYield = 195,
         .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_CORROSION, ABILITY_NONE, ABILITY_NONE },
@@ -2522,7 +2522,7 @@
     [SPECIES_VIREMITE] = {
         .baseHP = 45, .baseAttack = 45, .baseDefense = 65,
         .baseSpeed = 35, .baseSpAttack = 40, .baseSpDefense = 45,
-        .types = MON_TYPES(TYPE_POISON), .catchRate = 120, .expYield = 137,
+        .types = MON_TYPES(TYPE_POISON), .catchRate = 130, .expYield = 137,
         .evYield_Defense = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_CORROSION, ABILITY_NONE, ABILITY_NONE },
@@ -2609,7 +2609,7 @@
     [SPECIES_VOLTRAZE] = {
         .baseHP = 58, .baseAttack = 45, .baseDefense = 60,
         .baseSpeed = 82, .baseSpAttack = 90, .baseSpDefense = 60,
-        .types = MON_TYPES(TYPE_FIRE, TYPE_ELECTRIC), .catchRate = 45, .expYield = 197,
+        .types = MON_TYPES(TYPE_FIRE, TYPE_ELECTRIC), .catchRate = 100, .expYield = 197,
         .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_VOLT_ABSORB, ABILITY_NONE, ABILITY_NONE },
@@ -2644,7 +2644,7 @@
     [SPECIES_WICKWRAITH] = {
         .baseHP = 70, .baseAttack = 55, .baseDefense = 75,
         .baseSpeed = 100, .baseSpAttack = 120, .baseSpDefense = 90,
-        .types = MON_TYPES(TYPE_GHOST, TYPE_FIRE), .catchRate = 120, .expYield = 255,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_FIRE), .catchRate = 60, .expYield = 255,
         .evYield_SpAttack = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
@@ -2661,7 +2661,7 @@
     [SPECIES_WISPOLLEN] = {
         .baseHP = 75, .baseAttack = 35, .baseDefense = 65,
         .baseSpeed = 60, .baseSpAttack = 85, .baseSpDefense = 100,
-        .types = MON_TYPES(TYPE_GRASS, TYPE_FAIRY), .catchRate = 45, .expYield = 210,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_FAIRY), .catchRate = 85, .expYield = 210,
         .evYield_SpDefense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_FLUFFY, ABILITY_NONE, ABILITY_NONE },
@@ -2678,7 +2678,7 @@
     [SPECIES_ZIPTOE] = {
         .baseHP = 40, .baseAttack = 45, .baseDefense = 40,
         .baseSpeed = 70, .baseSpAttack = 55, .baseSpDefense = 40,
-        .types = MON_TYPES(TYPE_ELECTRIC), .catchRate = 120, .expYield = 145,
+        .types = MON_TYPES(TYPE_ELECTRIC), .catchRate = 190, .expYield = 145,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_STURDY, ABILITY_NONE, ABILITY_NONE },
