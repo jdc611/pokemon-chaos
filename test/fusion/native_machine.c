@@ -110,3 +110,98 @@ TEST("Fusion: rare replacement requires the second championship and a caught spe
     FusionRelicPreview();
     EXPECT_EQ(gSpecialVar_Result, 1);
 }
+
+
+TEST("Fusion: three-parent native transaction is champion-gated and order independent")
+{
+    ZeroPlayerPartyMons();
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    MakeParent(0, SPECIES_KYOGRE, 54, 1, 15);
+    MakeParent(1, SPECIES_CINDLET, 20, 2, 4);
+    MakeParent(2, SPECIES_RAYQUAZA, 60, 3, 15);
+    MakeParent(3, SPECIES_GROUDON, 50, 4, 15);
+    CalculatePlayerPartyCount();
+    gSpecialVar_0x8005 = 3;
+    gSpecialVar_0x8006 = 0;
+    gSpecialVar_0x8007 = 2;
+    gSpecialVar_0x8008 = 3;
+    FusionMachinePreview();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_LOCKED);
+    FusionMachineCommit();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_CANCELLED);
+    EXPECT_EQ(CalculatePlayerPartyCount(), 4);
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    FusionMachinePreview();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_OK);
+    FusionMachineCommit();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_OK);
+    EXPECT_EQ(CalculatePlayerPartyCount(), 2);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES), SPECIES_TERRALIDON);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL), 50);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_PERSONALITY), 2);
+}
+
+TEST("Fusion: five-parent native transaction preserves the sixth party member")
+{
+    ZeroPlayerPartyMons();
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    MakeParent(0, SPECIES_GUSTAVORE, 50, 1, 15);
+    MakeParent(1, SPECIES_CINDLET, 20, 2, 4);
+    MakeParent(2, SPECIES_OCULYRA, 55, 3, 15);
+    MakeParent(3, SPECIES_ECHORYN, 60, 4, 15);
+    MakeParent(4, SPECIES_OLFACTYR, 52, 5, 15);
+    MakeParent(5, SPECIES_SENSARITH, 49, 6, 14);
+    CalculatePlayerPartyCount();
+    FusionMachineFiveAvailable();
+    EXPECT_EQ(gSpecialVar_Result, TRUE);
+    FusionMachinePreviewFive();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_NOT_ELIGIBLE);
+    FusionMachineCommit();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_CANCELLED);
+    EXPECT_EQ(CalculatePlayerPartyCount(), 6);
+    u8 wins = 15;
+    SetMonData(&gParties[B_TRAINER_PLAYER][5], MON_DATA_FUSION_VICTORIES, &wins);
+    FusionMachinePreviewFive();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_OK);
+    FusionMachineCommit();
+    EXPECT_EQ(gSpecialVar_Result, FUSION_OK);
+    EXPECT_EQ(CalculatePlayerPartyCount(), 2);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_SPECIES), SPECIES_OMNISENT);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_LEVEL), 49);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_PERSONALITY), 2);
+    FusionMachineFiveAvailable();
+    EXPECT_EQ(gSpecialVar_Result, FALSE);
+}
+
+TEST("Fusion: actual move participation counts once per victory and not on losses")
+{
+    ZeroPlayerPartyMons();
+    FlagClear(FLAG_SYS_GAME_CLEAR);
+    MakeParent(0, SPECIES_VIREXAL, 45, 1, 0);
+    MakeParent(1, SPECIES_CHAOSSAL, 45, 2, 0);
+    gBattleTypeFlags = 0;
+    gBattlerAttacker = 0;
+    gChosenActionByBattler[0] = B_ACTION_USE_MOVE;
+    gBattlerPartyIndexes[0] = 0;
+    FusionBattleBegin();
+    FusionBattleNoteMove();
+    FusionBattleNoteMove();
+    gBattleOutcome = B_OUTCOME_WON;
+    FusionBattleFinish();
+    FusionBattleFinish();
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][0], MON_DATA_FUSION_VICTORIES), 1);
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_FUSION_VICTORIES), 0);
+    FusionBattleBegin();
+    gBattlerPartyIndexes[0] = 1;
+    FusionBattleNoteMove();
+    gBattleOutcome = B_OUTCOME_LOST;
+    FusionBattleFinish();
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_FUSION_VICTORIES), 0);
+    FusionBattleBegin();
+    gBattleTypeFlags = BATTLE_TYPE_LINK;
+    FusionBattleNoteMove();
+    gBattleOutcome = B_OUTCOME_WON;
+    FusionBattleFinish();
+    EXPECT_EQ(GetMonData(&gParties[B_TRAINER_PLAYER][1], MON_DATA_FUSION_VICTORIES), 0);
+    gBattleTypeFlags = 0;
+}

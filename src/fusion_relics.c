@@ -246,13 +246,17 @@ void FusionRelicBuy(void)
     gSpecialVar_Result = 0;
 }
 
+static u16 MasterAssignmentMask(u16 index);
+
 /* First master victory awards two relics; later wins remain repeatable. */
 void FusionPostgameGymWin(void)
 {
     u16 index = gSpecialVar_0x8004;
     u16 completed = VarGet(VAR_FUSION_POSTGAME_GYMS);
     gSpecialVar_Result = 0;
-    if (index >= 8 || !FlagGet(FLAG_SYS_GAME_CLEAR) || (completed & (1u << index)))
+    u16 assignmentMask = MasterAssignmentMask(index);
+    if (!assignmentMask || !FlagGet(FLAG_SYS_GAME_CLEAR) || (completed & (1u << index))
+     || (VarGet(VAR_FUSION_GIFTS) & assignmentMask) != assignmentMask)
         return;
     VarSet(VAR_FUSION_POSTGAME_GYMS, completed | (1u << index));
     FusionRelicAward(2);
@@ -284,14 +288,14 @@ void FusionOriginCaptured(void)
 {
     u16 index = gSpecialVar_0x8004;
     u16 progress = VarGet(VAR_FUSION_ORIGIN_PROGRESS);
-    if (index >= 4 || progress == 0 || (progress & (1u << index))) return;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || index >= 4 || !(progress & 256) || (progress & (1u << index))) return;
     VarSet(VAR_FUSION_ORIGIN_PROGRESS, progress | (1u << index));
     FusionRelicAward(1);
 }
 
 void FusionOriginCompletion(void)
 {
-    if (VarGet(VAR_FUSION_ORIGIN_PROGRESS) != 271 || VarGet(VAR_FUSION_ROAMER_CAUGHT) != 31) return;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || VarGet(VAR_FUSION_ORIGIN_PROGRESS) != 271 || VarGet(VAR_FUSION_ROAMER_CAUGHT) != 31) return;
     VarSet(VAR_FUSION_ORIGIN_PROGRESS, 783);
     FusionRelicAward(10);
 }
@@ -506,4 +510,5 @@ void FusionFinalGymWin(void)
     if (gSpecialVar_Result != FALSE)
         FusionRelicAward(3);
 }
+
 

@@ -5,4 +5,7 @@ void FusionBattleNoteMove(void);
 void FusionBattleFinish(void);
 void FusionMachinePreview(void);
 void FusionMachineCommit(void);
+void FusionMachineFiveAvailable(void);
+void FusionMachinePreviewFive(void);
 #endif
+
