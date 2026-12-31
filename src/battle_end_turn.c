@@ -49,6 +49,11 @@ static bool32 HandleEndTurnVarious(enum BattlerId battler)
 
     gBattleStruct->eventState.endTurn++;
 
+    if (gFieldTimers.fusionGravityTimer > 0)
+        gFieldTimers.fusionGravityTimer--;
+    if (gFieldTimers.fusionDreamTimer > 0)
+        gFieldTimers.fusionDreamTimer--;
+
     if (gFieldTimers.fairyLockTimer > 0 && --gFieldTimers.fairyLockTimer == 0)
         gFieldStatuses &= ~STATUS_FIELD_FAIRY_LOCK;
 
@@ -976,6 +981,8 @@ static bool32 HandleEndTurnYawn(enum BattlerId battler)
                 RecordAbilityBattle(gBattleScripting.battler, ABILITY_SWEET_VEIL);
                 BattleScriptCall(BattleScript_ImmunityProtectedRet);
             }
+            else if (FusionTryBlockStatus(battler, ability))
+                BattleScriptCall(BattleScript_AbilityPopUp);
             else
             {
                 if (GetConfig(B_SLEEP_TURNS) >= GEN_CHAMPIONS)

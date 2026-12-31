@@ -1,5 +1,5 @@
 {
-  "count": 184,
+  "count": 188,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -186,7 +186,11 @@
     "abysswing",
     "crystalseal",
     "sporegeist",
-    "bramblebuck"
+    "bramblebuck",
+    "oneirocean",
+    "dreamfleece",
+    "gravitrovar",
+    "eternyx"
   ],
   "native_records": [
     {
@@ -9640,6 +9644,347 @@
       "full_display_name": "Bramblebuck",
       "icon_palette": 5,
       "evolutions": []
+    },
+    {
+      "id": "oneirocean",
+      "native_id": "SPECIES_ONEIROCEAN",
+      "ability_requested": "Dreamveil",
+      "ability_native": "ABILITY_DREAMVEIL",
+      "learnset": [
+        [
+          1,
+          "MOVE_FAIRY_WIND"
+        ],
+        [
+          1,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_CONFUSION"
+        ],
+        [
+          10,
+          "MOVE_GUST"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_AIR_CUTTER"
+        ],
+        [
+          30,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          33,
+          "MOVE_DRAINING_KISS"
+        ],
+        [
+          48,
+          "MOVE_SURF"
+        ],
+        [
+          52,
+          "MOVE_DAZZLING_GLEAM"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AIR_CUTTER",
+        "MOVE_AQUA_TAIL",
+        "MOVE_DAZZLING_GLEAM",
+        "MOVE_DISARMING_VOICE",
+        "MOVE_DRAINING_KISS",
+        "MOVE_FAIRY_WIND",
+        "MOVE_HYDRO_PUMP",
+        "MOVE_MOONBLAST",
+        "MOVE_PLAY_ROUGH",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SURF",
+        "MOVE_WATERFALL",
+        "MOVE_WATER_GUN",
+        "MOVE_WATER_PULSE",
+        "MOVE_WING_ATTACK"
+      ],
+      "display_name": "Oneirocean",
+      "full_display_name": "Oneirocean",
+      "icon_palette": 0,
+      "evolutions": []
+    },
+    {
+      "id": "dreamfleece",
+      "native_id": "SPECIES_DREAMFLEECE",
+      "ability_requested": "Dream Fleece",
+      "ability_native": "ABILITY_DREAM_FLEECE",
+      "learnset": [
+        [
+          1,
+          "MOVE_CONFUSION"
+        ],
+        [
+          1,
+          "MOVE_FAIRY_WIND"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_SWIFT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          16,
+          "MOVE_ROUND"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          30,
+          "MOVE_PSYBEAM"
+        ],
+        [
+          33,
+          "MOVE_DRAINING_KISS"
+        ],
+        [
+          38,
+          "MOVE_HYPER_VOICE"
+        ],
+        [
+          48,
+          "MOVE_PSYCHIC"
+        ],
+        [
+          52,
+          "MOVE_DAZZLING_GLEAM"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_CONFUSION",
+        "MOVE_DAZZLING_GLEAM",
+        "MOVE_DISARMING_VOICE",
+        "MOVE_DRAINING_KISS",
+        "MOVE_FAIRY_WIND",
+        "MOVE_MOONBLAST",
+        "MOVE_PLAY_ROUGH",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHIC",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_PSYSHOCK",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Dreamfleece",
+      "full_display_name": "Dreamfleece",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "gravitrovar",
+      "native_id": "SPECIES_GRAVITROVAR",
+      "ability_requested": "Gravity Core",
+      "ability_native": "ABILITY_GRAVITY_CORE",
+      "learnset": [
+        [
+          1,
+          "MOVE_BITE"
+        ],
+        [
+          1,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_TWISTER"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_DRAGON_TAIL"
+        ],
+        [
+          30,
+          "MOVE_BULLET_PUNCH"
+        ],
+        [
+          33,
+          "MOVE_ASSURANCE"
+        ],
+        [
+          46,
+          "MOVE_DRAGON_CLAW"
+        ],
+        [
+          48,
+          "MOVE_IRON_HEAD"
+        ],
+        [
+          52,
+          "MOVE_CRUNCH"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_ASSURANCE",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BITE",
+        "MOVE_BULLET_PUNCH",
+        "MOVE_CRUNCH",
+        "MOVE_DARK_PULSE",
+        "MOVE_DRAGON_BREATH",
+        "MOVE_DRAGON_TAIL",
+        "MOVE_FLASH_CANNON",
+        "MOVE_HEAVY_SLAM",
+        "MOVE_IRON_HEAD",
+        "MOVE_LOW_SWEEP",
+        "MOVE_METAL_CLAW",
+        "MOVE_MIRROR_SHOT",
+        "MOVE_NIGHT_SLASH",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SNARL",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SUCKER_PUNCH"
+      ],
+      "display_name": "Gravitrovar",
+      "full_display_name": "Gravitrovar",
+      "icon_palette": 5,
+      "evolutions": []
+    },
+    {
+      "id": "eternyx",
+      "native_id": "SPECIES_ETERNYX",
+      "ability_requested": "Dreamscape",
+      "ability_native": "ABILITY_DREAMSCAPE",
+      "learnset": [
+        [
+          1,
+          "MOVE_CONFUSION"
+        ],
+        [
+          1,
+          "MOVE_GUST"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_ASTONISH"
+        ],
+        [
+          10,
+          "MOVE_FAIRY_WIND"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_DRAINING_KISS"
+        ],
+        [
+          30,
+          "MOVE_PSYBEAM"
+        ],
+        [
+          33,
+          "MOVE_AIR_CUTTER"
+        ],
+        [
+          48,
+          "MOVE_PSYCHIC"
+        ],
+        [
+          52,
+          "MOVE_AIR_SLASH"
+        ]
+      ],
+      "tm": [
+        "MOVE_AERIAL_ACE",
+        "MOVE_AGILITY",
+        "MOVE_AIR_CUTTER",
+        "MOVE_AIR_SLASH",
+        "MOVE_BRAVE_BIRD",
+        "MOVE_CONFUSION",
+        "MOVE_DISARMING_VOICE",
+        "MOVE_DRAINING_KISS",
+        "MOVE_DUAL_WINGBEAT",
+        "MOVE_GUST",
+        "MOVE_HEX",
+        "MOVE_PECK",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHIC",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_PSYSHOCK",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHADOW_SNEAK",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_WING_ATTACK"
+      ],
+      "display_name": "Eternyx",
+      "full_display_name": "Eternyx",
+      "icon_palette": 2,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -11114,6 +11459,38 @@
     {
       "path": "fusion_assets/roster155/bramblebuck/back.png",
       "sha256": "631ba81a4b75753c4cab44a6cb62f69f84d04eeb70a7e55bb88e0826d8ce42f7"
+    },
+    {
+      "path": "fusion_assets/roster155/oneirocean/front.png",
+      "sha256": "caffc0c3cce14f5d9e7fcca6a3825a45aacf0e59f021915c033a0d92d94c8888"
+    },
+    {
+      "path": "fusion_assets/roster155/oneirocean/back.png",
+      "sha256": "34ed4d803986253d62323d42c95a6e160f3c9e1646116769ea3381830af6491c"
+    },
+    {
+      "path": "fusion_assets/roster155/dreamfleece/front.png",
+      "sha256": "fcb1a5fa954f3a26839da3a735c30892c03b6ef2c2a63e34905b86a12d3a7787"
+    },
+    {
+      "path": "fusion_assets/roster155/dreamfleece/back.png",
+      "sha256": "97cb61559f4a00ede20795da17065717891c6219480f97eb758562542e426c70"
+    },
+    {
+      "path": "fusion_assets/roster155/gravitrovar/front.png",
+      "sha256": "0dd01f230d3f9ca4180c05fe9c52db34794a8791c9fda397509e7cf58c5c0ccb"
+    },
+    {
+      "path": "fusion_assets/roster155/gravitrovar/back.png",
+      "sha256": "83276c89193b428a05facc9c08c3fcbb927f0ac573159cc8e423b5dbcb6647d0"
+    },
+    {
+      "path": "fusion_assets/roster155/eternyx/front.png",
+      "sha256": "9600280e41fcaddeb30099ced9ce1b016e0115bd63a7694a81a99990b78283d7"
+    },
+    {
+      "path": "fusion_assets/roster155/eternyx/back.png",
+      "sha256": "c2f2487c0182089e7a73406303dd28f7b27240992975b52ed08e0b59b0070c40"
     }
   ],
   "stone_mapping": {

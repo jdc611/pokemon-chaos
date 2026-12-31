@@ -351,6 +351,12 @@ static bool32 TryHazardsOnSwitchIn(enum BattlerId battler, enum Ability ability,
         else if (IsBattlerAffectedByHazards(battler, holdEffect, TRUE)
               && CanBePoisoned(battler, battler, ABILITY_NONE, ability))
         {
+            if (FusionTryBlockStatus(battler, ability))
+            {
+                BattleScriptCall(BattleScript_AbilityPopUp);
+                effect = TRUE;
+                break;
+            }
             gBattleScripting.battler = battler;
             BattleScriptPushCursor();
             if (gSideTimers[GetBattlerSide(battler)].toxicSpikesAmount >= 2)

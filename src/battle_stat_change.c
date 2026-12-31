@@ -691,7 +691,17 @@ static bool32 IsAbilityBlocked(struct BattleCalcValues *cv, struct StatChange *s
     if (st->certain)
         return FALSE;
 
-    if (CanAbilityPreventStatLoss(cv->abilities[cv->battlerDef]))
+    if (cv->abilities[cv->battlerDef] == ABILITY_DREAMVEIL
+     && !gBattleStruct->battlerState[cv->battlerDef].fusionDreamGuardSpent
+     && !st->onlyChecking
+     && (st->stickyWeb || !IsBattlerAlly(cv->battlerAtk, cv->battlerDef))
+     && gBattleMons[cv->battlerDef].statStages[st->stat] > MIN_STAT_STAGE)
+    {
+        gBattleStruct->battlerState[cv->battlerDef].fusionDreamGuardSpent = TRUE;
+        MarkStatsAsDone(st, NUM_BATTLE_STATS);
+        st->script = BattleScript_AbilityNoStatLoss;
+    }
+    else if (CanAbilityPreventStatLoss(cv->abilities[cv->battlerDef]))
     {
         if (!st->onlyChecking)
         {

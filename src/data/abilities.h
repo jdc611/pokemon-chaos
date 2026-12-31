@@ -2746,4 +2746,32 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 7,
         .breakable = TRUE,
     },
+    [ABILITY_DREAMVEIL] =
+    {
+        .name = _("Dreamveil"),
+        .description = COMPOUND_STRING("Blocks first status or stat drop."),
+        .aiRating = 9,
+        .breakable = TRUE,
+    },
+    [ABILITY_DREAM_FLEECE] =
+    {
+        .name = _("Dream Fleece"),
+        .description = COMPOUND_STRING("Blocks first harmful status."),
+        .aiRating = 9,
+        .breakable = TRUE,
+    },
+    [ABILITY_GRAVITY_CORE] =
+    {
+        .name = _("Gravity Core"),
+        .description = COMPOUND_STRING("Five turns: traps; boosts Steel/Dark."),
+        .aiRating = 9,
+        .breakable = FALSE,
+    },
+    [ABILITY_DREAMSCAPE] =
+    {
+        .name = _("Dreamscape"),
+        .description = COMPOUND_STRING("Five turns: Psychic up; user protected."),
+        .aiRating = 9,
+        .breakable = TRUE,
+    },
 };

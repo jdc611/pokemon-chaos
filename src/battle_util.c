@@ -3371,6 +3371,19 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                 effect++;
             }
             break;
+        case ABILITY_GRAVITY_CORE:
+        case ABILITY_DREAMSCAPE:
+            if (shouldAbilityTrigger)
+            {
+                if (gLastUsedAbility == ABILITY_GRAVITY_CORE)
+                    gFieldTimers.fusionGravityTimer = 5;
+                else
+                    gFieldTimers.fusionDreamTimer = 5;
+                gBattlerAbility = gBattleScripting.battler = battler;
+                BattleScriptCall(BattleScript_AbilityPopUp);
+                effect++;
+            }
+            break;
         case ABILITY_DRIZZLE:
             if (shouldAbilityTrigger && TryChangeWeatherWithAbility(battler, BATTLE_WEATHER_RAIN, gLastUsedAbility))
                 effect++;
@@ -5111,6 +5124,8 @@ bool32 CanBattlerEscape(enum BattlerId battler) // no ability check
 {
     if (gBattleStruct->battlerState[battler].commanderSpecies != SPECIES_NONE)
         return FALSE;
+    else if (gFieldTimers.fusionGravityTimer)
+        return FALSE;
     else if (GetConfig(B_GHOSTS_ESCAPE) >= GEN_6 && IS_BATTLER_OF_TYPE(battler, TYPE_GHOST))
         return TRUE;
     else if (gBattleMons[battler].volatiles.escapePrevention)
@@ -5388,6 +5403,18 @@ bool32 IsSafeguardProtected(enum BattlerId battlerAtk, enum BattlerId battlerDef
         return TRUE;
     if (abilityAtk == ABILITY_INFILTRATOR)
         return FALSE;
+    return TRUE;
+}
+
+bool32 FusionTryBlockStatus(enum BattlerId battler, enum Ability ability)
+{
+    if ((ability != ABILITY_DREAMVEIL && ability != ABILITY_DREAM_FLEECE)
+     || gBattleStruct->battlerState[battler].fusionDreamGuardSpent)
+        return FALSE;
+    gBattleStruct->battlerState[battler].fusionDreamGuardSpent = TRUE;
+    gBattleScripting.battler = gBattlerAbility = battler;
+    gLastUsedAbility = ability;
+    RecordAbilityBattle(battler, ability);
     return TRUE;
 }
 
@@ -6954,6 +6981,11 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         return 60;
     }
 
+    if (gFieldTimers.fusionGravityTimer && (moveType == TYPE_STEEL || moveType == TYPE_DARK))
+        modifier = uq4_12_multiply(modifier, UQ_4_12(1.3));
+    if (gFieldTimers.fusionDreamTimer && moveType == TYPE_PSYCHIC)
+        modifier = uq4_12_multiply(modifier, UQ_4_12(1.3));
+
     return uq4_12_multiply_by_int_half_down(modifier, basePower);
 }
 
@@ -7699,6 +7731,13 @@ static inline uq4_12_t GetDefenderAbilitiesModifier(struct DamageContext *ctx)
         if (IsBattlerAtMaxHp(ctx->battlerDef))
         {
             modifier = UQ_4_12(0.5);
+            recordAbility = TRUE;
+        }
+        break;
+    case ABILITY_DREAMSCAPE:
+        if (gFieldTimers.fusionDreamTimer && ctx->battlerAtk != ctx->battlerDef)
+        {
+            modifier = UQ_4_12(0.75);
             recordAbility = TRUE;
         }
         break;

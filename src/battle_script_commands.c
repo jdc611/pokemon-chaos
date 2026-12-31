@@ -1707,6 +1707,14 @@ void TrySynchronizeActivation(enum BattlerId battlerAtk, enum BattlerId effectBa
 void SetNonVolatileStatus(enum BattlerId battlerAtk, enum BattlerId effectBattler, enum MoveEffect effect, const u8 *battleScript, enum StatusTrigger trigger)
 {
     gEffectBattler = effectBattler;
+    if (!IsBattlerAlly(battlerAtk, effectBattler)
+     && FusionTryBlockStatus(effectBattler, GetBattlerAbility(effectBattler)))
+    {
+        gBattleScripting.moveEffect = MOVE_EFFECT_NONE;
+        BattleScriptPush(battleScript);
+        gBattlescriptCurrInstr = BattleScript_AbilityPopUp;
+        return;
+    }
     if (GetBattlerSide(battlerAtk) == B_SIDE_PLAYER && GetBattlerSide(effectBattler) == B_SIDE_OPPONENT)
     {
         ChaosEnsureRunRecords();

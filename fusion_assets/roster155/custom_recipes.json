@@ -211,5 +211,37 @@
       "BOUGHMUNK"
     ],
     "exceptions": []
+  },
+  {
+    "output": "ONEIROCEAN",
+    "parents": [
+      "CHROMAPOD",
+      "SOMNIMBUS"
+    ],
+    "exceptions": []
+  },
+  {
+    "output": "DREAMFLEECE",
+    "parents": [
+      "FLEECELYN",
+      "MIRRATH"
+    ],
+    "exceptions": []
+  },
+  {
+    "output": "GRAVITROVAR",
+    "parents": [
+      "GRAVARYN",
+      "ENTROVAR"
+    ],
+    "exceptions": []
+  },
+  {
+    "output": "ETERNYX",
+    "parents": [
+      "AEVORYN",
+      "ONEIRATH"
+    ],
+    "exceptions": []
   }
 ]

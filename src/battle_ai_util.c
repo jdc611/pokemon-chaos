@@ -439,6 +439,8 @@ bool32 AI_BattlerAtMaxHp(enum BattlerId battlerId)
 bool32 AI_CanBattlerEscape(enum BattlerId battler)
 {
     enum HoldEffect holdEffect = gAiLogicData->holdEffects[battler];
+    if (gFieldTimers.fusionGravityTimer)
+        return holdEffect == HOLD_EFFECT_SHED_SHELL;
 
     if (GetConfig(B_GHOSTS_ESCAPE) >= GEN_6 && IS_BATTLER_OF_TYPE(battler, TYPE_GHOST))
         return TRUE;
@@ -461,7 +463,7 @@ bool32 IsBattlerTrapped(enum BattlerId battlerAtk, enum BattlerId battlerDef)
         return TRUE;
     if (gBattleMons[battlerDef].volatiles.root)
         return TRUE;
-    if (gFieldStatuses & STATUS_FIELD_FAIRY_LOCK)
+    if (gFieldTimers.fusionGravityTimer || (gFieldStatuses & STATUS_FIELD_FAIRY_LOCK))
         return TRUE;
     if (AI_IsAbilityOnSide(battlerAtk, ABILITY_SHADOW_TAG)
         && (B_SHADOW_TAG_ESCAPE >= GEN_4 && gAiLogicData->abilities[battlerDef] != ABILITY_SHADOW_TAG))

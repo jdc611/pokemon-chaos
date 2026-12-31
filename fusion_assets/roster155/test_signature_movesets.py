@@ -50,4 +50,15 @@ if __name__ == "__main__":
     assert "fusionGuardSpent = TRUE" in resolution
     assert "fusionMindsporeSpent = TRUE" in battle
     assert "RandomPercentage(RNG_EFFECT_SPORE, 30)" in battle
-    print("Signature move access, weather/hero form consistency and move constants passed.")
+    assert "fusionDreamGuardSpent = FALSE" in main
+    assert "FusionTryBlockStatus" in battle
+    assert "FusionTryBlockStatus(effectBattler" in (ROOT / "src/battle_script_commands.c").read_text()
+    assert "FusionTryBlockStatus(battler, ability)" in (ROOT / "src/battle_switch_in.c").read_text()
+    stat = (ROOT / "src/battle_stat_change.c").read_text()
+    assert "ABILITY_DREAMVEIL" in stat and "!st->onlyChecking" in stat
+    end_turn = (ROOT / "src/battle_end_turn.c").read_text()
+    assert "fusionGravityTimer--" in end_turn and "fusionDreamTimer--" in end_turn
+    assert "fusionGravityTimer = 5" in battle and "fusionDreamTimer = 5" in battle
+    assert "FusionTryBlockStatus(battler, ability)" in end_turn
+    assert "fusionGravityTimer" in (ROOT / "src/battle_ai_switch.c").read_text()
+    print("Signature move access, form consistency, entry guards and field hooks passed.")

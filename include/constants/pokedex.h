@@ -180,7 +180,11 @@
     F(ABYSSWING) \
     F(CRYSTALSEAL) \
     F(SPOREGEIST) \
-    F(BRAMBLEBUCK)
+    F(BRAMBLEBUCK) \
+    F(ONEIROCEAN) \
+    F(DREAMFLEECE) \
+    F(GRAVITROVAR) \
+    F(ETERNYX)
 
 // National Pokédex order
 // These constants are NOT disabled by P_GEN_X_POKEMON to keep pokedex_orders.h clean.

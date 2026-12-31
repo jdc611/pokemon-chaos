@@ -184,6 +184,8 @@ struct FieldTimer
     u8 terrainTimer;
     u8 gravityTimer;
     u8 fairyLockTimer;
+    u8 fusionGravityTimer;
+    u8 fusionDreamTimer;
 };
 
 struct AI_SavedBattleMon
@@ -542,7 +544,8 @@ struct BattlerState
     u16 fusionWaterSpent:1;
     u16 fusionGuardSpent:1;
     u16 fusionMindsporeSpent:1;
-    u16 padding:5;
+    u16 fusionDreamGuardSpent:1;
+    u16 padding:4;
     // End of Word
 };
 

@@ -1307,6 +1307,8 @@ bool32 ShouldSwitchDynFuncExample(struct SwitchAiContext *switchContext)
 
 static bool32 CanBattlerConsiderSwitch(enum BattlerId battler)
 {
+    if (gFieldTimers.fusionGravityTimer && gAiLogicData->holdEffects[battler] != HOLD_EFFECT_SHED_SHELL)
+        return FALSE;
     if (gBattleMons[battler].volatiles.wrapped)
         return FALSE;
     if (gBattleMons[battler].volatiles.escapePrevention)

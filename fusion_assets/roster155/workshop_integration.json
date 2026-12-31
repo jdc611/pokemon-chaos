@@ -141,45 +141,36 @@
       "ability_effect_provenance": "archived/recovered design or original reference ability specification",
       "balance_status": "new balance proposal",
       "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "ONEIROCEAN",
+      "ability_effect": "The first opposing stat reduction or major status attempt after each switch-in fails.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived design"
+    },
+    {
+      "id": "DREAMFLEECE",
+      "ability_effect": "The first major status attempt after switch-in fails.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "GRAVITROVAR",
+      "ability_effect": "On entry, starts a five-turn gravity field that prevents switching and increases Steel and Dark attack power by 30%.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived approved profile"
+    },
+    {
+      "id": "ETERNYX",
+      "ability_effect": "On entry, starts a five-turn dream field: the user takes 25% less damage and Psychic moves gain 30% power.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived approved profile"
     }
   ],
-  "pending": [
-    {
-      "output": "ONEIROCEAN",
-      "parents": [
-        "CHROMAPOD",
-        "SOMNIMBUS"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "DREAMFLEECE",
-      "parents": [
-        "FLEECELYN",
-        "MIRRATH"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "GRAVITROVAR",
-      "parents": [
-        "GRAVARYN",
-        "ENTROVAR"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "ETERNYX",
-      "parents": [
-        "AEVORYN",
-        "ONEIRATH"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    }
-  ],
+  "pending": [],
   "shiny_existing_count": 164
 }

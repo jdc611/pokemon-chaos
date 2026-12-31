@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 178,
+  "unique_species": 182,
   "alternate_forms": 6,
   "capacity": 256,
   "entries": [
@@ -1427,6 +1427,38 @@
       "height_dm": 13,
       "weight_hg": 426,
       "description": "Young saplings spring from its antlers. It clears paths through dense thickets without breaking the living stems."
+    },
+    {
+      "species": "ONEIROCEAN",
+      "regional_number": 179,
+      "category": "Dream Tide",
+      "height_dm": 26,
+      "weight_hg": 314,
+      "description": "It drifts through quiet water, leaving a veil of glimmering dreams. Its wake soothes restless creatures."
+    },
+    {
+      "species": "DREAMFLEECE",
+      "regional_number": 180,
+      "category": "Dream Ram",
+      "height_dm": 26,
+      "weight_hg": 582,
+      "description": "Its fleece glows softly as it sleeps. Travelers who shelter beside it wake with unusually vivid, peaceful memories."
+    },
+    {
+      "species": "GRAVITROVAR",
+      "regional_number": 181,
+      "category": "Gravity Core",
+      "height_dm": 40,
+      "weight_hg": 3203,
+      "description": "A luminous ring revolves around its armored frame. The ring anchors it so firmly that loose stones drift toward its feet."
+    },
+    {
+      "species": "ETERNYX",
+      "regional_number": 182,
+      "category": "Dream Halo",
+      "height_dm": 35,
+      "weight_hg": 650,
+      "description": "Its great wings shimmer with dreamlike colors. The golden halo only dims when the creature finally comes to rest."
     }
   ],
   "alternate_form_entries": [

@@ -28,4 +28,11 @@ new_species = {
 }
 for species, party in new_species.items():
     assert {name for name, team in teams.items() if re.search(rf"^SPECIES_{species} @", team, re.M)} == {party}
+for species, expected in {
+    "ONEIROCEAN": {"TRAINER_FUSION_POSTGYM_MISTY"},
+    "DREAMFLEECE": {"TRAINER_FUSION_POSTGYM_SABRINA"},
+    "GRAVITROVAR": {"TRAINER_ELITE_FOUR_LANCE_2"},
+    "ETERNYX": {"TRAINER_CHAMPION_REMATCH_" + s for s in ("SQUIRTLE", "BULBASAUR", "CHARMANDER")},
+}.items():
+    assert {name for name, team in teams.items() if re.search(rf"^SPECIES_{species} @", team, re.M)} == expected
 print('All eight postgame gyms and all four second-league parties have workshop fusions.')
