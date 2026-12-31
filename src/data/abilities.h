@@ -2718,4 +2718,32 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 10,
         .breakable = TRUE,
     },
+    [ABILITY_RIPTIDE] =
+    {
+        .name = _("Riptide"),
+        .description = COMPOUND_STRING("Rain and first Water hit boost."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_CRYSTAL_VEIL] =
+    {
+        .name = _("Crystal Veil"),
+        .description = COMPOUND_STRING("Weakens first effective hit."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
+    [ABILITY_MINDSPORE] =
+    {
+        .name = _("Mindspore"),
+        .description = COMPOUND_STRING("First Psychic hit may confuse."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_BRAMBLEGUARD] =
+    {
+        .name = _("Brambleguard"),
+        .description = COMPOUND_STRING("Weakens first contact hit."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
 };

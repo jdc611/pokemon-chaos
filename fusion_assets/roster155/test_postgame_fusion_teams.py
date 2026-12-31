@@ -20,4 +20,12 @@ for leader in ('LORELEI','BRUNO','AGATHA','LANCE'):
 for name in ('PewterCity','CeruleanCity','VermilionCity','CeladonCity','SaffronCity','FuchsiaCity','CinnabarIsland','ViridianCity'):
     script=read(f'data/maps/{name}_Gym_Frlg/scripts.inc')
     assert re.search(r'goto_if_set FLAG_SYS_GAME_CLEAR, \w+FusionPostgame',script),name
+new_species = {
+    "ABYSSWING": "TRAINER_FUSION_POSTGYM_MISTY",
+    "BRAMBLEBUCK": "TRAINER_FUSION_POSTGYM_ERIKA",
+    "SPOREGEIST": "TRAINER_FUSION_POSTGYM_SABRINA",
+    "CRYSTALSEAL": "TRAINER_ELITE_FOUR_LORELEI_2",
+}
+for species, party in new_species.items():
+    assert {name for name, team in teams.items() if re.search(rf"^SPECIES_{species} @", team, re.M)} == {party}
 print('All eight postgame gyms and all four second-league parties have workshop fusions.')

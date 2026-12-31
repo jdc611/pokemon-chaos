@@ -176,7 +176,11 @@
     F(NIMBUSURGE) \
     F(TRIAVON_ASCENDANT) \
     F(OMNIMIKO) \
-    F(OMNISENT)
+    F(OMNISENT) \
+    F(ABYSSWING) \
+    F(CRYSTALSEAL) \
+    F(SPOREGEIST) \
+    F(BRAMBLEBUCK)
 
 // National Pokédex order
 // These constants are NOT disabled by P_GEN_X_POKEMON to keep pokedex_orders.h clean.

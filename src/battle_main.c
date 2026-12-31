@@ -2925,6 +2925,9 @@ static void ClearSetDataOnLeave(enum BattlerId battler)
     gSpecialStatuses[battler].queuedSwitch = NO_QUEUED_SWITCH;
     gSpecialStatuses[battler].shellBellEmergencyExit = FALSE;
     gBattleStruct->battlerState[battler].isFirstTurn = 2;
+    gBattleStruct->battlerState[battler].fusionWaterSpent = FALSE;
+    gBattleStruct->battlerState[battler].fusionGuardSpent = FALSE;
+    gBattleStruct->battlerState[battler].fusionMindsporeSpent = FALSE;
     gBattleStruct->battlerState[battler].stompingTantrumTimer = 0;
     gBattleStruct->battlerState[battler].canPickupItem = FALSE;
     gBattleStruct->battlerState[battler].wasAboveHalfHp = gBattleMons[battler].hp > gBattleMons[battler].maxHP / 2;

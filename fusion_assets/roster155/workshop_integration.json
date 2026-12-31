@@ -113,6 +113,34 @@
       "ability_effect_provenance": "archived/recovered design or original reference ability specification",
       "balance_status": "recovered or archived design; new supporting metadata",
       "source": "archived stats and recovered approved parents/effect"
+    },
+    {
+      "id": "ABYSSWING",
+      "ability_effect": "Water attacks gain 20% power in rain; the first Water hit on entry also gains 10% power.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "recovered parents, typing and ability name; new balance and effect"
+    },
+    {
+      "id": "CRYSTALSEAL",
+      "ability_effect": "The first super-effective damaging hit after entering battle deals 25% less damage.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "recovered parents, typing and ability name; new balance and effect"
+    },
+    {
+      "id": "SPOREGEIST",
+      "ability_effect": "The first Psychic damaging hit on an opposing target has a 30% chance to confuse it.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "recovered parents, typing and ability name; new balance and effect"
+    },
+    {
+      "id": "BRAMBLEBUCK",
+      "ability_effect": "The first contact hit after switching in deals 25% less damage.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
     }
   ],
   "pending": [
@@ -121,42 +149,6 @@
       "parents": [
         "CHROMAPOD",
         "SOMNIMBUS"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "ABYSSWING",
-      "parents": [
-        "ABYSSFANG",
-        "CARRIONYX"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "CRYSTALSEAL",
-      "parents": [
-        "GLACISEAL",
-        "PRISMAPH"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "SPOREGEIST",
-      "parents": [
-        "MYCOVOID",
-        "NOCTOVIS"
-      ],
-      "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "BRAMBLEBUCK",
-      "parents": [
-        "MEADOWMUNCH",
-        "BOUGHMUNK"
       ],
       "exceptions": [],
       "status": "prepared_not_native"

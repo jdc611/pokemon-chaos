@@ -179,5 +179,37 @@
     "exceptions": [
       "legendary quintuple fusion"
     ]
+  },
+  {
+    "output": "ABYSSWING",
+    "parents": [
+      "ABYSSFANG",
+      "CARRIONYX"
+    ],
+    "exceptions": []
+  },
+  {
+    "output": "CRYSTALSEAL",
+    "parents": [
+      "GLACISEAL",
+      "PRISMAPH"
+    ],
+    "exceptions": []
+  },
+  {
+    "output": "SPOREGEIST",
+    "parents": [
+      "MYCOVOID",
+      "NOCTOVIS"
+    ],
+    "exceptions": []
+  },
+  {
+    "output": "BRAMBLEBUCK",
+    "parents": [
+      "MEADOWMUNCH",
+      "BOUGHMUNK"
+    ],
+    "exceptions": []
   }
 ]

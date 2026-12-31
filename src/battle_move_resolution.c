@@ -2966,6 +2966,16 @@ static enum CancelerResult CancelerHealthBarUpdate(struct BattleCalcValues *cv)
 
 static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
 {
+    if (cv->battlerAtk != cv->battlerDef
+     && cv->abilities[cv->battlerAtk] == ABILITY_RIPTIDE
+     && !gSpecialStatuses[cv->battlerAtk].attackerInParty
+     && GetBattleMoveType(cv->move) == TYPE_WATER
+     && !IsBattleMoveStatus(cv->move)
+     && gBattleStruct->moveDamage[cv->battlerDef] > 0
+     && !DoesDisguiseBlockMove(cv->battlerDef, cv->move)
+     && !DoesIceFaceBlockMove(cv->battlerDef, cv->move))
+        gBattleStruct->battlerState[cv->battlerAtk].fusionWaterSpent = TRUE;
+
     if (DoesSubstituteBlockMove(cv->battlerAtk, cv->battlerDef, cv->move) && gBattleMons[cv->battlerDef].volatiles.substituteHP)
     {
         if (gBattleMons[cv->battlerDef].volatiles.substituteHP >= gBattleStruct->moveDamage[cv->battlerDef])
@@ -3039,6 +3049,12 @@ static bool32 TryMoveDamageUpdate(struct BattleCalcValues *cv)
             }
 
             hpLost = hpBefore - gBattleMons[cv->battlerDef].hp;
+            if (hpLost && cv->battlerAtk != cv->battlerDef
+             && ((cv->abilities[cv->battlerDef] == ABILITY_CRYSTAL_VEIL
+                  && gSpecialStatuses[cv->battlerDef].storedTypeEffectiveness >= UQ_4_12(2.0))
+              || (cv->abilities[cv->battlerDef] == ABILITY_BRAMBLEGUARD
+                  && IsMoveMakingContact(cv->battlerAtk, cv->battlerDef, cv->abilities[cv->battlerAtk], cv->holdEffects[cv->battlerAtk], cv->move))))
+                gBattleStruct->battlerState[cv->battlerDef].fusionGuardSpent = TRUE;
             ChaosObserveDamage(cv->battlerAtk, cv->battlerDef, cv->move, hpLost);
             if (hpLost && GetBattlerSide(cv->battlerAtk) == B_SIDE_PLAYER && GetBattlerSide(cv->battlerDef) == B_SIDE_OPPONENT)
             {

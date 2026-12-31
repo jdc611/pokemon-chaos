@@ -41,4 +41,13 @@ def test_signature_movesets():
 
 if __name__ == "__main__":
     test_signature_movesets()
+    battle = (ROOT / "src/battle_util.c").read_text()
+    main = (ROOT / "src/battle_main.c").read_text()
+    resolution = (ROOT / "src/battle_move_resolution.c").read_text()
+    for flag in ("fusionWaterSpent", "fusionGuardSpent", "fusionMindsporeSpent"):
+        assert flag in battle and flag + " = FALSE" in main
+    assert "fusionWaterSpent = TRUE" in resolution
+    assert "fusionGuardSpent = TRUE" in resolution
+    assert "fusionMindsporeSpent = TRUE" in battle
+    assert "RandomPercentage(RNG_EFFECT_SPORE, 30)" in battle
     print("Signature move access, weather/hero form consistency and move constants passed.")

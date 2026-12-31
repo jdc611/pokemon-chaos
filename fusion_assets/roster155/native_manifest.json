@@ -1,5 +1,5 @@
 {
-  "count": 180,
+  "count": 184,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -182,7 +182,11 @@
     "triavon_ascendant",
     "omnimiko",
     "triavon_ascendant_hero",
-    "omnisent"
+    "omnisent",
+    "abysswing",
+    "crystalseal",
+    "sporegeist",
+    "bramblebuck"
   ],
   "native_records": [
     {
@@ -9288,6 +9292,354 @@
       "full_display_name": "Omnisent",
       "icon_palette": 2,
       "evolutions": []
+    },
+    {
+      "id": "abysswing",
+      "native_id": "SPECIES_ABYSSWING",
+      "ability_requested": "Riptide",
+      "ability_native": "ABILITY_RIPTIDE",
+      "learnset": [
+        [
+          1,
+          "MOVE_GUST"
+        ],
+        [
+          1,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_BITE"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_PECK"
+        ],
+        [
+          10,
+          "MOVE_SNARL"
+        ],
+        [
+          16,
+          "MOVE_ASSURANCE"
+        ],
+        [
+          30,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          33,
+          "MOVE_AIR_CUTTER"
+        ],
+        [
+          48,
+          "MOVE_SURF"
+        ],
+        [
+          52,
+          "MOVE_BRAVE_BIRD"
+        ]
+      ],
+      "tm": [
+        "MOVE_AERIAL_ACE",
+        "MOVE_AGILITY",
+        "MOVE_AIR_CUTTER",
+        "MOVE_AIR_SLASH",
+        "MOVE_AQUA_TAIL",
+        "MOVE_ASSURANCE",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BRAVE_BIRD",
+        "MOVE_DUAL_WINGBEAT",
+        "MOVE_GUST",
+        "MOVE_HYDRO_PUMP",
+        "MOVE_LOW_SWEEP",
+        "MOVE_PECK",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SNARL",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SURF",
+        "MOVE_WATERFALL",
+        "MOVE_WATER_GUN",
+        "MOVE_WATER_PULSE",
+        "MOVE_WING_ATTACK"
+      ],
+      "display_name": "Abysswing",
+      "full_display_name": "Abysswing",
+      "icon_palette": 3,
+      "evolutions": []
+    },
+    {
+      "id": "crystalseal",
+      "native_id": "SPECIES_CRYSTALSEAL",
+      "ability_requested": "Crystal Veil",
+      "ability_native": "ABILITY_CRYSTAL_VEIL",
+      "learnset": [
+        [
+          1,
+          "MOVE_FAIRY_WIND"
+        ],
+        [
+          1,
+          "MOVE_POWDER_SNOW"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_ROCK_THROW"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          5,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          16,
+          "MOVE_ROCK_TOMB"
+        ],
+        [
+          16,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          30,
+          "MOVE_ICY_WIND"
+        ],
+        [
+          33,
+          "MOVE_DISARMING_VOICE"
+        ],
+        [
+          48,
+          "MOVE_ICE_BEAM"
+        ],
+        [
+          52,
+          "MOVE_PLAY_ROUGH"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AQUA_TAIL",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BLIZZARD",
+        "MOVE_DAZZLING_GLEAM",
+        "MOVE_DISARMING_VOICE",
+        "MOVE_DRAINING_KISS",
+        "MOVE_FAIRY_WIND",
+        "MOVE_ICE_BEAM",
+        "MOVE_ICE_FANG",
+        "MOVE_ICE_PUNCH",
+        "MOVE_ICE_SHARD",
+        "MOVE_ICE_SPINNER",
+        "MOVE_ICY_WIND",
+        "MOVE_LOW_SWEEP",
+        "MOVE_MOONBLAST",
+        "MOVE_PLAY_ROUGH",
+        "MOVE_POWDER_SNOW",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_WATER_PULSE"
+      ],
+      "display_name": "Crystalseal",
+      "full_display_name": "Crystalseal",
+      "icon_palette": 4,
+      "evolutions": []
+    },
+    {
+      "id": "sporegeist",
+      "native_id": "SPECIES_SPOREGEIST",
+      "ability_requested": "Mindspore",
+      "ability_native": "ABILITY_MINDSPORE",
+      "learnset": [
+        [
+          1,
+          "MOVE_ASTONISH"
+        ],
+        [
+          1,
+          "MOVE_CONFUSION"
+        ],
+        [
+          5,
+          "MOVE_ABSORB"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_GUST"
+        ],
+        [
+          16,
+          "MOVE_MEGA_DRAIN"
+        ],
+        [
+          30,
+          "MOVE_HEX"
+        ],
+        [
+          33,
+          "MOVE_PSYBEAM"
+        ],
+        [
+          48,
+          "MOVE_SHADOW_BALL"
+        ],
+        [
+          52,
+          "MOVE_PSYCHIC"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AIR_CUTTER",
+        "MOVE_ASTONISH",
+        "MOVE_CONFUSION",
+        "MOVE_HEX",
+        "MOVE_MEGA_DRAIN",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHIC",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_PSYSHOCK",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_RAZOR_LEAF",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHADOW_BALL",
+        "MOVE_SHADOW_CLAW",
+        "MOVE_SHADOW_SNEAK",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_WING_ATTACK"
+      ],
+      "display_name": "Sporegeist",
+      "full_display_name": "Sporegeist",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "bramblebuck",
+      "native_id": "SPECIES_BRAMBLEBUCK",
+      "ability_requested": "Brambleguard",
+      "ability_native": "ABILITY_BRAMBLEGUARD",
+      "learnset": [
+        [
+          1,
+          "MOVE_TACKLE"
+        ],
+        [
+          1,
+          "MOVE_VINE_WHIP"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          10,
+          "MOVE_ROCK_SMASH"
+        ],
+        [
+          22,
+          "MOVE_WORK_UP"
+        ],
+        [
+          28,
+          "MOVE_LOW_SWEEP"
+        ],
+        [
+          30,
+          "MOVE_QUICK_ATTACK"
+        ],
+        [
+          33,
+          "MOVE_RAZOR_LEAF"
+        ],
+        [
+          46,
+          "MOVE_BRICK_BREAK"
+        ],
+        [
+          48,
+          "MOVE_BODY_SLAM"
+        ],
+        [
+          52,
+          "MOVE_SEED_BOMB"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BODY_SLAM",
+        "MOVE_ENERGY_BALL",
+        "MOVE_GIGA_DRAIN",
+        "MOVE_HYPER_VOICE",
+        "MOVE_LEAF_BLADE",
+        "MOVE_LEAF_STORM",
+        "MOVE_LOW_SWEEP",
+        "MOVE_MEGA_DRAIN",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_RAZOR_LEAF",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SEED_BOMB",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SWIFT",
+        "MOVE_TACKLE",
+        "MOVE_VINE_WHIP"
+      ],
+      "display_name": "Bramblebuck",
+      "full_display_name": "Bramblebuck",
+      "icon_palette": 5,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -10730,6 +11082,38 @@
     {
       "path": "fusion_assets/roster155/omnisent/back.png",
       "sha256": "6ad6f649e3b6ad7a923bbf5fdf73a9b14747420f483932c0fa2cad296f2bc15f"
+    },
+    {
+      "path": "fusion_assets/roster155/abysswing/front.png",
+      "sha256": "1d1ca2323a3e4bcd6d1cd6bcebb8d5b0dc6e225f613a37f1758c8367b8d820e1"
+    },
+    {
+      "path": "fusion_assets/roster155/abysswing/back.png",
+      "sha256": "3f454c6283d92ef2540a516ba80d4c0b1859982ae4d897ba9b04573db718a36f"
+    },
+    {
+      "path": "fusion_assets/roster155/crystalseal/front.png",
+      "sha256": "5162bce63a06fc1a7e3eb1b0462d205227bef5d828d9a13ee8c56d4ffc37c01b"
+    },
+    {
+      "path": "fusion_assets/roster155/crystalseal/back.png",
+      "sha256": "ded8f05de045072537fbff892d2f7d341b7aa522aeb3498bf0355012e65cbce6"
+    },
+    {
+      "path": "fusion_assets/roster155/sporegeist/front.png",
+      "sha256": "d4f0bfc6d592da2a129bf2196b8c333c3f64c6f3780bd27dfcc4dad848f90293"
+    },
+    {
+      "path": "fusion_assets/roster155/sporegeist/back.png",
+      "sha256": "10c21535ad70cf830412c7b6de5e95451bb7f64a89bd3ea4fbaaeaafa55fabaf"
+    },
+    {
+      "path": "fusion_assets/roster155/bramblebuck/front.png",
+      "sha256": "a0ca42054835eb16352bec8f638560d16387ab7ed10d1f59c35a05be9499efaf"
+    },
+    {
+      "path": "fusion_assets/roster155/bramblebuck/back.png",
+      "sha256": "631ba81a4b75753c4cab44a6cb62f69f84d04eeb70a7e55bb88e0826d8ce42f7"
     }
   ],
   "stone_mapping": {

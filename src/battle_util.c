@@ -4396,6 +4396,30 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
     case ABILITYEFFECT_MOVE_END_ATTACKER: // Same as above, but for attacker
         switch (gLastUsedAbility)
         {
+        case ABILITY_MINDSPORE:
+            if (!gBattleStruct->battlerState[gBattlerAttacker].fusionMindsporeSpent
+             && moveType == TYPE_PSYCHIC
+             && !IsBattleMoveStatus(move)
+             && !IsBattlerAlly(gBattlerAttacker, gBattlerTarget)
+             && !gSpecialStatuses[gBattlerAttacker].attackerInParty
+             && IsBattlerTurnDamaged(gBattlerTarget, EXCLUDING_SUBSTITUTES))
+            {
+                // The chance is spent on the first landed Psychic hit, even if the target is immune to confusion.
+                gBattleStruct->battlerState[gBattlerAttacker].fusionMindsporeSpent = TRUE;
+                if (IsBattlerAlive(gBattlerTarget)
+                 && !IsMoveEffectBlockedByTarget(GetBattlerAbility(gBattlerTarget))
+                 && CanBeConfused(gBattlerAttacker, gBattlerTarget)
+                 && RandomPercentage(RNG_EFFECT_SPORE, 30))
+                {
+                    gBattleScripting.battler = gBattlerAttacker;
+                    gEffectBattler = gBattlerTarget;
+                    gBattleScripting.moveEffect = MOVE_EFFECT_CONFUSION;
+                    PREPARE_ABILITY_BUFFER(gBattleTextBuff1, gLastUsedAbility);
+                    BattleScriptCall(BattleScript_AbilityStatusEffect);
+                    effect++;
+                }
+            }
+            break;
         case ABILITY_POISON_TOUCH:
             if (IsBattlerAlive(gBattlerTarget)
              && !IsMoveEffectBlockedByTarget(GetBattlerAbility(gBattlerTarget))
@@ -6742,6 +6766,15 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         if (moveType == TYPE_ELECTRIC && GetBattleMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL)
             modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
         break;
+    case ABILITY_RIPTIDE:
+        if (moveType == TYPE_WATER)
+        {
+            if (ctx->weather & B_WEATHER_RAIN)
+                modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+            if (!gBattleStruct->battlerState[battlerAtk].fusionWaterSpent)
+                modifier = uq4_12_multiply(modifier, UQ_4_12(1.1));
+        }
+        break;
     case ABILITY_CURRENT_DRIVE:
         if (moveType == TYPE_ELECTRIC && (ctx->weather & B_WEATHER_RAIN))
             modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
@@ -7666,6 +7699,20 @@ static inline uq4_12_t GetDefenderAbilitiesModifier(struct DamageContext *ctx)
         if (IsBattlerAtMaxHp(ctx->battlerDef))
         {
             modifier = UQ_4_12(0.5);
+            recordAbility = TRUE;
+        }
+        break;
+    case ABILITY_CRYSTAL_VEIL:
+    case ABILITY_BRAMBLEGUARD:
+        if (ctx->battlerAtk != ctx->battlerDef
+         && !gBattleStruct->battlerState[ctx->battlerDef].fusionGuardSpent
+         && !DoesSubstituteBlockMove(ctx->battlerAtk, ctx->battlerDef, ctx->move)
+         && ((ctx->abilities[ctx->battlerDef] == ABILITY_CRYSTAL_VEIL
+              && ctx->typeEffectivenessModifier >= UQ_4_12(2.0))
+          || (ctx->abilities[ctx->battlerDef] == ABILITY_BRAMBLEGUARD
+              && IsMoveMakingContact(ctx->battlerAtk, ctx->battlerDef, ctx->abilities[ctx->battlerAtk], ctx->holdEffects[ctx->battlerAtk], ctx->move))))
+        {
+            modifier = UQ_4_12(0.75);
             recordAbility = TRUE;
         }
         break;

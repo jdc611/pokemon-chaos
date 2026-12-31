@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 174,
+  "unique_species": 178,
   "alternate_forms": 6,
   "capacity": 256,
   "entries": [
@@ -1395,6 +1395,38 @@
       "height_dm": 28,
       "weight_hg": 1602,
       "description": "It perceives the world through five interwoven senses. Even in total darkness it moves as though the path were visible."
+    },
+    {
+      "species": "ABYSSWING",
+      "regional_number": 175,
+      "category": "Abyss Glider",
+      "height_dm": 21,
+      "weight_hg": 683,
+      "description": "It rides ocean spray with its broad fins. At dusk it dives through waves as quietly as a seabird."
+    },
+    {
+      "species": "CRYSTALSEAL",
+      "regional_number": 176,
+      "category": "Crystal Seal",
+      "height_dm": 15,
+      "weight_hg": 829,
+      "description": "Its translucent plates bend light into soft colors. It rests beneath frozen streams, almost invisible from above."
+    },
+    {
+      "species": "SPOREGEIST",
+      "regional_number": 177,
+      "category": "Mind Spore",
+      "height_dm": 16,
+      "weight_hg": 515,
+      "description": "A faint haze of spores follows it through dark woods. Those who breathe it describe strange, shifting dreams."
+    },
+    {
+      "species": "BRAMBLEBUCK",
+      "regional_number": 178,
+      "category": "Bramble Buck",
+      "height_dm": 13,
+      "weight_hg": 426,
+      "description": "Young saplings spring from its antlers. It clears paths through dense thickets without breaking the living stems."
     }
   ],
   "alternate_form_entries": [

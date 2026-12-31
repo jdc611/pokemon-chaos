@@ -539,7 +539,10 @@ struct BattlerState
     u16 notOnField:1;
     u16 originalBattlerPartyId:4;
     u16 isFirstTurn:2; // Starts at 2 on switch in and counts down during end turn
-    u16 padding:8;
+    u16 fusionWaterSpent:1;
+    u16 fusionGuardSpent:1;
+    u16 fusionMindsporeSpent:1;
+    u16 padding:5;
     // End of Word
 };
 
@@ -1234,3 +1237,4 @@ static inline bool32 IsGhostBattleWithoutScope(void)
 }
 
 #endif // GUARD_BATTLE_H
+
