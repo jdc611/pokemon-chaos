@@ -1,0 +1,3 @@
+PASS: 188 records, 182 permanent Dex entries + 6 forms; 1128 indexed graphics; all 32 custom recipes, cancellation and eligibility, 23 pending ability profiles + 4 previously registered custom mechanics; Hero and field durations.
+PASS: 376 native tile sheets (1024 bytes each) and 752 RGB555 palettes (32 bytes each).
+PASS: all 376 binary tile sheets decode back to identical indexed icon pixels.

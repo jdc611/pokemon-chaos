@@ -1,0 +1,288 @@
+{
+  "new_approved_recipe_count": 32,
+  "native_registered": [
+    {
+      "output": "MAGMAVEX",
+      "parents": [
+        "VIREXAL",
+        "CHAOSSAL"
+      ]
+    },
+    {
+      "output": "SEISMARCH",
+      "parents": [
+        "TERRAMOLE",
+        "RESONARCH"
+      ]
+    },
+    {
+      "output": "ECLIPSAVANT",
+      "parents": [
+        "AUREVANT",
+        "OBLIVYRE"
+      ]
+    },
+    {
+      "output": "PYROHORN",
+      "parents": [
+        "MAGMARAUD",
+        "RAMMIR"
+      ]
+    },
+    {
+      "output": "DREADWING",
+      "parents": [
+        "SPECTRANTIS",
+        "ECHOVANE"
+      ]
+    },
+    {
+      "output": "LUMIBLOOM",
+      "parents": [
+        "WISPOLLEN",
+        "LUMIFLY"
+      ]
+    },
+    {
+      "output": "DREADUNE",
+      "parents": [
+        "NIGHFANG",
+        "DUNESLITH"
+      ]
+    },
+    {
+      "output": "POLTERVOLT",
+      "parents": [
+        "RIVETIDE",
+        "FULGHEIST"
+      ]
+    },
+    {
+      "output": "CRYOVANT",
+      "parents": [
+        "GLACIROX",
+        "AEROKICK"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "output": "ONEIROCEAN",
+      "parents": [
+        "CHROMAPOD",
+        "SOMNIMBUS"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "VOLTAGRON",
+      "parents": [
+        "FERROSTAG",
+        "VOLTFLARE"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "WYRMWRAITH",
+      "parents": [
+        "VERDAFROST",
+        "WICKWRAITH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "ABYSSWING",
+      "parents": [
+        "ABYSSFANG",
+        "CARRIONYX"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "THORNSTING",
+      "parents": [
+        "TERRAFROND",
+        "VITRISCORP"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "VOLTFIST",
+      "parents": [
+        "HITMONORRIS",
+        "ARCFRILL"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "CRYSTALSEAL",
+      "parents": [
+        "GLACISEAL",
+        "PRISMAPH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "SPOREGEIST",
+      "parents": [
+        "MYCOVOID",
+        "NOCTOVIS"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "BRAMBLEBUCK",
+      "parents": [
+        "MEADOWMUNCH",
+        "BOUGHMUNK"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "VOLTOTTER",
+      "parents": [
+        "DRIFTOTTER",
+        "VOLTSTREAM"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "DUNESPIKE",
+      "parents": [
+        "SILTANDER",
+        "DUNERIB"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "HAUNTBREW",
+      "parents": [
+        "STEEPIRIT",
+        "THANORVE"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "DREAMFLEECE",
+      "parents": [
+        "FLEECELYN",
+        "MIRRATH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "REEFGLIDER",
+      "parents": [
+        "TIDECLASP",
+        "AEROMANTA"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "PRISMIND",
+      "parents": [
+        "PRISMORPH",
+        "CHROMANCE"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "VENOMAW",
+      "parents": [
+        "VENOMELLA",
+        "GUSTAVORE"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "TREMORSNOUT",
+      "parents": [
+        "BLINDRAKE",
+        "OLFACTYR"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "NIMBUSURGE",
+      "parents": [
+        "NIMBLO",
+        "DUALTHANE"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "OMNISENT",
+      "parents": [
+        "OCULYRA",
+        "ECHORYN",
+        "OLFACTYR",
+        "GUSTAVORE",
+        "SENSARITH"
+      ],
+      "exceptions": [
+        "legendary quintuple fusion"
+      ],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "TRIAVON_ASCENDANT",
+      "parents": [
+        "TRIAVON",
+        "TRIAVON"
+      ],
+      "exceptions": [
+        "approved self-fusion; distinct parent individuals required"
+      ],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "OMNIMIKO",
+      "parents": [
+        "MIMIKO",
+        "MIMIKO"
+      ],
+      "exceptions": [
+        "approved self-fusion; distinct parent individuals required",
+        "approved Mimiko base exception to final evolution requirement"
+      ],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "GRAVITROVAR",
+      "parents": [
+        "GRAVARYN",
+        "ENTROVAR"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "ETERNYX",
+      "parents": [
+        "AEVORYN",
+        "ONEIRATH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    }
+  ],
+  "rule": "Final forms only, except specifically approved base Mimiko and special self-fusion; preserve existing source progression requirements and parent consumption semantics."
+}
