@@ -792,7 +792,11 @@
     "SixIsland_DottedHole_B4F_Frlg",
     "SixIsland_DottedHole_SapphireRoom_Frlg",
     "SixIsland_PatternBush_Frlg",
-    "SixIsland_AlteringCave_Frlg"
+    "SixIsland_AlteringCave_Frlg",
+    "FusionMagneticDepths_Frlg",
+    "FusionAbyssalGrotto_Frlg",
+    "FusionEmberVault_Frlg",
+    "FusionTemporalRuins_Frlg"
   ],
   "gMapGroup_SpecialArea_Frlg": [
     "NavelRock_Exterior_Frlg",

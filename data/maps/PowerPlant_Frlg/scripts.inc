@@ -34,6 +34,10 @@ PowerPlant_EventScript_ShowElectrode2::
 	return
 
 PowerPlant_EventScript_Zapdos::
+	goto FusionEntrance_MagneticDepths
+	end
+
+FusionEncounter_MagneticDepths::
 	lock
 	faceplayer
 	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, PowerPlant_FusionShrine_Dormant
@@ -57,6 +61,8 @@ PowerPlant_EventScript_Zapdos::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, PowerPlant_EventScript_RanFromZapdos
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, PowerPlant_FusionShrine_Leave
 	setflag FLAG_FOUGHT_ZAPDOS
+	setflag FLAG_HIDE_ZAPDOS
+	removeobject 1
 	setvar VAR_0x8004, 0
 	special FusionOriginCaptured
 	release
@@ -182,3 +188,25 @@ FusionMaster_SURGE_Offer::
 	.string "The damaged energy core is secured.\nHelp me test the containment team.\pReady for the challenge?$"
 FusionMaster_SURGE_Reward::
 	.string "Take this sealed energy core back\nto the electric master.$"
+
+FusionEntrance_MagneticDepths::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionEntrance_MagneticDepths_Dormant
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, FusionEntrance_MagneticDepths_Dormant
+	msgbox FusionEntrance_MagneticDepths_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionEntrance_MagneticDepths_Leave
+	warp MAP_FUSION_MAGNETIC_DEPTHS, 12, 19
+	waitstate
+	release
+	end
+FusionEntrance_MagneticDepths_Dormant::
+	msgbox FusionEntrance_MagneticDepths_DormantText
+FusionEntrance_MagneticDepths_Leave::
+	release
+	end
+FusionEntrance_MagneticDepths_Text::
+	.string "A magnetic pulse opens a passage.\p"
+	.string "Enter the hidden chamber?$"
+FusionEntrance_MagneticDepths_DormantText::
+	.string "The passage is dormant.$"

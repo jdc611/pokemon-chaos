@@ -1,0 +1,130 @@
+[
+  {
+    "map": "FusionMagneticDepths_Frlg",
+    "id": "MAP_FUSION_MAGNETIC_DEPTHS",
+    "layout": "LAYOUT_FUSION_MAGNETIC_DEPTHS",
+    "host": "PowerPlant_Frlg",
+    "guardian": "MIRRATH",
+    "level": 75,
+    "spawn": [
+      12,
+      19
+    ],
+    "exit": [
+      12,
+      21
+    ],
+    "shrine": [
+      11,
+      3
+    ],
+    "lore": [
+      18,
+      12
+    ],
+    "return_xy": [
+      5,
+      12
+    ],
+    "width": 24,
+    "height": 23,
+    "passable": 12959,
+    "wall": 1677
+  },
+  {
+    "map": "FusionAbyssalGrotto_Frlg",
+    "id": "MAP_FUSION_ABYSSAL_GROTTO",
+    "layout": "LAYOUT_FUSION_ABYSSAL_GROTTO",
+    "host": "SeafoamIslands_B4F_Frlg",
+    "guardian": "SOMNIMBUS",
+    "level": 75,
+    "spawn": [
+      13,
+      20
+    ],
+    "exit": [
+      13,
+      22
+    ],
+    "shrine": [
+      12,
+      3
+    ],
+    "lore": [
+      6,
+      11
+    ],
+    "return_xy": [
+      15,
+      9
+    ],
+    "width": 26,
+    "height": 24,
+    "passable": 12929,
+    "wall": 1688
+  },
+  {
+    "map": "FusionEmberVault_Frlg",
+    "id": "MAP_FUSION_EMBER_VAULT",
+    "layout": "LAYOUT_FUSION_EMBER_VAULT",
+    "host": "MtEmber_Summit_Frlg",
+    "guardian": "AEVORYN",
+    "level": 80,
+    "spawn": [
+      12,
+      19
+    ],
+    "exit": [
+      12,
+      21
+    ],
+    "shrine": [
+      12,
+      2
+    ],
+    "lore": [
+      19,
+      8
+    ],
+    "return_xy": [
+      9,
+      15
+    ],
+    "width": 25,
+    "height": 23,
+    "passable": 12929,
+    "wall": 1688
+  },
+  {
+    "map": "FusionTemporalRuins_Frlg",
+    "id": "MAP_FUSION_TEMPORAL_RUINS",
+    "layout": "LAYOUT_FUSION_TEMPORAL_RUINS",
+    "host": "CeruleanCave_B1F_Frlg",
+    "guardian": "ENTROVAR",
+    "level": 80,
+    "spawn": [
+      14,
+      21
+    ],
+    "exit": [
+      14,
+      23
+    ],
+    "shrine": [
+      13,
+      3
+    ],
+    "lore": [
+      7,
+      13
+    ],
+    "return_xy": [
+      7,
+      13
+    ],
+    "width": 28,
+    "height": 25,
+    "passable": 12929,
+    "wall": 1689
+  }
+]

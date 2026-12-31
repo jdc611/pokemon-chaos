@@ -9336,6 +9336,58 @@
       "border_filepath": "data/layouts/ChaosPokemonRanch/border.bin",
       "blockdata_filepath": "data/layouts/ChaosPokemonRanch/map.bin",
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_FUSION_MAGNETIC_DEPTHS",
+      "name": "FusionMagneticDepths_Layout",
+      "width": 24,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_BuildingFrlg",
+      "secondary_tileset": "gTileset_PowerPlant",
+      "border_filepath": "data/layouts/FusionMagneticDepths_Frlg/border.bin",
+      "blockdata_filepath": "data/layouts/FusionMagneticDepths_Frlg/map.bin",
+      "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_FUSION_ABYSSAL_GROTTO",
+      "name": "FusionAbyssalGrotto_Layout",
+      "width": 26,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General_Frlg",
+      "secondary_tileset": "gTileset_Cave_Frlg",
+      "border_filepath": "data/layouts/FusionAbyssalGrotto_Frlg/border.bin",
+      "blockdata_filepath": "data/layouts/FusionAbyssalGrotto_Frlg/map.bin",
+      "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_FUSION_EMBER_VAULT",
+      "name": "FusionEmberVault_Layout",
+      "width": 25,
+      "height": 23,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General_Frlg",
+      "secondary_tileset": "gTileset_Cave_Frlg",
+      "border_filepath": "data/layouts/FusionEmberVault_Frlg/border.bin",
+      "blockdata_filepath": "data/layouts/FusionEmberVault_Frlg/map.bin",
+      "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_FUSION_TEMPORAL_RUINS",
+      "name": "FusionTemporalRuins_Layout",
+      "width": 28,
+      "height": 25,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General_Frlg",
+      "secondary_tileset": "gTileset_CeruleanCave",
+      "border_filepath": "data/layouts/FusionTemporalRuins_Frlg/border.bin",
+      "blockdata_filepath": "data/layouts/FusionTemporalRuins_Frlg/map.bin",
+      "layout_version": "frlg"
     }
   ]
 }

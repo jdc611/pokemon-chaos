@@ -136,3 +136,32 @@ On report to the gym master, the corresponding persistent bit(s) unlock the rema
 ## Final mastery circuit
 
 After the paired League and second Oak championship, the previously unused high bit of the relic milestones ledger unlocks the final gym circuit. Each final gym has a separate one-time trainer flag and six level 94–100 custom creatures. Three relics for each win. Koga remains doubles. After all eight final gym flags, Oak acknowledges the achievement in his lab without interrupting Project Origin. The tower remains repeatable. Native compile and runtime verification are tracked separately.
+
+## Implemented legendary chambers (native maps; emulator pending)
+
+The following four original map extensions replace the shrine’s direct encounter with a post-champion passage. An exit statue is always reachable near the spawn point, even after capture. Seafoam and the summit return to their existing ladder/exit tile; the other two return next to the entrance. No mandatory gym task requires a capture. All directions below are tile-path calculations, not emulator-tested.
+
+### FusionMagneticDepths_Frlg
+- Host: PowerPlant_Frlg; map ID: MAP_FUSION_MAGNETIC_DEPTHS; layout: LAYOUT_FUSION_MAGNETIC_DEPTHS (24×23).
+- Spawn (12, 19); guardian (11, 3); exit (12, 21); lore NPC (18, 12).
+- Walk from spawn to statue: E 1, N 2, E 3, N 9, W 5, N 4; face the guardian. Reverse the path to return to spawn; the exit statue is two tiles south.
+- Static: MIRRATH level 75; return destination (5, 12).
+
+### FusionAbyssalGrotto_Frlg
+- Host: SeafoamIslands_B4F_Frlg; map ID: MAP_FUSION_ABYSSAL_GROTTO; layout: LAYOUT_FUSION_ABYSSAL_GROTTO (26×24).
+- Spawn (13, 20); guardian (12, 3); exit (13, 22); lore NPC (6, 11).
+- Walk from spawn to statue: E 1, N 2, E 3, N 9, W 5, N 5; face the guardian. Reverse the path to return to spawn; the exit statue is two tiles south.
+- Static: SOMNIMBUS level 75; return destination (15, 9).
+
+### FusionEmberVault_Frlg
+- Host: MtEmber_Summit_Frlg; map ID: MAP_FUSION_EMBER_VAULT; layout: LAYOUT_FUSION_EMBER_VAULT (25×23).
+- Spawn (12, 19); guardian (12, 2); exit (12, 21); lore NPC (19, 8).
+- Walk from spawn to statue: E 2, N 5, E 3, N 7, W 5, N 4; face the guardian. Reverse the path to return to spawn; the exit statue is two tiles south.
+- Static: AEVORYN level 80; return destination (9, 15).
+
+### FusionTemporalRuins_Frlg
+- Host: CeruleanCave_B1F_Frlg; map ID: MAP_FUSION_TEMPORAL_RUINS; layout: LAYOUT_FUSION_TEMPORAL_RUINS (28×25).
+- Spawn (14, 21); guardian (13, 3); exit (14, 23); lore NPC (7, 13).
+- Walk from spawn to statue: E 1, N 2, E 3, N 10, W 5, N 5; face the guardian. Reverse the path to return to spawn; the exit statue is two tiles south.
+- Static: ENTROVAR level 80; return destination (7, 13).
+

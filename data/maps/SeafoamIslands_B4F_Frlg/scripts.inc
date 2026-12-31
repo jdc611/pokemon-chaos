@@ -152,6 +152,10 @@ SeafoamIslands_B4F_Movement_WalkUp::
 	step_end
 
 SeafoamIslands_B4F_EventScript_Articuno::
+	goto FusionEntrance_AbyssalGrotto
+	end
+
+FusionEncounter_AbyssalGrotto::
 	lock
 	faceplayer
 	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, SeafoamIslands_B4F_FusionShrine_Dormant
@@ -175,6 +179,8 @@ SeafoamIslands_B4F_EventScript_Articuno::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SeafoamIslands_B4F_EventScript_RanFromArticuno
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, SeafoamIslands_B4F_FusionShrine_Leave
 	setflag FLAG_FOUGHT_ARTICUNO
+	setflag FLAG_HIDE_ARTICUNO
+	removeobject 1
 	setvar VAR_0x8004, 1
 	special FusionOriginCaptured
 	release
@@ -248,3 +254,25 @@ SeafoamIslands_B4F_FusionShrine_Awakens::
 SeafoamIslands_B4F_FusionShrine_Retreat::
 	.string "Its energy returns to the shrine.\n"
 	.string "You may challenge it again.$"
+
+FusionEntrance_AbyssalGrotto::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionEntrance_AbyssalGrotto_Dormant
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, FusionEntrance_AbyssalGrotto_Dormant
+	msgbox FusionEntrance_AbyssalGrotto_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionEntrance_AbyssalGrotto_Leave
+	warp MAP_FUSION_ABYSSAL_GROTTO, 13, 20
+	waitstate
+	release
+	end
+FusionEntrance_AbyssalGrotto_Dormant::
+	msgbox FusionEntrance_AbyssalGrotto_DormantText
+FusionEntrance_AbyssalGrotto_Leave::
+	release
+	end
+FusionEntrance_AbyssalGrotto_Text::
+	.string "A hidden passage opens below.\p"
+	.string "Enter the hidden chamber?$"
+FusionEntrance_AbyssalGrotto_DormantText::
+	.string "The passage is dormant.$"

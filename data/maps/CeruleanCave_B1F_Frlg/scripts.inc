@@ -22,6 +22,10 @@ CeruleanCave_B1F_EventScript_ShowMewtwo::
 	return
 
 CeruleanCave_B1F_EventScript_Mewtwo::
+	goto FusionEntrance_TemporalRuins
+	end
+
+FusionEncounter_TemporalRuins::
 	lock
 	faceplayer
 	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, CeruleanCave_B1F_FusionShrine_Dormant
@@ -45,6 +49,8 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, CeruleanCave_B1F_EventScript_RanFromMewtwo
 	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, CeruleanCave_B1F_FusionShrine_Leave
 	setflag FLAG_FOUGHT_MEWTWO
+	setflag FLAG_HIDE_MEWTWO
+	removeobject 1
 	setvar VAR_0x8004, 3
 	special FusionOriginCaptured
 	release
@@ -82,3 +88,25 @@ CeruleanCave_B1F_FusionShrine_Awakens::
 CeruleanCave_B1F_FusionShrine_Retreat::
 	.string "Its energy returns to the shrine.\n"
 	.string "You may challenge it again.$"
+
+FusionEntrance_TemporalRuins::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionEntrance_TemporalRuins_Dormant
+	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, FusionEntrance_TemporalRuins_Dormant
+	msgbox FusionEntrance_TemporalRuins_Text, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionEntrance_TemporalRuins_Leave
+	warp MAP_FUSION_TEMPORAL_RUINS, 14, 21
+	waitstate
+	release
+	end
+FusionEntrance_TemporalRuins_Dormant::
+	msgbox FusionEntrance_TemporalRuins_DormantText
+FusionEntrance_TemporalRuins_Leave::
+	release
+	end
+FusionEntrance_TemporalRuins_Text::
+	.string "The stone reveals an ancient path.\p"
+	.string "Enter the hidden chamber?$"
+FusionEntrance_TemporalRuins_DormantText::
+	.string "The passage is dormant.$"
