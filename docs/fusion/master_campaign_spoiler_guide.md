@@ -131,3 +131,8 @@ These are the current field locations, not entrances to the proposed new map ext
 | GIOVANNI | SilphCo_11F_Frlg | 16,12 | TRAINER_FUSION_MASTER_GIOVANNI |
 
 On report to the gym master, the corresponding persistent bit(s) unlock the rematch. The three shadow seals are independent. Defeat or cancellation does not award evidence. Return through the same map entrance or normal traversal; no new warp is used. The proposed new legendary extensions are a separate future map milestone.
+
+
+## Final mastery circuit
+
+After the paired League and second Oak championship, the previously unused high bit of the relic milestones ledger unlocks the final gym circuit. Each final gym has a separate one-time trainer flag and six level 94–100 custom creatures. Three relics for each win. Koga remains doubles. After all eight final gym flags, Oak acknowledges the achievement in his lab without interrupting Project Origin. The tower remains repeatable. Native compile and runtime verification are tracked separately.

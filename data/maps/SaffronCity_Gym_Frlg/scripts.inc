@@ -283,6 +283,8 @@ SaffronCity_Gym_EventScript_GiveTM04Ironmon::
 SaffronCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, SaffronCity_Gym_FusionFinal
 	setvar VAR_0x8004, 4
 	special FusionMasterAssignment
 	goto_if_eq VAR_RESULT, FALSE, SaffronCity_Gym_FusionPostgame_Assignment
@@ -329,3 +331,35 @@ SaffronCity_Gym_FusionPostgame_Assignment::
 	end
 SaffronCity_Gym_FusionPostgame_AssignmentText::
 	.string "A spectral disturbance lingers in\nthe tower at Lavender. Help the seer.\pReturn once the task is complete.$"
+
+SaffronCity_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_SABRINA, SaffronCity_Gym_FusionFinal_Done
+	msgbox SaffronCity_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_FusionFinal_Leave
+	trainerbattle_single TRAINER_FUSION_FINALGYM_SABRINA, SaffronCity_Gym_FusionFinal_Intro, SaffronCity_Gym_FusionFinal_Defeat, SaffronCity_Gym_FusionFinal_Won, NO_MUSIC
+	goto SaffronCity_Gym_FusionFinal_Leave
+	end
+SaffronCity_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox SaffronCity_Gym_FusionFinal_WonText
+	goto SaffronCity_Gym_FusionFinal_Leave
+	end
+SaffronCity_Gym_FusionFinal_Done::
+	msgbox SaffronCity_Gym_FusionFinal_DoneText
+SaffronCity_Gym_FusionFinal_Leave::
+	release
+	end
+SaffronCity_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+SaffronCity_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+SaffronCity_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+SaffronCity_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+SaffronCity_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

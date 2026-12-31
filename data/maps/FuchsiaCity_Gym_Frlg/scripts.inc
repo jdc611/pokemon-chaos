@@ -290,6 +290,8 @@ FuchsiaCity_Gym_EventScript_GiveTM06Ironmon::
 FuchsiaCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, FuchsiaCity_Gym_FusionFinal
 	setvar VAR_0x8004, 5
 	special FusionMasterAssignment
 	goto_if_eq VAR_RESULT, FALSE, FuchsiaCity_Gym_FusionPostgame_Assignment
@@ -336,3 +338,35 @@ FuchsiaCity_Gym_FusionPostgame_Assignment::
 	end
 FuchsiaCity_Gym_FusionPostgame_AssignmentText::
 	.string "My three scouts hide on Routes 13,\n14 and 15. Win all three shadow seals.\pReturn once the task is complete.$"
+
+FuchsiaCity_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_KOGA, FuchsiaCity_Gym_FusionFinal_Done
+	msgbox FuchsiaCity_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_FusionFinal_Leave
+	trainerbattle_double TRAINER_FUSION_FINALGYM_KOGA, FuchsiaCity_Gym_FusionFinal_Intro, FuchsiaCity_Gym_FusionFinal_Defeat, Text_ChaosKogaNeedTwo, FuchsiaCity_Gym_FusionFinal_Won, NO_MUSIC
+	goto FuchsiaCity_Gym_FusionFinal_Leave
+	end
+FuchsiaCity_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox FuchsiaCity_Gym_FusionFinal_WonText
+	goto FuchsiaCity_Gym_FusionFinal_Leave
+	end
+FuchsiaCity_Gym_FusionFinal_Done::
+	msgbox FuchsiaCity_Gym_FusionFinal_DoneText
+FuchsiaCity_Gym_FusionFinal_Leave::
+	release
+	end
+FuchsiaCity_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+FuchsiaCity_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+FuchsiaCity_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+FuchsiaCity_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+FuchsiaCity_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

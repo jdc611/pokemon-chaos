@@ -1726,6 +1726,7 @@ Text_IronmonStarterAssigned::
     .string "{STR_VAR_1}! Best of luck!$"
 
 FusionOriginOakBrief::
+	call FusionFinalOakBrief
 	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 0, FusionOriginOakStart
 	goto_if_eq VAR_FUSION_ORIGIN_PROGRESS, 271, FusionOriginOakCheck
 	return
@@ -1860,3 +1861,19 @@ FusionOneirathCaptured::
 FusionOneirathRetreatText::
 	.string "The vision dissolves.\n"
 	.string "We can try again when you're ready.$"
+
+
+FusionFinalOakBrief::
+	special FusionFinalGymStatus
+	goto_if_eq VAR_RESULT, 2, FusionFinalOakComplete
+	return
+FusionFinalOakComplete::
+	msgbox FusionFinalOakCompleteText
+	return
+FusionFinalOakCompleteText::
+	.string "OAK: All eight final trials!\p"
+	.string "You proved that bonds, not power\n"
+	.string "alone, make a true master.\p"
+	.string "Keep exploring the mysteries of\n"
+	.string "Project Origin and the tower.\p"
+	.string "There is always more to discover.$"

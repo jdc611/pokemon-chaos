@@ -266,6 +266,7 @@ PokemonLeague_ChampionsRoom_FusionFirstWin::
 	msgbox PokemonLeague_ChampionsRoom_Text_FusionFirstWin
 	return
 PokemonLeague_ChampionsRoom_FusionMasterWin::
+	special FusionMasterChampionWin
 	msgbox PokemonLeague_ChampionsRoom_Text_FusionMasterWin
 	return
 PokemonLeague_ChampionsRoom_Text_FusionFirstWin::
@@ -277,4 +278,7 @@ PokemonLeague_ChampionsRoom_Text_FusionFirstWin::
 PokemonLeague_ChampionsRoom_Text_FusionMasterWin::
 	.string "OAK: You have mastered the bond\n"
 	.string "between trainer and partner.\p"
-	.string "The future of fusion is yours.$"
+	.string "The masters have prepared one\n"
+	.string "final test for you. Visit them all,\l"
+	.string "then return to my lab.$"
+

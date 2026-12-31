@@ -298,6 +298,8 @@ ViridianCity_Gym_EventScript_GiveTM26Ironmon::
 ViridianCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, ViridianCity_Gym_FusionFinal
 	setvar VAR_0x8004, 7
 	special FusionMasterAssignment
 	goto_if_eq VAR_RESULT, FALSE, ViridianCity_Gym_FusionPostgame_Assignment
@@ -344,3 +346,35 @@ ViridianCity_Gym_FusionPostgame_Assignment::
 	end
 ViridianCity_Gym_FusionPostgame_AssignmentText::
 	.string "A rogue commander is hiding in\nSilph Co. Stop the stolen research.\pReturn once the task is complete.$"
+
+ViridianCity_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_GIOVANNI, ViridianCity_Gym_FusionFinal_Done
+	msgbox ViridianCity_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_FusionFinal_Leave
+	trainerbattle_single TRAINER_FUSION_FINALGYM_GIOVANNI, ViridianCity_Gym_FusionFinal_Intro, ViridianCity_Gym_FusionFinal_Defeat, ViridianCity_Gym_FusionFinal_Won, NO_MUSIC
+	goto ViridianCity_Gym_FusionFinal_Leave
+	end
+ViridianCity_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox ViridianCity_Gym_FusionFinal_WonText
+	goto ViridianCity_Gym_FusionFinal_Leave
+	end
+ViridianCity_Gym_FusionFinal_Done::
+	msgbox ViridianCity_Gym_FusionFinal_DoneText
+ViridianCity_Gym_FusionFinal_Leave::
+	release
+	end
+ViridianCity_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+ViridianCity_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+ViridianCity_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+ViridianCity_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+ViridianCity_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

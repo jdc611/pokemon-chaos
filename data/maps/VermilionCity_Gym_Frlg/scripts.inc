@@ -458,6 +458,8 @@ VermilionCity_Gym_EventScript_GiveTM34Ironmon::
 VermilionCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, VermilionCity_Gym_FusionFinal
 	setvar VAR_0x8004, 2
 	special FusionMasterAssignment
 	goto_if_eq VAR_RESULT, FALSE, VermilionCity_Gym_FusionPostgame_Assignment
@@ -504,3 +506,35 @@ VermilionCity_Gym_FusionPostgame_Assignment::
 	end
 VermilionCity_Gym_FusionPostgame_AssignmentText::
 	.string "A damaged core is at the Power Plant.\nHelp its engineer and bring it back.\pReturn once the task is complete.$"
+
+VermilionCity_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_LT_SURGE, VermilionCity_Gym_FusionFinal_Done
+	msgbox VermilionCity_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_FusionFinal_Leave
+	trainerbattle_single TRAINER_FUSION_FINALGYM_LT_SURGE, VermilionCity_Gym_FusionFinal_Intro, VermilionCity_Gym_FusionFinal_Defeat, VermilionCity_Gym_FusionFinal_Won, NO_MUSIC
+	goto VermilionCity_Gym_FusionFinal_Leave
+	end
+VermilionCity_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox VermilionCity_Gym_FusionFinal_WonText
+	goto VermilionCity_Gym_FusionFinal_Leave
+	end
+VermilionCity_Gym_FusionFinal_Done::
+	msgbox VermilionCity_Gym_FusionFinal_DoneText
+VermilionCity_Gym_FusionFinal_Leave::
+	release
+	end
+VermilionCity_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+VermilionCity_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+VermilionCity_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+VermilionCity_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+VermilionCity_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

@@ -438,3 +438,34 @@ void FusionMasterTaskClaim(void)
     FusionRelicAward(1);
     gSpecialVar_Result = TRUE;
 }
+
+// Final championship uses the previously unused top bit of the relic reward ledger.
+// Keep the low fifteen milestone/cache bits and the eight second-gym bits intact.
+#define FUSION_MASTER_CHAMPION_BIT (1u << 15)
+void FusionMasterChampionWin(void)
+{
+    u16 progress = VarGet(VAR_FUSION_RELIC_REWARDS);
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || VarGet(VAR_FUSION_POSTGAME_GYMS) != 255)
+        return;
+    VarSet(VAR_FUSION_RELIC_REWARDS, progress | FUSION_MASTER_CHAMPION_BIT);
+}
+
+void FusionFinalGymStatus(void)
+{
+    gSpecialVar_Result = FALSE;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR)
+     || !(VarGet(VAR_FUSION_RELIC_REWARDS) & FUSION_MASTER_CHAMPION_BIT))
+        return;
+    gSpecialVar_Result = TRUE;
+    for (u16 trainer = TRAINER_FUSION_FINALGYM_BROCK; trainer <= TRAINER_FUSION_FINALGYM_GIOVANNI; trainer++)
+        if (!FlagGet(TRAINER_FLAGS_START + trainer))
+            return;
+    gSpecialVar_Result = 2;
+}
+
+void FusionFinalGymWin(void)
+{
+    FusionFinalGymStatus();
+    if (gSpecialVar_Result != FALSE)
+        FusionRelicAward(3);
+}

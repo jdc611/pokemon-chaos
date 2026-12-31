@@ -236,6 +236,8 @@ PewterCity_Gym_EventScript_GiveTM39Ironmon::
 PewterCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, PewterCity_Gym_FusionFinal
 	setvar VAR_0x8004, 0
 	special FusionMasterAssignment
 	goto_if_eq VAR_RESULT, FALSE, PewterCity_Gym_FusionPostgame_Assignment
@@ -282,3 +284,35 @@ PewterCity_Gym_FusionPostgame_Assignment::
 	end
 PewterCity_Gym_FusionPostgame_AssignmentText::
 	.string "A fossil specialist is in Mt. Moon.\nFind him and finish his field trial.\pReturn once the task is complete.$"
+
+PewterCity_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_BROCK, PewterCity_Gym_FusionFinal_Done
+	msgbox PewterCity_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_FusionFinal_Leave
+	trainerbattle_single TRAINER_FUSION_FINALGYM_BROCK, PewterCity_Gym_FusionFinal_Intro, PewterCity_Gym_FusionFinal_Defeat, PewterCity_Gym_FusionFinal_Won, NO_MUSIC
+	goto PewterCity_Gym_FusionFinal_Leave
+	end
+PewterCity_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox PewterCity_Gym_FusionFinal_WonText
+	goto PewterCity_Gym_FusionFinal_Leave
+	end
+PewterCity_Gym_FusionFinal_Done::
+	msgbox PewterCity_Gym_FusionFinal_DoneText
+PewterCity_Gym_FusionFinal_Leave::
+	release
+	end
+PewterCity_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+PewterCity_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+PewterCity_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+PewterCity_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+PewterCity_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

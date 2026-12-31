@@ -196,6 +196,8 @@ CeruleanCity_Gym_EventScript_GiveTM03Ironmon::
 CeruleanCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, CeruleanCity_Gym_FusionFinal
 	setvar VAR_0x8004, 1
 	special FusionMasterAssignment
 	goto_if_eq VAR_RESULT, FALSE, CeruleanCity_Gym_FusionPostgame_Assignment
@@ -242,3 +244,35 @@ CeruleanCity_Gym_FusionPostgame_Assignment::
 	end
 CeruleanCity_Gym_FusionPostgame_AssignmentText::
 	.string "The sea cottage water is changing.\nFind the researcher on Route 25.\pReturn once the task is complete.$"
+
+CeruleanCity_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_MISTY, CeruleanCity_Gym_FusionFinal_Done
+	msgbox CeruleanCity_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeruleanCity_Gym_FusionFinal_Leave
+	trainerbattle_single TRAINER_FUSION_FINALGYM_MISTY, CeruleanCity_Gym_FusionFinal_Intro, CeruleanCity_Gym_FusionFinal_Defeat, CeruleanCity_Gym_FusionFinal_Won, NO_MUSIC
+	goto CeruleanCity_Gym_FusionFinal_Leave
+	end
+CeruleanCity_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox CeruleanCity_Gym_FusionFinal_WonText
+	goto CeruleanCity_Gym_FusionFinal_Leave
+	end
+CeruleanCity_Gym_FusionFinal_Done::
+	msgbox CeruleanCity_Gym_FusionFinal_DoneText
+CeruleanCity_Gym_FusionFinal_Leave::
+	release
+	end
+CeruleanCity_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+CeruleanCity_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+CeruleanCity_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+CeruleanCity_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+CeruleanCity_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

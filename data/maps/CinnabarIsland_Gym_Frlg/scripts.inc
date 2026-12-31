@@ -922,6 +922,8 @@ CinnabarIsland_Gym_EventScript_GiveTM38Ironmon::
 CinnabarIsland_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionFinalGymStatus
+	goto_if_ne VAR_RESULT, FALSE, CinnabarIsland_Gym_FusionFinal
 	special FusionBlaineAssignment
 	goto_if_eq VAR_RESULT, FALSE, CinnabarIsland_Gym_FusionPostgame_Assignment
 	call_if_eq VAR_RESULT, 2, CinnabarIsland_Gym_FusionPostgame_AssignmentDone
@@ -980,3 +982,35 @@ CinnabarIsland_Gym_FusionPostgame_AssignmentDoneText::
     .string "real mastery of heat.\p"
     .string "You've earned the right to\n"
     .string "challenge me again.$"
+
+CinnabarIsland_Gym_FusionFinal::
+	goto_if_defeated TRAINER_FUSION_FINALGYM_BLAINE, CinnabarIsland_Gym_FusionFinal_Done
+	msgbox CinnabarIsland_Gym_FusionFinal_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_FusionFinal_Leave
+	trainerbattle_single TRAINER_FUSION_FINALGYM_BLAINE, CinnabarIsland_Gym_FusionFinal_Intro, CinnabarIsland_Gym_FusionFinal_Defeat, CinnabarIsland_Gym_FusionFinal_Won, NO_MUSIC
+	goto CinnabarIsland_Gym_FusionFinal_Leave
+	end
+CinnabarIsland_Gym_FusionFinal_Won::
+	special FusionFinalGymWin
+	msgbox CinnabarIsland_Gym_FusionFinal_WonText
+	goto CinnabarIsland_Gym_FusionFinal_Leave
+	end
+CinnabarIsland_Gym_FusionFinal_Done::
+	msgbox CinnabarIsland_Gym_FusionFinal_DoneText
+CinnabarIsland_Gym_FusionFinal_Leave::
+	release
+	end
+CinnabarIsland_Gym_FusionFinal_Offer::
+	.string "You bested the League masters.\p"
+	.string "My final team is ready.\n"
+	.string "Will you take on my ultimate trial?$"
+CinnabarIsland_Gym_FusionFinal_Intro::
+	.string "This is everything I have learned!$"
+CinnabarIsland_Gym_FusionFinal_Defeat::
+	.string "You have truly surpassed me.$"
+CinnabarIsland_Gym_FusionFinal_WonText::
+	.string "Three Fusion Relics are yours.\p"
+	.string "Visit Oak once all masters fall.$"
+CinnabarIsland_Gym_FusionFinal_DoneText::
+	.string "You have finished my final trial.\p"
+	.string "The future of fusion is yours.$"

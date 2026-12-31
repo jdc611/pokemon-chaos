@@ -739,7 +739,11 @@ gSpecials::
 	def_special FusionMasterAssignment
 	def_special FusionMasterTaskStatus
 	def_special FusionMasterTaskClaim
+	def_special FusionMasterChampionWin
+	def_special FusionFinalGymStatus
+	def_special FusionFinalGymWin
 	def_special FusionDexSummary
 	def_special FusionDexMenu, waitstate=1
 	def_special FusionDexDetail
 	def_special FusionDexHint
+

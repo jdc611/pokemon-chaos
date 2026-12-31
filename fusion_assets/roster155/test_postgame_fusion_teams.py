@@ -27,14 +27,14 @@ new_species = {
     "CRYSTALSEAL": "TRAINER_ELITE_FOUR_LORELEI_2",
 }
 for species, party in new_species.items():
-    assert {name for name, team in teams.items() if not name.startswith("TRAINER_FUSION_MASTER_") and re.search(rf"^SPECIES_{species} @", team, re.M)} == {party}
+    assert {name for name, team in teams.items() if not name.startswith(("TRAINER_FUSION_MASTER_", "TRAINER_FUSION_FINALGYM_")) and re.search(rf"^SPECIES_{species} @", team, re.M)} == {party}
 for species, expected in {
     "ONEIROCEAN": {"TRAINER_FUSION_POSTGYM_MISTY"},
     "DREAMFLEECE": {"TRAINER_FUSION_POSTGYM_SABRINA"},
     "GRAVITROVAR": {"TRAINER_ELITE_FOUR_LANCE_2"},
     "ETERNYX": {"TRAINER_CHAMPION_REMATCH_" + s for s in ("SQUIRTLE", "BULBASAUR", "CHARMANDER")},
 }.items():
-    assert {name for name, team in teams.items() if not name.startswith("TRAINER_FUSION_MASTER_") and re.search(rf"^SPECIES_{species} @", team, re.M)} == expected
+    assert {name for name, team in teams.items() if not name.startswith(("TRAINER_FUSION_MASTER_", "TRAINER_FUSION_FINALGYM_")) and re.search(rf"^SPECIES_{species} @", team, re.M)} == expected
 for name, team in teams.items():
     if name.startswith("TRAINER_FUSION_MASTER_"):
         assert set(re.findall(r'^SPECIES_(\w+)',team,re.M)) & custom,name

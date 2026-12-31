@@ -1,0 +1,66 @@
+{
+  "BROCK": [
+    "TIDECLASP",
+    "RAMMIR",
+    "DREADUNE",
+    "REEFGLIDER",
+    "CRAGSTRIKE",
+    "DREADDON"
+  ],
+  "MISTY": [
+    "RIVETIDE",
+    "DUALTHANE",
+    "VENOMAW",
+    "ABYSSWING",
+    "NIMBUSURGE",
+    "ONEIROCEAN"
+  ],
+  "LT_SURGE": [
+    "VOLTSTREAM",
+    "VOLTFLARE",
+    "VOLTOTTER",
+    "VOLTAGRON",
+    "VOLTFIST",
+    "RESONARCH"
+  ],
+  "ERIKA": [
+    "BOUGHMUNK",
+    "VERDAFROST",
+    "WISPOLLEN",
+    "THORNSTING",
+    "BRAMBLEBUCK",
+    "VYRNOX"
+  ],
+  "SABRINA": [
+    "CHROMANCE",
+    "PRISMIND",
+    "VEXYRON",
+    "SPOREGEIST",
+    "DREAMFLEECE",
+    "ETERNYX"
+  ],
+  "KOGA": [
+    "VENOMELLA",
+    "DUNERIB",
+    "VITRISCORP",
+    "THORNSTING",
+    "VENOMAW",
+    "GUSTAVORE"
+  ],
+  "BLAINE": [
+    "CINDERWING",
+    "GLACIEMBER",
+    "VOLTFLARE",
+    "MAGMAVEX",
+    "NIMBUSURGE",
+    "IGNISAPER"
+  ],
+  "GIOVANNI": [
+    "TERRAMOLE",
+    "GLACIROX",
+    "DUNESPIKE",
+    "SEISMARCH",
+    "TREMORSNOUT",
+    "OLFACTYR"
+  ]
+}
