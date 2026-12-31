@@ -155,7 +155,13 @@
     F(SOMNIMBUS) \
     F(MAGMAVEX) \
     F(SEISMARCH) \
-    F(ECLIPSAVANT)
+    F(ECLIPSAVANT) \
+    F(PYROHORN) \
+    F(DREADWING) \
+    F(LUMIBLOOM) \
+    F(DREADUNE) \
+    F(POLTERVOLT) \
+    F(CRYOVANT)
 
 // National Pokédex order
 // These constants are NOT disabled by P_GEN_X_POKEMON to keep pokedex_orders.h clean.

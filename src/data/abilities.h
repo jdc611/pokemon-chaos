@@ -2609,4 +2609,10 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Fairy and Dark moves gain power."),
         .aiRating = 8,
     },
+    [ABILITY_FROSTSTEP] =
+    {
+        .name = _("Froststep"),
+        .description = COMPOUND_STRING("Fast physical Ice moves gain power."),
+        .aiRating = 7,
+    },
 };

@@ -13,7 +13,7 @@ static struct FusionIndividual parent(uint32_t id,uint16_t species,uint8_t level
 { return (struct FusionIndividual){id,species,15,level,true,false}; }
 int main(void) {
  size_t n, i, j; struct FusionResult result;
- const struct FusionRecipe *recipes=FusionRecipeTable(&n); assert(n==20);
+ const struct FusionRecipe *recipes=FusionRecipeTable(&n); assert(n==26);
  for(i=0;i<n;i++) {
    uint16_t known[3]={0};
    assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==0);
@@ -68,5 +68,5 @@ int main(void) {
  assert(FusionWeatherPercent(true,true)==120&&FusionWeatherPercent(true,false)==100&&FusionWeatherPercent(false,true)==100);
  uint8_t pulse[]={1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19};
  for(index=0;index<sizeof(pulse);index++)assert(FusionChaosPulseType(pulse,sizeof(pulse),randomIndex,&index)==pulse[index]);
- puts("PASS: 20 registered recipes, eligibility, cancellation, party preservation, victory counts, and custom mechanic helpers.");
+ puts("PASS: 26 registered recipes, eligibility, cancellation, party preservation, victory counts, and custom mechanic helpers.");
 }

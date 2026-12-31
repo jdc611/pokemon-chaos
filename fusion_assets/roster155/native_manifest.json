@@ -1,5 +1,5 @@
 {
-  "count": 158,
+  "count": 164,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -160,7 +160,13 @@
     "ziptoe",
     "magmavex",
     "seismarch",
-    "eclipsavant"
+    "eclipsavant",
+    "pyrohorn",
+    "dreadwing",
+    "lumibloom",
+    "dreadune",
+    "poltervolt",
+    "cryovant"
   ],
   "native_records": [
     {
@@ -7560,6 +7566,369 @@
       "display_name": "Eclipsavant",
       "icon_palette": 2,
       "evolutions": []
+    },
+    {
+      "id": "pyrohorn",
+      "native_id": "SPECIES_PYROHORN",
+      "ability_requested": "Filter",
+      "ability_native": "ABILITY_FILTER",
+      "learnset": [
+        [
+          1,
+          "MOVE_EMBER"
+        ],
+        [
+          1,
+          "MOVE_ROCK_SMASH"
+        ],
+        [
+          12,
+          "MOVE_FLAME_CHARGE"
+        ],
+        [
+          22,
+          "MOVE_BRICK_BREAK"
+        ],
+        [
+          32,
+          "MOVE_BULK_UP"
+        ],
+        [
+          40,
+          "MOVE_FIRE_PUNCH"
+        ],
+        [
+          46,
+          "MOVE_DRAIN_PUNCH"
+        ],
+        [
+          54,
+          "MOVE_FLARE_BLITZ"
+        ],
+        [
+          60,
+          "MOVE_CLOSE_COMBAT"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_FLAMETHROWER",
+        "MOVE_FIRE_BLAST",
+        "MOVE_WILL_O_WISP",
+        "MOVE_FIRE_PUNCH",
+        "MOVE_DRAIN_PUNCH",
+        "MOVE_BRICK_BREAK",
+        "MOVE_BULK_UP",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_EARTHQUAKE",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Pyrohorn",
+      "icon_palette": 5,
+      "evolutions": []
+    },
+    {
+      "id": "dreadwing",
+      "native_id": "SPECIES_DREADWING",
+      "ability_requested": "Infiltrator",
+      "ability_native": "ABILITY_INFILTRATOR",
+      "learnset": [
+        [
+          1,
+          "MOVE_ASTONISH"
+        ],
+        [
+          1,
+          "MOVE_BITE"
+        ],
+        [
+          15,
+          "MOVE_SHADOW_SNEAK"
+        ],
+        [
+          23,
+          "MOVE_SNARL"
+        ],
+        [
+          32,
+          "MOVE_CONFUSE_RAY"
+        ],
+        [
+          40,
+          "MOVE_SHADOW_BALL"
+        ],
+        [
+          46,
+          "MOVE_DARK_PULSE"
+        ],
+        [
+          52,
+          "MOVE_NIGHT_SLASH"
+        ],
+        [
+          60,
+          "MOVE_HURRICANE"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_SHADOW_BALL",
+        "MOVE_DARK_PULSE",
+        "MOVE_SHADOW_CLAW",
+        "MOVE_WILL_O_WISP",
+        "MOVE_TAUNT",
+        "MOVE_U_TURN",
+        "MOVE_AIR_SLASH",
+        "MOVE_ROOST",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE",
+        "MOVE_NASTY_PLOT"
+      ],
+      "display_name": "Dreadwing",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "lumibloom",
+      "native_id": "SPECIES_LUMIBLOOM",
+      "ability_requested": "Fluffy",
+      "ability_native": "ABILITY_FLUFFY",
+      "learnset": [
+        [
+          1,
+          "MOVE_FAIRY_WIND"
+        ],
+        [
+          1,
+          "MOVE_THUNDER_SHOCK"
+        ],
+        [
+          12,
+          "MOVE_CHARM"
+        ],
+        [
+          20,
+          "MOVE_ELECTROWEB"
+        ],
+        [
+          30,
+          "MOVE_DRAINING_KISS"
+        ],
+        [
+          40,
+          "MOVE_THUNDERBOLT"
+        ],
+        [
+          46,
+          "MOVE_DAZZLING_GLEAM"
+        ],
+        [
+          52,
+          "MOVE_LIGHT_SCREEN"
+        ],
+        [
+          58,
+          "MOVE_MOONBLAST"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_THUNDERBOLT",
+        "MOVE_THUNDER_WAVE",
+        "MOVE_VOLT_SWITCH",
+        "MOVE_DAZZLING_GLEAM",
+        "MOVE_ENERGY_BALL",
+        "MOVE_LIGHT_SCREEN",
+        "MOVE_REFLECT",
+        "MOVE_CALM_MIND",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Lumibloom",
+      "icon_palette": 1,
+      "evolutions": []
+    },
+    {
+      "id": "dreadune",
+      "native_id": "SPECIES_DREADUNE",
+      "ability_requested": "Sturdy",
+      "ability_native": "ABILITY_STURDY",
+      "learnset": [
+        [
+          1,
+          "MOVE_ROCK_THROW"
+        ],
+        [
+          1,
+          "MOVE_TWISTER"
+        ],
+        [
+          12,
+          "MOVE_BULLDOZE"
+        ],
+        [
+          22,
+          "MOVE_ROCK_TOMB"
+        ],
+        [
+          32,
+          "MOVE_IRON_DEFENSE"
+        ],
+        [
+          40,
+          "MOVE_DRAGON_CLAW"
+        ],
+        [
+          46,
+          "MOVE_ROCK_SLIDE"
+        ],
+        [
+          52,
+          "MOVE_EARTHQUAKE"
+        ],
+        [
+          58,
+          "MOVE_STONE_EDGE"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_DRAGON_CLAW",
+        "MOVE_DRAGON_TAIL",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_STONE_EDGE",
+        "MOVE_EARTHQUAKE",
+        "MOVE_SANDSTORM",
+        "MOVE_BULLDOZE",
+        "MOVE_IRON_DEFENSE",
+        "MOVE_BODY_PRESS",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Dreadune",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "poltervolt",
+      "native_id": "SPECIES_POLTERVOLT",
+      "ability_requested": "Levitate",
+      "ability_native": "ABILITY_LEVITATE",
+      "learnset": [
+        [
+          1,
+          "MOVE_ASTONISH"
+        ],
+        [
+          1,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          12,
+          "MOVE_THUNDER_SHOCK"
+        ],
+        [
+          22,
+          "MOVE_CONFUSE_RAY"
+        ],
+        [
+          32,
+          "MOVE_HEX"
+        ],
+        [
+          40,
+          "MOVE_FLASH_CANNON"
+        ],
+        [
+          46,
+          "MOVE_SHADOW_BALL"
+        ],
+        [
+          52,
+          "MOVE_THUNDERBOLT"
+        ],
+        [
+          58,
+          "MOVE_MAGNET_RISE"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_FLASH_CANNON",
+        "MOVE_SHADOW_BALL",
+        "MOVE_THUNDERBOLT",
+        "MOVE_THUNDER_WAVE",
+        "MOVE_VOLT_SWITCH",
+        "MOVE_WILL_O_WISP",
+        "MOVE_CALM_MIND",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Poltervolt",
+      "icon_palette": 0,
+      "evolutions": []
+    },
+    {
+      "id": "cryovant",
+      "native_id": "SPECIES_CRYOVANT",
+      "ability_requested": "Froststep",
+      "ability_native": "ABILITY_FROSTSTEP",
+      "learnset": [
+        [
+          1,
+          "MOVE_POWDER_SNOW"
+        ],
+        [
+          1,
+          "MOVE_PECK"
+        ],
+        [
+          12,
+          "MOVE_ICE_SHARD"
+        ],
+        [
+          22,
+          "MOVE_AERIAL_ACE"
+        ],
+        [
+          32,
+          "MOVE_ICICLE_SPEAR"
+        ],
+        [
+          40,
+          "MOVE_ICICLE_CRASH"
+        ],
+        [
+          46,
+          "MOVE_DUAL_WINGBEAT"
+        ],
+        [
+          52,
+          "MOVE_ICE_SPINNER"
+        ],
+        [
+          60,
+          "MOVE_BRAVE_BIRD"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_ICE_BEAM",
+        "MOVE_ICE_SPINNER",
+        "MOVE_TRIPLE_AXEL",
+        "MOVE_AERIAL_ACE",
+        "MOVE_DUAL_WINGBEAT",
+        "MOVE_BRAVE_BIRD",
+        "MOVE_ROOST",
+        "MOVE_AGILITY",
+        "MOVE_SNOWSCAPE",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Cryovant",
+      "icon_palette": 3,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -8826,6 +9195,54 @@
     {
       "path": "fusion_assets/roster155/eclipsavant/back.png",
       "sha256": "23fdfc1884c6e3f37847dc22a96be8a736e787ddab1311df261dbba76a25a859"
+    },
+    {
+      "path": "fusion_assets/roster155/pyrohorn/front.png",
+      "sha256": "4e804ac4461d65b093c43922b184484fabb5d31a77b9d2459c1ca7b91ebeb3f7"
+    },
+    {
+      "path": "fusion_assets/roster155/pyrohorn/back.png",
+      "sha256": "7157e1ff735a7917dedfd24f26ae1315d76340cd4f2bcba89f71cfab0b79b38c"
+    },
+    {
+      "path": "fusion_assets/roster155/dreadwing/front.png",
+      "sha256": "8a250b48ea79d5f58e0511d2658a5332dbc116d2a53d788ae1e3208bef090ad3"
+    },
+    {
+      "path": "fusion_assets/roster155/dreadwing/back.png",
+      "sha256": "9b024c8278b0e7f4a946b94d800fd5745838401cb66b92295b4863fcb0b6be7a"
+    },
+    {
+      "path": "fusion_assets/roster155/lumibloom/front.png",
+      "sha256": "4b315f4cdd327f5f62a6fd58f77cc3ebda4f842c28b6e0d77b80d6dc29620225"
+    },
+    {
+      "path": "fusion_assets/roster155/lumibloom/back.png",
+      "sha256": "a0002e05713394d3a8a8429c6a90ce23dce6937d407843f8f5355b4587f9412d"
+    },
+    {
+      "path": "fusion_assets/roster155/dreadune/front.png",
+      "sha256": "c843ecca3578509701769fa7a2ea420569fc0c94f708d775d1ff11dc135ed0a6"
+    },
+    {
+      "path": "fusion_assets/roster155/dreadune/back.png",
+      "sha256": "d5f00c3746e1c55e87bf6a3ea2d7e798731fcb8fbdcb3177da998db6a09f7f9c"
+    },
+    {
+      "path": "fusion_assets/roster155/poltervolt/front.png",
+      "sha256": "13a37eedd9f47b23b8a56e3be11f4f9fc774974330ddfcb4ce6f709090cc13a6"
+    },
+    {
+      "path": "fusion_assets/roster155/poltervolt/back.png",
+      "sha256": "a9056faa59bb2d6bcf37af3253be19da8877dafc2db332607b38e5267a25cecb"
+    },
+    {
+      "path": "fusion_assets/roster155/cryovant/front.png",
+      "sha256": "2245a8c39d653ea48736120fad521fd2115bf8a1f7d3e1c8500fc7a6f9a5ff80"
+    },
+    {
+      "path": "fusion_assets/roster155/cryovant/back.png",
+      "sha256": "76d84a5014349c32b7c93e8e6f79bcbeb208eec2539f33830e151e16058a9a55"
     }
   ],
   "stone_mapping": {

@@ -6727,6 +6727,11 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         if (moveType == TYPE_NORMAL && gBattleStruct->battlerState[battlerAtk].ateBoost && GetConfig(B_ATE_MULTIPLIER) >= GEN_7)
             modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
         break;
+    case ABILITY_FROSTSTEP:
+        if (moveType == TYPE_ICE && GetBattleMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL
+         && (ctx->aiCalc ? !Ai_AttackerMovesAfterTarget(battlerAtk, battlerDef) : !HasBattlerActedThisTurn(battlerDef)))
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.3));
+        break;
     case ABILITY_ECLIPSE:
         if (moveType == TYPE_FAIRY || moveType == TYPE_DARK)
             modifier = uq4_12_multiply(modifier, UQ_4_12(1.25));

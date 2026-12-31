@@ -349,6 +349,7 @@ enum __attribute__((packed)) Ability
     ABILITY_MOLTEN_ARMOR,
     ABILITY_SEISMIC_RESONANCE,
     ABILITY_ECLIPSE,
+    ABILITY_FROSTSTEP,
     ABILITIES_COUNT,
 };
 

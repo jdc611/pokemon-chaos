@@ -19,5 +19,47 @@
       "AUREVANT",
       "OBLIVYRE"
     ]
+  },
+  {
+    "output": "PYROHORN",
+    "parents": [
+      "MAGMARAUD",
+      "RAMMIR"
+    ]
+  },
+  {
+    "output": "DREADWING",
+    "parents": [
+      "SPECTRANTIS",
+      "ECHOVANE"
+    ]
+  },
+  {
+    "output": "LUMIBLOOM",
+    "parents": [
+      "WISPOLLEN",
+      "LUMIFLY"
+    ]
+  },
+  {
+    "output": "DREADUNE",
+    "parents": [
+      "NIGHFANG",
+      "DUNESLITH"
+    ]
+  },
+  {
+    "output": "POLTERVOLT",
+    "parents": [
+      "RIVETIDE",
+      "FULGHEIST"
+    ]
+  },
+  {
+    "output": "CRYOVANT",
+    "parents": [
+      "GLACIROX",
+      "AEROKICK"
+    ]
   }
 ]

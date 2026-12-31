@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 153,
+  "unique_species": 159,
   "alternate_forms": 5,
   "capacity": 256,
   "entries": [
@@ -1227,6 +1227,54 @@
       "height_dm": 22,
       "weight_hg": 720,
       "description": "Light and shadow converge around its body. It protects the weak with overwhelming power."
+    },
+    {
+      "regional_number": 154,
+      "species": "PYROHORN",
+      "category": "Blazing Ram",
+      "height_dm": 20,
+      "weight_hg": 1030,
+      "description": "It lowers its blazing horns before charging. Its hard armor softens the force of impacts."
+    },
+    {
+      "regional_number": 155,
+      "species": "DREADWING",
+      "category": "Night Wing",
+      "height_dm": 17,
+      "weight_hg": 320,
+      "description": "Its wings make scarcely a sound. It slips through barriers to strike from the darkness."
+    },
+    {
+      "regional_number": 156,
+      "species": "LUMIBLOOM",
+      "category": "Glow Bloom",
+      "height_dm": 9,
+      "weight_hg": 125,
+      "description": "Its soft glowing pollen carries a gentle electrical charge. Its light guides lost travelers."
+    },
+    {
+      "regional_number": 157,
+      "species": "DREADUNE",
+      "category": "Dune Titan",
+      "height_dm": 22,
+      "weight_hg": 2450,
+      "description": "Its stone scales withstand sandstorms. It burrows beneath dunes to ambush its prey."
+    },
+    {
+      "regional_number": 158,
+      "species": "POLTERVOLT",
+      "category": "Haunt Alloy",
+      "height_dm": 16,
+      "weight_hg": 840,
+      "description": "Spectral currents animate the metal fragments around its body. It drifts silently in the air."
+    },
+    {
+      "regional_number": 159,
+      "species": "CRYOVANT",
+      "category": "Frost Wing",
+      "height_dm": 19,
+      "weight_hg": 690,
+      "description": "Its icy talons leave frozen trails in the air. Its fastest strikes carry the sharpest frost."
     }
   ],
   "alternate_form_entries": [
