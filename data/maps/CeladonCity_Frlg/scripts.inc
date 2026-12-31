@@ -67,7 +67,12 @@ CeladonCity_EventScript_Boy::
 	end
 
 CeladonCity_EventScript_SilphCoScientist::
-	msgbox CeladonCity_Text_SomeoneStoleSilphScope, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox CeladonCity_Text_SomeoneStoleSilphScope
+	setvar VAR_0x8004, 3
+	call FusionDexOverworldHint
+	release
 	end
 
 CeladonCity_EventScript_TrainerTips1::

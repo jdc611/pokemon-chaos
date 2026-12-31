@@ -333,7 +333,12 @@ CinnabarIsland_EventScript_Woman::
 	end
 
 CinnabarIsland_EventScript_OldMan::
-	msgbox CinnabarIsland_Text_ScientistsExperimentInMansion, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox CinnabarIsland_Text_ScientistsExperimentInMansion
+	setvar VAR_0x8004, 6
+	call FusionDexOverworldHint
+	release
 	end
 
 CinnabarIsland_EventScript_IslandSign::

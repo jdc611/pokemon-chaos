@@ -84,7 +84,12 @@ SaffronCity_EventScript_Pidgeot::
 	end
 
 SaffronCity_EventScript_Man::
-	msgbox SaffronCity_Text_SawRocketBossEscaping, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox SaffronCity_Text_SawRocketBossEscaping
+	setvar VAR_0x8004, 5
+	call FusionDexOverworldHint
+	release
 	end
 
 SaffronCity_EventScript_CitySign::

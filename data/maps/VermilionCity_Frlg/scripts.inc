@@ -226,7 +226,12 @@ VermilionCity_EventScript_OaksAide::
 	end
 
 VermilionCity_EventScript_OldMan2::
-	msgbox VermilionCity_Text_BuildingOnThisLand, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox VermilionCity_Text_BuildingOnThisLand
+	setvar VAR_0x8004, 1
+	call FusionDexOverworldHint
+	release
 	end
 
 VermilionCity_EventScript_Machop::

@@ -21,7 +21,12 @@ FuchsiaCity_EventScript_LittleBoy::
 	end
 
 FuchsiaCity_EventScript_OldMan::
-	msgbox FuchsiaCity_Text_SafariZoneZooInFront, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox FuchsiaCity_Text_SafariZoneZooInFront
+	setvar VAR_0x8004, 4
+	call FusionDexOverworldHint
+	release
 	end
 
 FuchsiaCity_EventScript_Erik::

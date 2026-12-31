@@ -46,3 +46,40 @@ FusionDexThreeParentsText::
 FusionDexRestrictedText::
 	.string "Fusion research is unavailable\n"
 	.string "in this challenge run.$"
+
+@ Called by a locked NPC talk interaction. No recipe ownership is written.
+FusionDexOverworldHint::
+	special FusionDexHint
+	goto_if_eq VAR_RESULT, 1, FusionDexHintPair
+	goto_if_eq VAR_RESULT, 2, FusionDexHintPartial
+	goto_if_eq VAR_RESULT, 3, FusionDexHintTriple
+	goto_if_eq VAR_RESULT, 4, FusionDexHintTriplePartial
+	return
+FusionDexHintPair::
+	msgbox FusionDexHintPairText
+	return
+FusionDexHintPartial::
+	msgbox FusionDexHintPartialText
+	return
+FusionDexHintTriple::
+	msgbox FusionDexHintTripleText
+	return
+FusionDexHintTriplePartial::
+	msgbox FusionDexHintTriplePartialText
+	return
+FusionDexHintPairText::
+	.string "A rumor from the fusion registry:\n"
+	.string "Entry {STR_VAR_1} may link a {STR_VAR_2}\l"
+	.string "type with a {STR_VAR_3} type.$"
+FusionDexHintPartialText::
+	.string "I heard about entry {STR_VAR_1}...\p"
+	.string "Your {STR_VAR_2} might resonate\n"
+	.string "with a {STR_VAR_3}-type partner.$"
+FusionDexHintTripleText::
+	.string "Entry {STR_VAR_1} is strange.\p"
+	.string "Three partners are needed. Two\n"
+	.string "are {STR_VAR_2} and {STR_VAR_3} types.$"
+FusionDexHintTriplePartialText::
+	.string "Entry {STR_VAR_1} involves three mons.\p"
+	.string "Your {STR_VAR_2} may bond with a\n"
+	.string "{STR_VAR_3}-type. Keep investigating!$"

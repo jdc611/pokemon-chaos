@@ -114,3 +114,112 @@ void FusionDexDetail(void)
     StringCopy(gStringVar3, recipe->count == 3 && (mask & 4) ? GetSpeciesName(recipe->parents[2]) : sUnknown);
     gSpecialVar_Result = recipe->count;
 }
+
+/* Overworld rumors reveal a type, never a missing parent's name. They use
+ * the live recipe table, so future custom-to-custom recipes work too. */
+static const u8 sHintTypeNames[TYPE_FAIRY + 1][10] =
+{
+    [TYPE_NORMAL] = _("NORMAL"),
+    [TYPE_FIRE] = _("FIRE"),
+    [TYPE_WATER] = _("WATER"),
+    [TYPE_ELECTRIC] = _("ELECTRIC"),
+    [TYPE_GRASS] = _("GRASS"),
+    [TYPE_ICE] = _("ICE"),
+    [TYPE_FIGHTING] = _("FIGHTING"),
+    [TYPE_POISON] = _("POISON"),
+    [TYPE_GROUND] = _("GROUND"),
+    [TYPE_FLYING] = _("FLYING"),
+    [TYPE_PSYCHIC] = _("PSYCHIC"),
+    [TYPE_BUG] = _("BUG"),
+    [TYPE_ROCK] = _("ROCK"),
+    [TYPE_GHOST] = _("GHOST"),
+    [TYPE_DRAGON] = _("DRAGON"),
+    [TYPE_DARK] = _("DARK"),
+    [TYPE_STEEL] = _("STEEL"),
+    [TYPE_FAIRY] = _("FAIRY"),
+};
+
+static const u8 *HintTypeName(enum Type type)
+{
+    if (type == TYPE_NONE || type == TYPE_MYSTERY || type > TYPE_FAIRY)
+        return sUnknown;
+    return sHintTypeNames[type];
+}
+
+static const u8 sHintThemes[][3] =
+{
+    {TYPE_ROCK, TYPE_GROUND, TYPE_STEEL},     // Pewter museum
+    {TYPE_WATER, TYPE_ELECTRIC, TYPE_FLYING}, // Vermilion
+    {TYPE_GHOST, TYPE_DARK, TYPE_PSYCHIC},    // Lavender
+    {TYPE_GRASS, TYPE_FAIRY, TYPE_POISON},    // Celadon
+    {TYPE_BUG, TYPE_FIGHTING, TYPE_NORMAL},   // Fuchsia
+    {TYPE_PSYCHIC, TYPE_STEEL, TYPE_DARK},    // Saffron
+    {TYPE_FIRE, TYPE_DRAGON, TYPE_ICE},       // Cinnabar
+};
+
+void FusionDexHint(void)
+{
+    size_t count;
+    const struct FusionRecipe *recipes = FusionRecipeTable(&count);
+    u32 site = gSpecialVar_0x8004;
+    gSpecialVar_Result = 0;
+    if (!FlagGet(FLAG_SYS_POKEDEX_GET) || IsIronmonRun() || site >= ARRAY_COUNT(sHintThemes) || !count)
+        return;
+    u32 best = count, bestScore = 0;
+    for (u32 n = 0; n < count; n++)
+    {
+        u32 i = (site * 3 + n) % count;
+        const struct FusionRecipe *recipe = &recipes[i];
+        u8 known = KnownCount(recipe);
+        if (OwnedSpecies(recipe->output, NULL) || known == recipe->count
+         || (recipe->count == 3 && !FlagGet(FLAG_SYS_GAME_CLEAR)))
+            continue;
+        // Prefer a regional theme and progress on partially uncovered recipes.
+        u32 score = 1 + known * 4;
+        for (u32 j = 0; j < ARRAY_COUNT(sHintThemes[0]); j++)
+            if (GetSpeciesType(recipe->output, 0) == sHintThemes[site][j]
+             || GetSpeciesType(recipe->output, 1) == sHintThemes[site][j])
+            {
+                score += 8;
+                break;
+            }
+        if (score > bestScore)
+        {
+            best = i;
+            bestScore = score;
+        }
+    }
+    if (best == count)
+        return;
+
+    const struct FusionRecipe *recipe = &recipes[best];
+    u8 mask = FusionRecipeKnownMask(recipe, OwnedSpecies, NULL);
+    u32 knownSlot = recipe->count, missingSlot = recipe->count, otherMissing = recipe->count;
+    for (u32 i = 0; i < recipe->count; i++)
+    {
+        if (mask & (1u << i))
+        {
+            if (knownSlot == recipe->count)
+                knownSlot = i;
+        }
+        else if (missingSlot == recipe->count)
+            missingSlot = i;
+        else if (otherMissing == recipe->count)
+            otherMissing = i;
+    }
+    if (missingSlot == recipe->count)
+        return;
+    ConvertIntToDecimalStringN(gStringVar1, best + 1, STR_CONV_MODE_LEADING_ZEROS, 3);
+    if (knownSlot != recipe->count)
+    {
+        StringCopy(gStringVar2, GetSpeciesName(recipe->parents[knownSlot]));
+        StringCopy(gStringVar3, HintTypeName(GetSpeciesType(recipe->parents[missingSlot], 0)));
+        gSpecialVar_Result = recipe->count == 3 ? 4 : 2;
+    }
+    else if (otherMissing != recipe->count)
+    {
+        StringCopy(gStringVar2, HintTypeName(GetSpeciesType(recipe->parents[missingSlot], 0)));
+        StringCopy(gStringVar3, HintTypeName(GetSpeciesType(recipe->parents[otherMissing], 0)));
+        gSpecialVar_Result = recipe->count == 3 ? 3 : 1;
+    }
+}

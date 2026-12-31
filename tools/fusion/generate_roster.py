@@ -145,7 +145,7 @@ if manifest_path.exists():
                 assert mon['species'] in expected, (row['map'],mon['species'])
     # Run branch-specific regression checks in the existing CI validation step.
     import runpy
-    for test in ('test_custom_dex.py', 'test_research_access.py', 'test_wild_progression.py', 'test_signature_movesets.py'):
+    for test in ('test_custom_dex.py', 'test_research_access.py', 'test_wild_progression.py', 'test_signature_movesets.py', 'test_fusion_dex.py'):
         runpy.run_path(str(ROOT/'fusion_assets/roster155'/test), run_name='__main__')
     print('Validated expanded native roster, 310 graphics, icons, move and wild encounter references.')
 else:

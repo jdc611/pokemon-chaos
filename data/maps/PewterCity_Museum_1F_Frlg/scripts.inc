@@ -132,7 +132,12 @@ PewterCity_Museum_1F_Movement_ApproachCounterRight::
 	step_end
 
 PewterCity_Museum_1F_EventScript_Scientist2::
-	msgbox PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox PewterCity_Museum_1F_Text_WeHaveTwoFossilsOnExhibit
+	setvar VAR_0x8004, 0
+	call FusionDexOverworldHint
+	release
 	end
 
 PewterCity_Museum_1F_EventScript_OldMan::

@@ -23,7 +23,12 @@ LavenderTown_EventScript_LittleGirlBelieve::
 	end
 
 LavenderTown_EventScript_WorkerM::
-	msgbox LavenderTown_Text_TownKnownAsMonGraveSite, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox LavenderTown_Text_TownKnownAsMonGraveSite
+	setvar VAR_0x8004, 2
+	call FusionDexOverworldHint
+	release
 	end
 
 LavenderTown_EventScript_Boy::
