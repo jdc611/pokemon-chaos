@@ -38,9 +38,9 @@ typedef unsigned (*FusionRandomBelow)(unsigned bound, void *ctx);
 // typeEffect returns effectiveness in quarter-units (2 = 0.5x, 0 = immune).
 typedef unsigned (*FusionTypeEffect)(uint8_t attack, uint8_t defense, void *ctx);
 uint8_t FusionAdaptiveType(uint8_t current, uint8_t attack, const uint8_t *types, size_t count,
-    bool qualifyingHit, FusionTypeEffect typeEffect, FusionRandomBelow randomBelow, void *ctx);
+    bool qualifyingHit, FusionTypeEffect typeEffect, void *ctx);
 bool FusionWinterbloom(bool qualifyingHit, uint8_t attack, uint8_t ice, int8_t *speedStage);
 bool FusionHasStab(uint8_t moveType, uint8_t type1, uint8_t type2, bool primordial, uint8_t water, bool chaosPulse);
 unsigned FusionWeatherPercent(bool primordial, bool activeWeather);
-uint8_t FusionChaosPulseType(const uint8_t types[10], FusionRandomBelow randomBelow, void *ctx);
+uint8_t FusionChaosPulseType(const uint8_t *types, size_t count, FusionRandomBelow randomBelow, void *ctx);
 #endif

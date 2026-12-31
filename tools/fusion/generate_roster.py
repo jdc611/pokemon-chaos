@@ -143,6 +143,10 @@ if manifest_path.exists():
         for slot in ('land_mons','water_mons','fishing_mons','rock_smash_mons'):
             for mon in row.get(slot,{}).get('mons',[]):
                 assert mon['species'] in expected, (row['map'],mon['species'])
+    # Run branch-specific regression checks in the existing CI validation step.
+    import runpy
+    for test in ('test_custom_dex.py', 'test_research_access.py', 'test_wild_progression.py', 'test_signature_movesets.py'):
+        runpy.run_path(str(ROOT/'fusion_assets/roster155'/test), run_name='__main__')
     print('Validated expanded native roster, 310 graphics, icons, move and wild encounter references.')
 else:
     write('src/data/pokemon/species_info/fusion_graphics_learnsets.h','\n'.join(defs)+'\n')

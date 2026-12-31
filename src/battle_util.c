@@ -1,4 +1,5 @@
 #include "global.h"
+#include "fusion/core.h"
 #include "ironmon.h"
 #include "chaos_abilities.h"
 #include "chaos_mega.h"
@@ -8348,9 +8349,15 @@ void UpdateMoveResultFlags(uq4_12_t modifier, u32 *resultFlags)
 
 // A deterministic half-damage resistance, rather than an automatic immunity.
 // Damage previews use the same predicted type without mutating battle state.
+static unsigned FusionBattleTypeEffect(uint8_t attack, uint8_t defense, void *unused)
+{
+    (void)unused;
+    return GetTypeModifier(attack, defense) == UQ_4_12(0.5) ? 2 : 4;
+}
+
 static enum Type AdaptiveGuardType(struct DamageContext *ctx)
 {
-    static const enum Type ordinaryTypes[] = {
+    static const uint8_t ordinaryTypes[] = {
         TYPE_NORMAL, TYPE_FIRE, TYPE_WATER, TYPE_ELECTRIC, TYPE_GRASS, TYPE_ICE,
         TYPE_FIGHTING, TYPE_POISON, TYPE_GROUND, TYPE_FLYING, TYPE_PSYCHIC,
         TYPE_BUG, TYPE_ROCK, TYPE_GHOST, TYPE_DRAGON, TYPE_DARK, TYPE_STEEL, TYPE_FAIRY,
@@ -8360,21 +8367,11 @@ static enum Type AdaptiveGuardType(struct DamageContext *ctx)
      || ctx->move == MOVE_STRUGGLE || GetBattlerSide(ctx->battlerAtk) == GetBattlerSide(ctx->battlerDef)
      || GetActiveGimmick(ctx->battlerDef) == GIMMICK_TERA)
         return TYPE_NONE;
-    bool32 standardMove = FALSE;
-    for (u32 i = 0; i < ARRAY_COUNT(ordinaryTypes); i++)
-        if (ctx->moveType == ordinaryTypes[i]) standardMove = TRUE;
-    if (!standardMove) return TYPE_NONE;
     enum Type current[3];
     GetBattlerTypes(ctx->battlerDef, FALSE, current);
-    if (current[0] == current[1] && current[2] == TYPE_MYSTERY
-     && GetTypeModifier(ctx->moveType, current[0]) == UQ_4_12(0.5))
-        return current[0];
-    if (GetTypeModifier(ctx->moveType, ctx->moveType) == UQ_4_12(0.5))
-        return ctx->moveType;
-    for (u32 i = 0; i < ARRAY_COUNT(ordinaryTypes); i++)
-        if (GetTypeModifier(ctx->moveType, ordinaryTypes[i]) == UQ_4_12(0.5))
-            return ordinaryTypes[i];
-    return TYPE_NONE;
+    enum Type single = current[0] == current[1] && current[2] == TYPE_MYSTERY ? current[0] : TYPE_NONE;
+    return FusionAdaptiveType(single, ctx->moveType, ordinaryTypes,
+        ARRAY_COUNT(ordinaryTypes), true, FusionBattleTypeEffect, NULL);
 }
 
 static inline uq4_12_t CalcTypeEffectivenessMultiplierInternal(struct DamageContext *ctx, uq4_12_t modifier, enum Type adaptiveType)

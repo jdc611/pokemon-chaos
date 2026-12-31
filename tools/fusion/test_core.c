@@ -35,14 +35,18 @@ int main(void) {
  p[0].egg=false;p[0].species=SPECIES_CINDLET;assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_NO_RECIPE);
  p[0].activeVictories=0;FusionRecordVictory(&p[0],true,false);FusionRecordVictory(&p[0],false,true);assert(p[0].activeVictories==0);
  FusionRecordVictory(&p[0],true,true);assert(p[0].activeVictories==1);
- uint8_t types[]={1,2,3,4};unsigned index=0;assert(FusionAdaptiveType(1,1,types,4,true,effect,randomIndex,&index)==2);
- index=1;assert(FusionAdaptiveType(1,1,types,4,true,effect,randomIndex,&index)==4);
- assert(FusionAdaptiveType(1,1,types,4,false,effect,randomIndex,&index)==1);
- int8_t stage=5;assert(FusionWinterbloom(true,16,16,&stage)&&stage==6);assert(FusionWinterbloom(true,16,16,&stage)&&stage==6);
+ uint8_t types[]={1,2,3,4};unsigned index=0;
+ assert(FusionAdaptiveType(1,1,types,4,true,effect,NULL)==2);
+ assert(FusionAdaptiveType(4,1,types,4,true,effect,NULL)==4);
+ assert(FusionAdaptiveType(1,4,types,4,true,effect,NULL)==4);
+ assert(FusionAdaptiveType(1,1,types,4,false,effect,NULL)==0);
+ assert(FusionAdaptiveType(4,9,types,4,true,effect,NULL)==0);
+  int8_t stage=5;assert(FusionWinterbloom(true,16,16,&stage)&&stage==6);assert(FusionWinterbloom(true,16,16,&stage)&&stage==6);
  assert(!FusionWinterbloom(false,16,16,&stage));assert(!FusionWinterbloom(true,1,16,&stage));
  assert(FusionHasStab(12,5,17,true,12,false));assert(!FusionHasStab(3,5,17,true,12,false));
  assert(FusionHasStab(3,5,17,false,12,true));assert(!FusionHasStab(12,5,17,false,12,false));
  assert(FusionWeatherPercent(true,true)==120&&FusionWeatherPercent(true,false)==100&&FusionWeatherPercent(false,true)==100);
- uint8_t pulse[]={11,16,14,13,12,8,18,15,5,17};for(index=0;index<10;index++)assert(FusionChaosPulseType(pulse,randomIndex,&index)==pulse[index]);
+ uint8_t pulse[]={1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19};
+ for(index=0;index<sizeof(pulse);index++)assert(FusionChaosPulseType(pulse,sizeof(pulse),randomIndex,&index)==pulse[index]);
  puts("PASS: 17 registered recipes, eligibility, cancellation, party preservation, victory counts, and custom mechanic helpers.");
 }

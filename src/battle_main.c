@@ -1,6 +1,7 @@
 #include "global.h"
 #include "chaos_observations.h"
 #include "fusion/machine.h"
+#include "fusion/core.h"
 #include "chaos_abilities.h"
 #include "chaos_mega.h"
 #include "battle.h"
@@ -5775,6 +5776,12 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, enum Move move, enum BattlerId
     return TYPE_NONE;
 }
 
+static unsigned FusionEclipseRoll(unsigned bound, void *unused)
+{
+    (void)unused;
+    return RandomUniform(RNG_ECLIPSE_BURST, 0, bound - 1);
+}
+
 // Only actual execution may consume a random type roll; AI previews use Dark.
 static void SetMoveTypeInternal(enum Move move, enum BattlerId battler, enum Ability ability, enum HoldEffect holdEffect, bool32 executing)
 {
@@ -5795,12 +5802,12 @@ static void SetMoveTypeInternal(enum Move move, enum BattlerId battler, enum Abi
 
     if (move == MOVE_ECLIPSE_BURST)
     {
-        static const enum Type types[] = {
+        static const uint8_t types[] = {
             TYPE_NORMAL, TYPE_FIRE, TYPE_WATER, TYPE_ELECTRIC, TYPE_GRASS, TYPE_ICE,
             TYPE_FIGHTING, TYPE_POISON, TYPE_GROUND, TYPE_FLYING, TYPE_PSYCHIC,
             TYPE_BUG, TYPE_ROCK, TYPE_GHOST, TYPE_DRAGON, TYPE_DARK, TYPE_STEEL, TYPE_FAIRY,
         };
-        moveType = executing ? types[RandomUniform(RNG_ECLIPSE_BURST, 0, ARRAY_COUNT(types) - 1)] : TYPE_DARK;
+        moveType = executing ? FusionChaosPulseType(types, ARRAY_COUNT(types), FusionEclipseRoll, NULL) : TYPE_DARK;
     }
     if (moveType != TYPE_NONE)
         gBattleStruct->dynamicMoveType = moveType;

@@ -80,18 +80,23 @@ enum FusionError FusionCommitModel(struct FusionIndividual party[FUSION_PARTY_CA
     if (out) *out = result;
     return FUSION_OK;
 }
+/* Keep an existing resistance; otherwise favor the incoming type, then
+ * the first valid resistance. Zero denotes no eligible adaptation. */
 uint8_t FusionAdaptiveType(uint8_t current, uint8_t attack, const uint8_t *types, size_t count,
-    bool qualifyingHit, FusionTypeEffect effect, FusionRandomBelow randomBelow, void *ctx)
+    bool qualifyingHit, FusionTypeEffect effect, void *ctx)
 {
     size_t i;
-    unsigned n = 0, choice;
-    if (!qualifyingHit || !types || !effect || !randomBelow) return current;
-    for (i = 0; i < count; i++) if (effect(attack,types[i],ctx) == 2) n++;
-    if (!n) return current;
-    choice = randomBelow(n,ctx);
-    if (choice >= n) return current;
-    for (i = 0; i < count; i++) if (effect(attack,types[i],ctx) == 2 && choice-- == 0) return types[i];
-    return current;
+    bool validAttack = false, validCurrent = false;
+    if (!qualifyingHit || !types || !effect) return 0;
+    for (i = 0; i < count; i++) {
+        if (types[i] == attack) validAttack = true;
+        if (types[i] == current) validCurrent = true;
+    }
+    if (!validAttack) return 0;
+    if (validCurrent && effect(attack,current,ctx) == 2) return current;
+    if (effect(attack,attack,ctx) == 2) return attack;
+    for (i = 0; i < count; i++) if (effect(attack,types[i],ctx) == 2) return types[i];
+    return 0;
 }
 bool FusionWinterbloom(bool qualifyingHit, uint8_t attack, uint8_t ice, int8_t *speedStage)
 {
@@ -107,8 +112,9 @@ unsigned FusionWeatherPercent(bool primordial, bool activeWeather)
 {
     return primordial && activeWeather ? 120 : 100;
 }
-uint8_t FusionChaosPulseType(const uint8_t types[10], FusionRandomBelow randomBelow, void *ctx)
+uint8_t FusionChaosPulseType(const uint8_t *types, size_t count, FusionRandomBelow randomBelow, void *ctx)
 {
-    unsigned i = randomBelow(10,ctx);
-    return types[i < 10 ? i : 0];
+    if (!types || !count || !randomBelow) return 0;
+    unsigned i = randomBelow(count,ctx);
+    return types[i < count ? i : 0];
 }
