@@ -60,5 +60,5 @@ def test_access():
 
 if __name__ == "__main__":
     test_access()
-    from test_master_assignments import test_master_assignments
-    test_master_assignments()
+    import runpy
+    runpy.run_path(str(Path(__file__).with_name("test_master_assignments.py")), run_name="__main__")
