@@ -10,6 +10,17 @@ const struct FusionRecipe *FusionRecipeTable(size_t *count)
     if (count) *count = sizeof(sRecipes) / sizeof(sRecipes[0]);
     return sRecipes;
 }
+uint8_t FusionRecipeKnownMask(const struct FusionRecipe *recipe, FusionOwnedSpecies owned, void *ctx)
+{
+    uint8_t mask = 0;
+    if (!recipe || !owned || recipe->count < 2 || recipe->count > FUSION_MAX_PARENTS)
+        return 0;
+    for (size_t i = 0; i < recipe->count; i++)
+        if (owned(recipe->parents[i],ctx))
+            mask |= 1u << i;
+    return mask;
+}
+
 void FusionRecordVictory(struct FusionIndividual *mon, bool won, bool tookActiveAction)
 {
     if (mon && mon->identity && !mon->egg && won && tookActiveAction && mon->activeVictories < UINT16_MAX)

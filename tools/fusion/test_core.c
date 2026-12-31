@@ -5,11 +5,31 @@
 #include <string.h>
 static unsigned randomIndex(unsigned bound, void *ctx) { unsigned n=*(unsigned*)ctx; assert(n<bound); return n; }
 static unsigned effect(uint8_t a,uint8_t d,void *ctx) { (void)a;(void)ctx; return d==2||d==4?2:d==3?0:4; }
+static bool knownSpecies(uint16_t species, void *ctx) {
+ const uint16_t *known=ctx;
+ return species==known[0]||species==known[1]||species==known[2];
+}
 static struct FusionIndividual parent(uint32_t id,uint16_t species,uint8_t level)
 { return (struct FusionIndividual){id,species,15,level,true,false}; }
 int main(void) {
  size_t n, i, j; struct FusionResult result;
  const struct FusionRecipe *recipes=FusionRecipeTable(&n); assert(n==17);
+ for(i=0;i<n;i++) {
+   uint16_t known[3]={0};
+   assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==0);
+   known[0]=recipes[i].parents[0];
+   assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==1);
+   known[1]=recipes[i].parents[1];
+   assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==3);
+   if(recipes[i].count==3) {
+      known[2]=recipes[i].parents[2];
+      assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==7);
+   }
+ }
+ struct FusionRecipe duplicate={SPECIES_DREADDON,2,{SPECIES_AGGRON,SPECIES_AGGRON,0}};
+ uint16_t knownOne[]={SPECIES_AGGRON,0,0};
+ assert(FusionRecipeKnownMask(&duplicate,knownSpecies,knownOne)==3);
+ assert(FusionRecipeKnownMask(NULL,knownSpecies,knownOne)==0);
  for(i=0;i<n;i++) {
    struct FusionIndividual party[6]={{0}},original[6];
    const struct FusionRecipe *r=&recipes[i];

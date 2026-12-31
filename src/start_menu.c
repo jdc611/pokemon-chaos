@@ -1,6 +1,7 @@
 #include "global.h"
 #include "ironmon.h"
 extern const u8 EventScript_ChaosTrainToCap[];
+extern const u8 EventScript_FusionDex[];
 #include "config/save.h"
 #include "battle_main.h"
 #include "battle_pike.h"
@@ -99,6 +100,7 @@ enum
     MENU_ACTION_MGM,
     MENU_ACTION_DEXNAV_INFO,
     MENU_ACTION_BACK_GAME_OPTIONS,
+    MENU_ACTION_FUSION_DEX,
 };
 
 // Save status
@@ -163,6 +165,7 @@ static bool8 StartMenuTrainToCap(void);
 static bool8 StartMenuMGM(void);
 static bool8 StartMenuDexNavInfo(void);
 static bool8 StartMenuBackGameOptions(void);
+static bool8 StartMenuFusionDex(void);
 
 // Menu callbacks
 static bool8 SaveStartCallback(void);
@@ -317,6 +320,7 @@ static const struct MenuAction sStartMenuItems[] =
     [MENU_ACTION_MGM] = {COMPOUND_STRING("MGM"), {.u8_void = StartMenuMGM}},
     [MENU_ACTION_DEXNAV_INFO] = {COMPOUND_STRING("DEXNAV INFO"), {.u8_void = StartMenuDexNavInfo}},
     [MENU_ACTION_BACK_GAME_OPTIONS] = {COMPOUND_STRING("BACK"), {.u8_void = StartMenuBackGameOptions}},
+    [MENU_ACTION_FUSION_DEX] = {COMPOUND_STRING("FUSION DEX"), {.u8_void = StartMenuFusionDex}},
 };
 
 static const struct BgTemplate sBgTemplates_LinkBattleSave[] =
@@ -499,6 +503,8 @@ static void BuildNormalStartMenu(void)
         AddStartMenuAction(MENU_ACTION_GAME_OPTIONS);
         AddStartMenuAction(MENU_ACTION_GAME_INFO);
         AddStartMenuAction(MENU_ACTION_GAME_RULES);
+        if (IS_FRLG && FlagGet(FLAG_SYS_POKEDEX_GET) && !IsIronmonRun())
+            AddStartMenuAction(MENU_ACTION_FUSION_DEX);
         AddStartMenuAction(MENU_ACTION_EXIT);
     }
 }
@@ -2153,6 +2159,18 @@ static bool8 StartMenuPokeRider(void)
         HideStartMenu();
         gMain.savedCallback = CB2_ReturnToField;
         SetMainCallback2(CB2_OpenFlyMap);
+        return TRUE;
+    }
+    return FALSE;
+}
+
+static bool8 StartMenuFusionDex(void)
+{
+    if (!gPaletteFade.active)
+    {
+        RemoveExtraStartMenuWindows();
+        HideStartMenu();
+        ScriptContext_SetupScript(EventScript_FusionDex);
         return TRUE;
     }
     return FALSE;

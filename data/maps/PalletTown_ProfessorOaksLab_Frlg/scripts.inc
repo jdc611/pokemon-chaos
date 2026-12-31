@@ -1315,6 +1315,7 @@ PalletTown_ProfessorOaksLab_EventScript_Pokedex::
 	end
 
 PalletTown_ProfessorOaksLab_EventScript_Computer::
+	goto_if_set FLAG_SYS_POKEDEX_GET, EventScript_FusionDex
 	msgbox PalletTown_ProfessorOaksLab_Text_EmailMessage, MSGBOX_SIGN
 	end
 

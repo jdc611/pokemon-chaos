@@ -6,7 +6,7 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_MetronomeTutor::
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_EventScript_Scientist::
-	msgbox CinnabarIsland_PokemonLab_ResearchRoom_Text_EeveeCanEvolveIntroThreeMons, MSGBOX_NPC
+	goto EventScript_FusionDex
 	end
 
 CinnabarIsland_PokemonLab_ResearchRoom_EventScript_Computer::

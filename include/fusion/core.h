@@ -26,6 +26,9 @@ enum FusionError {
 };
 
 const struct FusionRecipe *FusionRecipeTable(size_t *count);
+typedef bool (*FusionOwnedSpecies)(uint16_t species, void *ctx);
+// One bit per recipe slot; duplicate-species slots reveal together.
+uint8_t FusionRecipeKnownMask(const struct FusionRecipe *recipe, FusionOwnedSpecies owned, void *ctx);
 void FusionRecordVictory(struct FusionIndividual *mon, bool won, bool tookActiveAction);
 enum FusionError FusionPreview(const struct FusionIndividual *const *parents, size_t count, bool champion, struct FusionResult *out);
 // Applies to a temporary party model. The native party adapter must commit atomically only after
