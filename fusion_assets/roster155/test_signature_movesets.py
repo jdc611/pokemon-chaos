@@ -1,0 +1,44 @@
+"""Verify custom form learnsets and signature move accessibility."""
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = (ROOT / "src/data/pokemon/species_info/fusion_graphics_learnsets.h").read_text()
+MOVES = (ROOT / "include/constants/moves.h").read_text()
+
+
+def learn(species):
+    block = re.search(rf"sFusionLearn_{species}\[\] = \{{(.*?)\}};", DATA, re.S)[1]
+    rows = [(int(level), move) for level, move in re.findall(r"LEVEL_UP_MOVE\((\d+), (MOVE_\w+)\)", block)]
+    assert rows == sorted(rows, key=lambda row: row[0])
+    assert len({move for _, move in rows}) == len(rows)
+    return rows
+
+
+def teach(species):
+    block = re.search(rf"sFusionTeach_{species}\[\] = \{{(.*?)\}};", DATA, re.S)[1]
+    return set(re.findall(r"MOVE_\w+", block)) - {"MOVE_UNAVAILABLE"}
+
+
+def test_signature_movesets():
+    weather = {"MOVE_SUNNY_DAY", "MOVE_RAIN_DANCE", "MOVE_SANDSTORM", "MOVE_SNOWSCAPE", "MOVE_WEATHER_BALL"}
+    nimblo = learn("NIMBLO")
+    assert weather <= {m for _, m in nimblo}
+    assert weather | {"MOVE_AURORA_VEIL", "MOVE_STEALTH_ROCK", "MOVE_ROCK_SLIDE", "MOVE_FLAMETHROWER", "MOVE_ICE_BEAM", "MOVE_SCALD"} <= teach("NIMBLO")
+    for form in ("RAIN", "SUN", "SAND", "SNOW"):
+        assert learn("NIMBLO_" + form) == nimblo
+        assert teach("NIMBLO_" + form) == teach("NIMBLO")
+    assert learn("TRIAVON") == learn("TRIAVON_HERO")
+    assert teach("TRIAVON") == teach("TRIAVON_HERO")
+    assert dict((m, l) for l, m in learn("TRIAVON"))["MOVE_U_TURN"] <= 30
+    assert {"MOVE_SPIRIT_BREAK", "MOVE_PLAY_ROUGH", "MOVE_SWORDS_DANCE", "MOVE_DRAIN_PUNCH"} <= {m for _, m in learn("AUREVANT")}
+    assert "MOVE_ECLIPSE_BURST" in {m for _, m in learn("OBLIVYRE")}
+    assert len(teach("PRISMORPH")) >= 12
+    for species in ("NIMBLO", "NIMBLO_RAIN", "NIMBLO_SUN", "NIMBLO_SAND", "NIMBLO_SNOW", "TRIAVON", "TRIAVON_HERO", "AUREVANT"):
+        for move in teach(species) | {m for _, m in learn(species)}:
+            assert re.search(rf"\b{move}\b", MOVES), (species, move)
+
+
+if __name__ == "__main__":
+    test_signature_movesets()
+    print("Signature move access, weather/hero form consistency and move constants passed.")
