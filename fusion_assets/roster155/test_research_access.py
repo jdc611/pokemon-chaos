@@ -30,7 +30,8 @@ def test_access():
     recipes = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), [23],", read("include/fusion/recipes.inc")))
     vendors = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), \d+, (?:TRUE|FALSE)\}", relics))
     recipe_parents = set(re.findall(r"SPECIES_([A-Z0-9_]+)", read("include/fusion/recipes.inc"))) - recipes - {"NONE"}
-    assert recipe_parents <= vendors
+    assert recipe_parents - all_species <= vendors
+    recipe_rows = [(out, set(re.findall(r'SPECIES_([A-Z0-9_]+)', ps)) - {'NONE'}) for out, ps in re.findall(r'\{SPECIES_([A-Z0-9_]+), [23], \{([^}]+)\}', read('include/fusion/recipes.inc'))]
     lab = read("data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc")
     roof = read("data/maps/CeladonCity_Condominiums_RoofRoom_Frlg/scripts.inc")
     assert "goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_Aide1GameClear" in lab
@@ -47,9 +48,10 @@ def test_access():
     stock = read("data/maps/CeladonCity_DepartmentStore_4F_Frlg/scripts.inc")
     stones = set(re.findall(r"EVO_ITEM, (ITEM_[A-Z0-9_]+), SPECIES_MIMIKO_", data))
     assert len(stones) == 18 and all(stone in stock for stone in stones)
-    reached = wild | gifts | adoption | recipes | static | roamers | fossils
+    reached = wild | gifts | adoption | static | roamers | fossils
     while True:
         expanded = reached.union(*(evolutions.get(species, set()) for species in reached))
+        expanded |= {output for output, parents in recipe_rows if parents <= (expanded | vendors)}
         if expanded == reached:
             break
         reached = expanded

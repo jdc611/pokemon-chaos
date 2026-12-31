@@ -1,0 +1,23 @@
+[
+  {
+    "output": "MAGMAVEX",
+    "parents": [
+      "VIREXAL",
+      "CHAOSSAL"
+    ]
+  },
+  {
+    "output": "SEISMARCH",
+    "parents": [
+      "TERRAMOLE",
+      "RESONARCH"
+    ]
+  },
+  {
+    "output": "ECLIPSAVANT",
+    "parents": [
+      "AUREVANT",
+      "OBLIVYRE"
+    ]
+  }
+]

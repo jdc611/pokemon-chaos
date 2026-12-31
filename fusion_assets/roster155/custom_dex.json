@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 150,
+  "unique_species": 153,
   "alternate_forms": 5,
   "capacity": 256,
   "entries": [
@@ -1203,6 +1203,30 @@
       "height_dm": 24,
       "weight_hg": 270,
       "description": "It drifts through the sky like a living cloud. Those who meet it report unusually peaceful dreams."
+    },
+    {
+      "regional_number": 151,
+      "species": "MAGMAVEX",
+      "category": "Molten Armor",
+      "height_dm": 24,
+      "weight_hg": 2200,
+      "description": "Its metal shell traps volcanic heat. Contact with its armor can ignite an attacker."
+    },
+    {
+      "regional_number": 152,
+      "species": "SEISMARCH",
+      "category": "Tremor",
+      "height_dm": 18,
+      "weight_hg": 1040,
+      "description": "It sends deep pulses through the ground. Its armored body amplifies the sound of each tremor."
+    },
+    {
+      "regional_number": 153,
+      "species": "ECLIPSAVANT",
+      "category": "Eclipse Hero",
+      "height_dm": 22,
+      "weight_hg": 720,
+      "description": "Light and shadow converge around its body. It protects the weak with overwhelming power."
     }
   ],
   "alternate_form_entries": [

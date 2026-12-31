@@ -2591,4 +2591,22 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeSwapped = TRUE,
         .cantBeTraced = TRUE,
     },
+    [ABILITY_MOLTEN_ARMOR] =
+    {
+        .name = _("Molten Armor"),
+        .description = COMPOUND_STRING("Contact may burn the attacker."),
+        .aiRating = 5,
+    },
+    [ABILITY_SEISMIC_RESONANCE] =
+    {
+        .name = _("Seismic Res."),
+        .description = COMPOUND_STRING("Sound power up; Normal to Ground."),
+        .aiRating = 8,
+    },
+    [ABILITY_ECLIPSE] =
+    {
+        .name = _("Eclipse"),
+        .description = COMPOUND_STRING("Fairy and Dark moves gain power."),
+        .aiRating = 8,
+    },
 };

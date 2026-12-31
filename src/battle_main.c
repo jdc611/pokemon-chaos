@@ -5740,6 +5740,10 @@ enum Type GetDynamicMoveType(struct Pokemon *mon, enum Move move, enum BattlerId
         break;
     }
 
+    if (ability == ABILITY_SEISMIC_RESONANCE && moveType == TYPE_NORMAL
+     && IsSoundMove(move) && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS)
+        return TYPE_GROUND;
+
     if (IsSoundMove(move) && ability == ABILITY_LIQUID_VOICE)
     {
         return TYPE_WATER;

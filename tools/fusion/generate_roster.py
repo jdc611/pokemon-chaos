@@ -114,9 +114,9 @@ if manifest_path.exists():
     icons=read('src/data/pokemon/species_info/fusion_icons.h')
     registered=re.findall(r'\[(SPECIES_[A-Z0-9_]+)\]',species)
     expected={'SPECIES_'+x for x in manifest['existing_ids']} | {'SPECIES_'+x.upper() for x in manifest['new_ids']}
-    assert len(registered)==len(set(registered))==manifest['count']==155
+    assert len(registered)==len(set(registered))==manifest['count']
     assert set(registered)==expected and expected <= species_constants
-    assert len(manifest['asset_manifest'])==310
+    assert len(manifest['asset_manifest'])==2*manifest['count']
     checked={}
     for asset in manifest['asset_manifest']:
         path=ROOT/asset['path']
@@ -143,14 +143,24 @@ if manifest_path.exists():
         for slot in ('land_mons','water_mons','fishing_mons','rock_smash_mons'):
             for mon in row.get(slot,{}).get('mons',[]):
                 assert mon['species'] in expected, (row['map'],mon['species'])
+    custom_recipes=ROOT/'fusion_assets/roster155/custom_recipes.json'
+    if custom_recipes.exists():
+        for r in json.loads(custom_recipes.read_text()):
+            output=parent(r['output'])
+            parents=[parent(p) for p in r['parents']]
+            assert output in expected and all(p in expected for p in parents)
+            assert len(parents) in (2,3) and len(set(parents))==len(parents)
+            recipes.append('    {'+output+', '+str(len(parents))+', {'+', '.join(parents+['SPECIES_NONE']*(3-len(parents)))+'}},')
+    # Recipe regression tests must inspect the freshly generated table.
+    write('include/fusion/recipes.inc','\n'.join(recipes)+'\n')
     # Run branch-specific regression checks in the existing CI validation step.
     import runpy
     for test in ('test_custom_dex.py', 'test_research_access.py', 'test_wild_progression.py', 'test_signature_movesets.py', 'test_fusion_dex.py'):
         runpy.run_path(str(ROOT/'fusion_assets/roster155'/test), run_name='__main__')
-    print('Validated expanded native roster, 310 graphics, icons, move and wild encounter references.')
+    print('Validated expanded native roster, all graphics, icons, move and wild encounter references.')
 else:
     write('src/data/pokemon/species_info/fusion_graphics_learnsets.h','\n'.join(defs)+'\n')
     write('src/data/pokemon/species_info/fusion_species.h','\n'.join(info)+'\n')
 write('include/fusion/species_ids.inc','\n'.join(ids)+'\n')
 write('include/fusion/recipes.inc','\n'.join(recipes)+'\n')
-print(f'Validated {len(all_species)} species and {len(all_species)*2} original sprites; generated {len(d["fusions"])} recipes.')
+print(f'Validated {len(all_species)} species and {len(all_species)*2} original sprites; generated {len(recipes)-1} recipes.')

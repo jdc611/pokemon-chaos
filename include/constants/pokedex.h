@@ -152,7 +152,10 @@
     F(OLFACTYR) \
     F(ONEIRATH) \
     F(SENSARITH) \
-    F(SOMNIMBUS)
+    F(SOMNIMBUS) \
+    F(MAGMAVEX) \
+    F(SEISMARCH) \
+    F(ECLIPSAVANT)
 
 // National Pokédex order
 // These constants are NOT disabled by P_GEN_X_POKEMON to keep pokedex_orders.h clean.

@@ -1,5 +1,5 @@
 {
-  "count": 155,
+  "count": 158,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -157,7 +157,10 @@
     "voltstream",
     "wickwraith",
     "wispollen",
-    "ziptoe"
+    "ziptoe",
+    "magmavex",
+    "seismarch",
+    "eclipsavant"
   ],
   "native_records": [
     {
@@ -7373,6 +7376,190 @@
       "evolutions": [
         "{EVO_LEVEL, 26, SPECIES_ARCFRILL}"
       ]
+    },
+    {
+      "id": "magmavex",
+      "native_id": "SPECIES_MAGMAVEX",
+      "ability_requested": "Molten Armor",
+      "ability_native": "ABILITY_MOLTEN_ARMOR",
+      "learnset": [
+        [
+          1,
+          "MOVE_EMBER"
+        ],
+        [
+          1,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          15,
+          "MOVE_FLAME_CHARGE"
+        ],
+        [
+          25,
+          "MOVE_IRON_DEFENSE"
+        ],
+        [
+          35,
+          "MOVE_FLAME_WHEEL"
+        ],
+        [
+          40,
+          "MOVE_IRON_HEAD"
+        ],
+        [
+          45,
+          "MOVE_FIRE_FANG"
+        ],
+        [
+          50,
+          "MOVE_HEAVY_SLAM"
+        ],
+        [
+          56,
+          "MOVE_FLARE_BLITZ"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_WILL_O_WISP",
+        "MOVE_FLAMETHROWER",
+        "MOVE_FIRE_BLAST",
+        "MOVE_IRON_HEAD",
+        "MOVE_FLASH_CANNON",
+        "MOVE_EARTHQUAKE",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_BULLDOZE",
+        "MOVE_IRON_DEFENSE",
+        "MOVE_BODY_PRESS",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Magmavex",
+      "icon_palette": 5,
+      "evolutions": []
+    },
+    {
+      "id": "seismarch",
+      "native_id": "SPECIES_SEISMARCH",
+      "ability_requested": "Seismic Resonance",
+      "ability_native": "ABILITY_SEISMIC_RESONANCE",
+      "learnset": [
+        [
+          1,
+          "MOVE_MUD_SLAP"
+        ],
+        [
+          1,
+          "MOVE_STRUGGLE_BUG"
+        ],
+        [
+          12,
+          "MOVE_ROUND"
+        ],
+        [
+          20,
+          "MOVE_BULLDOZE"
+        ],
+        [
+          28,
+          "MOVE_SCREECH"
+        ],
+        [
+          35,
+          "MOVE_HYPER_VOICE"
+        ],
+        [
+          40,
+          "MOVE_BUG_BUZZ"
+        ],
+        [
+          46,
+          "MOVE_EARTH_POWER"
+        ],
+        [
+          64,
+          "MOVE_BOOMBURST"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_ROUND",
+        "MOVE_HYPER_VOICE",
+        "MOVE_BUG_BUZZ",
+        "MOVE_EARTH_POWER",
+        "MOVE_BULLDOZE",
+        "MOVE_EARTHQUAKE",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_LEECH_LIFE",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Seismarch",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "eclipsavant",
+      "native_id": "SPECIES_ECLIPSAVANT",
+      "ability_requested": "Eclipse",
+      "ability_native": "ABILITY_ECLIPSE",
+      "learnset": [
+        [
+          1,
+          "MOVE_FAIRY_WIND"
+        ],
+        [
+          1,
+          "MOVE_ASSURANCE"
+        ],
+        [
+          15,
+          "MOVE_QUICK_ATTACK"
+        ],
+        [
+          24,
+          "MOVE_BITE"
+        ],
+        [
+          32,
+          "MOVE_DRAINING_KISS"
+        ],
+        [
+          40,
+          "MOVE_NIGHT_SLASH"
+        ],
+        [
+          45,
+          "MOVE_PLAY_ROUGH"
+        ],
+        [
+          52,
+          "MOVE_SUCKER_PUNCH"
+        ],
+        [
+          60,
+          "MOVE_DARK_PULSE"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_PLAY_ROUGH",
+        "MOVE_DAZZLING_GLEAM",
+        "MOVE_DARK_PULSE",
+        "MOVE_THROAT_CHOP",
+        "MOVE_SHADOW_CLAW",
+        "MOVE_BRICK_BREAK",
+        "MOVE_SWORDS_DANCE",
+        "MOVE_TAUNT",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE",
+        "MOVE_DRAIN_PUNCH"
+      ],
+      "display_name": "Eclipsavant",
+      "icon_palette": 2,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -8615,6 +8802,30 @@
     {
       "path": "fusion_assets/roster155/ziptoe/back.png",
       "sha256": "5db0b7341aaf6c65e5746bb68fe0b618823f74ab8989cce27cfcb0c7cc2039a3"
+    },
+    {
+      "path": "fusion_assets/roster155/magmavex/front.png",
+      "sha256": "fbf381e301f768c32963cbae6fc3ebb9d6db9d6d06d9edf596c380a57601ac11"
+    },
+    {
+      "path": "fusion_assets/roster155/magmavex/back.png",
+      "sha256": "027443c8df50a187a77296b10ed089c89a9b988912e937f33bf2b4be890adc9d"
+    },
+    {
+      "path": "fusion_assets/roster155/seismarch/front.png",
+      "sha256": "5aa601571067646684e1730c2e87072c925122bd266b93da0a937407d43edd3c"
+    },
+    {
+      "path": "fusion_assets/roster155/seismarch/back.png",
+      "sha256": "c297eeb0e5b3735e6f4bbf293137c193225fcb5e13aa590a402f0af23bcc0603"
+    },
+    {
+      "path": "fusion_assets/roster155/eclipsavant/front.png",
+      "sha256": "2a23629b9ec803824f406deb0105a4b2ba95232551f492ca76e5aea71f037f28"
+    },
+    {
+      "path": "fusion_assets/roster155/eclipsavant/back.png",
+      "sha256": "23fdfc1884c6e3f37847dc22a96be8a736e787ddab1311df261dbba76a25a859"
     }
   ],
   "stone_mapping": {
