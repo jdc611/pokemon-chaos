@@ -21,7 +21,8 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          make BUILD=firered TEST=1 TESTS=Fusion -j$(nproc) -O check 2>&1 | tee fusion-native-tests.log
+          python3 .github/scripts/materialize_chaos_title.py
+          make -s BUILD=firered TEST=1 TESTS=Fusion -j$(nproc) -O check 2>&1 | tee fusion-native-tests.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
