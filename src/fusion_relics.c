@@ -1,5 +1,7 @@
 #include "global.h"
 #include "pokemon.h"
+#include "pokedex.h"
+#include "constants/pokedex.h"
 #include "constants/pokemon.h"
 #include "event_data.h"
 #include "constants/vars.h"
@@ -18,6 +20,7 @@
 
 #define RELIC_MAX 999
 #define RELIC_CANCEL 127
+#define FUSION_MASTER_CHAMPION_BIT (1u << 15)
 
 struct LegacyParent { enum Species species; u8 price; bool8 postgame; };
 static const struct LegacyParent sLegacyParents[] = {
@@ -56,6 +59,35 @@ static const struct LegacyParent sLegacyParents[] = {
     {SPECIES_MEWTWO, 5, TRUE},
     {SPECIES_RAYQUAZA, 5, TRUE},
 };
+// Research replacements do not return a consumed individual. They are new,
+// untrained individuals, available only after the second championship and
+// only for a species already recorded as caught. Keep the original stock IDs.
+static const struct LegacyParent sResearchParents[] = {
+    {SPECIES_AEVORYN, 9, TRUE},
+    {SPECIES_AUREVANT, 5, TRUE},
+    {SPECIES_ECHORYN, 9, TRUE},
+    {SPECIES_ENTROVAR, 9, TRUE},
+    {SPECIES_GRAVARYN, 5, TRUE},
+    {SPECIES_GUSTAVORE, 9, TRUE},
+    {SPECIES_MIRRATH, 9, TRUE},
+    {SPECIES_NIGHFANG, 5, TRUE},
+    {SPECIES_NIMBLO, 5, TRUE},
+    {SPECIES_OBLIVYRE, 5, TRUE},
+    {SPECIES_OCULYRA, 9, TRUE},
+    {SPECIES_OLFACTYR, 9, TRUE},
+    {SPECIES_ONEIRATH, 9, TRUE},
+    {SPECIES_PRISMORPH, 5, TRUE},
+    {SPECIES_SENSARITH, 9, TRUE},
+    {SPECIES_SOMNIMBUS, 9, TRUE},
+    {SPECIES_TERRAFROND, 5, TRUE},
+};
+#define FUSION_STOCK_COUNT (ARRAY_COUNT(sLegacyParents) + ARRAY_COUNT(sResearchParents))
+static const struct LegacyParent *GetStock(u32 index)
+{
+    if (index < ARRAY_COUNT(sLegacyParents)) return &sLegacyParents[index];
+    if (index < FUSION_STOCK_COUNT) return &sResearchParents[index - ARRAY_COUNT(sLegacyParents)];
+    return NULL;
+}
 // Zero is the unselected state (EWRAM is zero-initialized).
 static EWRAM_DATA u16 sSelected;
 
@@ -137,7 +169,13 @@ static void MenuFailed(u8 task)
 
 static bool32 Unlocked(u32 index)
 {
-    return index < ARRAY_COUNT(sLegacyParents) && (!sLegacyParents[index].postgame || FlagGet(FLAG_SYS_GAME_CLEAR));
+    const struct LegacyParent *parent = GetStock(index);
+    if (parent == NULL || (parent->postgame && !FlagGet(FLAG_SYS_GAME_CLEAR)))
+        return FALSE;
+    if (index >= ARRAY_COUNT(sLegacyParents))
+        return (VarGet(VAR_FUSION_RELIC_REWARDS) & FUSION_MASTER_CHAMPION_BIT)
+            && GetSetPokedexFlag(SpeciesToNationalPokedexNum(parent->species), FLAG_GET_CAUGHT);
+    return TRUE;
 }
 
 void FusionRelicMenu(void)
@@ -146,11 +184,11 @@ void FusionRelicMenu(void)
     sSelected = 0;
     if (IsIronmonRun()) {CreateTask(MenuFailed, 0); return;}
     SyncRewards();
-    for (u32 i = 0; i < ARRAY_COUNT(sLegacyParents); i++)
+    for (u32 i = 0; i < FUSION_STOCK_COUNT; i++)
         if (Unlocked(i)) count++;
     struct ListMenuItem *items = AllocZeroed(count * sizeof(*items));
     if (items == NULL) {CreateTask(MenuFailed, 0); return;}
-    for (u32 i = 0; i < ARRAY_COUNT(sLegacyParents); i++)
+    for (u32 i = 0; i < FUSION_STOCK_COUNT; i++)
     {
         if (!Unlocked(i)) continue;
         u8 *name = AllocZeroed(40);
@@ -161,9 +199,9 @@ void FusionRelicMenu(void)
             CreateTask(MenuFailed, 0);
             return;
         }
-        u8 *out = StringCopy(name, GetSpeciesName(sLegacyParents[i].species));
+        u8 *out = StringCopy(name, GetSpeciesName(GetStock(i)->species));
         out = StringCopy(out, COMPOUND_STRING("  "));
-        out = ConvertIntToDecimalStringN(out, sLegacyParents[i].price, STR_CONV_MODE_LEFT_ALIGN, 1);
+        out = ConvertIntToDecimalStringN(out, GetStock(i)->price, STR_CONV_MODE_LEFT_ALIGN, 1);
         StringCopy(out, COMPOUND_STRING("R"));
         items[n].name = name;
         items[n++].id = i;
@@ -180,8 +218,8 @@ void FusionRelicPreview(void)
     if (!Unlocked(choice) || IsIronmonRun())
         return;
     sSelected = choice + 1;
-    StringCopy(gStringVar1, GetSpeciesName(sLegacyParents[choice].species));
-    ConvertIntToDecimalStringN(gStringVar2, sLegacyParents[choice].price, STR_CONV_MODE_LEFT_ALIGN, 1);
+    StringCopy(gStringVar1, GetSpeciesName(GetStock(choice)->species));
+    ConvertIntToDecimalStringN(gStringVar2, GetStock(choice)->price, STR_CONV_MODE_LEFT_ALIGN, 1);
     gSpecialVar_Result = 0;
 }
 
@@ -193,7 +231,7 @@ void FusionRelicBuy(void)
     if (!Unlocked(choice) || IsIronmonRun())
         return;
     SyncRewards();
-    const struct LegacyParent *parent = &sLegacyParents[choice];
+    const struct LegacyParent *parent = GetStock(choice);
     u16 balance = VarGet(VAR_FUSION_RELIC_BALANCE);
     if (balance < parent->price) {gSpecialVar_Result = 1; return;}
     struct Pokemon mon;
@@ -441,7 +479,6 @@ void FusionMasterTaskClaim(void)
 
 // Final championship uses the previously unused top bit of the relic reward ledger.
 // Keep the low fifteen milestone/cache bits and the eight second-gym bits intact.
-#define FUSION_MASTER_CHAMPION_BIT (1u << 15)
 void FusionMasterChampionWin(void)
 {
     u16 progress = VarGet(VAR_FUSION_RELIC_REWARDS);
@@ -469,3 +506,4 @@ void FusionFinalGymWin(void)
     if (gSpecialVar_Result != FALSE)
         FusionRelicAward(3);
 }
+

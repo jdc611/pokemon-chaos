@@ -28,7 +28,7 @@ def test_access():
     adoption = set(re.findall(r"case SPECIES_([A-Z0-9_]+):", adopt))
     assert adoption == {"CINDLET", "WISPLET", "SPROUTAIL", "MIMIKO", "TRIAVON"}
     recipes = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), [235],", read("include/fusion/recipes.inc")))
-    vendors = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), \d+, (?:TRUE|FALSE)\}", relics))
+    vendors = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), \d+, (?:TRUE|FALSE)\}", relics.split('static const struct LegacyParent sResearchParents[]')[0]))
     recipe_parents = set(re.findall(r"SPECIES_([A-Z0-9_]+)", read("include/fusion/recipes.inc"))) - recipes - {"NONE"}
     assert recipe_parents - all_species <= vendors
     recipe_rows = [(out, set(re.findall(r'SPECIES_([A-Z0-9_]+)', ps)) - {'NONE'}) for out, ps in re.findall(r'\{SPECIES_([A-Z0-9_]+), [235], \{([^}]+)\}', read('include/fusion/recipes.inc'))]
@@ -48,6 +48,21 @@ def test_access():
     stock = read("data/maps/CeladonCity_DepartmentStore_4F_Frlg/scripts.inc")
     stones = set(re.findall(r"EVO_ITEM, (ITEM_[A-Z0-9_]+), SPECIES_MIMIKO_", data))
     assert len(stones) == 18 and all(stone in stock for stone in stones)
+    # A captured-only replacement must never be counted as its own initial source.
+    # Compute ordinary renewable sources independently of one-time gifts/statics.
+    renewable = wild | adoption
+    while True:
+        expanded = renewable.union(*(evolutions.get(species, set()) for species in renewable))
+        if expanded == renewable:
+            break
+        renewable = expanded
+    research_stock = relics.split('static const struct LegacyParent sResearchParents[] = {', 1)[1].split('};', 1)[0]
+    replacement = set(re.findall(r"SPECIES_([A-Z0-9_]+)", research_stock))
+    assert replacement == (recipe_parents & all_species) - renewable
+    assert all(re.search(rf'\{{SPECIES_{species}, 9, TRUE\}}', research_stock) for species in (static | roamers) & replacement)
+    unlock = relics.split('static bool32 Unlocked', 1)[1].split('void FusionRelicMenu', 1)[0]
+    assert 'FUSION_MASTER_CHAMPION_BIT' in unlock and 'FLAG_GET_CAUGHT' in unlock
+    assert len(vendors | replacement) < 127
     reached = wild | gifts | adoption | static | roamers | fossils
     while True:
         expanded = reached.union(*(evolutions.get(species, set()) for species in reached))

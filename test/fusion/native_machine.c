@@ -2,6 +2,11 @@
 #include "battle.h"
 #include "event_data.h"
 #include "pokemon.h"
+#include "pokedex.h"
+#include "constants/pokedex.h"
+#include "constants/flags.h"
+#include "constants/vars.h"
+#include "fusion/relics.h"
 #include "constants/items.h"
 #include "fusion/core.h"
 #include "fusion/machine.h"
@@ -84,4 +89,24 @@ TEST("Fusion: individual battle credit survives boxed data round trip and clamps
     SetMonData(&after, MON_DATA_FUSION_VICTORIES, &wins);
     EXPECT_EQ(GetMonData(&after, MON_DATA_FUSION_VICTORIES), 15);
     EXPECT_EQ(GetMonData(&before, MON_DATA_FUSION_VICTORIES), 12);
+}
+
+TEST("Fusion: rare replacement requires the second championship and a caught species")
+{
+    // The first research entry follows the 34 original vendor entries.
+    const u16 aevorynStockId = 34;
+    FlagSet(FLAG_SYS_GAME_CLEAR);
+    VarSet(VAR_FUSION_RELIC_REWARDS, 0);
+    GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_AEVORYN), FLAG_SET_CAUGHT);
+    gSpecialVar_Result = aevorynStockId;
+    FusionRelicPreview();
+    EXPECT_EQ(gSpecialVar_Result, 1);
+    VarSet(VAR_FUSION_RELIC_REWARDS, 1u << 15);
+    gSpecialVar_Result = aevorynStockId;
+    FusionRelicPreview();
+    EXPECT_EQ(gSpecialVar_Result, 0);
+    // The next uncaught entry must remain hidden even after mastery.
+    gSpecialVar_Result = aevorynStockId + 1;
+    FusionRelicPreview();
+    EXPECT_EQ(gSpecialVar_Result, 1);
 }

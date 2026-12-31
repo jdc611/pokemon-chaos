@@ -154,10 +154,14 @@ FusionRelic_TextIntro::
 	.string "Earn relics through gym victories,\n"
 	.string "research and exploration.\p"
 	.string "Trade them for original partners.\n"
-	.string "The Champion may restore rare ones.$"
+	.string "Rare stock opens after the League.\p"
+	.string "After the second championship,\n"
+	.string "I can restore known rare species.\p"
+	.string "They are new partners, not the\n"
+	.string "individuals used in past fusions.$"
 FusionRelic_TextBalance::
 	.string "You have {STR_VAR_1} Fusion Relics.\n"
-	.string "Browse the original partners?$"
+	.string "Browse available partners?$"
 FusionRelic_TextConfirm::
 	.string "Restore {STR_VAR_1} for {STR_VAR_2}\n"
 	.string "Fusion Relics?$"
@@ -179,3 +183,4 @@ FusionRelic_TextCache::
 	.string "A preserved fragment of ancestral\n"
 	.string "genetic material!\p"
 	.string "You found a Fusion Relic.$"
+
