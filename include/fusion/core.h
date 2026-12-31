@@ -6,7 +6,7 @@
 
 #define FUSION_MIN_LEVEL 40
 #define FUSION_MIN_VICTORIES 15
-#define FUSION_MAX_PARENTS 3
+#define FUSION_MAX_PARENTS 5
 #define FUSION_PARTY_CAPACITY 6
 
 // identity is a save-stable, nonzero individual identifier supplied by the game adapter.
@@ -18,7 +18,7 @@ struct FusionIndividual {
     bool fullyEvolved;
     bool egg;
 };
-struct FusionRecipe { uint16_t output; uint8_t count; uint16_t parents[3]; };
+struct FusionRecipe { uint16_t output; uint8_t count; uint16_t parents[FUSION_MAX_PARENTS]; };
 struct FusionResult { uint16_t species; uint8_t level; };
 enum FusionError {
     FUSION_OK, FUSION_BAD_COUNT, FUSION_DUPLICATE, FUSION_NOT_ELIGIBLE,

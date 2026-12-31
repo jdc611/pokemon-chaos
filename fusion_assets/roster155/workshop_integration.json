@@ -106,6 +106,13 @@
       "ability_effect_provenance": "archived/recovered design or original reference ability specification",
       "balance_status": "recovered or archived design; new supporting metadata",
       "source": "archived Hero Mode stats; new form metadata"
+    },
+    {
+      "id": "OMNISENT",
+      "ability_effect": "Its attacks bypass accuracy and evasion checks, and opponents cannot critically hit it.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived stats and recovered approved parents/effect"
     }
   ],
   "pending": [
@@ -161,20 +168,6 @@
         "MIRRATH"
       ],
       "exceptions": [],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "OMNISENT",
-      "parents": [
-        "OCULYRA",
-        "ECHORYN",
-        "OLFACTYR",
-        "GUSTAVORE",
-        "SENSARITH"
-      ],
-      "exceptions": [
-        "legendary quintuple fusion"
-      ],
       "status": "prepared_not_native"
     },
     {

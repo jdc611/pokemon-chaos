@@ -2711,4 +2711,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .cantBeOverwritten = TRUE,
         .failsOnImposter = TRUE,
     },
+    [ABILITY_OMNISCIENCE] =
+    {
+        .name = _("Omniscience"),
+        .description = COMPOUND_STRING("Never misses; blocks crits."),
+        .aiRating = 10,
+        .breakable = TRUE,
+    },
 };

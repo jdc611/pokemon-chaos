@@ -717,6 +717,9 @@ gSpecials::
 	def_special IsIronmonRun
 
 	def_special FusionMachinePreview
+	def_special FusionMachineFiveAvailable
+	def_special FusionMachinePreviewFive
+	def_special FusionDexDetailFive
 	def_special FusionMachineCommit
 
 	def_special FusionRelicMenu, waitstate=1

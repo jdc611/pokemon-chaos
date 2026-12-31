@@ -68,7 +68,7 @@ for x in all_species:
         learn=[(1,m) for m in x['initialMoves']]+[(i['level'],i['move']) for i in x['levelUp']]
         tms=x['tmCandidates']
         parents=[parent(y) for y in x['parents']]
-        assert len(set(parents))==len(parents) and len(parents) in (2,3)
+        assert len(set(parents))==len(parents) and (len(parents) in (2,3) or (len(parents)==5 and output=="SPECIES_OMNISENT"))
         recipes.append('    {SPECIES_'+tag+', '+str(len(parents))+', {'+', '.join(parents+['SPECIES_NONE']*(3-len(parents)))+'}},')
     defs.append('static const struct LevelUpMove sFusionLearn_'+tag+'[] = {')
     defs.extend('    LEVEL_UP_MOVE('+str(lvl)+', '+move(m)+'),' for lvl,m in learn)
@@ -150,7 +150,7 @@ if manifest_path.exists():
             parents=[parent(p) for p in r['parents']]
             assert output in expected and all(p in expected for p in parents)
             allowed_self={'SPECIES_OMNIMIKO': ['SPECIES_MIMIKO']*2, 'SPECIES_TRIAVON_ASCENDANT': ['SPECIES_TRIAVON']*2}
-            assert len(parents) in (2,3) and (len(set(parents))==len(parents) or allowed_self.get(output)==parents)
+            assert (len(parents) in (2,3) or (len(parents)==5 and output=="SPECIES_OMNISENT")) and (len(set(parents))==len(parents) or allowed_self.get(output)==parents)
             recipes.append('    {'+output+', '+str(len(parents))+', {'+', '.join(parents+['SPECIES_NONE']*(3-len(parents)))+'}},')
     # Recipe regression tests must inspect the freshly generated table.
     write('include/fusion/recipes.inc','\n'.join(recipes)+'\n')

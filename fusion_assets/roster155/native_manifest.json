@@ -1,5 +1,5 @@
 {
-  "count": 179,
+  "count": 180,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -181,7 +181,8 @@
     "nimbusurge",
     "triavon_ascendant",
     "omnimiko",
-    "triavon_ascendant_hero"
+    "triavon_ascendant_hero",
+    "omnisent"
   ],
   "native_records": [
     {
@@ -9196,6 +9197,97 @@
       "full_display_name": "Triavon Ascendant Hero",
       "icon_palette": 5,
       "evolutions": []
+    },
+    {
+      "id": "omnisent",
+      "native_id": "SPECIES_OMNISENT",
+      "ability_requested": "Omniscience",
+      "ability_native": "ABILITY_OMNISCIENCE",
+      "learnset": [
+        [
+          1,
+          "MOVE_CONFUSION"
+        ],
+        [
+          1,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_MUD_SLAP"
+        ],
+        [
+          5,
+          "MOVE_POISON_STING"
+        ],
+        [
+          5,
+          "MOVE_ROCK_SMASH"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          5,
+          "MOVE_THUNDER_SHOCK"
+        ],
+        [
+          30,
+          "MOVE_PSYBEAM"
+        ],
+        [
+          33,
+          "MOVE_FLASH_CANNON"
+        ],
+        [
+          48,
+          "MOVE_PSYCHIC"
+        ],
+        [
+          52,
+          "MOVE_HEAVY_SLAM"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AIR_CUTTER",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BULLDOZE",
+        "MOVE_BULLET_PUNCH",
+        "MOVE_CONFUSION",
+        "MOVE_FLASH_CANNON",
+        "MOVE_HEAVY_SLAM",
+        "MOVE_IRON_HEAD",
+        "MOVE_LOW_SWEEP",
+        "MOVE_METAL_CLAW",
+        "MOVE_MIRROR_SHOT",
+        "MOVE_MUD_BOMB",
+        "MOVE_POISON_FANG",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHIC",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_PSYSHOCK",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_VENOSHOCK",
+        "MOVE_WING_ATTACK"
+      ],
+      "display_name": "Omnisent",
+      "full_display_name": "Omnisent",
+      "icon_palette": 2,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -10630,6 +10722,14 @@
     {
       "path": "fusion_assets/roster155/triavon_ascendant_hero/back.png",
       "sha256": "4219250d9a07b6199b5b33ed7ec80ead481f5baa63e8c4ad9b58ad36dce510f8"
+    },
+    {
+      "path": "fusion_assets/roster155/omnisent/front.png",
+      "sha256": "b682482cf7786ba781758e0c8a642448bb6abc6725bc95c6e658579b1e32017a"
+    },
+    {
+      "path": "fusion_assets/roster155/omnisent/back.png",
+      "sha256": "6ad6f649e3b6ad7a923bbf5fdf73a9b14747420f483932c0fa2cad296f2bc15f"
     }
   ],
   "stone_mapping": {

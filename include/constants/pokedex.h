@@ -175,7 +175,8 @@
     F(TREMORSNOUT) \
     F(NIMBUSURGE) \
     F(TRIAVON_ASCENDANT) \
-    F(OMNIMIKO)
+    F(OMNIMIKO) \
+    F(OMNISENT)
 
 // National Pokédex order
 // These constants are NOT disabled by P_GEN_X_POKEMON to keep pokedex_orders.h clean.

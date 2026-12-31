@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 173,
+  "unique_species": 174,
   "alternate_forms": 6,
   "capacity": 256,
   "entries": [
@@ -1387,6 +1387,14 @@
       "height_dm": 7,
       "weight_hg": 106,
       "description": "Its rainbow ribbons shift with the energy it channels. The little crest on its head flashes a new hue before each attack."
+    },
+    {
+      "species": "OMNISENT",
+      "regional_number": 174,
+      "category": "Five Senses",
+      "height_dm": 28,
+      "weight_hg": 1602,
+      "description": "It perceives the world through five interwoven senses. Even in total darkness it moves as though the path were visible."
     }
   ],
   "alternate_form_entries": [

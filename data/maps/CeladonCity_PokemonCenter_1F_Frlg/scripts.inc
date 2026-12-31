@@ -49,7 +49,12 @@ EventScript_FusionMachine::
 	goto_if_eq VAR_RESULT, NO, FusionMachine_Cancel
 	setvar VAR_0x8008, 2
 	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMachine_SelectFirst
-	msgbox FusionMachine_TextTriple, MSGBOX_YESNO
+    special FusionMachineFiveAvailable
+    goto_if_eq VAR_RESULT, FALSE, FusionMachine_NormalChoice
+    msgbox FusionMachine_TextFive, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, YES, FusionMachine_FivePreview
+FusionMachine_NormalChoice::
+    msgbox FusionMachine_TextTriple, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FusionMachine_SelectFirst
 	setvar VAR_0x8008, 3
 FusionMachine_SelectFirst::
@@ -72,8 +77,13 @@ FusionMachine_SelectFirst::
 	waitstate
 	goto_if_eq VAR_0x8004, 0xFF, FusionMachine_Cancel
 	copyvar VAR_0x8007, VAR_0x8004
+    goto FusionMachine_Preview
+FusionMachine_FivePreview::
+    special FusionMachinePreviewFive
+    goto FusionMachine_HandlePreview
 FusionMachine_Preview::
-	special FusionMachinePreview
+    special FusionMachinePreview
+FusionMachine_HandlePreview::
 	goto_if_eq VAR_RESULT, 0, FusionMachine_Confirm
 	goto_if_eq VAR_RESULT, 2, FusionMachine_Duplicate
 	goto_if_eq VAR_RESULT, 3, FusionMachine_Eligibility
@@ -118,7 +128,7 @@ FusionMachine_Cancel::
 FusionMachine_TextIntro::
 	.string "This terminal combines compatible\n"
 	.string "partners into a new creature.\p"
-	.string "Both parents must be fully evolved,\n"
+	.string "Parents must be fully evolved,\n"
 	.string "level 40 or higher, and have acted\l"
 	.string "in 15 battles you won.\p"
 	.string "The original parents are permanently\n"
@@ -150,7 +160,7 @@ FusionMachine_TextNoRecipe::
 	.string "These partners do not have a\n"
 	.string "compatible fusion recipe.$"
 FusionMachine_TextLocked::
-	.string "Triple fusion is available only\n"
+	.string "Legendary fusion is available only\n"
 	.string "after defeating the Champion.$"
 FusionMachine_TextItems::
 	.string "Take the parents' held items\n"
@@ -158,3 +168,10 @@ FusionMachine_TextItems::
 FusionMachine_TextCancel::
 	.string "Fusion canceled. Your party and\n"
 	.string "partners are unchanged.$"
+
+
+FusionMachine_TextFive::
+    .string "Five guardian signals detected!\p"
+    .string "All five will be consumed if you\n"
+    .string "confirm the legendary fusion.\p"
+    .string "Attempt the five-part convergence?$"

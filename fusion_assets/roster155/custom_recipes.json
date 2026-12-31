@@ -166,5 +166,18 @@
       "approved self-fusion; distinct parent individuals required",
       "approved Mimiko base exception to final evolution requirement"
     ]
+  },
+  {
+    "output": "OMNISENT",
+    "parents": [
+      "OCULYRA",
+      "ECHORYN",
+      "OLFACTYR",
+      "GUSTAVORE",
+      "SENSARITH"
+    ],
+    "exceptions": [
+      "legendary quintuple fusion"
+    ]
   }
 ]

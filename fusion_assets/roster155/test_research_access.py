@@ -27,11 +27,11 @@ def test_access():
     assert "GiveScriptedMonToPlayer" in adopt
     adoption = set(re.findall(r"case SPECIES_([A-Z0-9_]+):", adopt))
     assert adoption == {"CINDLET", "WISPLET", "SPROUTAIL", "MIMIKO", "TRIAVON"}
-    recipes = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), [23],", read("include/fusion/recipes.inc")))
+    recipes = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), [235],", read("include/fusion/recipes.inc")))
     vendors = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), \d+, (?:TRUE|FALSE)\}", relics))
     recipe_parents = set(re.findall(r"SPECIES_([A-Z0-9_]+)", read("include/fusion/recipes.inc"))) - recipes - {"NONE"}
     assert recipe_parents - all_species <= vendors
-    recipe_rows = [(out, set(re.findall(r'SPECIES_([A-Z0-9_]+)', ps)) - {'NONE'}) for out, ps in re.findall(r'\{SPECIES_([A-Z0-9_]+), [23], \{([^}]+)\}', read('include/fusion/recipes.inc'))]
+    recipe_rows = [(out, set(re.findall(r'SPECIES_([A-Z0-9_]+)', ps)) - {'NONE'}) for out, ps in re.findall(r'\{SPECIES_([A-Z0-9_]+), [235], \{([^}]+)\}', read('include/fusion/recipes.inc'))]
     lab = read("data/maps/PalletTown_ProfessorOaksLab_Frlg/scripts.inc")
     roof = read("data/maps/CeladonCity_Condominiums_RoofRoom_Frlg/scripts.inc")
     assert "goto_if_set FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_Aide1GameClear" in lab

@@ -11,6 +11,7 @@ FusionDexBrowse::
 	special FusionDexDetail
 	goto_if_eq VAR_RESULT, 2, FusionDexTwoParents
 	goto_if_eq VAR_RESULT, 3, FusionDexThreeParents
+	goto_if_eq VAR_RESULT, 5, FusionDexFiveParents
 	goto FusionDexExit
 FusionDexTwoParents::
 	msgbox FusionDexTwoParentsText
@@ -18,6 +19,11 @@ FusionDexTwoParents::
 FusionDexThreeParents::
 	msgbox FusionDexThreeParentsText
 	goto FusionDexBrowse
+FusionDexFiveParents::
+    msgbox FusionDexFiveFirstText
+    special FusionDexDetailFive
+    msgbox FusionDexFiveSecondText
+    goto FusionDexBrowse
 FusionDexRestricted::
 	msgbox FusionDexRestrictedText
 FusionDexExit::
@@ -54,6 +60,8 @@ FusionDexOverworldHint::
 	goto_if_eq VAR_RESULT, 2, FusionDexHintPartial
 	goto_if_eq VAR_RESULT, 3, FusionDexHintTriple
 	goto_if_eq VAR_RESULT, 4, FusionDexHintTriplePartial
+	goto_if_eq VAR_RESULT, 5, FusionDexHintFive
+	goto_if_eq VAR_RESULT, 6, FusionDexHintFivePartial
 	return
 FusionDexHintPair::
 	msgbox FusionDexHintPairText
@@ -83,3 +91,27 @@ FusionDexHintTriplePartialText::
 	.string "Entry {STR_VAR_1} involves three mons.\p"
 	.string "Your {STR_VAR_2} may bond with a\n"
 	.string "{STR_VAR_3}-type. Keep investigating!$"
+
+FusionDexFiveFirstText::
+    .string "Parent 1: {STR_VAR_1}\n"
+    .string "Parent 2: {STR_VAR_2}\p"
+    .string "Parent 3: {STR_VAR_3}$"
+FusionDexFiveSecondText::
+    .string "Parent 4: {STR_VAR_1}\n"
+    .string "Parent 5: {STR_VAR_2}\p"
+    .string "All five must be in your party.\n"
+    .string "Lv.40, 15 active wins, and Champion.$"
+FusionDexHintFive::
+    msgbox FusionDexHintFiveText
+    return
+FusionDexHintFivePartial::
+    msgbox FusionDexHintFivePartialText
+    return
+FusionDexHintFiveText::
+    .string "Entry {STR_VAR_1} has five signals.\p"
+    .string "Two are {STR_VAR_2} and {STR_VAR_3} types.\n"
+    .string "Their bond is a rare one.$"
+FusionDexHintFivePartialText::
+    .string "Entry {STR_VAR_1} links five guardians.\p"
+    .string "Your {STR_VAR_2} may resonate with\n"
+    .string "a {STR_VAR_3}-type partner.$"

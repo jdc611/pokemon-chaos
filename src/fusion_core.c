@@ -31,7 +31,7 @@ enum FusionError FusionPreview(const struct FusionIndividual *const *parents, si
     size_t i, j, r, recipeCount;
     uint8_t low = 100;
     const struct FusionRecipe *recipes = FusionRecipeTable(&recipeCount);
-    if (!parents || count < 2 || count > 3) return FUSION_BAD_COUNT;
+    if (!parents || (count != 2 && count != 3 && count != 5)) return FUSION_BAD_COUNT;
     bool mimikoPair = count == 2 && parents[0] && parents[1] && parents[0]->species == SPECIES_MIMIKO && parents[1]->species == SPECIES_MIMIKO;
     for (i = 0; i < count; i++) {
         const struct FusionIndividual *p = parents[i];
@@ -52,7 +52,7 @@ enum FusionError FusionPreview(const struct FusionIndividual *const *parents, si
             used |= 1u << j;
         }
         if (i != count) continue;
-        if ((count == 3 || recipe->output == SPECIES_OMNIMIKO || recipe->output == SPECIES_TRIAVON_ASCENDANT) && !champion) return FUSION_LOCKED;
+        if ((count >= 3 || recipe->output == SPECIES_OMNIMIKO || recipe->output == SPECIES_TRIAVON_ASCENDANT) && !champion) return FUSION_LOCKED;
         if (out) { out->species = recipe->output; out->level = low; }
         return FUSION_OK;
     }
@@ -61,14 +61,14 @@ enum FusionError FusionPreview(const struct FusionIndividual *const *parents, si
 enum FusionError FusionCommitModel(struct FusionIndividual party[FUSION_PARTY_CAPACITY], size_t *partyCount,
     const size_t *slots, size_t count, bool champion, bool confirmed, uint32_t newIdentity, struct FusionResult *out)
 {
-    const struct FusionIndividual *parents[3];
+    const struct FusionIndividual *parents[FUSION_MAX_PARENTS];
     struct FusionIndividual next[FUSION_PARTY_CAPACITY] = {{0}};
     struct FusionResult result;
     size_t i, j, n = 0, first;
     unsigned selected = 0;
     enum FusionError err;
     if (!confirmed) return FUSION_CANCELLED;
-    if (!party || !partyCount || !slots || *partyCount > FUSION_PARTY_CAPACITY || count < 2 || count > 3)
+    if (!party || !partyCount || !slots || *partyCount > FUSION_PARTY_CAPACITY || (count != 2 && count != 3 && count != 5))
         return FUSION_BAD_COUNT;
     if (!newIdentity) return FUSION_BAD_SLOT;
     first = *partyCount;

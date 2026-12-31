@@ -104,6 +104,7 @@ void FusionDexDetail(void)
     size_t count;
     const struct FusionRecipe *recipes = FusionRecipeTable(&count);
     u16 selected = gSpecialVar_Result;
+    gSpecialVar_0x8004 = selected;
     gSpecialVar_Result = 0;
     if (selected < FUSION_DEX_MENU_BASE || selected - FUSION_DEX_MENU_BASE >= count)
         return;
@@ -111,8 +112,23 @@ void FusionDexDetail(void)
     u8 mask = FusionRecipeKnownMask(recipe, OwnedSpecies, NULL);
     StringCopy(gStringVar1, mask & 1 ? GetSpeciesName(recipe->parents[0]) : sUnknown);
     StringCopy(gStringVar2, mask & 2 ? GetSpeciesName(recipe->parents[1]) : sUnknown);
-    StringCopy(gStringVar3, recipe->count == 3 && (mask & 4) ? GetSpeciesName(recipe->parents[2]) : sUnknown);
+    StringCopy(gStringVar3, recipe->count >= 3 && (mask & 4) ? GetSpeciesName(recipe->parents[2]) : sUnknown);
     gSpecialVar_Result = recipe->count;
+}
+
+void FusionDexDetailFive(void)
+{
+    size_t count;
+    const struct FusionRecipe *recipes = FusionRecipeTable(&count);
+    u16 selected = gSpecialVar_0x8004;
+    if (selected < FUSION_DEX_MENU_BASE || selected - FUSION_DEX_MENU_BASE >= count)
+        return;
+    const struct FusionRecipe *recipe = &recipes[selected - FUSION_DEX_MENU_BASE];
+    if (recipe->count != 5)
+        return;
+    u8 mask = FusionRecipeKnownMask(recipe, OwnedSpecies, NULL);
+    StringCopy(gStringVar1, mask & 8 ? GetSpeciesName(recipe->parents[3]) : sUnknown);
+    StringCopy(gStringVar2, mask & 16 ? GetSpeciesName(recipe->parents[4]) : sUnknown);
 }
 
 /* Overworld rumors reveal a type, never a missing parent's name. They use
@@ -172,7 +188,7 @@ void FusionDexHint(void)
         const struct FusionRecipe *recipe = &recipes[i];
         u8 known = KnownCount(recipe);
         if (OwnedSpecies(recipe->output, NULL) || known == recipe->count
-         || (recipe->count == 3 && !FlagGet(FLAG_SYS_GAME_CLEAR)))
+         || (recipe->count >= 3 && !FlagGet(FLAG_SYS_GAME_CLEAR)))
             continue;
         // Prefer a regional theme and progress on partially uncovered recipes.
         u32 score = 1 + known * 4;
@@ -214,12 +230,12 @@ void FusionDexHint(void)
     {
         StringCopy(gStringVar2, GetSpeciesName(recipe->parents[knownSlot]));
         StringCopy(gStringVar3, HintTypeName(GetSpeciesType(recipe->parents[missingSlot], 0)));
-        gSpecialVar_Result = recipe->count == 3 ? 4 : 2;
+        gSpecialVar_Result = recipe->count == 5 ? 6 : recipe->count == 3 ? 4 : 2;
     }
     else if (otherMissing != recipe->count)
     {
         StringCopy(gStringVar2, HintTypeName(GetSpeciesType(recipe->parents[missingSlot], 0)));
         StringCopy(gStringVar3, HintTypeName(GetSpeciesType(recipe->parents[otherMissing], 0)));
-        gSpecialVar_Result = recipe->count == 3 ? 3 : 1;
+        gSpecialVar_Result = recipe->count == 5 ? 5 : recipe->count == 3 ? 3 : 1;
     }
 }
