@@ -1,4 +1,5 @@
 SilphCo_11F_Frlg_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FusionMaster_GIOVANNI_Transition
 	map_script MAP_SCRIPT_ON_LOAD, SilphCo_11F_OnLoad
 	.byte 0
 
@@ -226,3 +227,52 @@ SilphCo_11F_Text_FloorSign::
 	.string "SILPH CO. HEAD OFFICE\n"
 	.string "11F$"
 
+
+
+FusionMaster_GIOVANNI_Transition::
+	call FusionMaster_GIOVANNI_Visibility
+	end
+
+FusionMaster_GIOVANNI_Visibility::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionMaster_GIOVANNI_Visibility_Open
+	setflag FLAG_TEMP_10
+	clearflag FLAG_TEMP_11
+	return
+FusionMaster_GIOVANNI_Visibility_Open::
+	clearflag FLAG_TEMP_10
+	setflag FLAG_TEMP_11
+	return
+
+FusionMaster_GIOVANNI::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMaster_GIOVANNI_Leave
+	setvar VAR_0x8004, 15
+	special FusionMasterTaskStatus
+	goto_if_eq VAR_RESULT, TRUE, FusionMaster_GIOVANNI_Done
+	msgbox FusionMaster_GIOVANNI_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMaster_GIOVANNI_Leave
+	goto_if_defeated TRAINER_FUSION_MASTER_GIOVANNI, FusionMaster_GIOVANNI_Won
+	trainerbattle_single TRAINER_FUSION_MASTER_GIOVANNI, FusionMaster_GIOVANNI_Intro, FusionMaster_GIOVANNI_Defeat, FusionMaster_GIOVANNI_Won, NO_MUSIC
+	goto FusionMaster_GIOVANNI_Leave
+	end
+FusionMaster_GIOVANNI_Intro::
+	.string "Time for the field trial!$"
+FusionMaster_GIOVANNI_Defeat::
+	.string "You've passed the trial.$"
+
+FusionMaster_GIOVANNI_Won::
+	setvar VAR_0x8004, 15
+	special FusionMasterTaskClaim
+	msgbox FusionMaster_GIOVANNI_Reward
+	goto FusionMaster_GIOVANNI_Leave
+	end
+FusionMaster_GIOVANNI_Done::
+	msgbox FusionMaster_GIOVANNI_Reward
+FusionMaster_GIOVANNI_Leave::
+	release
+	end
+FusionMaster_GIOVANNI_Offer::
+	.string "Our rogue research is not over!\nTry to shut down my operation!\pReady for the challenge?$"
+FusionMaster_GIOVANNI_Reward::
+	.string "You stopped the operation.\nI surrender the stolen research.$"

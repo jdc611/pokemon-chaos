@@ -6,7 +6,7 @@ This file belongs in developer documentation only. Do not link it in the public 
 ## Status and maintenance
 
 - Current working branch: `pokemon-fusion`.
-- Existing native postgame gym teams and second-league battles are registered. The new area layouts and remaining assignment gates below are **proposed designs, not yet verified in the ROM**. Blaine's party-proof assignment has native script and special-function implementation; runtime testing is pending.
+- Existing native postgame gym teams and second-league battles are registered. All eight assignment gates and nine field interactions are now implemented on existing maps; new area layouts below remain proposed, and runtime verification is pending. See the implemented field placement appendix for actual map and tile coordinates.
 - At each map implementation, replace the corresponding proposed graph with actual map IDs, tile dimensions, entrance and exit coordinates, warp indices, path directions, required flags, NPC object IDs, item coordinates and encounter species/level. Record the tested commit and update the guide before declaring a map playable.
 - Keep this atlas versioned. Never tell a player that a proposed direction is a verified route.
 - For help requests, reveal only the next useful hint by default, then exact directions if asked. Never reveal the other secrets or full atlas unprompted.
@@ -113,3 +113,21 @@ Do not duplicate these unique encounters when relocating. Move the relevant scri
 - Check path from every room to a usable exit without a rare or single-use resource.
 - Record a small ASCII tile map or room schematic, screenshots if useful (developer-only), exact cardinal steps, important interactions and current commit; mark as verified only after native gameplay test.
 
+
+## Implemented field placement appendix (native scripts; emulator pending)
+
+These are the current field locations, not entrances to the proposed new map extensions. The temporary flags hide the new characters before the initial championship, and original displaced actors are preserved on the first journey. Quest evidence is permanent and is not a Bag item. No legendary capture is required.
+
+| Task | Map | Tile (x,y) | Interaction |
+|---|---|---|---|
+| BROCK | MtMoon_1F_Frlg | 27,36 | TRAINER_FUSION_MASTER_BROCK |
+| MISTY | Route25_Frlg | 49,11 | TRAINER_FUSION_MASTER_MISTY |
+| SURGE | PowerPlant_Frlg | 24,26 | TRAINER_FUSION_MASTER_SURGE |
+| ERIKA | ViridianForest_Frlg | 16,5 | Specimen handoff |
+| SABRINA | PokemonTower_3F_Frlg | 10,14 | TRAINER_FUSION_MASTER_SABRINA |
+| NINJA1 | Route13_Frlg | 16,5 | TRAINER_FUSION_MASTER_NINJA1 |
+| NINJA2 | Route14_Frlg | 8,9 | TRAINER_FUSION_MASTER_NINJA2 |
+| NINJA3 | Route15_Frlg | 37,14 | TRAINER_FUSION_MASTER_NINJA3 |
+| GIOVANNI | SilphCo_11F_Frlg | 16,12 | TRAINER_FUSION_MASTER_GIOVANNI |
+
+On report to the gym master, the corresponding persistent bit(s) unlock the rematch. The three shadow seals are independent. Defeat or cancellation does not award evidence. Return through the same map entrance or normal traversal; no new warp is used. The proposed new legendary extensions are a separate future map milestone.

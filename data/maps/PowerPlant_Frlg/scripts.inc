@@ -14,6 +14,7 @@ PowerPlant_EventScript_TryRemoveStaticMon::
 	return
 
 PowerPlant_OnTransition::
+	call FusionMaster_SURGE_Visibility
 	setworldmapflag FLAG_WORLD_MAP_POWER_PLANT
 	call_if_unset FLAG_FOUGHT_ZAPDOS, PowerPlant_EventScript_ShowZapdos
 	call_if_unset FLAG_FOUGHT_POWER_PLANT_ELECTRODE_1, PowerPlant_EventScript_ShowElectrode1
@@ -137,3 +138,47 @@ PowerPlant_FusionShrine_Awakens::
 PowerPlant_FusionShrine_Retreat::
 	.string "Its energy returns to the shrine.\n"
 	.string "You may challenge it again.$"
+
+FusionMaster_SURGE_Visibility::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionMaster_SURGE_Visibility_Open
+	setflag FLAG_TEMP_10
+	clearflag FLAG_TEMP_11
+	return
+FusionMaster_SURGE_Visibility_Open::
+	clearflag FLAG_TEMP_10
+	setflag FLAG_TEMP_11
+	return
+
+FusionMaster_SURGE::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMaster_SURGE_Leave
+	setvar VAR_0x8004, 10
+	special FusionMasterTaskStatus
+	goto_if_eq VAR_RESULT, TRUE, FusionMaster_SURGE_Done
+	msgbox FusionMaster_SURGE_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMaster_SURGE_Leave
+	goto_if_defeated TRAINER_FUSION_MASTER_SURGE, FusionMaster_SURGE_Won
+	trainerbattle_single TRAINER_FUSION_MASTER_SURGE, FusionMaster_SURGE_Intro, FusionMaster_SURGE_Defeat, FusionMaster_SURGE_Won, NO_MUSIC
+	goto FusionMaster_SURGE_Leave
+	end
+FusionMaster_SURGE_Intro::
+	.string "Time for the field trial!$"
+FusionMaster_SURGE_Defeat::
+	.string "You've passed the trial.$"
+
+FusionMaster_SURGE_Won::
+	setvar VAR_0x8004, 10
+	special FusionMasterTaskClaim
+	msgbox FusionMaster_SURGE_Reward
+	goto FusionMaster_SURGE_Leave
+	end
+FusionMaster_SURGE_Done::
+	msgbox FusionMaster_SURGE_Reward
+FusionMaster_SURGE_Leave::
+	release
+	end
+FusionMaster_SURGE_Offer::
+	.string "The damaged energy core is secured.\nHelp me test the containment team.\pReady for the challenge?$"
+FusionMaster_SURGE_Reward::
+	.string "Take this sealed energy core back\nto the electric master.$"

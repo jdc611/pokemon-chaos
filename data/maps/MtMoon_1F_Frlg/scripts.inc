@@ -3,6 +3,7 @@ MtMoon_1F_Frlg_MapScripts::
 	.byte 0
 
 MtMoon_1F_OnTransition::
+	call FusionMaster_BROCK_Visibility
 	setworldmapflag FLAG_WORLD_MAP_MT_MOON_1F
 	end
 
@@ -137,3 +138,48 @@ MtMoon_1F_Text_BrockHelpsExcavateFossils::
 	.string "under MT. MOON.\p"
 	.string "Sometimes, BROCK of PEWTER GYM\n"
 	.string "lends me a hand.$"
+
+
+FusionMaster_BROCK_Visibility::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionMaster_BROCK_Visibility_Open
+	setflag FLAG_TEMP_10
+	clearflag FLAG_TEMP_11
+	return
+FusionMaster_BROCK_Visibility_Open::
+	clearflag FLAG_TEMP_10
+	setflag FLAG_TEMP_11
+	return
+
+FusionMaster_BROCK::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMaster_BROCK_Leave
+	setvar VAR_0x8004, 8
+	special FusionMasterTaskStatus
+	goto_if_eq VAR_RESULT, TRUE, FusionMaster_BROCK_Done
+	msgbox FusionMaster_BROCK_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMaster_BROCK_Leave
+	goto_if_defeated TRAINER_FUSION_MASTER_BROCK, FusionMaster_BROCK_Won
+	trainerbattle_single TRAINER_FUSION_MASTER_BROCK, FusionMaster_BROCK_Intro, FusionMaster_BROCK_Defeat, FusionMaster_BROCK_Won, NO_MUSIC
+	goto FusionMaster_BROCK_Leave
+	end
+FusionMaster_BROCK_Intro::
+	.string "Time for the field trial!$"
+FusionMaster_BROCK_Defeat::
+	.string "You've passed the trial.$"
+
+FusionMaster_BROCK_Won::
+	setvar VAR_0x8004, 8
+	special FusionMasterTaskClaim
+	msgbox FusionMaster_BROCK_Reward
+	goto FusionMaster_BROCK_Leave
+	end
+FusionMaster_BROCK_Done::
+	msgbox FusionMaster_BROCK_Reward
+FusionMaster_BROCK_Leave::
+	release
+	end
+FusionMaster_BROCK_Offer::
+	.string "I study fused fossils. Help me test\nmy field team before you leave.\pReady for the challenge?$"
+FusionMaster_BROCK_Reward::
+	.string "My fossil research is complete.\nTell the rock master what we found.$"

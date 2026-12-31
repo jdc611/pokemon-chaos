@@ -283,6 +283,9 @@ SaffronCity_Gym_EventScript_GiveTM04Ironmon::
 SaffronCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 4
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, SaffronCity_Gym_FusionPostgame_Assignment
 	msgbox SaffronCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_SABRINA, SaffronCity_Gym_FusionPostgame_Intro, SaffronCity_Gym_FusionPostgame_Defeat, SaffronCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -319,3 +322,10 @@ SaffronCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 SaffronCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+SaffronCity_Gym_FusionPostgame_Assignment::
+	msgbox SaffronCity_Gym_FusionPostgame_AssignmentText
+	goto SaffronCity_Gym_FusionPostgame_Leave
+	end
+SaffronCity_Gym_FusionPostgame_AssignmentText::
+	.string "A spectral disturbance lingers in\nthe tower at Lavender. Help the seer.\pReturn once the task is complete.$"

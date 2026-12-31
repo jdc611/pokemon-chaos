@@ -1,5 +1,4 @@
 #include "global.h"
-#include "battle.h"
 #include "pokemon.h"
 #include "constants/pokemon.h"
 #include "event_data.h"
@@ -358,7 +357,7 @@ void FusionResearchAdoptPartner(void)
 }
 
 
-// Upper byte of the research gift ledger is reserved for master assignments.
+// Upper ten bits of the research gift ledger are reserved for master assignments.
 // The lower six bits remain the one-time research gift claims.
 #define FUSION_BLAINE_ASSIGNMENT_BIT (1u << 14)
 void FusionBlaineAssignment(void)
@@ -392,4 +391,50 @@ void FusionBlaineAssignment(void)
                 return;
             }
     }
+}
+
+// High ten bits of the existing gift ledger are master assignment evidence.
+// Bits 6 and 7 are the extra shadow seals, bits 8-15 correspond to gym indices.
+// Do not change the save size or the original six gift claims.
+static u16 MasterAssignmentMask(u16 index)
+{
+    if (index >= 8)
+        return 0;
+    if (index == 5)
+        return (1u << 13) | (1u << 6) | (1u << 7);
+    return 1u << (8 + index);
+}
+
+void FusionMasterAssignment(void)
+{
+    u16 index = gSpecialVar_0x8004;
+    u16 mask = MasterAssignmentMask(index);
+    gSpecialVar_Result = FALSE;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || !mask)
+        return;
+    if ((VarGet(VAR_FUSION_POSTGAME_GYMS) & (1u << index))
+     || (VarGet(VAR_FUSION_GIFTS) & mask) == mask)
+        gSpecialVar_Result = TRUE;
+}
+
+void FusionMasterTaskStatus(void)
+{
+    u16 bit = gSpecialVar_0x8004;
+    gSpecialVar_Result = FALSE;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || bit < 6 || bit > 15 || bit == 14)
+        return;
+    gSpecialVar_Result = (VarGet(VAR_FUSION_GIFTS) & (1u << bit)) != 0;
+}
+
+void FusionMasterTaskClaim(void)
+{
+    u16 bit = gSpecialVar_0x8004;
+    u16 progress = VarGet(VAR_FUSION_GIFTS);
+    gSpecialVar_Result = FALSE;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR) || bit < 6 || bit > 15 || bit == 14
+     || (progress & (1u << bit)))
+        return;
+    VarSet(VAR_FUSION_GIFTS, progress | (1u << bit));
+    FusionRelicAward(1);
+    gSpecialVar_Result = TRUE;
 }

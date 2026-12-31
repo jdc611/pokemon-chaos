@@ -1,0 +1,101 @@
+{
+  "status": "native scripts, static validation; emulator pending",
+  "field_tasks": [
+    {
+      "key": "BROCK",
+      "map": "MtMoon_1F_Frlg",
+      "x": 27,
+      "y": 36,
+      "bit": 8,
+      "trainer": "TRAINER_FUSION_MASTER_BROCK",
+      "old": null
+    },
+    {
+      "key": "MISTY",
+      "map": "Route25_Frlg",
+      "x": 49,
+      "y": 11,
+      "bit": 9,
+      "trainer": "TRAINER_FUSION_MASTER_MISTY",
+      "old": "Route25_EventScript_Man"
+    },
+    {
+      "key": "SURGE",
+      "map": "PowerPlant_Frlg",
+      "x": 24,
+      "y": 26,
+      "bit": 10,
+      "trainer": "TRAINER_FUSION_MASTER_SURGE",
+      "old": null
+    },
+    {
+      "key": "ERIKA",
+      "map": "ViridianForest_Frlg",
+      "x": 16,
+      "y": 5,
+      "bit": 11,
+      "trainer": null,
+      "old": "ViridianForest_EventScript_Charlie"
+    },
+    {
+      "key": "SABRINA",
+      "map": "PokemonTower_3F_Frlg",
+      "x": 10,
+      "y": 14,
+      "bit": 12,
+      "trainer": "TRAINER_FUSION_MASTER_SABRINA",
+      "old": "PokemonTower_3F_EventScript_Patricia"
+    },
+    {
+      "key": "NINJA1",
+      "map": "Route13_Frlg",
+      "x": 16,
+      "y": 5,
+      "bit": 13,
+      "trainer": "TRAINER_FUSION_MASTER_NINJA1",
+      "old": "Route13_EventScript_Perry"
+    },
+    {
+      "key": "NINJA2",
+      "map": "Route14_Frlg",
+      "x": 8,
+      "y": 9,
+      "bit": 6,
+      "trainer": "TRAINER_FUSION_MASTER_NINJA2",
+      "old": "Route14_EventScript_Mitch"
+    },
+    {
+      "key": "NINJA3",
+      "map": "Route15_Frlg",
+      "x": 37,
+      "y": 14,
+      "bit": 7,
+      "trainer": "TRAINER_FUSION_MASTER_NINJA3",
+      "old": "Route15_EventScript_Chester"
+    },
+    {
+      "key": "GIOVANNI",
+      "map": "SilphCo_11F_Frlg",
+      "x": 16,
+      "y": 12,
+      "bit": 15,
+      "trainer": "TRAINER_FUSION_MASTER_GIOVANNI",
+      "old": "SilphCo_11F_EventScript_Grunt1"
+    }
+  ],
+  "gym_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "shadow_bits": [
+    6,
+    7,
+    13
+  ],
+  "blaine_bit": 14
+}

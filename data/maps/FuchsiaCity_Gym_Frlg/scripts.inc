@@ -290,6 +290,9 @@ FuchsiaCity_Gym_EventScript_GiveTM06Ironmon::
 FuchsiaCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 5
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, FuchsiaCity_Gym_FusionPostgame_Assignment
 	msgbox FuchsiaCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_FusionPostgame_Leave
 	trainerbattle_double TRAINER_FUSION_POSTGYM_KOGA, FuchsiaCity_Gym_FusionPostgame_Intro, FuchsiaCity_Gym_FusionPostgame_Defeat, Text_ChaosKogaNeedTwo, FuchsiaCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -326,3 +329,10 @@ FuchsiaCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 FuchsiaCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+FuchsiaCity_Gym_FusionPostgame_Assignment::
+	msgbox FuchsiaCity_Gym_FusionPostgame_AssignmentText
+	goto FuchsiaCity_Gym_FusionPostgame_Leave
+	end
+FuchsiaCity_Gym_FusionPostgame_AssignmentText::
+	.string "My three scouts hide on Routes 13,\n14 and 15. Win all three shadow seals.\pReturn once the task is complete.$"

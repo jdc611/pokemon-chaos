@@ -196,6 +196,9 @@ CeruleanCity_Gym_EventScript_GiveTM03Ironmon::
 CeruleanCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 1
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, CeruleanCity_Gym_FusionPostgame_Assignment
 	msgbox CeruleanCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeruleanCity_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_MISTY, CeruleanCity_Gym_FusionPostgame_Intro, CeruleanCity_Gym_FusionPostgame_Defeat, CeruleanCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -232,3 +235,10 @@ CeruleanCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 CeruleanCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+CeruleanCity_Gym_FusionPostgame_Assignment::
+	msgbox CeruleanCity_Gym_FusionPostgame_AssignmentText
+	goto CeruleanCity_Gym_FusionPostgame_Leave
+	end
+CeruleanCity_Gym_FusionPostgame_AssignmentText::
+	.string "The sea cottage water is changing.\nFind the researcher on Route 25.\pReturn once the task is complete.$"

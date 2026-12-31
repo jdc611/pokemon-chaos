@@ -1,4 +1,5 @@
 Route14_Frlg_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FusionMaster_NINJA2_Transition
 	.byte 0
 
 Route14_EventScript_RouteSign::
@@ -161,3 +162,52 @@ Route14_Text_JanPostBattle::
 Route14_Text_JanNotEnoughMons::
 	.string "JAN: You want to battle?\n"
 	.string "You don't have enough POKéMON.$"
+
+
+FusionMaster_NINJA2_Transition::
+	call FusionMaster_NINJA2_Visibility
+	end
+
+FusionMaster_NINJA2_Visibility::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionMaster_NINJA2_Visibility_Open
+	setflag FLAG_TEMP_10
+	clearflag FLAG_TEMP_11
+	return
+FusionMaster_NINJA2_Visibility_Open::
+	clearflag FLAG_TEMP_10
+	setflag FLAG_TEMP_11
+	return
+
+FusionMaster_NINJA2::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMaster_NINJA2_Leave
+	setvar VAR_0x8004, 6
+	special FusionMasterTaskStatus
+	goto_if_eq VAR_RESULT, TRUE, FusionMaster_NINJA2_Done
+	msgbox FusionMaster_NINJA2_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMaster_NINJA2_Leave
+	goto_if_defeated TRAINER_FUSION_MASTER_NINJA2, FusionMaster_NINJA2_Won
+	trainerbattle_single TRAINER_FUSION_MASTER_NINJA2, FusionMaster_NINJA2_Intro, FusionMaster_NINJA2_Defeat, FusionMaster_NINJA2_Won, NO_MUSIC
+	goto FusionMaster_NINJA2_Leave
+	end
+FusionMaster_NINJA2_Intro::
+	.string "Time for the field trial!$"
+FusionMaster_NINJA2_Defeat::
+	.string "You've passed the trial.$"
+
+FusionMaster_NINJA2_Won::
+	setvar VAR_0x8004, 6
+	special FusionMasterTaskClaim
+	msgbox FusionMaster_NINJA2_Reward
+	goto FusionMaster_NINJA2_Leave
+	end
+FusionMaster_NINJA2_Done::
+	msgbox FusionMaster_NINJA2_Reward
+FusionMaster_NINJA2_Leave::
+	release
+	end
+FusionMaster_NINJA2_Offer::
+	.string "You found the second shadow scout.\nAdapt quickly or lose the trial.\pReady for the challenge?$"
+FusionMaster_NINJA2_Reward::
+	.string "One shadow seal is yours.\nFind the remaining scouts.$"

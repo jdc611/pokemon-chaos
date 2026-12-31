@@ -3,6 +3,7 @@ ViridianForest_Frlg_MapScripts::
 	.byte 0
 
 ViridianForest_OnTransition::
+	call FusionMaster_ERIKA_Visibility
 	setworldmapflag FLAG_WORLD_MAP_VIRIDIAN_FOREST
 	end
 
@@ -168,3 +169,41 @@ ViridianForest_Text_LeavingViridianForest::
 	.string "LEAVING VIRIDIAN FOREST\n"
 	.string "PEWTER CITY AHEAD$"
 
+
+
+FusionMaster_ERIKA_Visibility::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionMaster_ERIKA_Visibility_Open
+	setflag FLAG_TEMP_10
+	clearflag FLAG_TEMP_11
+	return
+FusionMaster_ERIKA_Visibility_Open::
+	clearflag FLAG_TEMP_10
+	setflag FLAG_TEMP_11
+	return
+
+FusionMaster_ERIKA::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMaster_ERIKA_Leave
+	setvar VAR_0x8004, 11
+	special FusionMasterTaskStatus
+	goto_if_eq VAR_RESULT, TRUE, FusionMaster_ERIKA_Done
+	msgbox FusionMaster_ERIKA_Offer
+	goto FusionMaster_ERIKA_Won
+	end
+
+FusionMaster_ERIKA_Won::
+	setvar VAR_0x8004, 11
+	special FusionMasterTaskClaim
+	msgbox FusionMaster_ERIKA_Reward
+	goto FusionMaster_ERIKA_Leave
+	end
+FusionMaster_ERIKA_Done::
+	msgbox FusionMaster_ERIKA_Reward
+FusionMaster_ERIKA_Leave::
+	release
+	end
+FusionMaster_ERIKA_Offer::
+	.string "I found a rare botanical specimen.\nThe garden master needs this sample.\pPlease take it to her safely.$"
+FusionMaster_ERIKA_Reward::
+	.string "The specimen is sealed.\nDeliver it to the garden master.$"

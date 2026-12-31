@@ -298,6 +298,9 @@ ViridianCity_Gym_EventScript_GiveTM26Ironmon::
 ViridianCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 7
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, ViridianCity_Gym_FusionPostgame_Assignment
 	msgbox ViridianCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_GIOVANNI, ViridianCity_Gym_FusionPostgame_Intro, ViridianCity_Gym_FusionPostgame_Defeat, ViridianCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -334,3 +337,10 @@ ViridianCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 ViridianCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+ViridianCity_Gym_FusionPostgame_Assignment::
+	msgbox ViridianCity_Gym_FusionPostgame_AssignmentText
+	goto ViridianCity_Gym_FusionPostgame_Leave
+	end
+ViridianCity_Gym_FusionPostgame_AssignmentText::
+	.string "A rogue commander is hiding in\nSilph Co. Stop the stolen research.\pReturn once the task is complete.$"

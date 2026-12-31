@@ -250,6 +250,9 @@ CeladonCity_Gym_EventScript_GiveTM19Ironmon::
 CeladonCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 3
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, CeladonCity_Gym_FusionPostgame_Assignment
 	msgbox CeladonCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_ERIKA, CeladonCity_Gym_FusionPostgame_Intro, CeladonCity_Gym_FusionPostgame_Defeat, CeladonCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -286,3 +289,10 @@ CeladonCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 CeladonCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+CeladonCity_Gym_FusionPostgame_Assignment::
+	msgbox CeladonCity_Gym_FusionPostgame_AssignmentText
+	goto CeladonCity_Gym_FusionPostgame_Leave
+	end
+CeladonCity_Gym_FusionPostgame_AssignmentText::
+	.string "A botanist has a rare specimen in\nViridian Forest. Bring it to me.\pReturn once the task is complete.$"

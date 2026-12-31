@@ -60,3 +60,5 @@ def test_access():
 
 if __name__ == "__main__":
     test_access()
+    from test_master_assignments import test_master_assignments
+    test_master_assignments()

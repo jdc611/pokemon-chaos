@@ -1,4 +1,5 @@
 Route25_Frlg_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FusionMaster_MISTY_Transition
 	.byte 0
 
 Route25_EventScript_SeaCottageSign::
@@ -128,3 +129,52 @@ Route25_Text_AreYouHereAlone::
 	.string "If you're out at CERULEAN's cape…\n"
 	.string "Well, it should be as a couple.$"
 
+
+
+FusionMaster_MISTY_Transition::
+	call FusionMaster_MISTY_Visibility
+	end
+
+FusionMaster_MISTY_Visibility::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FusionMaster_MISTY_Visibility_Open
+	setflag FLAG_TEMP_10
+	clearflag FLAG_TEMP_11
+	return
+FusionMaster_MISTY_Visibility_Open::
+	clearflag FLAG_TEMP_10
+	setflag FLAG_TEMP_11
+	return
+
+FusionMaster_MISTY::
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FusionMaster_MISTY_Leave
+	setvar VAR_0x8004, 9
+	special FusionMasterTaskStatus
+	goto_if_eq VAR_RESULT, TRUE, FusionMaster_MISTY_Done
+	msgbox FusionMaster_MISTY_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FusionMaster_MISTY_Leave
+	goto_if_defeated TRAINER_FUSION_MASTER_MISTY, FusionMaster_MISTY_Won
+	trainerbattle_single TRAINER_FUSION_MASTER_MISTY, FusionMaster_MISTY_Intro, FusionMaster_MISTY_Defeat, FusionMaster_MISTY_Won, NO_MUSIC
+	goto FusionMaster_MISTY_Leave
+	end
+FusionMaster_MISTY_Intro::
+	.string "Time for the field trial!$"
+FusionMaster_MISTY_Defeat::
+	.string "You've passed the trial.$"
+
+FusionMaster_MISTY_Won::
+	setvar VAR_0x8004, 9
+	special FusionMasterTaskClaim
+	msgbox FusionMaster_MISTY_Reward
+	goto FusionMaster_MISTY_Leave
+	end
+FusionMaster_MISTY_Done::
+	msgbox FusionMaster_MISTY_Reward
+FusionMaster_MISTY_Leave::
+	release
+	end
+FusionMaster_MISTY_Offer::
+	.string "An unusual current is stirring here.\nHelp me test my aquatic team.\pReady for the challenge?$"
+FusionMaster_MISTY_Reward::
+	.string "The current is stable again.\nPlease tell the water master.$"

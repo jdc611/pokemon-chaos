@@ -458,6 +458,9 @@ VermilionCity_Gym_EventScript_GiveTM34Ironmon::
 VermilionCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 2
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, VermilionCity_Gym_FusionPostgame_Assignment
 	msgbox VermilionCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_LT_SURGE, VermilionCity_Gym_FusionPostgame_Intro, VermilionCity_Gym_FusionPostgame_Defeat, VermilionCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -494,3 +497,10 @@ VermilionCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 VermilionCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+VermilionCity_Gym_FusionPostgame_Assignment::
+	msgbox VermilionCity_Gym_FusionPostgame_AssignmentText
+	goto VermilionCity_Gym_FusionPostgame_Leave
+	end
+VermilionCity_Gym_FusionPostgame_AssignmentText::
+	.string "A damaged core is at the Power Plant.\nHelp its engineer and bring it back.\pReturn once the task is complete.$"

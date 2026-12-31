@@ -236,6 +236,9 @@ PewterCity_Gym_EventScript_GiveTM39Ironmon::
 PewterCity_Gym_FusionPostgame::
 	lock
 	faceplayer
+	setvar VAR_0x8004, 0
+	special FusionMasterAssignment
+	goto_if_eq VAR_RESULT, FALSE, PewterCity_Gym_FusionPostgame_Assignment
 	msgbox PewterCity_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_BROCK, PewterCity_Gym_FusionPostgame_Intro, PewterCity_Gym_FusionPostgame_Defeat, PewterCity_Gym_FusionPostgame_Won, NO_MUSIC
@@ -272,3 +275,10 @@ PewterCity_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 PewterCity_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+PewterCity_Gym_FusionPostgame_Assignment::
+	msgbox PewterCity_Gym_FusionPostgame_AssignmentText
+	goto PewterCity_Gym_FusionPostgame_Leave
+	end
+PewterCity_Gym_FusionPostgame_AssignmentText::
+	.string "A fossil specialist is in Mt. Moon.\nFind him and finish his field trial.\pReturn once the task is complete.$"
