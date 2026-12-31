@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 159,
+  "unique_species": 171,
   "alternate_forms": 5,
   "capacity": 256,
   "entries": [
@@ -1275,6 +1275,102 @@
       "height_dm": 19,
       "weight_hg": 690,
       "description": "Its icy talons leave frozen trails in the air. Its fastest strikes carry the sharpest frost."
+    },
+    {
+      "species": "VOLTAGRON",
+      "regional_number": 160,
+      "category": "Arc Armor",
+      "height_dm": 22,
+      "weight_hg": 1322,
+      "description": "Its conductive armor stores electric surges. A flare of light across its crest warns of an overloaded charge."
+    },
+    {
+      "species": "WYRMWRAITH",
+      "regional_number": 161,
+      "category": "Spirit Wyrm",
+      "height_dm": 31,
+      "weight_hg": 930,
+      "description": "Its spectral wisps grow brighter as its strength fades. The flames leave no ash on the trees it passes."
+    },
+    {
+      "species": "THORNSTING",
+      "regional_number": 162,
+      "category": "Briar Thorn",
+      "height_dm": 24,
+      "weight_hg": 2061,
+      "description": "Its layered shell protects rows of venomous thorns. Broken spikes grow back during warm, wet nights."
+    },
+    {
+      "species": "VOLTFIST",
+      "regional_number": 163,
+      "category": "Thunder Fist",
+      "height_dm": 19,
+      "weight_hg": 823,
+      "description": "It builds charge with quick footwork, then releases it through its fists. Its strikes crackle before they land."
+    },
+    {
+      "species": "VOLTOTTER",
+      "regional_number": 164,
+      "category": "Current",
+      "height_dm": 14,
+      "weight_hg": 482,
+      "description": "It glides along river currents with its tail held high. Lightning flashes travel across the water when it turns."
+    },
+    {
+      "species": "DUNESPIKE",
+      "regional_number": 165,
+      "category": "Dune Armor",
+      "height_dm": 13,
+      "weight_hg": 381,
+      "description": "Its segmented plates wedge into shifting sand. Violet spikes deter predators that try to dig it out."
+    },
+    {
+      "species": "HAUNTBREW",
+      "regional_number": 166,
+      "category": "Haunt Brew",
+      "height_dm": 19,
+      "weight_hg": 325,
+      "description": "Its wisps curl like steam from an old kettle. The air around it smells faintly of herbs just before it vanishes."
+    },
+    {
+      "species": "REEFGLIDER",
+      "regional_number": 167,
+      "category": "Reef Glider",
+      "height_dm": 24,
+      "weight_hg": 974,
+      "description": "Mineral plates form a protective ridge across its fins. It skims high above reefs when storms stir the sea."
+    },
+    {
+      "species": "PRISMIND",
+      "regional_number": 168,
+      "category": "Prism Mind",
+      "height_dm": 19,
+      "weight_hg": 666,
+      "description": "The colors in its crystal panels shift with its thoughts. It communicates by arranging reflected light into patterns."
+    },
+    {
+      "species": "VENOMAW",
+      "regional_number": 169,
+      "category": "Venom Maw",
+      "height_dm": 23,
+      "weight_hg": 851,
+      "description": "Its fangs drip venom that disperses in swirling ribbons. Smaller creatures follow at a safe distance for scraps."
+    },
+    {
+      "species": "TREMORSNOUT",
+      "regional_number": 170,
+      "category": "Tremor Beast",
+      "height_dm": 28,
+      "weight_hg": 1030,
+      "description": "Its powerful snout reads vibrations beneath the soil. It can find a moving creature far beyond the reach of its eyes."
+    },
+    {
+      "species": "NIMBUSURGE",
+      "regional_number": 171,
+      "category": "Storm Hound",
+      "height_dm": 24,
+      "weight_hg": 1434,
+      "description": "Cloudlike fur rises around its hot crest. Its mane changes from mist to steam as weather shifts."
     }
   ],
   "alternate_form_entries": [

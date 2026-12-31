@@ -1,5 +1,5 @@
 {
-  "count": 164,
+  "count": 176,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -166,7 +166,19 @@
     "lumibloom",
     "dreadune",
     "poltervolt",
-    "cryovant"
+    "cryovant",
+    "voltagron",
+    "wyrmwraith",
+    "thornsting",
+    "voltfist",
+    "voltotter",
+    "dunespike",
+    "hauntbrew",
+    "reefglider",
+    "prismind",
+    "venomaw",
+    "tremorsnout",
+    "nimbusurge"
   ],
   "native_records": [
     {
@@ -7929,6 +7941,1024 @@
       "display_name": "Cryovant",
       "icon_palette": 3,
       "evolutions": []
+    },
+    {
+      "id": "voltagron",
+      "native_id": "SPECIES_VOLTAGRON",
+      "ability_requested": "Overcharge",
+      "ability_native": "ABILITY_OVERCHARGE",
+      "learnset": [
+        [
+          1,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          1,
+          "MOVE_THUNDER_SHOCK"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_EMBER"
+        ],
+        [
+          5,
+          "MOVE_STRUGGLE_BUG"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          16,
+          "MOVE_BUG_BITE"
+        ],
+        [
+          16,
+          "MOVE_FLAME_BURST"
+        ],
+        [
+          30,
+          "MOVE_SHOCK_WAVE"
+        ],
+        [
+          33,
+          "MOVE_BULLET_PUNCH"
+        ],
+        [
+          48,
+          "MOVE_THUNDERBOLT"
+        ],
+        [
+          52,
+          "MOVE_IRON_HEAD"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BUG_BITE",
+        "MOVE_BULLET_PUNCH",
+        "MOVE_DISCHARGE",
+        "MOVE_FIRE_FANG",
+        "MOVE_FLAME_BURST",
+        "MOVE_FLASH_CANNON",
+        "MOVE_HEAVY_SLAM",
+        "MOVE_IRON_HEAD",
+        "MOVE_LOW_SWEEP",
+        "MOVE_METAL_CLAW",
+        "MOVE_MIRROR_SHOT",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SIGNAL_BEAM",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_THUNDER",
+        "MOVE_THUNDERBOLT",
+        "MOVE_THUNDER_PUNCH",
+        "MOVE_THUNDER_SHOCK"
+      ],
+      "display_name": "Voltagron",
+      "icon_palette": 3,
+      "evolutions": []
+    },
+    {
+      "id": "wyrmwraith",
+      "native_id": "SPECIES_WYRMWRAITH",
+      "ability_requested": "Soulfire",
+      "ability_native": "ABILITY_SOULFIRE",
+      "learnset": [
+        [
+          1,
+          "MOVE_ASTONISH"
+        ],
+        [
+          1,
+          "MOVE_DRAGON_BREATH"
+        ],
+        [
+          5,
+          "MOVE_ABSORB"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          8,
+          "MOVE_GROWTH"
+        ],
+        [
+          10,
+          "MOVE_EMBER"
+        ],
+        [
+          16,
+          "MOVE_MEGA_DRAIN"
+        ],
+        [
+          30,
+          "MOVE_TWISTER"
+        ],
+        [
+          33,
+          "MOVE_HEX"
+        ],
+        [
+          48,
+          "MOVE_DRAGON_PULSE"
+        ],
+        [
+          52,
+          "MOVE_SHADOW_BALL"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AIR_SLASH",
+        "MOVE_ASTONISH",
+        "MOVE_DRACO_METEOR",
+        "MOVE_DRAGON_BREATH",
+        "MOVE_DRAGON_CLAW",
+        "MOVE_DRAGON_PULSE",
+        "MOVE_DRAGON_TAIL",
+        "MOVE_EARTH_POWER",
+        "MOVE_FIRE_FANG",
+        "MOVE_FLAME_BURST",
+        "MOVE_HEX",
+        "MOVE_LIGHT_SCREEN",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REFLECT",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHADOW_BALL",
+        "MOVE_SHADOW_CLAW",
+        "MOVE_SHADOW_SNEAK",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SOLAR_BEAM",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_TWISTER"
+      ],
+      "display_name": "Wyrmwraith",
+      "icon_palette": 0,
+      "evolutions": []
+    },
+    {
+      "id": "thornsting",
+      "native_id": "SPECIES_THORNSTING",
+      "ability_requested": "Toxic Thorns",
+      "ability_native": "ABILITY_TOXIC_THORNS",
+      "learnset": [
+        [
+          1,
+          "MOVE_POISON_STING"
+        ],
+        [
+          1,
+          "MOVE_VINE_WHIP"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_ROCK_THROW"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          16,
+          "MOVE_ROCK_TOMB"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_POISON_FANG"
+        ],
+        [
+          30,
+          "MOVE_RAZOR_LEAF"
+        ],
+        [
+          33,
+          "MOVE_POISON_JAB"
+        ],
+        [
+          48,
+          "MOVE_SEED_BOMB"
+        ],
+        [
+          52,
+          "MOVE_SLUDGE_BOMB"
+        ]
+      ],
+      "tm": [
+        "MOVE_ACID",
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_ENERGY_BALL",
+        "MOVE_GIGA_DRAIN",
+        "MOVE_LEAF_BLADE",
+        "MOVE_LEAF_STORM",
+        "MOVE_LOW_SWEEP",
+        "MOVE_MEGA_DRAIN",
+        "MOVE_POISON_FANG",
+        "MOVE_POISON_JAB",
+        "MOVE_POISON_STING",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_RAZOR_LEAF",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SEED_BOMB",
+        "MOVE_SLUDGE_BOMB",
+        "MOVE_SUBSTITUTE",
+        "MOVE_VENOSHOCK",
+        "MOVE_VINE_WHIP"
+      ],
+      "display_name": "Thornsting",
+      "icon_palette": 5,
+      "evolutions": []
+    },
+    {
+      "id": "voltfist",
+      "native_id": "SPECIES_VOLTFIST",
+      "ability_requested": "Static Fist",
+      "ability_native": "ABILITY_STATIC_FIST",
+      "learnset": [
+        [
+          1,
+          "MOVE_BRICK_BREAK"
+        ],
+        [
+          1,
+          "MOVE_THUNDER_SHOCK"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_ROCK_SMASH"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_SWIFT"
+        ],
+        [
+          16,
+          "MOVE_LOW_SWEEP"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          30,
+          "MOVE_AURA_SPHERE"
+        ],
+        [
+          33,
+          "MOVE_SHOCK_WAVE"
+        ],
+        [
+          48,
+          "MOVE_FOCUS_BLAST"
+        ],
+        [
+          52,
+          "MOVE_THUNDERBOLT"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BRICK_BREAK",
+        "MOVE_CLOSE_COMBAT",
+        "MOVE_DISCHARGE",
+        "MOVE_DRAIN_PUNCH",
+        "MOVE_FOCUS_BLAST",
+        "MOVE_LOW_SWEEP",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_THUNDER",
+        "MOVE_THUNDERBOLT",
+        "MOVE_THUNDER_PUNCH",
+        "MOVE_THUNDER_SHOCK"
+      ],
+      "display_name": "Voltfist",
+      "icon_palette": 1,
+      "evolutions": []
+    },
+    {
+      "id": "voltotter",
+      "native_id": "SPECIES_VOLTOTTER",
+      "ability_requested": "Current Drive",
+      "ability_native": "ABILITY_CURRENT_DRIVE",
+      "learnset": [
+        [
+          1,
+          "MOVE_THUNDER_SHOCK"
+        ],
+        [
+          1,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_SWIFT"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_ROUND"
+        ],
+        [
+          30,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          33,
+          "MOVE_SHOCK_WAVE"
+        ],
+        [
+          46,
+          "MOVE_HYPER_VOICE"
+        ],
+        [
+          48,
+          "MOVE_SURF"
+        ],
+        [
+          52,
+          "MOVE_THUNDERBOLT"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AQUA_TAIL",
+        "MOVE_DISCHARGE",
+        "MOVE_HYDRO_PUMP",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SURF",
+        "MOVE_THUNDER",
+        "MOVE_THUNDERBOLT",
+        "MOVE_THUNDER_PUNCH",
+        "MOVE_THUNDER_SHOCK",
+        "MOVE_WATERFALL",
+        "MOVE_WATER_GUN",
+        "MOVE_WATER_PULSE"
+      ],
+      "display_name": "Voltotter",
+      "icon_palette": 3,
+      "evolutions": []
+    },
+    {
+      "id": "dunespike",
+      "native_id": "SPECIES_DUNESPIKE",
+      "ability_requested": "Sandbarb",
+      "ability_native": "ABILITY_SANDBARB",
+      "learnset": [
+        [
+          1,
+          "MOVE_MUD_SLAP"
+        ],
+        [
+          1,
+          "MOVE_POISON_STING"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_ACID"
+        ],
+        [
+          16,
+          "MOVE_BULLDOZE"
+        ],
+        [
+          16,
+          "MOVE_MUD_BOMB"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          30,
+          "MOVE_EARTH_POWER"
+        ],
+        [
+          33,
+          "MOVE_POISON_JAB"
+        ],
+        [
+          48,
+          "MOVE_EARTHQUAKE"
+        ],
+        [
+          52,
+          "MOVE_SLUDGE_BOMB"
+        ]
+      ],
+      "tm": [
+        "MOVE_ACID",
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BULLDOZE",
+        "MOVE_EARTHQUAKE",
+        "MOVE_EARTH_POWER",
+        "MOVE_LOW_SWEEP",
+        "MOVE_MUD_BOMB",
+        "MOVE_MUD_SLAP",
+        "MOVE_POISON_FANG",
+        "MOVE_POISON_JAB",
+        "MOVE_POISON_STING",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SLUDGE_BOMB",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_VENOSHOCK"
+      ],
+      "display_name": "Dunespike",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "hauntbrew",
+      "native_id": "SPECIES_HAUNTBREW",
+      "ability_requested": "Hex Brew",
+      "ability_native": "ABILITY_HEX_BREW",
+      "learnset": [
+        [
+          1,
+          "MOVE_ASTONISH"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_SWIFT"
+        ],
+        [
+          22,
+          "MOVE_WORK_UP"
+        ],
+        [
+          28,
+          "MOVE_ROUND"
+        ],
+        [
+          30,
+          "MOVE_HEX"
+        ],
+        [
+          46,
+          "MOVE_HYPER_VOICE"
+        ],
+        [
+          48,
+          "MOVE_SHADOW_BALL"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_ASTONISH",
+        "MOVE_HEX",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHADOW_BALL",
+        "MOVE_SHADOW_CLAW",
+        "MOVE_SHADOW_SNEAK",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Hauntbrew",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "reefglider",
+      "native_id": "SPECIES_REEFGLIDER",
+      "ability_requested": "Reef Guard",
+      "ability_native": "ABILITY_REEF_GUARD",
+      "learnset": [
+        [
+          1,
+          "MOVE_GUST"
+        ],
+        [
+          1,
+          "MOVE_ROCK_THROW"
+        ],
+        [
+          5,
+          "MOVE_AQUA_JET"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          5,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          16,
+          "MOVE_AQUA_TAIL"
+        ],
+        [
+          16,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          30,
+          "MOVE_ROCK_TOMB"
+        ],
+        [
+          33,
+          "MOVE_AIR_CUTTER"
+        ],
+        [
+          48,
+          "MOVE_ROCK_SLIDE"
+        ],
+        [
+          52,
+          "MOVE_AIR_SLASH"
+        ]
+      ],
+      "tm": [
+        "MOVE_AERIAL_ACE",
+        "MOVE_AGILITY",
+        "MOVE_AIR_CUTTER",
+        "MOVE_AIR_SLASH",
+        "MOVE_AQUA_TAIL",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BRAVE_BIRD",
+        "MOVE_DUAL_WINGBEAT",
+        "MOVE_GUST",
+        "MOVE_LOW_SWEEP",
+        "MOVE_PECK",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_ROCK_THROW",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_STONE_EDGE",
+        "MOVE_SUBSTITUTE",
+        "MOVE_WATER_PULSE",
+        "MOVE_WING_ATTACK"
+      ],
+      "display_name": "Reefglider",
+      "icon_palette": 3,
+      "evolutions": []
+    },
+    {
+      "id": "prismind",
+      "native_id": "SPECIES_PRISMIND",
+      "ability_requested": "Prismatic Focus",
+      "ability_native": "ABILITY_PRISMATIC_FOCUS",
+      "learnset": [
+        [
+          1,
+          "MOVE_CONFUSION"
+        ],
+        [
+          1,
+          "MOVE_TACKLE"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          12,
+          "MOVE_CHARGE_BEAM"
+        ],
+        [
+          20,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          22,
+          "MOVE_WORK_UP"
+        ],
+        [
+          25,
+          "MOVE_SHOCK_WAVE"
+        ],
+        [
+          30,
+          "MOVE_SIGNAL_BEAM"
+        ],
+        [
+          30,
+          "MOVE_SWIFT"
+        ],
+        [
+          33,
+          "MOVE_PSYBEAM"
+        ],
+        [
+          48,
+          "MOVE_ROUND"
+        ],
+        [
+          52,
+          "MOVE_PSYCHIC"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BODY_SLAM",
+        "MOVE_CONFUSION",
+        "MOVE_DARK_PULSE",
+        "MOVE_DAZZLING_GLEAM",
+        "MOVE_DRAGON_PULSE",
+        "MOVE_EARTH_POWER",
+        "MOVE_ENERGY_BALL",
+        "MOVE_FLAMETHROWER",
+        "MOVE_FLASH_CANNON",
+        "MOVE_HYPER_VOICE",
+        "MOVE_ICE_BEAM",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHIC",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_PSYSHOCK",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHADOW_BALL",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SURF",
+        "MOVE_SWIFT",
+        "MOVE_TACKLE",
+        "MOVE_THUNDERBOLT"
+      ],
+      "display_name": "Prismind",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "venomaw",
+      "native_id": "SPECIES_VENOMAW",
+      "ability_requested": "Venom Current",
+      "ability_native": "ABILITY_VENOM_CURRENT",
+      "learnset": [
+        [
+          1,
+          "MOVE_POISON_STING"
+        ],
+        [
+          1,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_ACID"
+        ],
+        [
+          16,
+          "MOVE_POISON_FANG"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_QUICK_ATTACK"
+        ],
+        [
+          30,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          33,
+          "MOVE_POISON_JAB"
+        ],
+        [
+          48,
+          "MOVE_SURF"
+        ],
+        [
+          52,
+          "MOVE_SLUDGE_BOMB"
+        ]
+      ],
+      "tm": [
+        "MOVE_ACID",
+        "MOVE_AGILITY",
+        "MOVE_AQUA_TAIL",
+        "MOVE_AURA_SPHERE",
+        "MOVE_HYDRO_PUMP",
+        "MOVE_LOW_SWEEP",
+        "MOVE_POISON_FANG",
+        "MOVE_POISON_JAB",
+        "MOVE_POISON_STING",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SLUDGE_BOMB",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SURF",
+        "MOVE_VENOSHOCK",
+        "MOVE_WATERFALL",
+        "MOVE_WATER_GUN",
+        "MOVE_WATER_PULSE"
+      ],
+      "display_name": "Venomaw",
+      "icon_palette": 3,
+      "evolutions": []
+    },
+    {
+      "id": "tremorsnout",
+      "native_id": "SPECIES_TREMORSNOUT",
+      "ability_requested": "Tremor Sense",
+      "ability_native": "ABILITY_TREMOR_SENSE",
+      "learnset": [
+        [
+          1,
+          "MOVE_MUD_SLAP"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          22,
+          "MOVE_RECOVER"
+        ],
+        [
+          28,
+          "MOVE_QUICK_ATTACK"
+        ],
+        [
+          30,
+          "MOVE_BULLDOZE"
+        ],
+        [
+          40,
+          "MOVE_REST"
+        ],
+        [
+          46,
+          "MOVE_BODY_SLAM"
+        ],
+        [
+          48,
+          "MOVE_EARTHQUAKE"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BULLDOZE",
+        "MOVE_EARTHQUAKE",
+        "MOVE_EARTH_POWER",
+        "MOVE_LOW_SWEEP",
+        "MOVE_MUD_BOMB",
+        "MOVE_MUD_SLAP",
+        "MOVE_POWER_GEM",
+        "MOVE_PROTECT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROCK_TOMB",
+        "MOVE_ROUND",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Tremorsnout",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "nimbusurge",
+      "native_id": "SPECIES_NIMBUSURGE",
+      "ability_requested": "Weather Mantle",
+      "ability_native": "ABILITY_WEATHER_MANTLE",
+      "learnset": [
+        [
+          1,
+          "MOVE_EMBER"
+        ],
+        [
+          1,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          5,
+          "MOVE_PROTECT"
+        ],
+        [
+          5,
+          "MOVE_SWIFT"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          14,
+          "MOVE_SUNNY_DAY"
+        ],
+        [
+          16,
+          "MOVE_FLAME_BURST"
+        ],
+        [
+          16,
+          "MOVE_RAIN_DANCE"
+        ],
+        [
+          30,
+          "MOVE_FIRE_PUNCH"
+        ],
+        [
+          33,
+          "MOVE_WATER_PULSE"
+        ],
+        [
+          48,
+          "MOVE_FLARE_BLITZ"
+        ],
+        [
+          52,
+          "MOVE_SURF"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AQUA_TAIL",
+        "MOVE_AURORA_VEIL",
+        "MOVE_EARTH_POWER",
+        "MOVE_EMBER",
+        "MOVE_FIRE_BLAST",
+        "MOVE_FIRE_FANG",
+        "MOVE_FIRE_PUNCH",
+        "MOVE_FLAMETHROWER",
+        "MOVE_FLAME_BURST",
+        "MOVE_FLAME_CHARGE",
+        "MOVE_FLAME_WHEEL",
+        "MOVE_FLARE_BLITZ",
+        "MOVE_HURRICANE",
+        "MOVE_HYDRO_PUMP",
+        "MOVE_ICE_BEAM",
+        "MOVE_LIGHT_SCREEN",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_RAIN_DANCE",
+        "MOVE_REFLECT",
+        "MOVE_REST",
+        "MOVE_ROCK_POLISH",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_ROUND",
+        "MOVE_SANDSTORM",
+        "MOVE_SCALD",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SNOWSCAPE",
+        "MOVE_SOLAR_BEAM",
+        "MOVE_SPARK",
+        "MOVE_STEALTH_ROCK",
+        "MOVE_STONE_EDGE",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SUNNY_DAY",
+        "MOVE_SURF",
+        "MOVE_THUNDER",
+        "MOVE_WATERFALL",
+        "MOVE_WATER_GUN",
+        "MOVE_WATER_PULSE",
+        "MOVE_WEATHER_BALL"
+      ],
+      "display_name": "Nimbusurge",
+      "icon_palette": 3,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -9243,6 +10273,102 @@
     {
       "path": "fusion_assets/roster155/cryovant/back.png",
       "sha256": "76d84a5014349c32b7c93e8e6f79bcbeb208eec2539f33830e151e16058a9a55"
+    },
+    {
+      "path": "fusion_assets/roster155/voltagron/front.png",
+      "sha256": "284e4e4d96f846145a22475d41909a0699aec40932eb9b653833c1160a913b95"
+    },
+    {
+      "path": "fusion_assets/roster155/voltagron/back.png",
+      "sha256": "6195e5492d063a959418a87b750356bb30ba05524df2e01bc8368a9f7e7bfdef"
+    },
+    {
+      "path": "fusion_assets/roster155/wyrmwraith/front.png",
+      "sha256": "67d75b43e93ce2ac709019b72ad17e19e35b0ca2d3bdf49aa2718570b7322f68"
+    },
+    {
+      "path": "fusion_assets/roster155/wyrmwraith/back.png",
+      "sha256": "a47e97032b0134b6ff635db6ee67595e72dd7fd4967375530eb359eb9033beac"
+    },
+    {
+      "path": "fusion_assets/roster155/thornsting/front.png",
+      "sha256": "3ddda6192a55db845c98fee99c249ba755d8c3cf3c9f283533fb3e376dc77ea7"
+    },
+    {
+      "path": "fusion_assets/roster155/thornsting/back.png",
+      "sha256": "d7e92080040a5bb0f0fb0ae2f8f6829a19045f7e3caae261e2189a4bd19091fb"
+    },
+    {
+      "path": "fusion_assets/roster155/voltfist/front.png",
+      "sha256": "3f67853be8267db0508f0c0010b2e0b79b063396724d7ab8516174923ed66748"
+    },
+    {
+      "path": "fusion_assets/roster155/voltfist/back.png",
+      "sha256": "c4caa3a41621dd4bf44588e4dd3da084c7aa689d0ef9da8d75cb5dac9d0942f9"
+    },
+    {
+      "path": "fusion_assets/roster155/voltotter/front.png",
+      "sha256": "65ccbc1fb45a453059684eae6fb13472071abd1b36cbe7a2b864ab28b4d16d9e"
+    },
+    {
+      "path": "fusion_assets/roster155/voltotter/back.png",
+      "sha256": "861083114c03ac98634cc1dd3fe616df329abe31ab8abc7056535bebeba5f061"
+    },
+    {
+      "path": "fusion_assets/roster155/dunespike/front.png",
+      "sha256": "a035409831d6879e2817571bc202e4ff90c58c3b4c6441166d68d05bc6b8bdd9"
+    },
+    {
+      "path": "fusion_assets/roster155/dunespike/back.png",
+      "sha256": "60edab2b03f458acd82a26d6dc946557fd4038d96b240e1f166868c39feb706f"
+    },
+    {
+      "path": "fusion_assets/roster155/hauntbrew/front.png",
+      "sha256": "268ac8a8bf24094c4985509ede5d71895862cd2fb32f5d3be2302d80002e32a1"
+    },
+    {
+      "path": "fusion_assets/roster155/hauntbrew/back.png",
+      "sha256": "135f4aa81a16b0a32967595c9cee7cb9db6495176c3101c9bdacf277529f8adb"
+    },
+    {
+      "path": "fusion_assets/roster155/reefglider/front.png",
+      "sha256": "cfe000eb25bdb4a037230f77503e0dfb8a138f9dab425ded2a38a21ef9d8c128"
+    },
+    {
+      "path": "fusion_assets/roster155/reefglider/back.png",
+      "sha256": "c951b7149f478eef89e82f039b08e8e016b897b3978ffba556f783a13c600bf2"
+    },
+    {
+      "path": "fusion_assets/roster155/prismind/front.png",
+      "sha256": "d366cc7fcedda909e580c02e5ff6575693b26e1f3a378743fa113fa7204dcd30"
+    },
+    {
+      "path": "fusion_assets/roster155/prismind/back.png",
+      "sha256": "2c4bce29e0a167b1c59c3cc986972d8b7cecd43ab33214534e1402d4b8751a3d"
+    },
+    {
+      "path": "fusion_assets/roster155/venomaw/front.png",
+      "sha256": "0412daa0a7884fdb8e9b8f1358e3c18afb28516eb0d9a4c80eb30717e1ea8352"
+    },
+    {
+      "path": "fusion_assets/roster155/venomaw/back.png",
+      "sha256": "db1145cfb948d635e83ffd48654fc657b1d98b419f97af04b0fc5830d48e8512"
+    },
+    {
+      "path": "fusion_assets/roster155/tremorsnout/front.png",
+      "sha256": "2ad2e579840ea4e47f90350cfa5725aff2f15decc5bbae7a0e1033d2b0b399f5"
+    },
+    {
+      "path": "fusion_assets/roster155/tremorsnout/back.png",
+      "sha256": "e4fc9414ef59df51ed1b806bb2cc22592f1683d1a55d843bf2d90a98c3a14781"
+    },
+    {
+      "path": "fusion_assets/roster155/nimbusurge/front.png",
+      "sha256": "13eb7e7d5d445652adc648db3b1a68012a8a01af4c8648ceef048cfdae2e5a3a"
+    },
+    {
+      "path": "fusion_assets/roster155/nimbusurge/back.png",
+      "sha256": "c66b3dae654f95d1905ddbc9c1c8e5cb56055f68aa04f2f44c7d28e9c9f65fa9"
     }
   ],
   "stone_mapping": {

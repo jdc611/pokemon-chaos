@@ -12,7 +12,7 @@
         .frontPic = sFusionFront_DREADDON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DREADDON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DREADDON, .shinyPalette = sFusionPal_DREADDON, .iconSprite = sFusionIcon_DREADDON, .iconPalIndex = 2,
+        .palette = sFusionPal_DREADDON, .shinyPalette = sFusionShinyPal_DREADDON, .iconSprite = sFusionIcon_DREADDON, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DREADDON, .teachableLearnset = sFusionTeach_DREADDON, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -29,7 +29,7 @@
         .frontPic = sFusionFront_CINDERWING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CINDERWING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CINDERWING, .shinyPalette = sFusionPal_CINDERWING, .iconSprite = sFusionIcon_CINDERWING, .iconPalIndex = 1,
+        .palette = sFusionPal_CINDERWING, .shinyPalette = sFusionShinyPal_CINDERWING, .iconSprite = sFusionIcon_CINDERWING, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CINDERWING, .teachableLearnset = sFusionTeach_CINDERWING, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -46,7 +46,7 @@
         .frontPic = sFusionFront_IGNISAPER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_IGNISAPER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_IGNISAPER, .shinyPalette = sFusionPal_IGNISAPER, .iconSprite = sFusionIcon_IGNISAPER, .iconPalIndex = 1,
+        .palette = sFusionPal_IGNISAPER, .shinyPalette = sFusionShinyPal_IGNISAPER, .iconSprite = sFusionIcon_IGNISAPER, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_IGNISAPER, .teachableLearnset = sFusionTeach_IGNISAPER, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -63,7 +63,7 @@
         .frontPic = sFusionFront_REVENYX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_REVENYX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_REVENYX, .shinyPalette = sFusionPal_REVENYX, .iconSprite = sFusionIcon_REVENYX, .iconPalIndex = 2,
+        .palette = sFusionPal_REVENYX, .shinyPalette = sFusionShinyPal_REVENYX, .iconSprite = sFusionIcon_REVENYX, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_REVENYX, .teachableLearnset = sFusionTeach_REVENYX, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -80,7 +80,7 @@
         .frontPic = sFusionFront_DREADMAUL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DREADMAUL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DREADMAUL, .shinyPalette = sFusionPal_DREADMAUL, .iconSprite = sFusionIcon_DREADMAUL, .iconPalIndex = 2,
+        .palette = sFusionPal_DREADMAUL, .shinyPalette = sFusionShinyPal_DREADMAUL, .iconSprite = sFusionIcon_DREADMAUL, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DREADMAUL, .teachableLearnset = sFusionTeach_DREADMAUL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -97,7 +97,7 @@
         .frontPic = sFusionFront_MALGRUM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MALGRUM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MALGRUM, .shinyPalette = sFusionPal_MALGRUM, .iconSprite = sFusionIcon_MALGRUM, .iconPalIndex = 2,
+        .palette = sFusionPal_MALGRUM, .shinyPalette = sFusionShinyPal_MALGRUM, .iconSprite = sFusionIcon_MALGRUM, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MALGRUM, .teachableLearnset = sFusionTeach_MALGRUM, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -114,7 +114,7 @@
         .frontPic = sFusionFront_VEXYRON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VEXYRON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VEXYRON, .shinyPalette = sFusionPal_VEXYRON, .iconSprite = sFusionIcon_VEXYRON, .iconPalIndex = 2,
+        .palette = sFusionPal_VEXYRON, .shinyPalette = sFusionShinyPal_VEXYRON, .iconSprite = sFusionIcon_VEXYRON, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VEXYRON, .teachableLearnset = sFusionTeach_VEXYRON, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -131,7 +131,7 @@
         .frontPic = sFusionFront_VYRNOX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VYRNOX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VYRNOX, .shinyPalette = sFusionPal_VYRNOX, .iconSprite = sFusionIcon_VYRNOX, .iconPalIndex = 0,
+        .palette = sFusionPal_VYRNOX, .shinyPalette = sFusionShinyPal_VYRNOX, .iconSprite = sFusionIcon_VYRNOX, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VYRNOX, .teachableLearnset = sFusionTeach_VYRNOX, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -148,7 +148,7 @@
         .frontPic = sFusionFront_VULTHERION, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VULTHERION, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VULTHERION, .shinyPalette = sFusionPal_VULTHERION, .iconSprite = sFusionIcon_VULTHERION, .iconPalIndex = 5,
+        .palette = sFusionPal_VULTHERION, .shinyPalette = sFusionShinyPal_VULTHERION, .iconSprite = sFusionIcon_VULTHERION, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VULTHERION, .teachableLearnset = sFusionTeach_VULTHERION, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -165,7 +165,7 @@
         .frontPic = sFusionFront_GLACIEMBER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GLACIEMBER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GLACIEMBER, .shinyPalette = sFusionPal_GLACIEMBER, .iconSprite = sFusionIcon_GLACIEMBER, .iconPalIndex = 3,
+        .palette = sFusionPal_GLACIEMBER, .shinyPalette = sFusionShinyPal_GLACIEMBER, .iconSprite = sFusionIcon_GLACIEMBER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GLACIEMBER, .teachableLearnset = sFusionTeach_GLACIEMBER, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -182,7 +182,7 @@
         .frontPic = sFusionFront_CRAGSTRIKE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CRAGSTRIKE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CRAGSTRIKE, .shinyPalette = sFusionPal_CRAGSTRIKE, .iconSprite = sFusionIcon_CRAGSTRIKE, .iconPalIndex = 3,
+        .palette = sFusionPal_CRAGSTRIKE, .shinyPalette = sFusionShinyPal_CRAGSTRIKE, .iconSprite = sFusionIcon_CRAGSTRIKE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CRAGSTRIKE, .teachableLearnset = sFusionTeach_CRAGSTRIKE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -199,7 +199,7 @@
         .frontPic = sFusionFront_NEXARION, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NEXARION, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NEXARION, .shinyPalette = sFusionPal_NEXARION, .iconSprite = sFusionIcon_NEXARION, .iconPalIndex = 0,
+        .palette = sFusionPal_NEXARION, .shinyPalette = sFusionShinyPal_NEXARION, .iconSprite = sFusionIcon_NEXARION, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NEXARION, .teachableLearnset = sFusionTeach_NEXARION, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -216,7 +216,7 @@
         .frontPic = sFusionFront_HYDREIGAR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_HYDREIGAR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_HYDREIGAR, .shinyPalette = sFusionPal_HYDREIGAR, .iconSprite = sFusionIcon_HYDREIGAR, .iconPalIndex = 0,
+        .palette = sFusionPal_HYDREIGAR, .shinyPalette = sFusionShinyPal_HYDREIGAR, .iconSprite = sFusionIcon_HYDREIGAR, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_HYDREIGAR, .teachableLearnset = sFusionTeach_HYDREIGAR, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -233,7 +233,7 @@
         .frontPic = sFusionFront_AQUALYSS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_AQUALYSS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_AQUALYSS, .shinyPalette = sFusionPal_AQUALYSS, .iconSprite = sFusionIcon_AQUALYSS, .iconPalIndex = 3,
+        .palette = sFusionPal_AQUALYSS, .shinyPalette = sFusionShinyPal_AQUALYSS, .iconSprite = sFusionIcon_AQUALYSS, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_AQUALYSS, .teachableLearnset = sFusionTeach_AQUALYSS, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -250,7 +250,7 @@
         .frontPic = sFusionFront_AURALITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_AURALITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_AURALITH, .shinyPalette = sFusionPal_AURALITH, .iconSprite = sFusionIcon_AURALITH, .iconPalIndex = 3,
+        .palette = sFusionPal_AURALITH, .shinyPalette = sFusionShinyPal_AURALITH, .iconSprite = sFusionIcon_AURALITH, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_AURALITH, .teachableLearnset = sFusionTeach_AURALITH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -267,7 +267,7 @@
         .frontPic = sFusionFront_FENROTH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FENROTH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FENROTH, .shinyPalette = sFusionPal_FENROTH, .iconSprite = sFusionIcon_FENROTH, .iconPalIndex = 2,
+        .palette = sFusionPal_FENROTH, .shinyPalette = sFusionShinyPal_FENROTH, .iconSprite = sFusionIcon_FENROTH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FENROTH, .teachableLearnset = sFusionTeach_FENROTH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -284,7 +284,7 @@
         .frontPic = sFusionFront_TERRALIDON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TERRALIDON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TERRALIDON, .shinyPalette = sFusionPal_TERRALIDON, .iconSprite = sFusionIcon_TERRALIDON, .iconPalIndex = 3,
+        .palette = sFusionPal_TERRALIDON, .shinyPalette = sFusionShinyPal_TERRALIDON, .iconSprite = sFusionIcon_TERRALIDON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TERRALIDON, .teachableLearnset = sFusionTeach_TERRALIDON, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -301,7 +301,7 @@
         .frontPic = sFusionFront_CINDLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CINDLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CINDLET, .shinyPalette = sFusionPal_CINDLET, .iconSprite = sFusionIcon_CINDLET, .iconPalIndex = 1,
+        .palette = sFusionPal_CINDLET, .shinyPalette = sFusionShinyPal_CINDLET, .iconSprite = sFusionIcon_CINDLET, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CINDLET, .teachableLearnset = sFusionTeach_CINDLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_PYROCLAST}),
@@ -319,7 +319,7 @@
         .frontPic = sFusionFront_PYROCLAST, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_PYROCLAST, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_PYROCLAST, .shinyPalette = sFusionPal_PYROCLAST, .iconSprite = sFusionIcon_PYROCLAST, .iconPalIndex = 1,
+        .palette = sFusionPal_PYROCLAST, .shinyPalette = sFusionShinyPal_PYROCLAST, .iconSprite = sFusionIcon_PYROCLAST, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PYROCLAST, .teachableLearnset = sFusionTeach_PYROCLAST, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MAGMARAUD}),
@@ -337,7 +337,7 @@
         .frontPic = sFusionFront_MAGMARAUD, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MAGMARAUD, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MAGMARAUD, .shinyPalette = sFusionPal_MAGMARAUD, .iconSprite = sFusionIcon_MAGMARAUD, .iconPalIndex = 1,
+        .palette = sFusionPal_MAGMARAUD, .shinyPalette = sFusionShinyPal_MAGMARAUD, .iconSprite = sFusionIcon_MAGMARAUD, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MAGMARAUD, .teachableLearnset = sFusionTeach_MAGMARAUD, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -354,7 +354,7 @@
         .frontPic = sFusionFront_WISPLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_WISPLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_WISPLET, .shinyPalette = sFusionPal_WISPLET, .iconSprite = sFusionIcon_WISPLET, .iconPalIndex = 2,
+        .palette = sFusionPal_WISPLET, .shinyPalette = sFusionShinyPal_WISPLET, .iconSprite = sFusionIcon_WISPLET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_WISPLET, .teachableLearnset = sFusionTeach_WISPLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_MURKWISP}),
@@ -372,7 +372,7 @@
         .frontPic = sFusionFront_MURKWISP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MURKWISP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MURKWISP, .shinyPalette = sFusionPal_MURKWISP, .iconSprite = sFusionIcon_MURKWISP, .iconPalIndex = 2,
+        .palette = sFusionPal_MURKWISP, .shinyPalette = sFusionShinyPal_MURKWISP, .iconSprite = sFusionIcon_MURKWISP, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MURKWISP, .teachableLearnset = sFusionTeach_MURKWISP, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_SPECTRANTIS}),
@@ -390,7 +390,7 @@
         .frontPic = sFusionFront_SPECTRANTIS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SPECTRANTIS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SPECTRANTIS, .shinyPalette = sFusionPal_SPECTRANTIS, .iconSprite = sFusionIcon_SPECTRANTIS, .iconPalIndex = 2,
+        .palette = sFusionPal_SPECTRANTIS, .shinyPalette = sFusionShinyPal_SPECTRANTIS, .iconSprite = sFusionIcon_SPECTRANTIS, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SPECTRANTIS, .teachableLearnset = sFusionTeach_SPECTRANTIS, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -407,7 +407,7 @@
         .frontPic = sFusionFront_SPROUTAIL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SPROUTAIL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SPROUTAIL, .shinyPalette = sFusionPal_SPROUTAIL, .iconSprite = sFusionIcon_SPROUTAIL, .iconPalIndex = 1,
+        .palette = sFusionPal_SPROUTAIL, .shinyPalette = sFusionShinyPal_SPROUTAIL, .iconSprite = sFusionIcon_SPROUTAIL, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SPROUTAIL, .teachableLearnset = sFusionTeach_SPROUTAIL, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_FLORAVINE}),
@@ -425,7 +425,7 @@
         .frontPic = sFusionFront_FLORAVINE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FLORAVINE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FLORAVINE, .shinyPalette = sFusionPal_FLORAVINE, .iconSprite = sFusionIcon_FLORAVINE, .iconPalIndex = 4,
+        .palette = sFusionPal_FLORAVINE, .shinyPalette = sFusionShinyPal_FLORAVINE, .iconSprite = sFusionIcon_FLORAVINE, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLORAVINE, .teachableLearnset = sFusionTeach_FLORAVINE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_VERDAFROST}),
@@ -443,7 +443,7 @@
         .frontPic = sFusionFront_VERDAFROST, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VERDAFROST, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VERDAFROST, .shinyPalette = sFusionPal_VERDAFROST, .iconSprite = sFusionIcon_VERDAFROST, .iconPalIndex = 4,
+        .palette = sFusionPal_VERDAFROST, .shinyPalette = sFusionShinyPal_VERDAFROST, .iconSprite = sFusionIcon_VERDAFROST, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VERDAFROST, .teachableLearnset = sFusionTeach_VERDAFROST, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -460,7 +460,7 @@
         .frontPic = sFusionFront_SHADELET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SHADELET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SHADELET, .shinyPalette = sFusionPal_SHADELET, .iconSprite = sFusionIcon_SHADELET, .iconPalIndex = 2,
+        .palette = sFusionPal_SHADELET, .shinyPalette = sFusionShinyPal_SHADELET, .iconSprite = sFusionIcon_SHADELET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SHADELET, .teachableLearnset = sFusionTeach_SHADELET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_NOCTYRON}),
@@ -478,7 +478,7 @@
         .frontPic = sFusionFront_NOCTYRON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NOCTYRON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NOCTYRON, .shinyPalette = sFusionPal_NOCTYRON, .iconSprite = sFusionIcon_NOCTYRON, .iconPalIndex = 3,
+        .palette = sFusionPal_NOCTYRON, .shinyPalette = sFusionShinyPal_NOCTYRON, .iconSprite = sFusionIcon_NOCTYRON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NOCTYRON, .teachableLearnset = sFusionTeach_NOCTYRON, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_OBLIVYRE}),
@@ -496,7 +496,7 @@
         .frontPic = sFusionFront_OBLIVYRE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_OBLIVYRE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_OBLIVYRE, .shinyPalette = sFusionPal_OBLIVYRE, .iconSprite = sFusionIcon_OBLIVYRE, .iconPalIndex = 0,
+        .palette = sFusionPal_OBLIVYRE, .shinyPalette = sFusionShinyPal_OBLIVYRE, .iconSprite = sFusionIcon_OBLIVYRE, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_OBLIVYRE, .teachableLearnset = sFusionTeach_OBLIVYRE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -513,7 +513,7 @@
         .frontPic = sFusionFront_PIXIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_PIXIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_PIXIT, .shinyPalette = sFusionPal_PIXIT, .iconSprite = sFusionIcon_PIXIT, .iconPalIndex = 3,
+        .palette = sFusionPal_PIXIT, .shinyPalette = sFusionShinyPal_PIXIT, .iconSprite = sFusionIcon_PIXIT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PIXIT, .teachableLearnset = sFusionTeach_PIXIT, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_BITRIX}),
@@ -531,7 +531,7 @@
         .frontPic = sFusionFront_BITRIX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_BITRIX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_BITRIX, .shinyPalette = sFusionPal_BITRIX, .iconSprite = sFusionIcon_BITRIX, .iconPalIndex = 3,
+        .palette = sFusionPal_BITRIX, .shinyPalette = sFusionShinyPal_BITRIX, .iconSprite = sFusionIcon_BITRIX, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_BITRIX, .teachableLearnset = sFusionTeach_BITRIX, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_PRISMORPH}),
@@ -549,7 +549,7 @@
         .frontPic = sFusionFront_PRISMORPH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_PRISMORPH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_PRISMORPH, .shinyPalette = sFusionPal_PRISMORPH, .iconSprite = sFusionIcon_PRISMORPH, .iconPalIndex = 3,
+        .palette = sFusionPal_PRISMORPH, .shinyPalette = sFusionShinyPal_PRISMORPH, .iconSprite = sFusionIcon_PRISMORPH, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PRISMORPH, .teachableLearnset = sFusionTeach_PRISMORPH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -568,7 +568,7 @@
         .frontPic = sFusionFront_ABYSSFANG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ABYSSFANG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ABYSSFANG, .shinyPalette = sFusionPal_ABYSSFANG, .iconSprite = sFusionIcon_ABYSSFANG, .iconPalIndex = 3,
+        .palette = sFusionPal_ABYSSFANG, .shinyPalette = sFusionShinyPal_ABYSSFANG, .iconSprite = sFusionIcon_ABYSSFANG, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ABYSSFANG, .teachableLearnset = sFusionTeach_ABYSSFANG, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -585,7 +585,7 @@
         .frontPic = sFusionFront_AEROKICK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_AEROKICK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_AEROKICK, .shinyPalette = sFusionPal_AEROKICK, .iconSprite = sFusionIcon_AEROKICK, .iconPalIndex = 3,
+        .palette = sFusionPal_AEROKICK, .shinyPalette = sFusionShinyPal_AEROKICK, .iconSprite = sFusionIcon_AEROKICK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_AEROKICK, .teachableLearnset = sFusionTeach_AEROKICK, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -602,7 +602,7 @@
         .frontPic = sFusionFront_AEROMANTA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_AEROMANTA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_AEROMANTA, .shinyPalette = sFusionPal_AEROMANTA, .iconSprite = sFusionIcon_AEROMANTA, .iconPalIndex = 3,
+        .palette = sFusionPal_AEROMANTA, .shinyPalette = sFusionShinyPal_AEROMANTA, .iconSprite = sFusionIcon_AEROMANTA, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_AEROMANTA, .teachableLearnset = sFusionTeach_AEROMANTA, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -619,7 +619,7 @@
         .frontPic = sFusionFront_AEVORYN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_AEVORYN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_AEVORYN, .shinyPalette = sFusionPal_AEVORYN, .iconSprite = sFusionIcon_AEVORYN, .iconPalIndex = 3,
+        .palette = sFusionPal_AEVORYN, .shinyPalette = sFusionShinyPal_AEVORYN, .iconSprite = sFusionIcon_AEVORYN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_AEVORYN, .teachableLearnset = sFusionTeach_AEVORYN, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -636,7 +636,7 @@
         .frontPic = sFusionFront_ARCFRILL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ARCFRILL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ARCFRILL, .shinyPalette = sFusionPal_ARCFRILL, .iconSprite = sFusionIcon_ARCFRILL, .iconPalIndex = 3,
+        .palette = sFusionPal_ARCFRILL, .shinyPalette = sFusionShinyPal_ARCFRILL, .iconSprite = sFusionIcon_ARCFRILL, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ARCFRILL, .teachableLearnset = sFusionTeach_ARCFRILL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -653,7 +653,7 @@
         .frontPic = sFusionFront_AUREVANT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_AUREVANT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_AUREVANT, .shinyPalette = sFusionPal_AUREVANT, .iconSprite = sFusionIcon_AUREVANT, .iconPalIndex = 2,
+        .palette = sFusionPal_AUREVANT, .shinyPalette = sFusionShinyPal_AUREVANT, .iconSprite = sFusionIcon_AUREVANT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_AUREVANT, .teachableLearnset = sFusionTeach_AUREVANT, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -670,7 +670,7 @@
         .frontPic = sFusionFront_BLINDRAKE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_BLINDRAKE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_BLINDRAKE, .shinyPalette = sFusionPal_BLINDRAKE, .iconSprite = sFusionIcon_BLINDRAKE, .iconPalIndex = 2,
+        .palette = sFusionPal_BLINDRAKE, .shinyPalette = sFusionShinyPal_BLINDRAKE, .iconSprite = sFusionIcon_BLINDRAKE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_BLINDRAKE, .teachableLearnset = sFusionTeach_BLINDRAKE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -687,7 +687,7 @@
         .frontPic = sFusionFront_BOUGHMUNK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_BOUGHMUNK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_BOUGHMUNK, .shinyPalette = sFusionPal_BOUGHMUNK, .iconSprite = sFusionIcon_BOUGHMUNK, .iconPalIndex = 1,
+        .palette = sFusionPal_BOUGHMUNK, .shinyPalette = sFusionShinyPal_BOUGHMUNK, .iconSprite = sFusionIcon_BOUGHMUNK, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_BOUGHMUNK, .teachableLearnset = sFusionTeach_BOUGHMUNK, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -704,7 +704,7 @@
         .frontPic = sFusionFront_BURROWBIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_BURROWBIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_BURROWBIT, .shinyPalette = sFusionPal_BURROWBIT, .iconSprite = sFusionIcon_BURROWBIT, .iconPalIndex = 2,
+        .palette = sFusionPal_BURROWBIT, .shinyPalette = sFusionShinyPal_BURROWBIT, .iconSprite = sFusionIcon_BURROWBIT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_BURROWBIT, .teachableLearnset = sFusionTeach_BURROWBIT, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_TERRAMOLE}),
@@ -722,7 +722,7 @@
         .frontPic = sFusionFront_CARRIONYX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CARRIONYX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CARRIONYX, .shinyPalette = sFusionPal_CARRIONYX, .iconSprite = sFusionIcon_CARRIONYX, .iconPalIndex = 3,
+        .palette = sFusionPal_CARRIONYX, .shinyPalette = sFusionShinyPal_CARRIONYX, .iconSprite = sFusionIcon_CARRIONYX, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CARRIONYX, .teachableLearnset = sFusionTeach_CARRIONYX, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -739,7 +739,7 @@
         .frontPic = sFusionFront_CHAMIN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CHAMIN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CHAMIN, .shinyPalette = sFusionPal_CHAMIN, .iconSprite = sFusionIcon_CHAMIN, .iconPalIndex = 1,
+        .palette = sFusionPal_CHAMIN, .shinyPalette = sFusionShinyPal_CHAMIN, .iconSprite = sFusionIcon_CHAMIN, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHAMIN, .teachableLearnset = sFusionTeach_CHAMIN, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_CHROMANCE}),
@@ -757,7 +757,7 @@
         .frontPic = sFusionFront_CHAOSSAL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CHAOSSAL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CHAOSSAL, .shinyPalette = sFusionPal_CHAOSSAL, .iconSprite = sFusionIcon_CHAOSSAL, .iconPalIndex = 1,
+        .palette = sFusionPal_CHAOSSAL, .shinyPalette = sFusionShinyPal_CHAOSSAL, .iconSprite = sFusionIcon_CHAOSSAL, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHAOSSAL, .teachableLearnset = sFusionTeach_CHAOSSAL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -774,7 +774,7 @@
         .frontPic = sFusionFront_CHITTER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CHITTER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CHITTER, .shinyPalette = sFusionPal_CHITTER, .iconSprite = sFusionIcon_CHITTER, .iconPalIndex = 3,
+        .palette = sFusionPal_CHITTER, .shinyPalette = sFusionShinyPal_CHITTER, .iconSprite = sFusionIcon_CHITTER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHITTER, .teachableLearnset = sFusionTeach_CHITTER, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_RESONARCH}),
@@ -792,7 +792,7 @@
         .frontPic = sFusionFront_CHROMANCE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CHROMANCE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CHROMANCE, .shinyPalette = sFusionPal_CHROMANCE, .iconSprite = sFusionIcon_CHROMANCE, .iconPalIndex = 4,
+        .palette = sFusionPal_CHROMANCE, .shinyPalette = sFusionShinyPal_CHROMANCE, .iconSprite = sFusionIcon_CHROMANCE, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHROMANCE, .teachableLearnset = sFusionTeach_CHROMANCE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -809,7 +809,7 @@
         .frontPic = sFusionFront_CHROMAPOD, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CHROMAPOD, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CHROMAPOD, .shinyPalette = sFusionPal_CHROMAPOD, .iconSprite = sFusionIcon_CHROMAPOD, .iconPalIndex = 2,
+        .palette = sFusionPal_CHROMAPOD, .shinyPalette = sFusionShinyPal_CHROMAPOD, .iconSprite = sFusionIcon_CHROMAPOD, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHROMAPOD, .teachableLearnset = sFusionTeach_CHROMAPOD, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -826,7 +826,7 @@
         .frontPic = sFusionFront_CINDROCK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CINDROCK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CINDROCK, .shinyPalette = sFusionPal_CINDROCK, .iconSprite = sFusionIcon_CINDROCK, .iconPalIndex = 5,
+        .palette = sFusionPal_CINDROCK, .shinyPalette = sFusionShinyPal_CINDROCK, .iconSprite = sFusionIcon_CINDROCK, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CINDROCK, .teachableLearnset = sFusionTeach_CINDROCK, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_CHAOSSAL}),
@@ -844,7 +844,7 @@
         .frontPic = sFusionFront_CLAMPOD, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CLAMPOD, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CLAMPOD, .shinyPalette = sFusionPal_CLAMPOD, .iconSprite = sFusionIcon_CLAMPOD, .iconPalIndex = 5,
+        .palette = sFusionPal_CLAMPOD, .shinyPalette = sFusionShinyPal_CLAMPOD, .iconSprite = sFusionIcon_CLAMPOD, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CLAMPOD, .teachableLearnset = sFusionTeach_CLAMPOD, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_FERROSTAG}),
@@ -862,7 +862,7 @@
         .frontPic = sFusionFront_CRABLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CRABLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CRABLET, .shinyPalette = sFusionPal_CRABLET, .iconSprite = sFusionIcon_CRABLET, .iconPalIndex = 3,
+        .palette = sFusionPal_CRABLET, .shinyPalette = sFusionShinyPal_CRABLET, .iconSprite = sFusionIcon_CRABLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CRABLET, .teachableLearnset = sFusionTeach_CRABLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_TIDECLASP}),
@@ -880,7 +880,7 @@
         .frontPic = sFusionFront_CRAGKID, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CRAGKID, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CRAGKID, .shinyPalette = sFusionPal_CRAGKID, .iconSprite = sFusionIcon_CRAGKID, .iconPalIndex = 3,
+        .palette = sFusionPal_CRAGKID, .shinyPalette = sFusionShinyPal_CRAGKID, .iconSprite = sFusionIcon_CRAGKID, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CRAGKID, .teachableLearnset = sFusionTeach_CRAGKID, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RAMMIR}),
@@ -898,7 +898,7 @@
         .frontPic = sFusionFront_DRIFTOTTER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DRIFTOTTER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DRIFTOTTER, .shinyPalette = sFusionPal_DRIFTOTTER, .iconSprite = sFusionIcon_DRIFTOTTER, .iconPalIndex = 3,
+        .palette = sFusionPal_DRIFTOTTER, .shinyPalette = sFusionShinyPal_DRIFTOTTER, .iconSprite = sFusionIcon_DRIFTOTTER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DRIFTOTTER, .teachableLearnset = sFusionTeach_DRIFTOTTER, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -915,7 +915,7 @@
         .frontPic = sFusionFront_DUALTHANE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DUALTHANE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DUALTHANE, .shinyPalette = sFusionPal_DUALTHANE, .iconSprite = sFusionIcon_DUALTHANE, .iconPalIndex = 3,
+        .palette = sFusionPal_DUALTHANE, .shinyPalette = sFusionShinyPal_DUALTHANE, .iconSprite = sFusionIcon_DUALTHANE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DUALTHANE, .teachableLearnset = sFusionTeach_DUALTHANE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -932,7 +932,7 @@
         .frontPic = sFusionFront_DUNERIB, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DUNERIB, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DUNERIB, .shinyPalette = sFusionPal_DUNERIB, .iconSprite = sFusionIcon_DUNERIB, .iconPalIndex = 2,
+        .palette = sFusionPal_DUNERIB, .shinyPalette = sFusionShinyPal_DUNERIB, .iconSprite = sFusionIcon_DUNERIB, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DUNERIB, .teachableLearnset = sFusionTeach_DUNERIB, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -949,7 +949,7 @@
         .frontPic = sFusionFront_DUNESLITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DUNESLITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DUNESLITH, .shinyPalette = sFusionPal_DUNESLITH, .iconSprite = sFusionIcon_DUNESLITH, .iconPalIndex = 2,
+        .palette = sFusionPal_DUNESLITH, .shinyPalette = sFusionShinyPal_DUNESLITH, .iconSprite = sFusionIcon_DUNESLITH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DUNESLITH, .teachableLearnset = sFusionTeach_DUNESLITH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -966,7 +966,7 @@
         .frontPic = sFusionFront_DUSKCHICK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DUSKCHICK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DUSKCHICK, .shinyPalette = sFusionPal_DUSKCHICK, .iconSprite = sFusionIcon_DUSKCHICK, .iconPalIndex = 3,
+        .palette = sFusionPal_DUSKCHICK, .shinyPalette = sFusionShinyPal_DUSKCHICK, .iconSprite = sFusionIcon_DUSKCHICK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DUSKCHICK, .teachableLearnset = sFusionTeach_DUSKCHICK, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CARRIONYX}),
@@ -984,7 +984,7 @@
         .frontPic = sFusionFront_ECHORYN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ECHORYN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ECHORYN, .shinyPalette = sFusionPal_ECHORYN, .iconSprite = sFusionIcon_ECHORYN, .iconPalIndex = 2,
+        .palette = sFusionPal_ECHORYN, .shinyPalette = sFusionShinyPal_ECHORYN, .iconSprite = sFusionIcon_ECHORYN, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ECHORYN, .teachableLearnset = sFusionTeach_ECHORYN, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1001,7 +1001,7 @@
         .frontPic = sFusionFront_ECHOVANE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ECHOVANE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ECHOVANE, .shinyPalette = sFusionPal_ECHOVANE, .iconSprite = sFusionIcon_ECHOVANE, .iconPalIndex = 2,
+        .palette = sFusionPal_ECHOVANE, .shinyPalette = sFusionShinyPal_ECHOVANE, .iconSprite = sFusionIcon_ECHOVANE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ECHOVANE, .teachableLearnset = sFusionTeach_ECHOVANE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1018,7 +1018,7 @@
         .frontPic = sFusionFront_ENTROVAR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ENTROVAR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ENTROVAR, .shinyPalette = sFusionPal_ENTROVAR, .iconSprite = sFusionIcon_ENTROVAR, .iconPalIndex = 2,
+        .palette = sFusionPal_ENTROVAR, .shinyPalette = sFusionShinyPal_ENTROVAR, .iconSprite = sFusionIcon_ENTROVAR, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ENTROVAR, .teachableLearnset = sFusionTeach_ENTROVAR, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1035,7 +1035,7 @@
         .frontPic = sFusionFront_FERNODON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FERNODON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FERNODON, .shinyPalette = sFusionPal_FERNODON, .iconSprite = sFusionIcon_FERNODON, .iconPalIndex = 2,
+        .palette = sFusionPal_FERNODON, .shinyPalette = sFusionShinyPal_FERNODON, .iconSprite = sFusionIcon_FERNODON, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FERNODON, .teachableLearnset = sFusionTeach_FERNODON, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_TERRAFROND}),
@@ -1053,7 +1053,7 @@
         .frontPic = sFusionFront_FERROSTAG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FERROSTAG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FERROSTAG, .shinyPalette = sFusionPal_FERROSTAG, .iconSprite = sFusionIcon_FERROSTAG, .iconPalIndex = 3,
+        .palette = sFusionPal_FERROSTAG, .shinyPalette = sFusionShinyPal_FERROSTAG, .iconSprite = sFusionIcon_FERROSTAG, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FERROSTAG, .teachableLearnset = sFusionTeach_FERROSTAG, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1070,7 +1070,7 @@
         .frontPic = sFusionFront_FLEECELYN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FLEECELYN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FLEECELYN, .shinyPalette = sFusionPal_FLEECELYN, .iconSprite = sFusionIcon_FLEECELYN, .iconPalIndex = 1,
+        .palette = sFusionPal_FLEECELYN, .shinyPalette = sFusionShinyPal_FLEECELYN, .iconSprite = sFusionIcon_FLEECELYN, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLEECELYN, .teachableLearnset = sFusionTeach_FLEECELYN, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1087,7 +1087,7 @@
         .frontPic = sFusionFront_FLICKERLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FLICKERLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FLICKERLET, .shinyPalette = sFusionPal_FLICKERLET, .iconSprite = sFusionIcon_FLICKERLET, .iconPalIndex = 3,
+        .palette = sFusionPal_FLICKERLET, .shinyPalette = sFusionShinyPal_FLICKERLET, .iconSprite = sFusionIcon_FLICKERLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLICKERLET, .teachableLearnset = sFusionTeach_FLICKERLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 21, SPECIES_LUMIFLY}),
@@ -1105,7 +1105,7 @@
         .frontPic = sFusionFront_FLOEPUFF, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FLOEPUFF, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FLOEPUFF, .shinyPalette = sFusionPal_FLOEPUFF, .iconSprite = sFusionIcon_FLOEPUFF, .iconPalIndex = 3,
+        .palette = sFusionPal_FLOEPUFF, .shinyPalette = sFusionShinyPal_FLOEPUFF, .iconSprite = sFusionIcon_FLOEPUFF, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLOEPUFF, .teachableLearnset = sFusionTeach_FLOEPUFF, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_GLACISEAL}),
@@ -1123,7 +1123,7 @@
         .frontPic = sFusionFront_FLUFFLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FLUFFLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FLUFFLET, .shinyPalette = sFusionPal_FLUFFLET, .iconSprite = sFusionIcon_FLUFFLET, .iconPalIndex = 5,
+        .palette = sFusionPal_FLUFFLET, .shinyPalette = sFusionShinyPal_FLUFFLET, .iconSprite = sFusionIcon_FLUFFLET, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLUFFLET, .teachableLearnset = sFusionTeach_FLUFFLET, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1140,7 +1140,7 @@
         .frontPic = sFusionFront_FULGHEIST, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_FULGHEIST, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_FULGHEIST, .shinyPalette = sFusionPal_FULGHEIST, .iconSprite = sFusionIcon_FULGHEIST, .iconPalIndex = 3,
+        .palette = sFusionPal_FULGHEIST, .shinyPalette = sFusionShinyPal_FULGHEIST, .iconSprite = sFusionIcon_FULGHEIST, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FULGHEIST, .teachableLearnset = sFusionTeach_FULGHEIST, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1157,7 +1157,7 @@
         .frontPic = sFusionFront_GALECREST, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GALECREST, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GALECREST, .shinyPalette = sFusionPal_GALECREST, .iconSprite = sFusionIcon_GALECREST, .iconPalIndex = 3,
+        .palette = sFusionPal_GALECREST, .shinyPalette = sFusionShinyPal_GALECREST, .iconSprite = sFusionIcon_GALECREST, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GALECREST, .teachableLearnset = sFusionTeach_GALECREST, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_AEROKICK}),
@@ -1175,7 +1175,7 @@
         .frontPic = sFusionFront_GEMSTING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GEMSTING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GEMSTING, .shinyPalette = sFusionPal_GEMSTING, .iconSprite = sFusionIcon_GEMSTING, .iconPalIndex = 2,
+        .palette = sFusionPal_GEMSTING, .shinyPalette = sFusionShinyPal_GEMSTING, .iconSprite = sFusionIcon_GEMSTING, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GEMSTING, .teachableLearnset = sFusionTeach_GEMSTING, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VITRISCORP}),
@@ -1193,7 +1193,7 @@
         .frontPic = sFusionFront_GLACIROX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GLACIROX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GLACIROX, .shinyPalette = sFusionPal_GLACIROX, .iconSprite = sFusionIcon_GLACIROX, .iconPalIndex = 3,
+        .palette = sFusionPal_GLACIROX, .shinyPalette = sFusionShinyPal_GLACIROX, .iconSprite = sFusionIcon_GLACIROX, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GLACIROX, .teachableLearnset = sFusionTeach_GLACIROX, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1210,7 +1210,7 @@
         .frontPic = sFusionFront_GLACISEAL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GLACISEAL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GLACISEAL, .shinyPalette = sFusionPal_GLACISEAL, .iconSprite = sFusionIcon_GLACISEAL, .iconPalIndex = 0,
+        .palette = sFusionPal_GLACISEAL, .shinyPalette = sFusionShinyPal_GLACISEAL, .iconSprite = sFusionIcon_GLACISEAL, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GLACISEAL, .teachableLearnset = sFusionTeach_GLACISEAL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1227,7 +1227,7 @@
         .frontPic = sFusionFront_GLIMPEBBLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GLIMPEBBLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GLIMPEBBLE, .shinyPalette = sFusionPal_GLIMPEBBLE, .iconSprite = sFusionIcon_GLIMPEBBLE, .iconPalIndex = 1,
+        .palette = sFusionPal_GLIMPEBBLE, .shinyPalette = sFusionShinyPal_GLIMPEBBLE, .iconSprite = sFusionIcon_GLIMPEBBLE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GLIMPEBBLE, .teachableLearnset = sFusionTeach_GLIMPEBBLE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_PRISMAPH}),
@@ -1245,7 +1245,7 @@
         .frontPic = sFusionFront_GORGONUB, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GORGONUB, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GORGONUB, .shinyPalette = sFusionPal_GORGONUB, .iconSprite = sFusionIcon_GORGONUB, .iconPalIndex = 2,
+        .palette = sFusionPal_GORGONUB, .shinyPalette = sFusionShinyPal_GORGONUB, .iconSprite = sFusionIcon_GORGONUB, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GORGONUB, .teachableLearnset = sFusionTeach_GORGONUB, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_NIGHFANG}),
@@ -1263,7 +1263,7 @@
         .frontPic = sFusionFront_GRAVARYN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GRAVARYN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GRAVARYN, .shinyPalette = sFusionPal_GRAVARYN, .iconSprite = sFusionIcon_GRAVARYN, .iconPalIndex = 3,
+        .palette = sFusionPal_GRAVARYN, .shinyPalette = sFusionShinyPal_GRAVARYN, .iconSprite = sFusionIcon_GRAVARYN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GRAVARYN, .teachableLearnset = sFusionTeach_GRAVARYN, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1280,7 +1280,7 @@
         .frontPic = sFusionFront_GUSTAVORE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_GUSTAVORE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_GUSTAVORE, .shinyPalette = sFusionPal_GUSTAVORE, .iconSprite = sFusionIcon_GUSTAVORE, .iconPalIndex = 1,
+        .palette = sFusionPal_GUSTAVORE, .shinyPalette = sFusionShinyPal_GUSTAVORE, .iconSprite = sFusionIcon_GUSTAVORE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GUSTAVORE, .teachableLearnset = sFusionTeach_GUSTAVORE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1297,7 +1297,7 @@
         .frontPic = sFusionFront_HITMONORRIS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_HITMONORRIS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_HITMONORRIS, .shinyPalette = sFusionPal_HITMONORRIS, .iconSprite = sFusionIcon_HITMONORRIS, .iconPalIndex = 3,
+        .palette = sFusionPal_HITMONORRIS, .shinyPalette = sFusionShinyPal_HITMONORRIS, .iconSprite = sFusionIcon_HITMONORRIS, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_HITMONORRIS, .teachableLearnset = sFusionTeach_HITMONORRIS, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1314,7 +1314,7 @@
         .frontPic = sFusionFront_INKWISP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_INKWISP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_INKWISP, .shinyPalette = sFusionPal_INKWISP, .iconSprite = sFusionIcon_INKWISP, .iconPalIndex = 0,
+        .palette = sFusionPal_INKWISP, .shinyPalette = sFusionShinyPal_INKWISP, .iconSprite = sFusionIcon_INKWISP, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_INKWISP, .teachableLearnset = sFusionTeach_INKWISP, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1331,7 +1331,7 @@
         .frontPic = sFusionFront_JELLUME, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_JELLUME, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_JELLUME, .shinyPalette = sFusionPal_JELLUME, .iconSprite = sFusionIcon_JELLUME, .iconPalIndex = 2,
+        .palette = sFusionPal_JELLUME, .shinyPalette = sFusionShinyPal_JELLUME, .iconSprite = sFusionIcon_JELLUME, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_JELLUME, .teachableLearnset = sFusionTeach_JELLUME, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VENOMELLA}),
@@ -1349,7 +1349,7 @@
         .frontPic = sFusionFront_KICKLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_KICKLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_KICKLET, .shinyPalette = sFusionPal_KICKLET, .iconSprite = sFusionIcon_KICKLET, .iconPalIndex = 5,
+        .palette = sFusionPal_KICKLET, .shinyPalette = sFusionShinyPal_KICKLET, .iconSprite = sFusionIcon_KICKLET, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_KICKLET, .teachableLearnset = sFusionTeach_KICKLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_HITMONORRIS}),
@@ -1367,7 +1367,7 @@
         .frontPic = sFusionFront_LAMBELLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_LAMBELLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_LAMBELLE, .shinyPalette = sFusionPal_LAMBELLE, .iconSprite = sFusionIcon_LAMBELLE, .iconPalIndex = 1,
+        .palette = sFusionPal_LAMBELLE, .shinyPalette = sFusionShinyPal_LAMBELLE, .iconSprite = sFusionIcon_LAMBELLE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_LAMBELLE, .teachableLearnset = sFusionTeach_LAMBELLE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_FLEECELYN}),
@@ -1385,7 +1385,7 @@
         .frontPic = sFusionFront_LUMIFLY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_LUMIFLY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_LUMIFLY, .shinyPalette = sFusionPal_LUMIFLY, .iconSprite = sFusionIcon_LUMIFLY, .iconPalIndex = 3,
+        .palette = sFusionPal_LUMIFLY, .shinyPalette = sFusionShinyPal_LUMIFLY, .iconSprite = sFusionIcon_LUMIFLY, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_LUMIFLY, .teachableLearnset = sFusionTeach_LUMIFLY, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1402,7 +1402,7 @@
         .frontPic = sFusionFront_LURKLUME, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_LURKLUME, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_LURKLUME, .shinyPalette = sFusionPal_LURKLUME, .iconSprite = sFusionIcon_LURKLUME, .iconPalIndex = 3,
+        .palette = sFusionPal_LURKLUME, .shinyPalette = sFusionShinyPal_LURKLUME, .iconSprite = sFusionIcon_LURKLUME, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_LURKLUME, .teachableLearnset = sFusionTeach_LURKLUME, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_ABYSSFANG}),
@@ -1420,7 +1420,7 @@
         .frontPic = sFusionFront_MANTLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MANTLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MANTLET, .shinyPalette = sFusionPal_MANTLET, .iconSprite = sFusionIcon_MANTLET, .iconPalIndex = 3,
+        .palette = sFusionPal_MANTLET, .shinyPalette = sFusionShinyPal_MANTLET, .iconSprite = sFusionIcon_MANTLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MANTLET, .teachableLearnset = sFusionTeach_MANTLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_AEROMANTA}),
@@ -1438,7 +1438,7 @@
         .frontPic = sFusionFront_MEADOWMUNCH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MEADOWMUNCH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MEADOWMUNCH, .shinyPalette = sFusionPal_MEADOWMUNCH, .iconSprite = sFusionIcon_MEADOWMUNCH, .iconPalIndex = 3,
+        .palette = sFusionPal_MEADOWMUNCH, .shinyPalette = sFusionShinyPal_MEADOWMUNCH, .iconSprite = sFusionIcon_MEADOWMUNCH, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MEADOWMUNCH, .teachableLearnset = sFusionTeach_MEADOWMUNCH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1455,7 +1455,7 @@
         .frontPic = sFusionFront_MIMIKO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO, .shinyPalette = sFusionPal_MIMIKO, .iconSprite = sFusionIcon_MIMIKO, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO, .shinyPalette = sFusionShinyPal_MIMIKO, .iconSprite = sFusionIcon_MIMIKO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO, .teachableLearnset = sFusionTeach_MIMIKO, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_MOON_STONE, SPECIES_MIMIKO_NORMAL}, {EVO_ITEM, ITEM_FIRE_STONE, SPECIES_MIMIKO_FIRE}, {EVO_ITEM, ITEM_WATER_STONE, SPECIES_MIMIKO_WATER}, {EVO_ITEM, ITEM_THUNDER_STONE, SPECIES_MIMIKO_ELECTRIC}, {EVO_ITEM, ITEM_LEAF_STONE, SPECIES_MIMIKO_GRASS}, {EVO_ITEM, ITEM_ICE_STONE, SPECIES_MIMIKO_ICE}, {EVO_ITEM, ITEM_SUN_STONE, SPECIES_MIMIKO_FIGHTING}, {EVO_ITEM, ITEM_DAWN_STONE, SPECIES_MIMIKO_PSYCHIC}, {EVO_ITEM, ITEM_DUSK_STONE, SPECIES_MIMIKO_DARK}, {EVO_ITEM, ITEM_SHINY_STONE, SPECIES_MIMIKO_FAIRY}, {EVO_ITEM, ITEM_MIMIKO_BUG_STONE, SPECIES_MIMIKO_BUG}, {EVO_ITEM, ITEM_MIMIKO_DRAGON_STONE, SPECIES_MIMIKO_DRAGON}, {EVO_ITEM, ITEM_MIMIKO_FLYING_STONE, SPECIES_MIMIKO_FLYING}, {EVO_ITEM, ITEM_MIMIKO_GHOST_STONE, SPECIES_MIMIKO_GHOST}, {EVO_ITEM, ITEM_MIMIKO_GROUND_STONE, SPECIES_MIMIKO_GROUND}, {EVO_ITEM, ITEM_MIMIKO_POISON_STONE, SPECIES_MIMIKO_POISON}, {EVO_ITEM, ITEM_MIMIKO_ROCK_STONE, SPECIES_MIMIKO_ROCK}, {EVO_ITEM, ITEM_MIMIKO_STEEL_STONE, SPECIES_MIMIKO_STEEL}),
@@ -1473,7 +1473,7 @@
         .frontPic = sFusionFront_MIMIKO_BUG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_BUG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_BUG, .shinyPalette = sFusionPal_MIMIKO_BUG, .iconSprite = sFusionIcon_MIMIKO_BUG, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_BUG, .shinyPalette = sFusionShinyPal_MIMIKO_BUG, .iconSprite = sFusionIcon_MIMIKO_BUG, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_BUG, .teachableLearnset = sFusionTeach_MIMIKO_BUG, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1490,7 +1490,7 @@
         .frontPic = sFusionFront_MIMIKO_DARK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_DARK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_DARK, .shinyPalette = sFusionPal_MIMIKO_DARK, .iconSprite = sFusionIcon_MIMIKO_DARK, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_DARK, .shinyPalette = sFusionShinyPal_MIMIKO_DARK, .iconSprite = sFusionIcon_MIMIKO_DARK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_DARK, .teachableLearnset = sFusionTeach_MIMIKO_DARK, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1507,7 +1507,7 @@
         .frontPic = sFusionFront_MIMIKO_DRAGON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_DRAGON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_DRAGON, .shinyPalette = sFusionPal_MIMIKO_DRAGON, .iconSprite = sFusionIcon_MIMIKO_DRAGON, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_DRAGON, .shinyPalette = sFusionShinyPal_MIMIKO_DRAGON, .iconSprite = sFusionIcon_MIMIKO_DRAGON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_DRAGON, .teachableLearnset = sFusionTeach_MIMIKO_DRAGON, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1524,7 +1524,7 @@
         .frontPic = sFusionFront_MIMIKO_ELECTRIC, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_ELECTRIC, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_ELECTRIC, .shinyPalette = sFusionPal_MIMIKO_ELECTRIC, .iconSprite = sFusionIcon_MIMIKO_ELECTRIC, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_ELECTRIC, .shinyPalette = sFusionShinyPal_MIMIKO_ELECTRIC, .iconSprite = sFusionIcon_MIMIKO_ELECTRIC, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_ELECTRIC, .teachableLearnset = sFusionTeach_MIMIKO_ELECTRIC, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1541,7 +1541,7 @@
         .frontPic = sFusionFront_MIMIKO_FAIRY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_FAIRY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_FAIRY, .shinyPalette = sFusionPal_MIMIKO_FAIRY, .iconSprite = sFusionIcon_MIMIKO_FAIRY, .iconPalIndex = 1,
+        .palette = sFusionPal_MIMIKO_FAIRY, .shinyPalette = sFusionShinyPal_MIMIKO_FAIRY, .iconSprite = sFusionIcon_MIMIKO_FAIRY, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_FAIRY, .teachableLearnset = sFusionTeach_MIMIKO_FAIRY, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1558,7 +1558,7 @@
         .frontPic = sFusionFront_MIMIKO_FIGHTING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_FIGHTING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_FIGHTING, .shinyPalette = sFusionPal_MIMIKO_FIGHTING, .iconSprite = sFusionIcon_MIMIKO_FIGHTING, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_FIGHTING, .shinyPalette = sFusionShinyPal_MIMIKO_FIGHTING, .iconSprite = sFusionIcon_MIMIKO_FIGHTING, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_FIGHTING, .teachableLearnset = sFusionTeach_MIMIKO_FIGHTING, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1575,7 +1575,7 @@
         .frontPic = sFusionFront_MIMIKO_FIRE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_FIRE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_FIRE, .shinyPalette = sFusionPal_MIMIKO_FIRE, .iconSprite = sFusionIcon_MIMIKO_FIRE, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_FIRE, .shinyPalette = sFusionShinyPal_MIMIKO_FIRE, .iconSprite = sFusionIcon_MIMIKO_FIRE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_FIRE, .teachableLearnset = sFusionTeach_MIMIKO_FIRE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1592,7 +1592,7 @@
         .frontPic = sFusionFront_MIMIKO_FLYING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_FLYING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_FLYING, .shinyPalette = sFusionPal_MIMIKO_FLYING, .iconSprite = sFusionIcon_MIMIKO_FLYING, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_FLYING, .shinyPalette = sFusionShinyPal_MIMIKO_FLYING, .iconSprite = sFusionIcon_MIMIKO_FLYING, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_FLYING, .teachableLearnset = sFusionTeach_MIMIKO_FLYING, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1609,7 +1609,7 @@
         .frontPic = sFusionFront_MIMIKO_GHOST, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_GHOST, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_GHOST, .shinyPalette = sFusionPal_MIMIKO_GHOST, .iconSprite = sFusionIcon_MIMIKO_GHOST, .iconPalIndex = 2,
+        .palette = sFusionPal_MIMIKO_GHOST, .shinyPalette = sFusionShinyPal_MIMIKO_GHOST, .iconSprite = sFusionIcon_MIMIKO_GHOST, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_GHOST, .teachableLearnset = sFusionTeach_MIMIKO_GHOST, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1626,7 +1626,7 @@
         .frontPic = sFusionFront_MIMIKO_GRASS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_GRASS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_GRASS, .shinyPalette = sFusionPal_MIMIKO_GRASS, .iconSprite = sFusionIcon_MIMIKO_GRASS, .iconPalIndex = 1,
+        .palette = sFusionPal_MIMIKO_GRASS, .shinyPalette = sFusionShinyPal_MIMIKO_GRASS, .iconSprite = sFusionIcon_MIMIKO_GRASS, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_GRASS, .teachableLearnset = sFusionTeach_MIMIKO_GRASS, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1643,7 +1643,7 @@
         .frontPic = sFusionFront_MIMIKO_GROUND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_GROUND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_GROUND, .shinyPalette = sFusionPal_MIMIKO_GROUND, .iconSprite = sFusionIcon_MIMIKO_GROUND, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_GROUND, .shinyPalette = sFusionShinyPal_MIMIKO_GROUND, .iconSprite = sFusionIcon_MIMIKO_GROUND, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_GROUND, .teachableLearnset = sFusionTeach_MIMIKO_GROUND, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1660,7 +1660,7 @@
         .frontPic = sFusionFront_MIMIKO_ICE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_ICE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_ICE, .shinyPalette = sFusionPal_MIMIKO_ICE, .iconSprite = sFusionIcon_MIMIKO_ICE, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_ICE, .shinyPalette = sFusionShinyPal_MIMIKO_ICE, .iconSprite = sFusionIcon_MIMIKO_ICE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_ICE, .teachableLearnset = sFusionTeach_MIMIKO_ICE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1677,7 +1677,7 @@
         .frontPic = sFusionFront_MIMIKO_NORMAL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_NORMAL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_NORMAL, .shinyPalette = sFusionPal_MIMIKO_NORMAL, .iconSprite = sFusionIcon_MIMIKO_NORMAL, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_NORMAL, .shinyPalette = sFusionShinyPal_MIMIKO_NORMAL, .iconSprite = sFusionIcon_MIMIKO_NORMAL, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_NORMAL, .teachableLearnset = sFusionTeach_MIMIKO_NORMAL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1694,7 +1694,7 @@
         .frontPic = sFusionFront_MIMIKO_POISON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_POISON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_POISON, .shinyPalette = sFusionPal_MIMIKO_POISON, .iconSprite = sFusionIcon_MIMIKO_POISON, .iconPalIndex = 1,
+        .palette = sFusionPal_MIMIKO_POISON, .shinyPalette = sFusionShinyPal_MIMIKO_POISON, .iconSprite = sFusionIcon_MIMIKO_POISON, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_POISON, .teachableLearnset = sFusionTeach_MIMIKO_POISON, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1711,7 +1711,7 @@
         .frontPic = sFusionFront_MIMIKO_PSYCHIC, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_PSYCHIC, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_PSYCHIC, .shinyPalette = sFusionPal_MIMIKO_PSYCHIC, .iconSprite = sFusionIcon_MIMIKO_PSYCHIC, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_PSYCHIC, .shinyPalette = sFusionShinyPal_MIMIKO_PSYCHIC, .iconSprite = sFusionIcon_MIMIKO_PSYCHIC, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_PSYCHIC, .teachableLearnset = sFusionTeach_MIMIKO_PSYCHIC, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1728,7 +1728,7 @@
         .frontPic = sFusionFront_MIMIKO_ROCK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_ROCK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_ROCK, .shinyPalette = sFusionPal_MIMIKO_ROCK, .iconSprite = sFusionIcon_MIMIKO_ROCK, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_ROCK, .shinyPalette = sFusionShinyPal_MIMIKO_ROCK, .iconSprite = sFusionIcon_MIMIKO_ROCK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_ROCK, .teachableLearnset = sFusionTeach_MIMIKO_ROCK, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1745,7 +1745,7 @@
         .frontPic = sFusionFront_MIMIKO_STEEL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_STEEL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_STEEL, .shinyPalette = sFusionPal_MIMIKO_STEEL, .iconSprite = sFusionIcon_MIMIKO_STEEL, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_STEEL, .shinyPalette = sFusionShinyPal_MIMIKO_STEEL, .iconSprite = sFusionIcon_MIMIKO_STEEL, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_STEEL, .teachableLearnset = sFusionTeach_MIMIKO_STEEL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1762,7 +1762,7 @@
         .frontPic = sFusionFront_MIMIKO_WATER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIMIKO_WATER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIMIKO_WATER, .shinyPalette = sFusionPal_MIMIKO_WATER, .iconSprite = sFusionIcon_MIMIKO_WATER, .iconPalIndex = 3,
+        .palette = sFusionPal_MIMIKO_WATER, .shinyPalette = sFusionShinyPal_MIMIKO_WATER, .iconSprite = sFusionIcon_MIMIKO_WATER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIMIKO_WATER, .teachableLearnset = sFusionTeach_MIMIKO_WATER, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1779,7 +1779,7 @@
         .frontPic = sFusionFront_MIRRATH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MIRRATH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MIRRATH, .shinyPalette = sFusionPal_MIRRATH, .iconSprite = sFusionIcon_MIRRATH, .iconPalIndex = 2,
+        .palette = sFusionPal_MIRRATH, .shinyPalette = sFusionShinyPal_MIRRATH, .iconSprite = sFusionIcon_MIRRATH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MIRRATH, .teachableLearnset = sFusionTeach_MIRRATH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1796,7 +1796,7 @@
         .frontPic = sFusionFront_MUDPUP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MUDPUP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MUDPUP, .shinyPalette = sFusionPal_MUDPUP, .iconSprite = sFusionIcon_MUDPUP, .iconPalIndex = 2,
+        .palette = sFusionPal_MUDPUP, .shinyPalette = sFusionShinyPal_MUDPUP, .iconSprite = sFusionIcon_MUDPUP, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MUDPUP, .teachableLearnset = sFusionTeach_MUDPUP, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_SILTANDER}),
@@ -1814,7 +1814,7 @@
         .frontPic = sFusionFront_MYCOVOID, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MYCOVOID, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MYCOVOID, .shinyPalette = sFusionPal_MYCOVOID, .iconSprite = sFusionIcon_MYCOVOID, .iconPalIndex = 3,
+        .palette = sFusionPal_MYCOVOID, .shinyPalette = sFusionShinyPal_MYCOVOID, .iconSprite = sFusionIcon_MYCOVOID, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MYCOVOID, .teachableLearnset = sFusionTeach_MYCOVOID, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1831,7 +1831,7 @@
         .frontPic = sFusionFront_NIBLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIBLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIBLET, .shinyPalette = sFusionPal_NIBLET, .iconSprite = sFusionIcon_NIBLET, .iconPalIndex = 3,
+        .palette = sFusionPal_NIBLET, .shinyPalette = sFusionShinyPal_NIBLET, .iconSprite = sFusionIcon_NIBLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIBLET, .teachableLearnset = sFusionTeach_NIBLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_MEADOWMUNCH}),
@@ -1849,7 +1849,7 @@
         .frontPic = sFusionFront_NIGHFANG, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIGHFANG, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIGHFANG, .shinyPalette = sFusionPal_NIGHFANG, .iconSprite = sFusionIcon_NIGHFANG, .iconPalIndex = 5,
+        .palette = sFusionPal_NIGHFANG, .shinyPalette = sFusionShinyPal_NIGHFANG, .iconSprite = sFusionIcon_NIGHFANG, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIGHFANG, .teachableLearnset = sFusionTeach_NIGHFANG, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1866,7 +1866,7 @@
         .frontPic = sFusionFront_NIMBLO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIMBLO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIMBLO, .shinyPalette = sFusionPal_NIMBLO, .iconSprite = sFusionIcon_NIMBLO, .iconPalIndex = 3,
+        .palette = sFusionPal_NIMBLO, .shinyPalette = sFusionShinyPal_NIMBLO, .iconSprite = sFusionIcon_NIMBLO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO, .teachableLearnset = sFusionTeach_NIMBLO, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
@@ -1884,7 +1884,7 @@
         .frontPic = sFusionFront_NIMBLO_RAIN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIMBLO_RAIN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIMBLO_RAIN, .shinyPalette = sFusionPal_NIMBLO_RAIN, .iconSprite = sFusionIcon_NIMBLO_RAIN, .iconPalIndex = 3,
+        .palette = sFusionPal_NIMBLO_RAIN, .shinyPalette = sFusionShinyPal_NIMBLO_RAIN, .iconSprite = sFusionIcon_NIMBLO_RAIN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_RAIN, .teachableLearnset = sFusionTeach_NIMBLO_RAIN, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
@@ -1902,7 +1902,7 @@
         .frontPic = sFusionFront_NIMBLO_SAND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIMBLO_SAND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIMBLO_SAND, .shinyPalette = sFusionPal_NIMBLO_SAND, .iconSprite = sFusionIcon_NIMBLO_SAND, .iconPalIndex = 2,
+        .palette = sFusionPal_NIMBLO_SAND, .shinyPalette = sFusionShinyPal_NIMBLO_SAND, .iconSprite = sFusionIcon_NIMBLO_SAND, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_SAND, .teachableLearnset = sFusionTeach_NIMBLO_SAND, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
@@ -1920,7 +1920,7 @@
         .frontPic = sFusionFront_NIMBLO_SNOW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIMBLO_SNOW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIMBLO_SNOW, .shinyPalette = sFusionPal_NIMBLO_SNOW, .iconSprite = sFusionIcon_NIMBLO_SNOW, .iconPalIndex = 0,
+        .palette = sFusionPal_NIMBLO_SNOW, .shinyPalette = sFusionShinyPal_NIMBLO_SNOW, .iconSprite = sFusionIcon_NIMBLO_SNOW, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_SNOW, .teachableLearnset = sFusionTeach_NIMBLO_SNOW, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
@@ -1938,7 +1938,7 @@
         .frontPic = sFusionFront_NIMBLO_SUN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NIMBLO_SUN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NIMBLO_SUN, .shinyPalette = sFusionPal_NIMBLO_SUN, .iconSprite = sFusionIcon_NIMBLO_SUN, .iconPalIndex = 3,
+        .palette = sFusionPal_NIMBLO_SUN, .shinyPalette = sFusionShinyPal_NIMBLO_SUN, .iconSprite = sFusionIcon_NIMBLO_SUN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NIMBLO_SUN, .teachableLearnset = sFusionTeach_NIMBLO_SUN, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionNimbloForms, .formChangeTable = sFusionNimbloChanges,
@@ -1956,7 +1956,7 @@
         .frontPic = sFusionFront_NOCTOVIS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NOCTOVIS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NOCTOVIS, .shinyPalette = sFusionPal_NOCTOVIS, .iconSprite = sFusionIcon_NOCTOVIS, .iconPalIndex = 0,
+        .palette = sFusionPal_NOCTOVIS, .shinyPalette = sFusionShinyPal_NOCTOVIS, .iconSprite = sFusionIcon_NOCTOVIS, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NOCTOVIS, .teachableLearnset = sFusionTeach_NOCTOVIS, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -1973,7 +1973,7 @@
         .frontPic = sFusionFront_NUTCHIP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_NUTCHIP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_NUTCHIP, .shinyPalette = sFusionPal_NUTCHIP, .iconSprite = sFusionIcon_NUTCHIP, .iconPalIndex = 3,
+        .palette = sFusionPal_NUTCHIP, .shinyPalette = sFusionShinyPal_NUTCHIP, .iconSprite = sFusionIcon_NUTCHIP, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NUTCHIP, .teachableLearnset = sFusionTeach_NUTCHIP, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_BOUGHMUNK}),
@@ -1991,7 +1991,7 @@
         .frontPic = sFusionFront_OCULYRA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_OCULYRA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_OCULYRA, .shinyPalette = sFusionPal_OCULYRA, .iconSprite = sFusionIcon_OCULYRA, .iconPalIndex = 2,
+        .palette = sFusionPal_OCULYRA, .shinyPalette = sFusionShinyPal_OCULYRA, .iconSprite = sFusionIcon_OCULYRA, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_OCULYRA, .teachableLearnset = sFusionTeach_OCULYRA, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2008,7 +2008,7 @@
         .frontPic = sFusionFront_OLFACTYR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_OLFACTYR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_OLFACTYR, .shinyPalette = sFusionPal_OLFACTYR, .iconSprite = sFusionIcon_OLFACTYR, .iconPalIndex = 2,
+        .palette = sFusionPal_OLFACTYR, .shinyPalette = sFusionShinyPal_OLFACTYR, .iconSprite = sFusionIcon_OLFACTYR, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_OLFACTYR, .teachableLearnset = sFusionTeach_OLFACTYR, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2025,7 +2025,7 @@
         .frontPic = sFusionFront_ONEIRATH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ONEIRATH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ONEIRATH, .shinyPalette = sFusionPal_ONEIRATH, .iconSprite = sFusionIcon_ONEIRATH, .iconPalIndex = 2,
+        .palette = sFusionPal_ONEIRATH, .shinyPalette = sFusionShinyPal_ONEIRATH, .iconSprite = sFusionIcon_ONEIRATH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ONEIRATH, .teachableLearnset = sFusionTeach_ONEIRATH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2042,7 +2042,7 @@
         .frontPic = sFusionFront_OTTLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_OTTLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_OTTLET, .shinyPalette = sFusionPal_OTTLET, .iconSprite = sFusionIcon_OTTLET, .iconPalIndex = 3,
+        .palette = sFusionPal_OTTLET, .shinyPalette = sFusionShinyPal_OTTLET, .iconSprite = sFusionIcon_OTTLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_OTTLET, .teachableLearnset = sFusionTeach_OTTLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_DRIFTOTTER}),
@@ -2060,7 +2060,7 @@
         .frontPic = sFusionFront_OWLUME, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_OWLUME, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_OWLUME, .shinyPalette = sFusionPal_OWLUME, .iconSprite = sFusionIcon_OWLUME, .iconPalIndex = 2,
+        .palette = sFusionPal_OWLUME, .shinyPalette = sFusionShinyPal_OWLUME, .iconSprite = sFusionIcon_OWLUME, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_OWLUME, .teachableLearnset = sFusionTeach_OWLUME, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_NOCTOVIS}),
@@ -2078,7 +2078,7 @@
         .frontPic = sFusionFront_PIPRUFF, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_PIPRUFF, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_PIPRUFF, .shinyPalette = sFusionPal_PIPRUFF, .iconSprite = sFusionIcon_PIPRUFF, .iconPalIndex = 3,
+        .palette = sFusionPal_PIPRUFF, .shinyPalette = sFusionShinyPal_PIPRUFF, .iconSprite = sFusionIcon_PIPRUFF, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PIPRUFF, .teachableLearnset = sFusionTeach_PIPRUFF, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 17, SPECIES_GALECREST}),
@@ -2096,7 +2096,7 @@
         .frontPic = sFusionFront_PRISMAPH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_PRISMAPH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_PRISMAPH, .shinyPalette = sFusionPal_PRISMAPH, .iconSprite = sFusionIcon_PRISMAPH, .iconPalIndex = 4,
+        .palette = sFusionPal_PRISMAPH, .shinyPalette = sFusionShinyPal_PRISMAPH, .iconSprite = sFusionIcon_PRISMAPH, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PRISMAPH, .teachableLearnset = sFusionTeach_PRISMAPH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2113,7 +2113,7 @@
         .frontPic = sFusionFront_RAMMIR, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_RAMMIR, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_RAMMIR, .shinyPalette = sFusionPal_RAMMIR, .iconSprite = sFusionIcon_RAMMIR, .iconPalIndex = 3,
+        .palette = sFusionPal_RAMMIR, .shinyPalette = sFusionShinyPal_RAMMIR, .iconSprite = sFusionIcon_RAMMIR, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RAMMIR, .teachableLearnset = sFusionTeach_RAMMIR, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2130,7 +2130,7 @@
         .frontPic = sFusionFront_RESONARCH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_RESONARCH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_RESONARCH, .shinyPalette = sFusionPal_RESONARCH, .iconSprite = sFusionIcon_RESONARCH, .iconPalIndex = 1,
+        .palette = sFusionPal_RESONARCH, .shinyPalette = sFusionShinyPal_RESONARCH, .iconSprite = sFusionIcon_RESONARCH, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RESONARCH, .teachableLearnset = sFusionTeach_RESONARCH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2147,7 +2147,7 @@
         .frontPic = sFusionFront_RIBBUL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_RIBBUL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_RIBBUL, .shinyPalette = sFusionPal_RIBBUL, .iconSprite = sFusionIcon_RIBBUL, .iconPalIndex = 1,
+        .palette = sFusionPal_RIBBUL, .shinyPalette = sFusionShinyPal_RIBBUL, .iconSprite = sFusionIcon_RIBBUL, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RIBBUL, .teachableLearnset = sFusionTeach_RIBBUL, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_DUNERIB}),
@@ -2165,7 +2165,7 @@
         .frontPic = sFusionFront_RIVETGRUB, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_RIVETGRUB, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_RIVETGRUB, .shinyPalette = sFusionPal_RIVETGRUB, .iconSprite = sFusionIcon_RIVETGRUB, .iconPalIndex = 3,
+        .palette = sFusionPal_RIVETGRUB, .shinyPalette = sFusionShinyPal_RIVETGRUB, .iconSprite = sFusionIcon_RIVETGRUB, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RIVETGRUB, .teachableLearnset = sFusionTeach_RIVETGRUB, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_CLAMPOD}),
@@ -2183,7 +2183,7 @@
         .frontPic = sFusionFront_RIVETIDE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_RIVETIDE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_RIVETIDE, .shinyPalette = sFusionPal_RIVETIDE, .iconSprite = sFusionIcon_RIVETIDE, .iconPalIndex = 3,
+        .palette = sFusionPal_RIVETIDE, .shinyPalette = sFusionShinyPal_RIVETIDE, .iconSprite = sFusionIcon_RIVETIDE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RIVETIDE, .teachableLearnset = sFusionTeach_RIVETIDE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2200,7 +2200,7 @@
         .frontPic = sFusionFront_RIVFIN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_RIVFIN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_RIVFIN, .shinyPalette = sFusionPal_RIVFIN, .iconSprite = sFusionIcon_RIVFIN, .iconPalIndex = 3,
+        .palette = sFusionPal_RIVFIN, .shinyPalette = sFusionShinyPal_RIVFIN, .iconSprite = sFusionIcon_RIVFIN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RIVFIN, .teachableLearnset = sFusionTeach_RIVFIN, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RIVETIDE}),
@@ -2218,7 +2218,7 @@
         .frontPic = sFusionFront_SENSARITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SENSARITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SENSARITH, .shinyPalette = sFusionPal_SENSARITH, .iconSprite = sFusionIcon_SENSARITH, .iconPalIndex = 3,
+        .palette = sFusionPal_SENSARITH, .shinyPalette = sFusionShinyPal_SENSARITH, .iconSprite = sFusionIcon_SENSARITH, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SENSARITH, .teachableLearnset = sFusionTeach_SENSARITH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2235,7 +2235,7 @@
         .frontPic = sFusionFront_SILTANDER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SILTANDER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SILTANDER, .shinyPalette = sFusionPal_SILTANDER, .iconSprite = sFusionIcon_SILTANDER, .iconPalIndex = 2,
+        .palette = sFusionPal_SILTANDER, .shinyPalette = sFusionShinyPal_SILTANDER, .iconSprite = sFusionIcon_SILTANDER, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SILTANDER, .teachableLearnset = sFusionTeach_SILTANDER, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2252,7 +2252,7 @@
         .frontPic = sFusionFront_SOMNIMBUS, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SOMNIMBUS, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SOMNIMBUS, .shinyPalette = sFusionPal_SOMNIMBUS, .iconSprite = sFusionIcon_SOMNIMBUS, .iconPalIndex = 2,
+        .palette = sFusionPal_SOMNIMBUS, .shinyPalette = sFusionShinyPal_SOMNIMBUS, .iconSprite = sFusionIcon_SOMNIMBUS, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SOMNIMBUS, .teachableLearnset = sFusionTeach_SOMNIMBUS, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2269,7 +2269,7 @@
         .frontPic = sFusionFront_SONIBAT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SONIBAT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SONIBAT, .shinyPalette = sFusionPal_SONIBAT, .iconSprite = sFusionIcon_SONIBAT, .iconPalIndex = 2,
+        .palette = sFusionPal_SONIBAT, .shinyPalette = sFusionShinyPal_SONIBAT, .iconSprite = sFusionIcon_SONIBAT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SONIBAT, .teachableLearnset = sFusionTeach_SONIBAT, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_ECHOVANE}),
@@ -2287,7 +2287,7 @@
         .frontPic = sFusionFront_SPARKFRY, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SPARKFRY, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SPARKFRY, .shinyPalette = sFusionPal_SPARKFRY, .iconSprite = sFusionIcon_SPARKFRY, .iconPalIndex = 3,
+        .palette = sFusionPal_SPARKFRY, .shinyPalette = sFusionShinyPal_SPARKFRY, .iconSprite = sFusionIcon_SPARKFRY, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SPARKFRY, .teachableLearnset = sFusionTeach_SPARKFRY, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VOLTSTREAM}),
@@ -2305,7 +2305,7 @@
         .frontPic = sFusionFront_SPORELET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SPORELET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SPORELET, .shinyPalette = sFusionPal_SPORELET, .iconSprite = sFusionIcon_SPORELET, .iconPalIndex = 2,
+        .palette = sFusionPal_SPORELET, .shinyPalette = sFusionShinyPal_SPORELET, .iconSprite = sFusionIcon_SPORELET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SPORELET, .teachableLearnset = sFusionTeach_SPORELET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MYCOVOID}),
@@ -2323,7 +2323,7 @@
         .frontPic = sFusionFront_STEEPIRIT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_STEEPIRIT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_STEEPIRIT, .shinyPalette = sFusionPal_STEEPIRIT, .iconSprite = sFusionIcon_STEEPIRIT, .iconPalIndex = 2,
+        .palette = sFusionPal_STEEPIRIT, .shinyPalette = sFusionShinyPal_STEEPIRIT, .iconSprite = sFusionIcon_STEEPIRIT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_STEEPIRIT, .teachableLearnset = sFusionTeach_STEEPIRIT, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2340,7 +2340,7 @@
         .frontPic = sFusionFront_STRIDUNE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_STRIDUNE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_STRIDUNE, .shinyPalette = sFusionPal_STRIDUNE, .iconSprite = sFusionIcon_STRIDUNE, .iconPalIndex = 1,
+        .palette = sFusionPal_STRIDUNE, .shinyPalette = sFusionShinyPal_STRIDUNE, .iconSprite = sFusionIcon_STRIDUNE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_STRIDUNE, .teachableLearnset = sFusionTeach_STRIDUNE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2357,7 +2357,7 @@
         .frontPic = sFusionFront_TERRAFROND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TERRAFROND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TERRAFROND, .shinyPalette = sFusionPal_TERRAFROND, .iconSprite = sFusionIcon_TERRAFROND, .iconPalIndex = 5,
+        .palette = sFusionPal_TERRAFROND, .shinyPalette = sFusionShinyPal_TERRAFROND, .iconSprite = sFusionIcon_TERRAFROND, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TERRAFROND, .teachableLearnset = sFusionTeach_TERRAFROND, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2374,7 +2374,7 @@
         .frontPic = sFusionFront_TERRAMOLE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TERRAMOLE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TERRAMOLE, .shinyPalette = sFusionPal_TERRAMOLE, .iconSprite = sFusionIcon_TERRAMOLE, .iconPalIndex = 1,
+        .palette = sFusionPal_TERRAMOLE, .shinyPalette = sFusionShinyPal_TERRAMOLE, .iconSprite = sFusionIcon_TERRAMOLE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TERRAMOLE, .teachableLearnset = sFusionTeach_TERRAMOLE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2391,7 +2391,7 @@
         .frontPic = sFusionFront_THANORVE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_THANORVE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_THANORVE, .shinyPalette = sFusionPal_THANORVE, .iconSprite = sFusionIcon_THANORVE, .iconPalIndex = 3,
+        .palette = sFusionPal_THANORVE, .shinyPalette = sFusionShinyPal_THANORVE, .iconSprite = sFusionIcon_THANORVE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_THANORVE, .teachableLearnset = sFusionTeach_THANORVE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2408,7 +2408,7 @@
         .frontPic = sFusionFront_TIDECLASP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TIDECLASP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TIDECLASP, .shinyPalette = sFusionPal_TIDECLASP, .iconSprite = sFusionIcon_TIDECLASP, .iconPalIndex = 3,
+        .palette = sFusionPal_TIDECLASP, .shinyPalette = sFusionShinyPal_TIDECLASP, .iconSprite = sFusionIcon_TIDECLASP, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TIDECLASP, .teachableLearnset = sFusionTeach_TIDECLASP, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2425,7 +2425,7 @@
         .frontPic = sFusionFront_TRIAVON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TRIAVON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TRIAVON, .shinyPalette = sFusionPal_TRIAVON, .iconSprite = sFusionIcon_TRIAVON, .iconPalIndex = 3,
+        .palette = sFusionPal_TRIAVON, .shinyPalette = sFusionShinyPal_TRIAVON, .iconSprite = sFusionIcon_TRIAVON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TRIAVON, .teachableLearnset = sFusionTeach_TRIAVON, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionTriavonForms, .formChangeTable = sFusionTriavonChanges,
@@ -2443,7 +2443,7 @@
         .frontPic = sFusionFront_TRIAVON_HERO, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TRIAVON_HERO, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TRIAVON_HERO, .shinyPalette = sFusionPal_TRIAVON_HERO, .iconSprite = sFusionIcon_TRIAVON_HERO, .iconPalIndex = 3,
+        .palette = sFusionPal_TRIAVON_HERO, .shinyPalette = sFusionShinyPal_TRIAVON_HERO, .iconSprite = sFusionIcon_TRIAVON_HERO, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TRIAVON_HERO, .teachableLearnset = sFusionTeach_TRIAVON_HERO, .eggMoveLearnset = sNoneEggMoveLearnset,
         .formSpeciesIdTable = sFusionTriavonForms, .formChangeTable = sFusionTriavonChanges,
@@ -2461,7 +2461,7 @@
         .frontPic = sFusionFront_TUFTSEED, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TUFTSEED, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TUFTSEED, .shinyPalette = sFusionPal_TUFTSEED, .iconSprite = sFusionIcon_TUFTSEED, .iconPalIndex = 1,
+        .palette = sFusionPal_TUFTSEED, .shinyPalette = sFusionShinyPal_TUFTSEED, .iconSprite = sFusionIcon_TUFTSEED, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TUFTSEED, .teachableLearnset = sFusionTeach_TUFTSEED, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_WISPOLLEN}),
@@ -2479,7 +2479,7 @@
         .frontPic = sFusionFront_TUSKLET, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_TUSKLET, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_TUSKLET, .shinyPalette = sFusionPal_TUSKLET, .iconSprite = sFusionIcon_TUSKLET, .iconPalIndex = 3,
+        .palette = sFusionPal_TUSKLET, .shinyPalette = sFusionShinyPal_TUSKLET, .iconSprite = sFusionIcon_TUSKLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TUSKLET, .teachableLearnset = sFusionTeach_TUSKLET, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_GLACIROX}),
@@ -2497,7 +2497,7 @@
         .frontPic = sFusionFront_VENOMELLA, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VENOMELLA, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VENOMELLA, .shinyPalette = sFusionPal_VENOMELLA, .iconSprite = sFusionIcon_VENOMELLA, .iconPalIndex = 2,
+        .palette = sFusionPal_VENOMELLA, .shinyPalette = sFusionShinyPal_VENOMELLA, .iconSprite = sFusionIcon_VENOMELLA, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VENOMELLA, .teachableLearnset = sFusionTeach_VENOMELLA, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2514,7 +2514,7 @@
         .frontPic = sFusionFront_VIREGARDE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VIREGARDE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VIREGARDE, .shinyPalette = sFusionPal_VIREGARDE, .iconSprite = sFusionIcon_VIREGARDE, .iconPalIndex = 2,
+        .palette = sFusionPal_VIREGARDE, .shinyPalette = sFusionShinyPal_VIREGARDE, .iconSprite = sFusionIcon_VIREGARDE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VIREGARDE, .teachableLearnset = sFusionTeach_VIREGARDE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_VIREXAL}),
@@ -2532,7 +2532,7 @@
         .frontPic = sFusionFront_VIREMITE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VIREMITE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VIREMITE, .shinyPalette = sFusionPal_VIREMITE, .iconSprite = sFusionIcon_VIREMITE, .iconPalIndex = 2,
+        .palette = sFusionPal_VIREMITE, .shinyPalette = sFusionShinyPal_VIREMITE, .iconSprite = sFusionIcon_VIREMITE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VIREMITE, .teachableLearnset = sFusionTeach_VIREMITE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_VIREGARDE}),
@@ -2550,7 +2550,7 @@
         .frontPic = sFusionFront_VIREXAL, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VIREXAL, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VIREXAL, .shinyPalette = sFusionPal_VIREXAL, .iconSprite = sFusionIcon_VIREXAL, .iconPalIndex = 2,
+        .palette = sFusionPal_VIREXAL, .shinyPalette = sFusionShinyPal_VIREXAL, .iconSprite = sFusionIcon_VIREXAL, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VIREXAL, .teachableLearnset = sFusionTeach_VIREXAL, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2567,7 +2567,7 @@
         .frontPic = sFusionFront_VITRISCORP, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VITRISCORP, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VITRISCORP, .shinyPalette = sFusionPal_VITRISCORP, .iconSprite = sFusionIcon_VITRISCORP, .iconPalIndex = 2,
+        .palette = sFusionPal_VITRISCORP, .shinyPalette = sFusionShinyPal_VITRISCORP, .iconSprite = sFusionIcon_VITRISCORP, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VITRISCORP, .teachableLearnset = sFusionTeach_VITRISCORP, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2584,7 +2584,7 @@
         .frontPic = sFusionFront_VOLTFLARE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VOLTFLARE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VOLTFLARE, .shinyPalette = sFusionPal_VOLTFLARE, .iconSprite = sFusionIcon_VOLTFLARE, .iconPalIndex = 3,
+        .palette = sFusionPal_VOLTFLARE, .shinyPalette = sFusionShinyPal_VOLTFLARE, .iconSprite = sFusionIcon_VOLTFLARE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VOLTFLARE, .teachableLearnset = sFusionTeach_VOLTFLARE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2601,7 +2601,7 @@
         .frontPic = sFusionFront_VOLTICK, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VOLTICK, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VOLTICK, .shinyPalette = sFusionPal_VOLTICK, .iconSprite = sFusionIcon_VOLTICK, .iconPalIndex = 0,
+        .palette = sFusionPal_VOLTICK, .shinyPalette = sFusionShinyPal_VOLTICK, .iconSprite = sFusionIcon_VOLTICK, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VOLTICK, .teachableLearnset = sFusionTeach_VOLTICK, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_VOLTRAZE}),
@@ -2619,7 +2619,7 @@
         .frontPic = sFusionFront_VOLTRAZE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VOLTRAZE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VOLTRAZE, .shinyPalette = sFusionPal_VOLTRAZE, .iconSprite = sFusionIcon_VOLTRAZE, .iconPalIndex = 3,
+        .palette = sFusionPal_VOLTRAZE, .shinyPalette = sFusionShinyPal_VOLTRAZE, .iconSprite = sFusionIcon_VOLTRAZE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VOLTRAZE, .teachableLearnset = sFusionTeach_VOLTRAZE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_VOLTFLARE}),
@@ -2637,7 +2637,7 @@
         .frontPic = sFusionFront_VOLTSTREAM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_VOLTSTREAM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_VOLTSTREAM, .shinyPalette = sFusionPal_VOLTSTREAM, .iconSprite = sFusionIcon_VOLTSTREAM, .iconPalIndex = 4,
+        .palette = sFusionPal_VOLTSTREAM, .shinyPalette = sFusionShinyPal_VOLTSTREAM, .iconSprite = sFusionIcon_VOLTSTREAM, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VOLTSTREAM, .teachableLearnset = sFusionTeach_VOLTSTREAM, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2654,7 +2654,7 @@
         .frontPic = sFusionFront_WICKWRAITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_WICKWRAITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_WICKWRAITH, .shinyPalette = sFusionPal_WICKWRAITH, .iconSprite = sFusionIcon_WICKWRAITH, .iconPalIndex = 0,
+        .palette = sFusionPal_WICKWRAITH, .shinyPalette = sFusionShinyPal_WICKWRAITH, .iconSprite = sFusionIcon_WICKWRAITH, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_WICKWRAITH, .teachableLearnset = sFusionTeach_WICKWRAITH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2671,7 +2671,7 @@
         .frontPic = sFusionFront_WISPOLLEN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_WISPOLLEN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_WISPOLLEN, .shinyPalette = sFusionPal_WISPOLLEN, .iconSprite = sFusionIcon_WISPOLLEN, .iconPalIndex = 1,
+        .palette = sFusionPal_WISPOLLEN, .shinyPalette = sFusionShinyPal_WISPOLLEN, .iconSprite = sFusionIcon_WISPOLLEN, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_WISPOLLEN, .teachableLearnset = sFusionTeach_WISPOLLEN, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2688,7 +2688,7 @@
         .frontPic = sFusionFront_ZIPTOE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ZIPTOE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ZIPTOE, .shinyPalette = sFusionPal_ZIPTOE, .iconSprite = sFusionIcon_ZIPTOE, .iconPalIndex = 3,
+        .palette = sFusionPal_ZIPTOE, .shinyPalette = sFusionShinyPal_ZIPTOE, .iconSprite = sFusionIcon_ZIPTOE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ZIPTOE, .teachableLearnset = sFusionTeach_ZIPTOE, .eggMoveLearnset = sNoneEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_ARCFRILL}),
@@ -2706,7 +2706,7 @@
         .frontPic = sFusionFront_MAGMAVEX, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_MAGMAVEX, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_MAGMAVEX, .shinyPalette = sFusionPal_MAGMAVEX, .iconSprite = sFusionIcon_MAGMAVEX, .iconPalIndex = 5,
+        .palette = sFusionPal_MAGMAVEX, .shinyPalette = sFusionShinyPal_MAGMAVEX, .iconSprite = sFusionIcon_MAGMAVEX, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MAGMAVEX, .teachableLearnset = sFusionTeach_MAGMAVEX, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2723,7 +2723,7 @@
         .frontPic = sFusionFront_SEISMARCH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_SEISMARCH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_SEISMARCH, .shinyPalette = sFusionPal_SEISMARCH, .iconSprite = sFusionIcon_SEISMARCH, .iconPalIndex = 2,
+        .palette = sFusionPal_SEISMARCH, .shinyPalette = sFusionShinyPal_SEISMARCH, .iconSprite = sFusionIcon_SEISMARCH, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SEISMARCH, .teachableLearnset = sFusionTeach_SEISMARCH, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2740,7 +2740,7 @@
         .frontPic = sFusionFront_ECLIPSAVANT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_ECLIPSAVANT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_ECLIPSAVANT, .shinyPalette = sFusionPal_ECLIPSAVANT, .iconSprite = sFusionIcon_ECLIPSAVANT, .iconPalIndex = 2,
+        .palette = sFusionPal_ECLIPSAVANT, .shinyPalette = sFusionShinyPal_ECLIPSAVANT, .iconSprite = sFusionIcon_ECLIPSAVANT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ECLIPSAVANT, .teachableLearnset = sFusionTeach_ECLIPSAVANT, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2757,7 +2757,7 @@
         .frontPic = sFusionFront_PYROHORN, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_PYROHORN, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_PYROHORN, .shinyPalette = sFusionPal_PYROHORN, .iconSprite = sFusionIcon_PYROHORN, .iconPalIndex = 5,
+        .palette = sFusionPal_PYROHORN, .shinyPalette = sFusionShinyPal_PYROHORN, .iconSprite = sFusionIcon_PYROHORN, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PYROHORN, .teachableLearnset = sFusionTeach_PYROHORN, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2774,7 +2774,7 @@
         .frontPic = sFusionFront_DREADWING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DREADWING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DREADWING, .shinyPalette = sFusionPal_DREADWING, .iconSprite = sFusionIcon_DREADWING, .iconPalIndex = 2,
+        .palette = sFusionPal_DREADWING, .shinyPalette = sFusionShinyPal_DREADWING, .iconSprite = sFusionIcon_DREADWING, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DREADWING, .teachableLearnset = sFusionTeach_DREADWING, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2791,7 +2791,7 @@
         .frontPic = sFusionFront_LUMIBLOOM, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_LUMIBLOOM, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_LUMIBLOOM, .shinyPalette = sFusionPal_LUMIBLOOM, .iconSprite = sFusionIcon_LUMIBLOOM, .iconPalIndex = 1,
+        .palette = sFusionPal_LUMIBLOOM, .shinyPalette = sFusionShinyPal_LUMIBLOOM, .iconSprite = sFusionIcon_LUMIBLOOM, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_LUMIBLOOM, .teachableLearnset = sFusionTeach_LUMIBLOOM, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2808,7 +2808,7 @@
         .frontPic = sFusionFront_DREADUNE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_DREADUNE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_DREADUNE, .shinyPalette = sFusionPal_DREADUNE, .iconSprite = sFusionIcon_DREADUNE, .iconPalIndex = 2,
+        .palette = sFusionPal_DREADUNE, .shinyPalette = sFusionShinyPal_DREADUNE, .iconSprite = sFusionIcon_DREADUNE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DREADUNE, .teachableLearnset = sFusionTeach_DREADUNE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2825,7 +2825,7 @@
         .frontPic = sFusionFront_POLTERVOLT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_POLTERVOLT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_POLTERVOLT, .shinyPalette = sFusionPal_POLTERVOLT, .iconSprite = sFusionIcon_POLTERVOLT, .iconPalIndex = 0,
+        .palette = sFusionPal_POLTERVOLT, .shinyPalette = sFusionShinyPal_POLTERVOLT, .iconSprite = sFusionIcon_POLTERVOLT, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_POLTERVOLT, .teachableLearnset = sFusionTeach_POLTERVOLT, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
@@ -2842,7 +2842,211 @@
         .frontPic = sFusionFront_CRYOVANT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
         .frontAnimFrames = sAnims_SingleFramePlaceHolder,
         .backPic = sFusionBack_CRYOVANT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
-        .palette = sFusionPal_CRYOVANT, .shinyPalette = sFusionPal_CRYOVANT, .iconSprite = sFusionIcon_CRYOVANT, .iconPalIndex = 3,
+        .palette = sFusionPal_CRYOVANT, .shinyPalette = sFusionShinyPal_CRYOVANT, .iconSprite = sFusionIcon_CRYOVANT, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CRYOVANT, .teachableLearnset = sFusionTeach_CRYOVANT, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_VOLTAGRON] = {
+        .baseHP = 75, .baseAttack = 85, .baseDefense = 95,
+        .baseSpeed = 90, .baseSpAttack = 120, .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_ELECTRIC, TYPE_STEEL), .catchRate = 45, .expYield = 234,
+        .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_OVERCHARGE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Voltagron"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_VOLTAGRON, .categoryName = _("Arc Armor"), .height = 22, .weight = 1322,
+        .description = COMPOUND_STRING("Its conductive armor stores\nelectric surges. A flare of\nlight across its crest warns\nof an overloaded charge."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_VOLTAGRON, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_VOLTAGRON, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_VOLTAGRON, .shinyPalette = sFusionShinyPal_VOLTAGRON, .iconSprite = sFusionIcon_VOLTAGRON, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_VOLTAGRON, .teachableLearnset = sFusionTeach_VOLTAGRON, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_WYRMWRAITH] = {
+        .baseHP = 95, .baseAttack = 60, .baseDefense = 85,
+        .baseSpeed = 90, .baseSpAttack = 125, .baseSpDefense = 105,
+        .types = MON_TYPES(TYPE_DRAGON, TYPE_GHOST), .catchRate = 45, .expYield = 241,
+        .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_SOULFIRE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Wyrmwraith"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_WYRMWRAITH, .categoryName = _("Spirit Wyrm"), .height = 31, .weight = 930,
+        .description = COMPOUND_STRING("Its spectral wisps grow\nbrighter as its strength\nfades. The flames leave no ash\non the trees it passes."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_WYRMWRAITH, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_WYRMWRAITH, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_WYRMWRAITH, .shinyPalette = sFusionShinyPal_WYRMWRAITH, .iconSprite = sFusionIcon_WYRMWRAITH, .iconPalIndex = 0,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_WYRMWRAITH, .teachableLearnset = sFusionTeach_WYRMWRAITH, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_THORNSTING] = {
+        .baseHP = 95, .baseAttack = 120, .baseDefense = 135,
+        .baseSpeed = 55, .baseSpAttack = 50, .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_POISON), .catchRate = 45, .expYield = 232,
+        .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_TOXIC_THORNS, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Thornsting"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_THORNSTING, .categoryName = _("Briar Thorn"), .height = 24, .weight = 2061,
+        .description = COMPOUND_STRING("Its layered shell protects\nrows of venomous thorns.\nBroken spikes grow back during\nwarm, wet nights."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_THORNSTING, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_THORNSTING, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_THORNSTING, .shinyPalette = sFusionShinyPal_THORNSTING, .iconSprite = sFusionIcon_THORNSTING, .iconPalIndex = 5,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_THORNSTING, .teachableLearnset = sFusionTeach_THORNSTING, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_VOLTFIST] = {
+        .baseHP = 80, .baseAttack = 125, .baseDefense = 75,
+        .baseSpeed = 115, .baseSpAttack = 90, .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_FIGHTING, TYPE_ELECTRIC), .catchRate = 45, .expYield = 241,
+        .evYield_Attack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_STATIC_FIST, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Voltfist"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_VOLTFIST, .categoryName = _("Thunder Fist"), .height = 19, .weight = 823,
+        .description = COMPOUND_STRING("It builds charge with quick\nfootwork, then releases it\nthrough its fists. Its strikes\ncrackle before they land."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_VOLTFIST, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_VOLTFIST, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_VOLTFIST, .shinyPalette = sFusionShinyPal_VOLTFIST, .iconSprite = sFusionIcon_VOLTFIST, .iconPalIndex = 1,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_VOLTFIST, .teachableLearnset = sFusionTeach_VOLTFIST, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_VOLTOTTER] = {
+        .baseHP = 90, .baseAttack = 85, .baseDefense = 85,
+        .baseSpeed = 80, .baseSpAttack = 115, .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_WATER, TYPE_ELECTRIC), .catchRate = 45, .expYield = 236,
+        .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_CURRENT_DRIVE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Voltotter"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_VOLTOTTER, .categoryName = _("Current"), .height = 14, .weight = 482,
+        .description = COMPOUND_STRING("It glides along river currents\nwith its tail held high.\nLightning flashes travel\nacross the water when it\nturns."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_VOLTOTTER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_VOLTOTTER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_VOLTOTTER, .shinyPalette = sFusionShinyPal_VOLTOTTER, .iconSprite = sFusionIcon_VOLTOTTER, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_VOLTOTTER, .teachableLearnset = sFusionTeach_VOLTOTTER, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_DUNESPIKE] = {
+        .baseHP = 100, .baseAttack = 95, .baseDefense = 120,
+        .baseSpeed = 40, .baseSpAttack = 65, .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_POISON), .catchRate = 45, .expYield = 219,
+        .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_SANDBARB, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Dunespike"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_DUNESPIKE, .categoryName = _("Dune Armor"), .height = 13, .weight = 381,
+        .description = COMPOUND_STRING("Its segmented plates wedge\ninto shifting sand. Violet\nspikes deter predators that\ntry to dig it out."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_DUNESPIKE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_DUNESPIKE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_DUNESPIKE, .shinyPalette = sFusionShinyPal_DUNESPIKE, .iconSprite = sFusionIcon_DUNESPIKE, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_DUNESPIKE, .teachableLearnset = sFusionTeach_DUNESPIKE, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_HAUNTBREW] = {
+        .baseHP = 75, .baseAttack = 65, .baseDefense = 80,
+        .baseSpeed = 80, .baseSpAttack = 120, .baseSpDefense = 115,
+        .types = MON_TYPES(TYPE_GHOST), .catchRate = 45, .expYield = 230,
+        .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_HEX_BREW, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Hauntbrew"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_HAUNTBREW, .categoryName = _("Haunt Brew"), .height = 19, .weight = 325,
+        .description = COMPOUND_STRING("Its wisps curl like steam from\nan old kettle. The air around\nit smells faintly of herbs\njust before it vanishes."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_HAUNTBREW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_HAUNTBREW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_HAUNTBREW, .shinyPalette = sFusionShinyPal_HAUNTBREW, .iconSprite = sFusionIcon_HAUNTBREW, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_HAUNTBREW, .teachableLearnset = sFusionTeach_HAUNTBREW, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_REEFGLIDER] = {
+        .baseHP = 90, .baseAttack = 105, .baseDefense = 115,
+        .baseSpeed = 75, .baseSpAttack = 90, .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_ROCK, TYPE_FLYING), .catchRate = 45, .expYield = 241,
+        .evYield_Defense = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_REEF_GUARD, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Reefglider"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_REEFGLIDER, .categoryName = _("Reef Glider"), .height = 24, .weight = 974,
+        .description = COMPOUND_STRING("Mineral plates form a\nprotective ridge across its\nfins. It skims high above\nreefs when storms stir the\nsea."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_REEFGLIDER, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_REEFGLIDER, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_REEFGLIDER, .shinyPalette = sFusionShinyPal_REEFGLIDER, .iconSprite = sFusionIcon_REEFGLIDER, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_REEFGLIDER, .teachableLearnset = sFusionTeach_REEFGLIDER, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_PRISMIND] = {
+        .baseHP = 80, .baseAttack = 70, .baseDefense = 90,
+        .baseSpeed = 100, .baseSpAttack = 125, .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_PSYCHIC), .catchRate = 45, .expYield = 243,
+        .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_PRISMATIC_FOCUS, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Prismind"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_PRISMIND, .categoryName = _("Prism Mind"), .height = 19, .weight = 666,
+        .description = COMPOUND_STRING("The colors in its crystal\npanels shift with its\nthoughts. It communicates by\narranging reflected light into\npatterns."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_PRISMIND, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_PRISMIND, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_PRISMIND, .shinyPalette = sFusionShinyPal_PRISMIND, .iconSprite = sFusionIcon_PRISMIND, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_PRISMIND, .teachableLearnset = sFusionTeach_PRISMIND, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_VENOMAW] = {
+        .baseHP = 105, .baseAttack = 105, .baseDefense = 95,
+        .baseSpeed = 80, .baseSpAttack = 115, .baseSpDefense = 105,
+        .types = MON_TYPES(TYPE_WATER, TYPE_POISON), .catchRate = 45, .expYield = 260,
+        .evYield_SpAttack = 3, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_VENOM_CURRENT, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Venomaw"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_VENOMAW, .categoryName = _("Venom Maw"), .height = 23, .weight = 851,
+        .description = COMPOUND_STRING("Its fangs drip venom that\ndisperses in swirling ribbons.\nSmaller creatures follow at a\nsafe distance for scraps."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_VENOMAW, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_VENOMAW, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_VENOMAW, .shinyPalette = sFusionShinyPal_VENOMAW, .iconSprite = sFusionIcon_VENOMAW, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_VENOMAW, .teachableLearnset = sFusionTeach_VENOMAW, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_TREMORSNOUT] = {
+        .baseHP = 105, .baseAttack = 130, .baseDefense = 115,
+        .baseSpeed = 80, .baseSpAttack = 55, .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_GROUND), .catchRate = 45, .expYield = 249,
+        .evYield_Attack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_TREMOR_SENSE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Tremorsnout"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_TREMORSNOUT, .categoryName = _("Tremor Beast"), .height = 28, .weight = 1030,
+        .description = COMPOUND_STRING("Its powerful snout reads\nvibrations beneath the soil.\nIt can find a moving creature\nfar beyond the reach of its\neyes."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_TREMORSNOUT, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_TREMORSNOUT, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_TREMORSNOUT, .shinyPalette = sFusionShinyPal_TREMORSNOUT, .iconSprite = sFusionIcon_TREMORSNOUT, .iconPalIndex = 2,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_TREMORSNOUT, .teachableLearnset = sFusionTeach_TREMORSNOUT, .eggMoveLearnset = sNoneEggMoveLearnset,
+    },
+    [SPECIES_NIMBUSURGE] = {
+        .baseHP = 90, .baseAttack = 95, .baseDefense = 90,
+        .baseSpeed = 85, .baseSpAttack = 120, .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_FIRE, TYPE_WATER), .catchRate = 45, .expYield = 247,
+        .evYield_SpAttack = 2, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_WEATHER_MANTLE, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK, .speciesName = _("Nimbusurge"), .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CUSTOM_NIMBUSURGE, .categoryName = _("Storm Hound"), .height = 24, .weight = 1434,
+        .description = COMPOUND_STRING("Cloudlike fur rises around its\nhot crest. Its mane changes\nfrom mist to steam as weather\nshifts."), .pokemonScale = 256, .trainerScale = 256,
+        .frontPic = sFusionFront_NIMBUSURGE, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = sFusionBack_NIMBUSURGE, .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 0, .backAnimId = BACK_ANIM_NONE,
+        .palette = sFusionPal_NIMBUSURGE, .shinyPalette = sFusionShinyPal_NIMBUSURGE, .iconSprite = sFusionIcon_NIMBUSURGE, .iconPalIndex = 3,
+        FOOTPRINT(QuestionMark) NO_SHADOW
+        .levelUpLearnset = sFusionLearn_NIMBUSURGE, .teachableLearnset = sFusionTeach_NIMBUSURGE, .eggMoveLearnset = sNoneEggMoveLearnset,
     },

@@ -155,7 +155,7 @@ if manifest_path.exists():
     write('include/fusion/recipes.inc','\n'.join(recipes)+'\n')
     # Run branch-specific regression checks in the existing CI validation step.
     import runpy
-    for test in ('test_custom_dex.py', 'test_research_access.py', 'test_wild_progression.py', 'test_signature_movesets.py', 'test_fusion_dex.py'):
+    for test in ('test_custom_dex.py', 'test_research_access.py', 'test_wild_progression.py', 'test_signature_movesets.py', 'test_fusion_dex.py', 'test_postgame_fusion_teams.py'):
         runpy.run_path(str(ROOT/'fusion_assets/roster155'/test), run_name='__main__')
     print('Validated expanded native roster, all graphics, icons, move and wild encounter references.')
 else:

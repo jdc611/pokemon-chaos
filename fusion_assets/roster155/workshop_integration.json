@@ -1,0 +1,202 @@
+{
+  "source": "Fusion_Roster_Completion_Pack.zip",
+  "source_pin": "96bdfb34cfa3d03f6c114649c6b5dd38b1da10d0",
+  "added": [
+    {
+      "id": "VOLTAGRON",
+      "ability_effect": "Electric attacks deal no damage; raises Special Attack one stage when hit by one.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived design and recovered approved effect"
+    },
+    {
+      "id": "WYRMWRAITH",
+      "ability_effect": "Ghost attacks deal 30% more damage when at or below half HP.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "recovered original profile"
+    },
+    {
+      "id": "THORNSTING",
+      "ability_effect": "Contact attackers have a 30% chance of being poisoned.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "recovered parents, typing and ability name; new balance and effect"
+    },
+    {
+      "id": "VOLTFIST",
+      "ability_effect": "Physical Electric attacks gain 20% power.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "recovered parents, typing and ability name; new balance and effect"
+    },
+    {
+      "id": "VOLTOTTER",
+      "ability_effect": "Electric attacks gain 20% power while rain is active.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "DUNESPIKE",
+      "ability_effect": "Ground attacks gain 20% power during sand weather.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "HAUNTBREW",
+      "ability_effect": "Ghost attacks gain 25% power against opponents with a major status condition.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "REEFGLIDER",
+      "ability_effect": "Super-effective damaging hits deal 15% less damage.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "PRISMIND",
+      "ability_effect": "Psychic attacks gain 20% power when the user is at full HP.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "VENOMAW",
+      "ability_effect": "Poison attacks gain 25% power against poisoned targets.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "TREMORSNOUT",
+      "ability_effect": "Damaging Ground attacks ignore the target\u2019s positive evasion stages.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "NIMBUSURGE",
+      "ability_effect": "Fire attacks gain 20% power in sun; Water attacks gain 20% power in rain.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "new balance proposal",
+      "source": "approved parent sheet; new typing, balance and ability"
+    }
+  ],
+  "pending": [
+    {
+      "output": "ONEIROCEAN",
+      "parents": [
+        "CHROMAPOD",
+        "SOMNIMBUS"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "ABYSSWING",
+      "parents": [
+        "ABYSSFANG",
+        "CARRIONYX"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "CRYSTALSEAL",
+      "parents": [
+        "GLACISEAL",
+        "PRISMAPH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "SPOREGEIST",
+      "parents": [
+        "MYCOVOID",
+        "NOCTOVIS"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "BRAMBLEBUCK",
+      "parents": [
+        "MEADOWMUNCH",
+        "BOUGHMUNK"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "DREAMFLEECE",
+      "parents": [
+        "FLEECELYN",
+        "MIRRATH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "OMNISENT",
+      "parents": [
+        "OCULYRA",
+        "ECHORYN",
+        "OLFACTYR",
+        "GUSTAVORE",
+        "SENSARITH"
+      ],
+      "exceptions": [
+        "legendary quintuple fusion"
+      ],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "TRIAVON_ASCENDANT",
+      "parents": [
+        "TRIAVON",
+        "TRIAVON"
+      ],
+      "exceptions": [
+        "approved self-fusion; distinct parent individuals required"
+      ],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "OMNIMIKO",
+      "parents": [
+        "MIMIKO",
+        "MIMIKO"
+      ],
+      "exceptions": [
+        "approved self-fusion; distinct parent individuals required",
+        "approved Mimiko base exception to final evolution requirement"
+      ],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "GRAVITROVAR",
+      "parents": [
+        "GRAVARYN",
+        "ENTROVAR"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    },
+    {
+      "output": "ETERNYX",
+      "parents": [
+        "AEVORYN",
+        "ONEIRATH"
+      ],
+      "exceptions": [],
+      "status": "prepared_not_native"
+    }
+  ],
+  "shiny_existing_count": 164
+}

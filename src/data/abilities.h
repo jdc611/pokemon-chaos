@@ -2615,4 +2615,88 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Fast physical Ice moves gain power."),
         .aiRating = 7,
     },
+    [ABILITY_OVERCHARGE] =
+    {
+        .name = _("Overcharge"),
+        .description = COMPOUND_STRING("Electric hits raise Sp. Atk."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
+    [ABILITY_SOULFIRE] =
+    {
+        .name = _("Soulfire"),
+        .description = COMPOUND_STRING("Low HP boosts Ghost moves."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_TOXIC_THORNS] =
+    {
+        .name = _("Toxic Thorns"),
+        .description = COMPOUND_STRING("Contact may poison attackers."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_STATIC_FIST] =
+    {
+        .name = _("Static Fist"),
+        .description = COMPOUND_STRING("Ups physical Electric moves."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_CURRENT_DRIVE] =
+    {
+        .name = _("Current Drive"),
+        .description = COMPOUND_STRING("Rain boosts Electric moves."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_SANDBARB] =
+    {
+        .name = _("Sandbarb"),
+        .description = COMPOUND_STRING("Sand boosts Ground moves."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_HEX_BREW] =
+    {
+        .name = _("Hex Brew"),
+        .description = COMPOUND_STRING("Ghost hits on status foes up."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_REEF_GUARD] =
+    {
+        .name = _("Reef Guard"),
+        .description = COMPOUND_STRING("Weakens super effective hits."),
+        .aiRating = 7,
+        .breakable = TRUE,
+    },
+    [ABILITY_PRISMATIC_FOCUS] =
+    {
+        .name = _("Prismatic Focus"),
+        .description = COMPOUND_STRING("Full HP boosts Psychic moves."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_VENOM_CURRENT] =
+    {
+        .name = _("Venom Current"),
+        .description = COMPOUND_STRING("Poison hits poisoned foes harder."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_TREMOR_SENSE] =
+    {
+        .name = _("Tremor Sense"),
+        .description = COMPOUND_STRING("Ground ignores raised evasion."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
+    [ABILITY_WEATHER_MANTLE] =
+    {
+        .name = _("Weather Mantle"),
+        .description = COMPOUND_STRING("Sun boosts Fire; rain boosts Water."),
+        .aiRating = 7,
+        .breakable = FALSE,
+    },
 };

@@ -2358,6 +2358,10 @@ bool32 CanAbilityAbsorbMove(struct DamageContext *ctx)
         if (ctx->moveType == TYPE_ICE && !IsBattleMoveStatus(ctx->move))
             battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_SPEED, 1);
         break;
+    case ABILITY_OVERCHARGE:
+        if (ctx->moveType == TYPE_ELECTRIC && !IsBattleMoveStatus(ctx->move))
+            battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_SPATK, 1);
+        break;
     case ABILITY_LIGHTNING_ROD:
         if (GetConfig(B_REDIRECT_ABILITY_IMMUNITY) >= GEN_5 && ctx->moveType == TYPE_ELECTRIC)
             battleScript = AbsorbedByStatIncreaseAbility(ctx, STAT_SPATK, 1);
@@ -4184,8 +4188,9 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             }
         }
             break;
+        case ABILITY_TOXIC_THORNS:
         case ABILITY_POISON_POINT:
-            if (GetConfig(B_ABILITY_TRIGGER_CHANCE) >= GEN_4 ? RandomPercentage(RNG_POISON_POINT, 30) : RandomChance(RNG_POISON_POINT, 1, 3))
+            if ((gLastUsedAbility == ABILITY_TOXIC_THORNS || GetConfig(B_ABILITY_TRIGGER_CHANCE) >= GEN_4) ? RandomPercentage(RNG_POISON_POINT, 30) : RandomChance(RNG_POISON_POINT, 1, 3))
             {
             POISON_POINT:
             {
@@ -6727,6 +6732,38 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         if (moveType == TYPE_NORMAL && gBattleStruct->battlerState[battlerAtk].ateBoost && GetConfig(B_ATE_MULTIPLIER) >= GEN_7)
             modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
         break;
+    case ABILITY_SOULFIRE:
+        if (moveType == TYPE_GHOST && 2 * gBattleMons[battlerAtk].hp <= gBattleMons[battlerAtk].maxHP)
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.3));
+        break;
+    case ABILITY_STATIC_FIST:
+        if (moveType == TYPE_ELECTRIC && GetBattleMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL)
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+        break;
+    case ABILITY_CURRENT_DRIVE:
+        if (moveType == TYPE_ELECTRIC && (ctx->weather & B_WEATHER_RAIN))
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+        break;
+    case ABILITY_SANDBARB:
+        if (moveType == TYPE_GROUND && (ctx->weather & B_WEATHER_SANDSTORM))
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+        break;
+    case ABILITY_HEX_BREW:
+        if (moveType == TYPE_GHOST && gBattleMons[battlerDef].status1)
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.25));
+        break;
+    case ABILITY_PRISMATIC_FOCUS:
+        if (moveType == TYPE_PSYCHIC && IsBattlerAtMaxHp(battlerAtk))
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+        break;
+    case ABILITY_VENOM_CURRENT:
+        if (moveType == TYPE_POISON && (gBattleMons[battlerDef].status1 & STATUS1_PSN_ANY))
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.25));
+        break;
+    case ABILITY_WEATHER_MANTLE:
+        if (((moveType == TYPE_FIRE && (ctx->weather & B_WEATHER_SUN)) || (moveType == TYPE_WATER && (ctx->weather & B_WEATHER_RAIN))))
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+        break;
     case ABILITY_FROSTSTEP:
         if (moveType == TYPE_ICE && GetBattleMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL
          && (ctx->aiCalc ? !Ai_AttackerMovesAfterTarget(battlerAtk, battlerDef) : !HasBattlerActedThisTurn(battlerDef)))
@@ -7627,6 +7664,13 @@ static inline uq4_12_t GetDefenderAbilitiesModifier(struct DamageContext *ctx)
         if (IsBattlerAtMaxHp(ctx->battlerDef))
         {
             modifier = UQ_4_12(0.5);
+            recordAbility = TRUE;
+        }
+        break;
+    case ABILITY_REEF_GUARD:
+        if (ctx->typeEffectivenessModifier >= UQ_4_12(2.0))
+        {
+            modifier = UQ_4_12(0.85);
             recordAbility = TRUE;
         }
         break;
@@ -10599,6 +10643,10 @@ u32 GetTotalAccuracy(struct BattleCalcValues *cv, u32 weather)
      || cv->abilities[battlerAtk] == ABILITY_KEEN_EYE
      || cv->abilities[battlerAtk] == ABILITY_MINDS_EYE
      || (GetConfig(B_ILLUMINATE_EFFECT) >= GEN_9 && cv->abilities[battlerAtk] == ABILITY_ILLUMINATE))
+        evasionStage = DEFAULT_STAT_STAGE;
+    if (cv->abilities[battlerAtk] == ABILITY_TREMOR_SENSE
+     && GetBattleMoveType(cv->move) == TYPE_GROUND
+     && !IsBattleMoveStatus(cv->move) && evasionStage > DEFAULT_STAT_STAGE)
         evasionStage = DEFAULT_STAT_STAGE;
     if (MoveIgnoresDefenseEvasionStages(cv->move))
         evasionStage = DEFAULT_STAT_STAGE;

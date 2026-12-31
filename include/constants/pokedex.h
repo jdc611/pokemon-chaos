@@ -161,7 +161,19 @@
     F(LUMIBLOOM) \
     F(DREADUNE) \
     F(POLTERVOLT) \
-    F(CRYOVANT)
+    F(CRYOVANT) \
+    F(VOLTAGRON) \
+    F(WYRMWRAITH) \
+    F(THORNSTING) \
+    F(VOLTFIST) \
+    F(VOLTOTTER) \
+    F(DUNESPIKE) \
+    F(HAUNTBREW) \
+    F(REEFGLIDER) \
+    F(PRISMIND) \
+    F(VENOMAW) \
+    F(TREMORSNOUT) \
+    F(NIMBUSURGE)
 
 // National Pokédex order
 // These constants are NOT disabled by P_GEN_X_POKEMON to keep pokedex_orders.h clean.

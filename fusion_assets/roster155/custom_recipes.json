@@ -61,5 +61,89 @@
       "GLACIROX",
       "AEROKICK"
     ]
+  },
+  {
+    "output": "VOLTAGRON",
+    "parents": [
+      "FERROSTAG",
+      "VOLTFLARE"
+    ]
+  },
+  {
+    "output": "WYRMWRAITH",
+    "parents": [
+      "VERDAFROST",
+      "WICKWRAITH"
+    ]
+  },
+  {
+    "output": "THORNSTING",
+    "parents": [
+      "TERRAFROND",
+      "VITRISCORP"
+    ]
+  },
+  {
+    "output": "VOLTFIST",
+    "parents": [
+      "HITMONORRIS",
+      "ARCFRILL"
+    ]
+  },
+  {
+    "output": "VOLTOTTER",
+    "parents": [
+      "DRIFTOTTER",
+      "VOLTSTREAM"
+    ]
+  },
+  {
+    "output": "DUNESPIKE",
+    "parents": [
+      "SILTANDER",
+      "DUNERIB"
+    ]
+  },
+  {
+    "output": "HAUNTBREW",
+    "parents": [
+      "STEEPIRIT",
+      "THANORVE"
+    ]
+  },
+  {
+    "output": "REEFGLIDER",
+    "parents": [
+      "TIDECLASP",
+      "AEROMANTA"
+    ]
+  },
+  {
+    "output": "PRISMIND",
+    "parents": [
+      "PRISMORPH",
+      "CHROMANCE"
+    ]
+  },
+  {
+    "output": "VENOMAW",
+    "parents": [
+      "VENOMELLA",
+      "GUSTAVORE"
+    ]
+  },
+  {
+    "output": "TREMORSNOUT",
+    "parents": [
+      "BLINDRAKE",
+      "OLFACTYR"
+    ]
+  },
+  {
+    "output": "NIMBUSURGE",
+    "parents": [
+      "NIMBLO",
+      "DUALTHANE"
+    ]
   }
 ]
