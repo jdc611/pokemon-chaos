@@ -11,7 +11,9 @@ def test_chambers():
     assert len(rows)==4
     assert groups['gMapGroup_Dungeons_Frlg'][-4:]==[r['map'] for r in rows]
     assert [l['id'] for l in layouts[-4:]]==[r['layout'] for r in rows]
+    script_linker=read("data/event_scripts.s")
     for r in rows:
+        assert script_linker.count(f'.include "data/maps/{r["map"]}/scripts.inc"')==1
         l=next(l for l in layouts if l['id']==r['layout'])
         w,h=r['width'],r['height'];assert (l['width'],l['height'])==(w,h)
         b=(ROOT/l['blockdata_filepath']).read_bytes();assert len(b)==w*h*2

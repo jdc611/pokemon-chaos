@@ -1,0 +1,30 @@
+name: Fusion native gameplay tests
+on:
+  push:
+    branches: [pokemon-fusion]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-gameplay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3-pil
+      - name: Generate and validate custom roster
+        run: |
+          python3 tools/fusion/generate_roster.py
+          for test in fusion_assets/roster155/test_*.py; do python3 "$test"; done
+      - name: Run native fusion gameplay tests in mGBA
+        shell: bash
+        run: |
+          set -o pipefail
+          make BUILD=firered TEST=1 TESTS=Fusion -j$(nproc) -O check 2>&1 | tee fusion-native-tests.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fusion-native-test-log
+          path: fusion-native-tests.log
+          if-no-files-found: ignore
