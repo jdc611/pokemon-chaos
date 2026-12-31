@@ -1278,6 +1278,8 @@ PalletTown_ProfessorOaksLab_EventScript_Aide1GameClear::
 	goto_if_eq VAR_RESULT, YES, FusionResearchAdoptWisplet
 	msgbox FusionResearchSproutailText, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, FusionResearchAdoptSproutail
+	msgbox FusionResearchTriavonText, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, FusionResearchAdoptTriavon
 	goto FusionResearchGiftDone
 
 PalletTown_ProfessorOaksLab_EventScript_Aide2::
@@ -1800,6 +1802,9 @@ FusionResearchAdoptWisplet::
 FusionResearchAdoptSproutail::
 	setvar VAR_0x8004, SPECIES_SPROUTAIL
 	goto FusionResearchProcessAdoption
+FusionResearchAdoptTriavon::
+	setvar VAR_0x8004, SPECIES_TRIAVON
+	goto FusionResearchProcessAdoption
 FusionResearchProcessAdoption::
 	special FusionResearchAdoptPartner
 	goto_if_eq VAR_RESULT, 0, FusionResearchGiftAccepted
@@ -1818,6 +1823,8 @@ FusionResearchWispletText::
 	.string "Would you like WISPLET instead?$"
 FusionResearchSproutailText::
 	.string "Would you like SPROUTAIL instead?$"
+FusionResearchTriavonText::
+	.string "Would you like to train TRIAVON?$"
 FusionResearchAdoptionBlockedText::
 	.string "Adoption is not available under\n"
 	.string "your current run rules.$"

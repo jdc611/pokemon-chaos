@@ -26,7 +26,7 @@ def test_access():
     assert "DoesMonMatchActiveRunFilter" in adopt
     assert "GiveScriptedMonToPlayer" in adopt
     adoption = set(re.findall(r"case SPECIES_([A-Z0-9_]+):", adopt))
-    assert adoption == {"CINDLET", "WISPLET", "SPROUTAIL", "MIMIKO"}
+    assert adoption == {"CINDLET", "WISPLET", "SPROUTAIL", "MIMIKO", "TRIAVON"}
     recipes = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), [23],", read("include/fusion/recipes.inc")))
     vendors = set(re.findall(r"\{SPECIES_([A-Z0-9_]+), \d+, (?:TRUE|FALSE)\}", relics))
     recipe_parents = set(re.findall(r"SPECIES_([A-Z0-9_]+)", read("include/fusion/recipes.inc"))) - recipes - {"NONE"}

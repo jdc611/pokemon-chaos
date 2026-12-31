@@ -6,7 +6,7 @@ This file belongs in developer documentation only. Do not link it in the public 
 ## Status and maintenance
 
 - Current working branch: `pokemon-fusion`.
-- Existing native postgame gym teams and second-league battles are registered. The new area layouts and assignment gates below are **proposed designs, not yet verified in the ROM**.
+- Existing native postgame gym teams and second-league battles are registered. The new area layouts and remaining assignment gates below are **proposed designs, not yet verified in the ROM**. Blaine's party-proof assignment has native script and special-function implementation; runtime testing is pending.
 - At each map implementation, replace the corresponding proposed graph with actual map IDs, tile dimensions, entrance and exit coordinates, warp indices, path directions, required flags, NPC object IDs, item coordinates and encounter species/level. Record the tested commit and update the guide before declaring a map playable.
 - Keep this atlas versioned. Never tell a player that a proposed direction is a verified route.
 - For help requests, reveal only the next useful hint by default, then exact directions if asked. Never reveal the other secrets or full atlas unprompted.
@@ -30,7 +30,7 @@ This file belongs in developer documentation only. Do not link it in the public 
 | Erika | Recover rare botanical specimen in Verdant Sanctum | Search forest research area | Obtain specimen and deliver to Erika |
 | Koga | Beat three distinct hidden ninja trainers | Fuchsia-area training circuits | Three dedicated one-time wins |
 | Sabrina | Resolve spectral disturbance in Forgotten Sanctuary | Lavender supernatural research | Win spectral trainer battle |
-| Blaine | Show a registered Fire-type fusion | Fusion laboratory; non-unique parents allowed | Check owned/current party fusion whose type includes Fire; no consumption |
+| Blaine | Show a registered Fire-type fusion | Fusion laboratory; non-unique parents allowed | Implemented: party check, permanent completion bit, no consumption; existing rematch victories remain valid. Runtime test pending. |
 | Giovanni | Defeat rogue research commander | Follow postgame intelligence from Giovanni | Win commander battle; report |
 
 Proposed reward: assignment Master Trainers award relics once; gym reward remains separate. Never require a legendary capture to unlock a mandatory gym. If an optional boss is unusually strong, provide an ordinary route back out before its arena.
@@ -112,3 +112,4 @@ Do not duplicate these unique encounters when relocating. Move the relevant scri
 - Verify trainer parties and move/ability references, level caps, relic rewards and no duplicate quest rewards.
 - Check path from every room to a usable exit without a rare or single-use resource.
 - Record a small ASCII tile map or room schematic, screenshots if useful (developer-only), exact cardinal steps, important interactions and current commit; mark as verified only after native gameplay test.
+

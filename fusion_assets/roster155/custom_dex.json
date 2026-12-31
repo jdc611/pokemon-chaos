@@ -1,7 +1,7 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 171,
-  "alternate_forms": 5,
+  "unique_species": 173,
+  "alternate_forms": 6,
   "capacity": 256,
   "entries": [
     {
@@ -1371,6 +1371,22 @@
       "height_dm": 24,
       "weight_hg": 1434,
       "description": "Cloudlike fur rises around its hot crest. Its mane changes from mist to steam as weather shifts."
+    },
+    {
+      "species": "TRIAVON_ASCENDANT",
+      "regional_number": 172,
+      "category": "Ascendant",
+      "height_dm": 15,
+      "weight_hg": 538,
+      "description": "It retains the triangular face of its original form. The plates around its smooth head shine when it rises to protect an ally."
+    },
+    {
+      "species": "OMNIMIKO",
+      "regional_number": 173,
+      "category": "Omni Mimic",
+      "height_dm": 7,
+      "weight_hg": 106,
+      "description": "Its rainbow ribbons shift with the energy it channels. The little crest on its head flashes a new hue before each attack."
     }
   ],
   "alternate_form_entries": [
@@ -1393,6 +1409,10 @@
     {
       "species": "TRIAVON_HERO",
       "shares": "TRIAVON"
+    },
+    {
+      "species": "TRIAVON_ASCENDANT_HERO",
+      "shares": "TRIAVON_ASCENDANT"
     }
   ]
 }

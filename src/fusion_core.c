@@ -32,9 +32,10 @@ enum FusionError FusionPreview(const struct FusionIndividual *const *parents, si
     uint8_t low = 100;
     const struct FusionRecipe *recipes = FusionRecipeTable(&recipeCount);
     if (!parents || count < 2 || count > 3) return FUSION_BAD_COUNT;
+    bool mimikoPair = count == 2 && parents[0] && parents[1] && parents[0]->species == SPECIES_MIMIKO && parents[1]->species == SPECIES_MIMIKO;
     for (i = 0; i < count; i++) {
         const struct FusionIndividual *p = parents[i];
-        if (!p || !p->identity || p->egg || !p->fullyEvolved || p->level < FUSION_MIN_LEVEL
+        if (!p || !p->identity || p->egg || (!p->fullyEvolved && !mimikoPair) || p->level < FUSION_MIN_LEVEL
             || p->level > 100 || p->activeVictories < FUSION_MIN_VICTORIES)
             return FUSION_NOT_ELIGIBLE;
         for (j = 0; j < i; j++) if (parents[j]->identity == p->identity) return FUSION_DUPLICATE;
@@ -51,7 +52,7 @@ enum FusionError FusionPreview(const struct FusionIndividual *const *parents, si
             used |= 1u << j;
         }
         if (i != count) continue;
-        if (count == 3 && !champion) return FUSION_LOCKED;
+        if ((count == 3 || recipe->output == SPECIES_OMNIMIKO || recipe->output == SPECIES_TRIAVON_ASCENDANT) && !champion) return FUSION_LOCKED;
         if (out) { out->species = recipe->output; out->level = low; }
         return FUSION_OK;
     }

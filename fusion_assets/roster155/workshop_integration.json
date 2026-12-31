@@ -85,6 +85,27 @@
       "ability_effect_provenance": "archived/recovered design or original reference ability specification",
       "balance_status": "new balance proposal",
       "source": "approved parent sheet; new typing, balance and ability"
+    },
+    {
+      "id": "TRIAVON_ASCENDANT",
+      "ability_effect": "After participating, switching out, and returning to the same battle, enters Hero Mode until battle ends.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived proposed profile and recovered base mechanic"
+    },
+    {
+      "id": "OMNIMIKO",
+      "ability_effect": "Before each applicable attack, changes to its move\u2019s type and receives matching-type STAB.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived approved profile"
+    },
+    {
+      "id": "TRIAVON_ASCENDANT_HERO",
+      "ability_effect": "After participating, switching out, and returning to the same battle, enters Hero Mode until battle ends.",
+      "ability_effect_provenance": "archived/recovered design or original reference ability specification",
+      "balance_status": "recovered or archived design; new supporting metadata",
+      "source": "archived Hero Mode stats; new form metadata"
     }
   ],
   "pending": [
@@ -153,29 +174,6 @@
       ],
       "exceptions": [
         "legendary quintuple fusion"
-      ],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "TRIAVON_ASCENDANT",
-      "parents": [
-        "TRIAVON",
-        "TRIAVON"
-      ],
-      "exceptions": [
-        "approved self-fusion; distinct parent individuals required"
-      ],
-      "status": "prepared_not_native"
-    },
-    {
-      "output": "OMNIMIKO",
-      "parents": [
-        "MIMIKO",
-        "MIMIKO"
-      ],
-      "exceptions": [
-        "approved self-fusion; distinct parent individuals required",
-        "approved Mimiko base exception to final evolution requirement"
       ],
       "status": "prepared_not_native"
     },

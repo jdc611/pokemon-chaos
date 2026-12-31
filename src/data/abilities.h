@@ -2699,4 +2699,16 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 7,
         .breakable = FALSE,
     },
+    [ABILITY_HERO_AWAKENING] =
+    {
+        .name = _("Hero Awakening"),
+        .description = COMPOUND_STRING("Changes form upon switch."),
+        .aiRating = 10,
+        .cantBeCopied = TRUE,
+        .cantBeSwapped = TRUE,
+        .cantBeTraced = TRUE,
+        .cantBeSuppressed = TRUE,
+        .cantBeOverwritten = TRUE,
+        .failsOnImposter = TRUE,
+    },
 };

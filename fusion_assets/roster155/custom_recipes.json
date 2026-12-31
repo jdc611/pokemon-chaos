@@ -145,5 +145,26 @@
       "NIMBLO",
       "DUALTHANE"
     ]
+  },
+  {
+    "output": "TRIAVON_ASCENDANT",
+    "parents": [
+      "TRIAVON",
+      "TRIAVON"
+    ],
+    "exceptions": [
+      "approved self-fusion; distinct parent individuals required"
+    ]
+  },
+  {
+    "output": "OMNIMIKO",
+    "parents": [
+      "MIMIKO",
+      "MIMIKO"
+    ],
+    "exceptions": [
+      "approved self-fusion; distinct parent individuals required",
+      "approved Mimiko base exception to final evolution requirement"
+    ]
   }
 ]

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "battle.h"
 #include "pokemon.h"
 #include "constants/pokemon.h"
 #include "event_data.h"
@@ -14,6 +15,7 @@
 #include "string_util.h"
 #include "task.h"
 #include "fusion/relics.h"
+#include "fusion/core.h"
 
 #define RELIC_MAX 999
 #define RELIC_CANCEL 127
@@ -325,6 +327,9 @@ void FusionResearchAdoptPartner(void)
     case SPECIES_SPROUTAIL:
         level = 5;
         break;
+    case SPECIES_TRIAVON:
+        level = 30;
+        break;
     case SPECIES_MIMIKO:
         if (!FlagGet(FLAG_GOT_EEVEE))
             return;
@@ -350,4 +355,41 @@ void FusionResearchAdoptPartner(void)
     }
     StringCopy(gStringVar1, GetSpeciesName(species));
     gSpecialVar_Result = 0;
+}
+
+
+// Upper byte of the research gift ledger is reserved for master assignments.
+// The lower six bits remain the one-time research gift claims.
+#define FUSION_BLAINE_ASSIGNMENT_BIT (1u << 14)
+void FusionBlaineAssignment(void)
+{
+    u16 progress = VarGet(VAR_FUSION_GIFTS);
+    gSpecialVar_Result = FALSE;
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+        return;
+    // Existing saves that already won this gym retain their eligibility.
+    if ((progress & FUSION_BLAINE_ASSIGNMENT_BIT) || (VarGet(VAR_FUSION_POSTGAME_GYMS) & (1u << 6)))
+    {
+        VarSet(VAR_FUSION_GIFTS, progress | FUSION_BLAINE_ASSIGNMENT_BIT);
+        gSpecialVar_Result = TRUE;
+        return;
+    }
+    size_t count;
+    const struct FusionRecipe *recipes = FusionRecipeTable(&count);
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        struct Pokemon *mon = &gParties[B_TRAINER_PLAYER][i];
+        enum Species species = GetMonData(mon, MON_DATA_SPECIES);
+        if (species == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+            continue;
+        if (GetSpeciesType(species, 0) != TYPE_FIRE && GetSpeciesType(species, 1) != TYPE_FIRE)
+            continue;
+        for (size_t j = 0; j < count; j++)
+            if (recipes[j].output == species)
+            {
+                VarSet(VAR_FUSION_GIFTS, progress | FUSION_BLAINE_ASSIGNMENT_BIT);
+                gSpecialVar_Result = 2;
+                return;
+            }
+    }
 }

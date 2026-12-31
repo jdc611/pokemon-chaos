@@ -13,12 +13,12 @@ static struct FusionIndividual parent(uint32_t id,uint16_t species,uint8_t level
 { return (struct FusionIndividual){id,species,15,level,true,false}; }
 int main(void) {
  size_t n, i, j; struct FusionResult result;
- const struct FusionRecipe *recipes=FusionRecipeTable(&n); assert(n==38);
+ const struct FusionRecipe *recipes=FusionRecipeTable(&n); assert(n==40);
  for(i=0;i<n;i++) {
    uint16_t known[3]={0};
    assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==0);
    known[0]=recipes[i].parents[0];
-   assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==1);
+   assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==(recipes[i].parents[0]==recipes[i].parents[1] ? 3 : 1));
    known[1]=recipes[i].parents[1];
    assert(FusionRecipeKnownMask(&recipes[i],knownSpecies,known)==3);
    if(recipes[i].count==3) {
@@ -43,10 +43,17 @@ int main(void) {
    party[0].activeVictories=14;
    assert(FusionCommitModel(party,&count,slots,r->count,true,true,100,&result)==FUSION_NOT_ELIGIBLE);
    party[0].activeVictories=15;
-   if(r->count==3) assert(FusionCommitModel(party,&count,slots,r->count,false,true,100,&result)==FUSION_LOCKED);
+   if(r->count==3 || r->output==SPECIES_OMNIMIKO || r->output==SPECIES_TRIAVON_ASCENDANT) assert(FusionCommitModel(party,&count,slots,r->count,false,true,100,&result)==FUSION_LOCKED);
    assert(FusionCommitModel(party,&count,slots,r->count,true,true,100,&result)==FUSION_OK);
    assert(count==2 && party[0].species==r->output && party[0].level==40 && party[1].identity==99 && party[0].activeVictories==0);
  }
+ struct FusionIndividual mimi[6]={parent(1,SPECIES_MIMIKO,42),parent(2,SPECIES_MIMIKO,40),parent(3,SPECIES_CINDLET,50)};
+ mimi[0].fullyEvolved=false;mimi[1].fullyEvolved=false;
+ const struct FusionIndividual *pair[2]={&mimi[0],&mimi[1]};
+ assert(FusionPreview(pair,2,false,&result)==FUSION_LOCKED);
+ assert(FusionPreview(pair,2,true,&result)==FUSION_OK && result.species==SPECIES_OMNIMIKO);
+ pair[1]=&mimi[0];assert(FusionPreview(pair,2,true,&result)==FUSION_DUPLICATE);
+ pair[1]=&mimi[2];assert(FusionPreview(pair,2,true,&result)==FUSION_NOT_ELIGIBLE);
  struct FusionIndividual p[6]={parent(1,SPECIES_AGGRON,50),parent(2,SPECIES_TYRANITAR,50)};
  size_t slots[3]={0,0,0}; n=2; assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_DUPLICATE);
  slots[1]=1; p[0].fullyEvolved=false; assert(FusionCommitModel(p,&n,slots,2,true,true,3,&result)==FUSION_NOT_ELIGIBLE);
@@ -68,5 +75,5 @@ int main(void) {
  assert(FusionWeatherPercent(true,true)==120&&FusionWeatherPercent(true,false)==100&&FusionWeatherPercent(false,true)==100);
  uint8_t pulse[]={1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19};
  for(index=0;index<sizeof(pulse);index++)assert(FusionChaosPulseType(pulse,sizeof(pulse),randomIndex,&index)==pulse[index]);
- puts("PASS: 38 registered recipes, eligibility, cancellation, party preservation, victory counts, and custom mechanic helpers.");
+ puts("PASS: 40 registered recipes, eligibility, cancellation, party preservation, victory counts, and custom mechanic helpers.");
 }

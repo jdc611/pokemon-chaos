@@ -1,5 +1,5 @@
 {
-  "count": 176,
+  "count": 179,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -178,7 +178,10 @@
     "prismind",
     "venomaw",
     "tremorsnout",
-    "nimbusurge"
+    "nimbusurge",
+    "triavon_ascendant",
+    "omnimiko",
+    "triavon_ascendant_hero"
   ],
   "native_records": [
     {
@@ -8959,6 +8962,240 @@
       "display_name": "Nimbusurge",
       "icon_palette": 3,
       "evolutions": []
+    },
+    {
+      "id": "triavon_ascendant",
+      "native_id": "SPECIES_TRIAVON_ASCENDANT",
+      "ability_requested": "Hero Awakening",
+      "ability_native": "ABILITY_HERO_AWAKENING",
+      "learnset": [
+        [
+          1,
+          "MOVE_BRICK_BREAK"
+        ],
+        [
+          1,
+          "MOVE_DRAGON_BREATH"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_ROCK_SMASH"
+        ],
+        [
+          16,
+          "MOVE_BULLET_PUNCH"
+        ],
+        [
+          20,
+          "MOVE_LOW_SWEEP"
+        ],
+        [
+          30,
+          "MOVE_DRAIN_PUNCH"
+        ],
+        [
+          33,
+          "MOVE_DRAGON_CLAW"
+        ],
+        [
+          48,
+          "MOVE_CLOSE_COMBAT"
+        ],
+        [
+          52,
+          "MOVE_DRACO_METEOR"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BRICK_BREAK",
+        "MOVE_BULK_UP",
+        "MOVE_BULLET_PUNCH",
+        "MOVE_CLOSE_COMBAT",
+        "MOVE_DRACO_METEOR",
+        "MOVE_DRAGON_BREATH",
+        "MOVE_DRAGON_CLAW",
+        "MOVE_DRAGON_PULSE",
+        "MOVE_DRAGON_TAIL",
+        "MOVE_DRAIN_PUNCH",
+        "MOVE_FLASH_CANNON",
+        "MOVE_FOCUS_BLAST",
+        "MOVE_IRON_HEAD",
+        "MOVE_LOW_SWEEP",
+        "MOVE_PROTECT",
+        "MOVE_REST",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_SUBSTITUTE",
+        "MOVE_TAUNT",
+        "MOVE_TWISTER",
+        "MOVE_U_TURN"
+      ],
+      "display_name": "Triavon Asc.",
+      "full_display_name": "Triavon Ascendant",
+      "icon_palette": 3,
+      "evolutions": []
+    },
+    {
+      "id": "omnimiko",
+      "native_id": "SPECIES_OMNIMIKO",
+      "ability_requested": "Protean",
+      "ability_native": "ABILITY_PROTEAN",
+      "learnset": [
+        [
+          1,
+          "MOVE_TACKLE"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          10,
+          "MOVE_VACUUM_WAVE"
+        ],
+        [
+          22,
+          "MOVE_WORK_UP"
+        ],
+        [
+          28,
+          "MOVE_AURA_SPHERE"
+        ],
+        [
+          30,
+          "MOVE_SWIFT"
+        ],
+        [
+          38,
+          "MOVE_HYPER_VOICE"
+        ],
+        [
+          46,
+          "MOVE_FOCUS_BLAST"
+        ],
+        [
+          48,
+          "MOVE_ROUND"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_BODY_SLAM",
+        "MOVE_HYPER_VOICE",
+        "MOVE_PROTECT",
+        "MOVE_PSYBEAM",
+        "MOVE_PSYCHO_CUT",
+        "MOVE_QUICK_ATTACK",
+        "MOVE_REST",
+        "MOVE_ROUND",
+        "MOVE_SHOCK_WAVE",
+        "MOVE_SPARK",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SWIFT",
+        "MOVE_TACKLE"
+      ],
+      "display_name": "Omnimiko",
+      "full_display_name": "Omnimiko",
+      "icon_palette": 2,
+      "evolutions": []
+    },
+    {
+      "id": "triavon_ascendant_hero",
+      "native_id": "SPECIES_TRIAVON_ASCENDANT_HERO",
+      "ability_requested": "Hero Awakening",
+      "ability_native": "ABILITY_HERO_AWAKENING",
+      "learnset": [
+        [
+          1,
+          "MOVE_BRICK_BREAK"
+        ],
+        [
+          1,
+          "MOVE_DRAGON_BREATH"
+        ],
+        [
+          5,
+          "MOVE_AGILITY"
+        ],
+        [
+          5,
+          "MOVE_METAL_CLAW"
+        ],
+        [
+          5,
+          "MOVE_TACKLE"
+        ],
+        [
+          10,
+          "MOVE_ROCK_SMASH"
+        ],
+        [
+          16,
+          "MOVE_BULLET_PUNCH"
+        ],
+        [
+          20,
+          "MOVE_LOW_SWEEP"
+        ],
+        [
+          30,
+          "MOVE_DRAIN_PUNCH"
+        ],
+        [
+          33,
+          "MOVE_DRAGON_CLAW"
+        ],
+        [
+          48,
+          "MOVE_CLOSE_COMBAT"
+        ],
+        [
+          52,
+          "MOVE_DRACO_METEOR"
+        ]
+      ],
+      "tm": [
+        "MOVE_AGILITY",
+        "MOVE_AURA_SPHERE",
+        "MOVE_BRICK_BREAK",
+        "MOVE_BULK_UP",
+        "MOVE_BULLET_PUNCH",
+        "MOVE_CLOSE_COMBAT",
+        "MOVE_DRACO_METEOR",
+        "MOVE_DRAGON_BREATH",
+        "MOVE_DRAGON_CLAW",
+        "MOVE_DRAGON_PULSE",
+        "MOVE_DRAGON_TAIL",
+        "MOVE_DRAIN_PUNCH",
+        "MOVE_FLASH_CANNON",
+        "MOVE_FOCUS_BLAST",
+        "MOVE_IRON_HEAD",
+        "MOVE_LOW_SWEEP",
+        "MOVE_PROTECT",
+        "MOVE_REST",
+        "MOVE_ROCK_SLIDE",
+        "MOVE_SUBSTITUTE",
+        "MOVE_TAUNT",
+        "MOVE_TWISTER",
+        "MOVE_U_TURN"
+      ],
+      "display_name": "Triavon Asc.",
+      "full_display_name": "Triavon Ascendant Hero",
+      "icon_palette": 5,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -10369,6 +10606,30 @@
     {
       "path": "fusion_assets/roster155/nimbusurge/back.png",
       "sha256": "c66b3dae654f95d1905ddbc9c1c8e5cb56055f68aa04f2f44c7d28e9c9f65fa9"
+    },
+    {
+      "path": "fusion_assets/roster155/triavon_ascendant/front.png",
+      "sha256": "38faea46ae25f3fcca5c8eadd441155d37fef9c11956d47201c19778a22c6cb1"
+    },
+    {
+      "path": "fusion_assets/roster155/triavon_ascendant/back.png",
+      "sha256": "845af851de2001daaf3e8225d259e825209a0e029aba6b5e47ebec4ca12777eb"
+    },
+    {
+      "path": "fusion_assets/roster155/omnimiko/front.png",
+      "sha256": "89172b6025e15b78b46049c40a2595ccd650285287d6d6e0ae0ac7c1e059bf94"
+    },
+    {
+      "path": "fusion_assets/roster155/omnimiko/back.png",
+      "sha256": "3445e2bfe8dd230b64baffa6b64d1b19c0e111d7532c5799eebf4f70ce086eaf"
+    },
+    {
+      "path": "fusion_assets/roster155/triavon_ascendant_hero/front.png",
+      "sha256": "0dd7290448387c4d91fb5186fa2dab41a968d03af6aff5ff88458ae2ce38ca9f"
+    },
+    {
+      "path": "fusion_assets/roster155/triavon_ascendant_hero/back.png",
+      "sha256": "4219250d9a07b6199b5b33ed7ec80ead481f5baa63e8c4ad9b58ad36dce510f8"
     }
   ],
   "stone_mapping": {

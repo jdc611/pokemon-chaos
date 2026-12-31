@@ -2204,6 +2204,11 @@ static const struct FormChange sTerapagosFormChangeTable[] =
 #undef WHEN_LEARNED
 #undef WHEN_FORGOTTEN
 
+static const struct FormChange sFusionAscendantChanges[] = {
+    {FORM_CHANGE_BATTLE_SWITCH_OUT, SPECIES_TRIAVON_ASCENDANT_HERO, ABILITY_HERO_AWAKENING},
+    {FORM_CHANGE_END_BATTLE, SPECIES_TRIAVON_ASCENDANT},
+    {FORM_CHANGE_TERMINATOR},
+};
 static const struct FormChange sFusionTriavonChanges[] = {
     {FORM_CHANGE_BATTLE_SWITCH_OUT, SPECIES_TRIAVON_HERO},
     {FORM_CHANGE_END_BATTLE, SPECIES_TRIAVON},

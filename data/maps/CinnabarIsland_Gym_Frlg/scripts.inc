@@ -922,12 +922,22 @@ CinnabarIsland_Gym_EventScript_GiveTM38Ironmon::
 CinnabarIsland_Gym_FusionPostgame::
 	lock
 	faceplayer
+	special FusionBlaineAssignment
+	goto_if_eq VAR_RESULT, FALSE, CinnabarIsland_Gym_FusionPostgame_Assignment
+	call_if_eq VAR_RESULT, 2, CinnabarIsland_Gym_FusionPostgame_AssignmentDone
 	msgbox CinnabarIsland_Gym_FusionPostgame_Challenge, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_FusionPostgame_Leave
 	trainerbattle_single TRAINER_FUSION_POSTGYM_BLAINE, CinnabarIsland_Gym_FusionPostgame_Intro, CinnabarIsland_Gym_FusionPostgame_Defeat, CinnabarIsland_Gym_FusionPostgame_Won, NO_MUSIC
 	goto CinnabarIsland_Gym_FusionPostgame_Leave
 	end
 
+CinnabarIsland_Gym_FusionPostgame_Assignment::
+    msgbox CinnabarIsland_Gym_FusionPostgame_AssignmentText
+    goto CinnabarIsland_Gym_FusionPostgame_Leave
+    end
+CinnabarIsland_Gym_FusionPostgame_AssignmentDone::
+    msgbox CinnabarIsland_Gym_FusionPostgame_AssignmentDoneText
+    return
 CinnabarIsland_Gym_FusionPostgame_Won::
 	setvar VAR_0x8004, 6
 	special FusionPostgameGymWin
@@ -958,3 +968,15 @@ CinnabarIsland_Gym_FusionPostgame_Reward::
 	.string "Keep challenging the other masters!$"
 CinnabarIsland_Gym_FusionPostgame_Again::
 	.string "Excellent. Come back anytime.$"
+
+
+CinnabarIsland_Gym_FusionPostgame_AssignmentText::
+    .string "Before we battle, prove your grasp\n"
+    .string "of fusion science!\p"
+    .string "Bring me a FIRE-type fusion you\n"
+    .string "have created. I won't take it.$"
+CinnabarIsland_Gym_FusionPostgame_AssignmentDoneText::
+    .string "Excellent work! Your fusion shows\n"
+    .string "real mastery of heat.\p"
+    .string "You've earned the right to\n"
+    .string "challenge me again.$"

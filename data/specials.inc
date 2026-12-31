@@ -732,6 +732,7 @@ gSpecials::
 	def_special FusionResearchGiftPreview
 	def_special FusionResearchGiftClaim
 	def_special FusionResearchAdoptPartner
+	def_special FusionBlaineAssignment
 	def_special FusionDexSummary
 	def_special FusionDexMenu, waitstate=1
 	def_special FusionDexDetail

@@ -149,7 +149,8 @@ if manifest_path.exists():
             output=parent(r['output'])
             parents=[parent(p) for p in r['parents']]
             assert output in expected and all(p in expected for p in parents)
-            assert len(parents) in (2,3) and len(set(parents))==len(parents)
+            allowed_self={'SPECIES_OMNIMIKO': ['SPECIES_MIMIKO']*2, 'SPECIES_TRIAVON_ASCENDANT': ['SPECIES_TRIAVON']*2}
+            assert len(parents) in (2,3) and (len(set(parents))==len(parents) or allowed_self.get(output)==parents)
             recipes.append('    {'+output+', '+str(len(parents))+', {'+', '.join(parents+['SPECIES_NONE']*(3-len(parents)))+'}},')
     # Recipe regression tests must inspect the freshly generated table.
     write('include/fusion/recipes.inc','\n'.join(recipes)+'\n')
