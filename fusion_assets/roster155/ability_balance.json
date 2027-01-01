@@ -444,7 +444,7 @@
     "INKWISP": [
       "ABILITY_INFILTRATOR",
       "ABILITY_WATER_ABSORB",
-      "ABILITY_DAMP"
+      "ABILITY_ANALYTIC"
     ],
     "STEEPIRIT": [
       "ABILITY_THICK_FAT",
@@ -454,7 +454,7 @@
     "STRIDUNE": [
       "ABILITY_SAND_VEIL",
       "ABILITY_SWARM",
-      "ABILITY_SAND_RUSH"
+      "ABILITY_TINTED_LENS"
     ],
     "THANORVE": [
       "ABILITY_SHARPNESS",
