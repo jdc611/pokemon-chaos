@@ -87,6 +87,7 @@ enum FishingRodMask
     FISHING_ROD_OLD = 1 << 0,
     FISHING_ROD_GOOD = 1 << 1,
     FISHING_ROD_SUPER = 1 << 2,
+    WATER_METHOD_SURF = 1 << 3,
 };
 
 enum Statuses
@@ -1816,7 +1817,7 @@ static void UpdateCursorPosition(void)
     {
         cursor->x = ROW_WATER_ICON_X + 24 * sDexNavUiDataPtr->cursorCol;
         cursor->y = ROW_WATER_ICON_Y + 24 * (sDexNavUiDataPtr->cursorRow - ROW_WATER);
-        sDexNavUiDataPtr->environment = (SelectedWaterIndex() >= sDexNavUiDataPtr->waterCount || sDexNavUiDataPtr->waterMethods[SelectedWaterIndex()] == 0)
+        sDexNavUiDataPtr->environment = (SelectedWaterIndex() >= sDexNavUiDataPtr->waterCount || (sDexNavUiDataPtr->waterMethods[SelectedWaterIndex()] & WATER_METHOD_SURF))
                                     ? ENCOUNTER_TYPE_WATER : ENCOUNTER_TYPE_FISHING;
     }
     else
@@ -1894,7 +1895,9 @@ static bool8 CapturedAllWaterMons(u32 headerId)
     {
         for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; ++i)
         {
-            species = waterMonsInfo->wildPokemon[i].species;
+            species = gSaveBlock3Ptr->randomizerEnabled
+                    ? GetRandomizedWildSpecies(waterMonsInfo, WILD_AREA_WATER, i)
+                    : waterMonsInfo->wildPokemon[i].species;
             if (species != SPECIES_NONE)
             {
                 count++;
@@ -2043,8 +2046,12 @@ static void AddWaterEncounter(enum Species species, u8 method, u8 *count)
     if (species == SPECIES_NONE || species >= NUM_SPECIES)
         return;
     for (i = 0; i < *count; i++)
-        if (sDexNavUiDataPtr->waterSpecies[i] == species && sDexNavUiDataPtr->waterMethods[i] == method)
+        if (sDexNavUiDataPtr->waterSpecies[i] == species)
+        {
+            // One icon per species; retain every encounter method as a bitmask.
+            sDexNavUiDataPtr->waterMethods[i] |= method;
             return;
+        }
     if (*count < WATER_ENCOUNTER_CAPACITY)
     {
         sDexNavUiDataPtr->waterSpecies[*count] = species;
@@ -2094,12 +2101,12 @@ static void DexNavLoadEncounterData(void)
         }
     }
 
-    // Retain all source entries, displaying twelve per page with exact methods.
+    // Merge repeated surf and fishing slots into a single icon per species.
     if (waterMonsInfo != NULL && waterMonsInfo->encounterRate != 0)
         for (i = 0; i < NUM_WATER_MONS_ENCOUNTER_SLOTS; i++)
             AddWaterEncounter(gSaveBlock3Ptr->randomizerEnabled
                 ? GetRandomizedWildSpecies(waterMonsInfo, WILD_AREA_WATER, i)
-                : waterMonsInfo->wildPokemon[i].species, 0, &waterIndex);
+                : waterMonsInfo->wildPokemon[i].species, WATER_METHOD_SURF, &waterIndex);
     if (fishingMonsInfo != NULL && fishingMonsInfo->encounterRate != 0)
         for (i = 0; i < NUM_FISHING_MONS_ENCOUNTER_SLOTS; i++)
             AddWaterEncounter(gSaveBlock3Ptr->randomizerEnabled
@@ -2221,13 +2228,25 @@ static void SetTypeIconPosAndPal(u8 typeId, u8 x, u8 y, u8 spriteArrayId)
     SetSpriteInvisibility(spriteArrayId, FALSE);
 }
 
-static const u8 *GetSelectedFishingMethodText(void)
+static const u8 *GetSelectedWaterMethodText(void)
 {
     switch (sDexNavUiDataPtr->waterMethods[SelectedWaterIndex()])
     {
+    case WATER_METHOD_SURF: return sText_MethodSurf;
     case FISHING_ROD_OLD: return sText_MethodOldRod;
     case FISHING_ROD_GOOD: return sText_MethodGoodRod;
     case FISHING_ROD_SUPER: return sText_MethodSuperRod;
+    case FISHING_ROD_OLD | FISHING_ROD_GOOD: return COMPOUND_STRING("OLD/GOOD");
+    case FISHING_ROD_OLD | FISHING_ROD_SUPER: return COMPOUND_STRING("OLD/SUPER");
+    case FISHING_ROD_GOOD | FISHING_ROD_SUPER: return COMPOUND_STRING("GOOD/SUPER");
+    case FISHING_ROD_OLD | FISHING_ROD_GOOD | FISHING_ROD_SUPER: return COMPOUND_STRING("ALL RODS");
+    case WATER_METHOD_SURF | FISHING_ROD_OLD: return COMPOUND_STRING("SURF/OLD");
+    case WATER_METHOD_SURF | FISHING_ROD_GOOD: return COMPOUND_STRING("SURF/GOOD");
+    case WATER_METHOD_SURF | FISHING_ROD_SUPER: return COMPOUND_STRING("SURF/SUPER");
+    case WATER_METHOD_SURF | FISHING_ROD_OLD | FISHING_ROD_GOOD: return COMPOUND_STRING("SURF+O/G");
+    case WATER_METHOD_SURF | FISHING_ROD_OLD | FISHING_ROD_SUPER: return COMPOUND_STRING("SURF+O/S");
+    case WATER_METHOD_SURF | FISHING_ROD_GOOD | FISHING_ROD_SUPER: return COMPOUND_STRING("SURF+G/S");
+    case WATER_METHOD_SURF | FISHING_ROD_OLD | FISHING_ROD_GOOD | FISHING_ROD_SUPER: return COMPOUND_STRING("SURF+RODS");
     default: return sText_MethodSurf;
     }
 }
@@ -2277,15 +2296,13 @@ static void PrintCurrentSpeciesInfo(void)
     {
         ConvertIntToDecimalStringN(gStringVar4, GetSearchLevel(species), 0, 4);
         AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 0, SEARCH_LEVEL_Y, sFontColor_Black, 0, gStringVar4);
-        if (sDexNavUiDataPtr->environment == ENCOUNTER_TYPE_FISHING)
-            method = GetSelectedFishingMethodText();
-        else if (sDexNavUiDataPtr->environment == ENCOUNTER_TYPE_WATER)
-            method = sText_MethodSurf;
+        if (sDexNavUiDataPtr->environment == ENCOUNTER_TYPE_FISHING || sDexNavUiDataPtr->environment == ENCOUNTER_TYPE_WATER)
+            method = GetSelectedWaterMethodText();
         else if (sDexNavUiDataPtr->environment == ENCOUNTER_TYPE_HIDDEN)
             method = sText_MethodHidden;
         else
             method = sText_MethodWalk;
-        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL, 20, SEARCH_LEVEL_Y, sFontColor_Black, 0, method);
+        AddTextPrinterParameterized3(WINDOW_INFO, FONT_SMALL_NARROW, 20, SEARCH_LEVEL_Y, sFontColor_Black, 0, method);
     }
 
     //hidden ability
