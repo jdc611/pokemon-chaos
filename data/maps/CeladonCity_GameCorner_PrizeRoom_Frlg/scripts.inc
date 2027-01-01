@@ -2,7 +2,7 @@ CeladonCity_GameCorner_PrizeRoom_Frlg_MapScripts::
 	.byte 0
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_BaldingMan::
-	msgbox CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon, MSGBOX_NPC
+	msgbox CeladonCity_GameCorner_PrizeRoom_Text_FancyThatVoltick, MSGBOX_NPC
 	end
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_OldMan::
@@ -242,8 +242,8 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute::
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeItem
 	end
 
-CeladonCity_GameCorner_PrizeRoom_Text_FancyThatPorygon::
-	.string "I sure do fancy that PORYGON!\n"
+CeladonCity_GameCorner_PrizeRoom_Text_FancyThatVoltick::
+	.string "I sure do fancy that VOLTICK!\n"
 	.string "But, it's hard to win at slots!$"
 
 CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday::
@@ -416,3 +416,4 @@ ChaosArcadeCosmetic_Confirm:
 ChaosArcadeCosmetic_Applied:
  .string "{STR_VAR_3} applied!\n"
  .string "Enjoy your new look!$"
+

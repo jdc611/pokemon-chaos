@@ -38,9 +38,10 @@
 
 struct ArcadePrize {enum Species species; u16 price;};
 static const struct ArcadePrize sPrizes[] = {
-    {SPECIES_PORYGON, 1500}, {SPECIES_ROTOM, 2000}, {SPECIES_DRATINI, 3500},
-    {SPECIES_ZORUA, 1500}, {SPECIES_LARVESTA, 3000}, {SPECIES_JANGMO_O, 3500},
-    {SPECIES_TOXEL, 1500}, {SPECIES_BAGON, 3500}, {SPECIES_BELDUM, 4000}, {SPECIES_DREEPY, 4500},
+    // Fusion edition: renewable native partners, never legacy parents or unique gifts.
+    {SPECIES_CHAMIN, 1500}, {SPECIES_DUSKCHICK, 1500}, {SPECIES_SPARKFRY, 1500},
+    {SPECIES_GLIMPEBBLE, 2000}, {SPECIES_VIREMITE, 3000}, {SPECIES_LURKLUME, 3500},
+    {SPECIES_TUSKLET, 3500}, {SPECIES_CINDROCK, 3500}, {SPECIES_RIVETGRUB, 4000}, {SPECIES_VOLTICK, 4500},
 };
 static const enum Species sRotomForms[] = {SPECIES_ROTOM, SPECIES_ROTOM_HEAT, SPECIES_ROTOM_WASH, SPECIES_ROTOM_FROST, SPECIES_ROTOM_FAN, SPECIES_ROTOM_MOW};
 static const u8 *const sRotomNames[] = {COMPOUND_STRING("ROTOM"), COMPOUND_STRING("ROTOM (HEAT)"), COMPOUND_STRING("ROTOM (WASH)"), COMPOUND_STRING("ROTOM (FROST)"), COMPOUND_STRING("ROTOM (FAN)"), COMPOUND_STRING("ROTOM (MOW)")};
@@ -530,3 +531,4 @@ void ChaosArcadeCosmeticBuy(void)
     gSaveBlock3Ptr->arcadeCosmeticsOwned[sCosmeticChoice/32]|=bit;RemoveCoins(price);
     sCosmeticChoice=0xFFFF;gSpecialVar_Result=0;
 }
+
