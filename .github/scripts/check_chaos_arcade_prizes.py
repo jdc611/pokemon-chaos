@@ -80,11 +80,14 @@ int main(void){
  coins=5000;draft(0,3);ChaosArcadePrizeCancel();assert(coins==5000&&sPrizeDraft==NULL);
  gSpeciesInfo[sPrizes[1].species].abilities[2]=1;draft(1,1);assert(gSpecialVar_Result==2&&!sPrizeDraft->prepared);ChaosArcadePrizeCancel();
  legal=0;draft(0,1);assert(gSpecialVar_Result==1&&sPrizeDraft->mon.marker==511);ChaosArcadePrizeCancel();legal=1;
+ // Rotom forms are a legacy prize choice. Only exercise them if the actual
+ // edition stocks Rotom, and derive the price from its actual table entry.
+ for(unsigned prize=0;prize<ARRAY_COUNT(sPrizes);prize++) if(sPrizes[prize].species==SPECIES_ROTOM)
  for(unsigned form=1;form<ARRAY_COUNT(sRotomForms);form++){
-  sPrizeDraft=calloc(1,sizeof(*sPrizeDraft));sPrizeDraft->prize=1;sPrizeDraft->species=sRotomForms[form];sPrizeDraft->form=form;
-  gSpecialVar_Result=2;ChaosArcadePrizePrepare();assert(sPrizeDraft->mon.move==sRotomMoves[form]&&sPrizeDraft->price==5000);ChaosArcadePrizeCancel();
+  sPrizeDraft=calloc(1,sizeof(*sPrizeDraft));sPrizeDraft->prize=prize;sPrizeDraft->species=sRotomForms[form];sPrizeDraft->form=form;
+  gSpecialVar_Result=2;ChaosArcadePrizePrepare();assert(sPrizeDraft->mon.move==sRotomMoves[form]&&sPrizeDraft->price==sPrizes[prize].price+sSurcharges[2]);ChaosArcadePrizeCancel();
  }
- puts("PASS: all 40 prize/tier totals; native HA marker; shiny flags; five Rotom moves; party/PC delivery; full storage, funds, badge/Case, cancel and replay guards; filter warning.");
+ puts("PASS: all 40 prize/tier totals; native HA marker; shiny flags; Rotom forms when stocked; party/PC delivery; full storage, funds, badge/Case, cancel and replay guards; filter warning.");
 }
 '''
 with tempfile.TemporaryDirectory() as d:

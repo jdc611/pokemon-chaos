@@ -78,6 +78,10 @@ jobs:
           python3 .github/scripts/check_chaos_abilities.py
           python3 .github/scripts/check_chaos_ranch.py
           python3 .github/scripts/check_chaos_stabilization.py
+          if [ -f fusion_assets/roster155/native_manifest.json ]; then
+            python3 tools/fusion/generate_roster.py
+            for test in fusion_assets/roster155/test_*.py; do python3 "$test"; done
+          fi
 
       - name: Build native FireRed target
         run: |

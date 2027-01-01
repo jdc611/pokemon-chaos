@@ -58,7 +58,13 @@ assert s.index('checkitem ITEM_NIDOKINGITE') < s.index('goto_if_eq VAR_RESULT, F
 assert 'giveitem ITEM_NIDOKINGITE' in f
 assert 'ITEM_NIDOKINGITE' not in (root/'data/maps/CinnabarIsland_PokemonLab_ExperimentRoom_Frlg/scripts.inc').read_text()
 assert '&& forms[i].param1 != ITEM_NIDOKINGITE' in (root/'src/chaos_progression.c').read_text()
-assert 'Nidoking @ Nidokingite\nLevel: 58' in (root/'src/data/trainers_frlg.party').read_text()
+# The Fusion campaign intentionally replaces the legacy first gym ace.
+# Validate its actual postgame Mega roster instead of demanding an obsolete party.
+if (root/'fusion_assets/roster155/native_manifest.json').exists():
+    import runpy
+    runpy.run_path(str(root/'fusion_assets/roster155/test_postgame_fusion_teams.py'), run_name='__main__')
+else:
+    assert 'Nidoking @ Nidokingite\nLevel: 58' in (root/'src/data/trainers_frlg.party').read_text()
 print('PASS: battle integration, protected fossil transaction and Giovanni stone.')
 
 # Exercise the actual defender modifier used by damage and AI calculations.
@@ -76,6 +82,9 @@ typedef int bool32;
 #define TYPE_FIRE 1
 struct DamageContext {unsigned abilities[4], holdEffects[4], battlerAtk, battlerDef, moveType, move; uq4_12_t typeEffectivenessModifier; int updateFlags;};
 int records;
+struct { unsigned fusionDreamTimer; } gFieldTimers;
+struct { struct { unsigned fusionGuardSpent; } battlerState[4]; } battleState, *gBattleStruct = &battleState;
+int DoesSubstituteBlockMove(unsigned a,unsigned b,unsigned c){return 0;}
 int IsBattlerAtMaxHp(unsigned b){return 0;}
 int IsMoveMakingContact(unsigned a,unsigned b,unsigned c,unsigned d,unsigned e){return 0;}
 int IsSoundMove(unsigned m){return 0;}
