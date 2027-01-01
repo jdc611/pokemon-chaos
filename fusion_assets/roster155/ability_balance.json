@@ -1,0 +1,470 @@
+{
+  "note": "Native slots 0/1 are ordinary abilities; slot 2 is hidden. Signature transformation and custom fusion abilities intentionally retain their prior definitions.",
+  "species": {
+    "CINDLET": [
+      "ABILITY_BLAZE",
+      "ABILITY_NONE",
+      "ABILITY_FILTER"
+    ],
+    "PYROCLAST": [
+      "ABILITY_BLAZE",
+      "ABILITY_NONE",
+      "ABILITY_FILTER"
+    ],
+    "MAGMARAUD": [
+      "ABILITY_BLAZE",
+      "ABILITY_NONE",
+      "ABILITY_FILTER"
+    ],
+    "WISPLET": [
+      "ABILITY_TORRENT",
+      "ABILITY_NONE",
+      "ABILITY_INFILTRATOR"
+    ],
+    "MURKWISP": [
+      "ABILITY_TORRENT",
+      "ABILITY_NONE",
+      "ABILITY_INFILTRATOR"
+    ],
+    "SPECTRANTIS": [
+      "ABILITY_TORRENT",
+      "ABILITY_NONE",
+      "ABILITY_INFILTRATOR"
+    ],
+    "NIBLET": [
+      "ABILITY_RUN_AWAY",
+      "ABILITY_PICKUP",
+      "ABILITY_GUTS"
+    ],
+    "MEADOWMUNCH": [
+      "ABILITY_RUN_AWAY",
+      "ABILITY_PICKUP",
+      "ABILITY_GUTS"
+    ],
+    "PIPRUFF": [
+      "ABILITY_GALE_WINGS",
+      "ABILITY_KEEN_EYE",
+      "ABILITY_DEFIANT"
+    ],
+    "GALECREST": [
+      "ABILITY_GALE_WINGS",
+      "ABILITY_KEEN_EYE",
+      "ABILITY_DEFIANT"
+    ],
+    "AEROKICK": [
+      "ABILITY_GALE_WINGS",
+      "ABILITY_KEEN_EYE",
+      "ABILITY_DEFIANT"
+    ],
+    "TUFTSEED": [
+      "ABILITY_FLUFFY",
+      "ABILITY_NATURAL_CURE",
+      "ABILITY_CHLOROPHYLL"
+    ],
+    "WISPOLLEN": [
+      "ABILITY_FLUFFY",
+      "ABILITY_NATURAL_CURE",
+      "ABILITY_CHLOROPHYLL"
+    ],
+    "OTTLET": [
+      "ABILITY_WATER_VEIL",
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_WATER_ABSORB"
+    ],
+    "DRIFTOTTER": [
+      "ABILITY_WATER_VEIL",
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_WATER_ABSORB"
+    ],
+    "NUTCHIP": [
+      "ABILITY_CHEEK_POUCH",
+      "ABILITY_PICKUP",
+      "ABILITY_HARVEST"
+    ],
+    "BOUGHMUNK": [
+      "ABILITY_CHEEK_POUCH",
+      "ABILITY_PICKUP",
+      "ABILITY_HARVEST"
+    ],
+    "FLICKERLET": [
+      "ABILITY_ILLUMINATE",
+      "ABILITY_COMPOUND_EYES",
+      "ABILITY_TINTED_LENS"
+    ],
+    "LUMIFLY": [
+      "ABILITY_ILLUMINATE",
+      "ABILITY_COMPOUND_EYES",
+      "ABILITY_TINTED_LENS"
+    ],
+    "MUDPUP": [
+      "ABILITY_WATER_COMPACTION",
+      "ABILITY_SAND_VEIL",
+      "ABILITY_STORM_DRAIN"
+    ],
+    "SILTANDER": [
+      "ABILITY_WATER_COMPACTION",
+      "ABILITY_SAND_VEIL",
+      "ABILITY_STORM_DRAIN"
+    ],
+    "LAMBELLE": [
+      "ABILITY_FLUFFY",
+      "ABILITY_OWN_TEMPO",
+      "ABILITY_FRIEND_GUARD"
+    ],
+    "FLEECELYN": [
+      "ABILITY_FLUFFY",
+      "ABILITY_OWN_TEMPO",
+      "ABILITY_FRIEND_GUARD"
+    ],
+    "CRABLET": [
+      "ABILITY_SOLID_ROCK",
+      "ABILITY_HYPER_CUTTER",
+      "ABILITY_SHELL_ARMOR"
+    ],
+    "TIDECLASP": [
+      "ABILITY_SOLID_ROCK",
+      "ABILITY_HYPER_CUTTER",
+      "ABILITY_SHELL_ARMOR"
+    ],
+    "RIBBUL": [
+      "ABILITY_CUTE_CHARM",
+      "ABILITY_POISON_POINT",
+      "ABILITY_SAND_RUSH"
+    ],
+    "DUNERIB": [
+      "ABILITY_CUTE_CHARM",
+      "ABILITY_POISON_POINT",
+      "ABILITY_SAND_RUSH"
+    ],
+    "FLUFFLET": [
+      "ABILITY_CUTE_CHARM",
+      "ABILITY_FLUFFY",
+      "ABILITY_CLOUD_NINE"
+    ],
+    "CHITTER": [
+      "ABILITY_SOUNDPROOF",
+      "ABILITY_SHIELD_DUST",
+      "ABILITY_TINTED_LENS"
+    ],
+    "RESONARCH": [
+      "ABILITY_SOUNDPROOF",
+      "ABILITY_SHIELD_DUST",
+      "ABILITY_TINTED_LENS"
+    ],
+    "BURROWBIT": [
+      "ABILITY_WATER_COMPACTION",
+      "ABILITY_SAND_VEIL",
+      "ABILITY_SAND_FORCE"
+    ],
+    "TERRAMOLE": [
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_SAND_VEIL",
+      "ABILITY_SAND_FORCE"
+    ],
+    "KICKLET": [
+      "ABILITY_INNER_FOCUS",
+      "ABILITY_GUTS",
+      "ABILITY_TECHNICIAN"
+    ],
+    "HITMONORRIS": [
+      "ABILITY_INNER_FOCUS",
+      "ABILITY_GUTS",
+      "ABILITY_TECHNICIAN"
+    ],
+    "ZIPTOE": [
+      "ABILITY_STATIC",
+      "ABILITY_LIMBER",
+      "ABILITY_MOTOR_DRIVE"
+    ],
+    "ARCFRILL": [
+      "ABILITY_STATIC",
+      "ABILITY_LIMBER",
+      "ABILITY_MOTOR_DRIVE"
+    ],
+    "OWLUME": [
+      "ABILITY_KEEN_EYE",
+      "ABILITY_INSOMNIA",
+      "ABILITY_TINTED_LENS"
+    ],
+    "NOCTOVIS": [
+      "ABILITY_KEEN_EYE",
+      "ABILITY_INSOMNIA",
+      "ABILITY_TINTED_LENS"
+    ],
+    "SONIBAT": [
+      "ABILITY_INNER_FOCUS",
+      "ABILITY_INFILTRATOR",
+      "ABILITY_SOUNDPROOF"
+    ],
+    "ECHOVANE": [
+      "ABILITY_INNER_FOCUS",
+      "ABILITY_INFILTRATOR",
+      "ABILITY_SOUNDPROOF"
+    ],
+    "SPORELET": [
+      "ABILITY_EFFECT_SPORE",
+      "ABILITY_INSOMNIA",
+      "ABILITY_REGENERATOR"
+    ],
+    "MYCOVOID": [
+      "ABILITY_EFFECT_SPORE",
+      "ABILITY_INSOMNIA",
+      "ABILITY_REGENERATOR"
+    ],
+    "CHAMIN": [
+      "ABILITY_SOUNDPROOF",
+      "ABILITY_SYNCHRONIZE",
+      "ABILITY_MAGIC_GUARD"
+    ],
+    "CHROMANCE": [
+      "ABILITY_SOUNDPROOF",
+      "ABILITY_SYNCHRONIZE",
+      "ABILITY_MAGIC_GUARD"
+    ],
+    "RIVETGRUB": [
+      "ABILITY_STURDY",
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_OVERCOAT"
+    ],
+    "CLAMPOD": [
+      "ABILITY_STURDY",
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_OVERCOAT"
+    ],
+    "FERROSTAG": [
+      "ABILITY_STURDY",
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_OVERCOAT"
+    ],
+    "CRAGKID": [
+      "ABILITY_STURDY",
+      "ABILITY_ROCK_HEAD",
+      "ABILITY_RECKLESS"
+    ],
+    "RAMMIR": [
+      "ABILITY_STURDY",
+      "ABILITY_ROCK_HEAD",
+      "ABILITY_RECKLESS"
+    ],
+    "GEMSTING": [
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_POISON_POINT",
+      "ABILITY_MERCILESS"
+    ],
+    "VITRISCORP": [
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_POISON_POINT",
+      "ABILITY_MERCILESS"
+    ],
+    "GLIMPEBBLE": [
+      "ABILITY_STURDY",
+      "ABILITY_CLEAR_BODY",
+      "ABILITY_MAGIC_GUARD"
+    ],
+    "PRISMAPH": [
+      "ABILITY_STURDY",
+      "ABILITY_CLEAR_BODY",
+      "ABILITY_MAGIC_GUARD"
+    ],
+    "RIVFIN": [
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_WATER_VEIL",
+      "ABILITY_HEAVY_METAL"
+    ],
+    "RIVETIDE": [
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_WATER_VEIL",
+      "ABILITY_HEAVY_METAL"
+    ],
+    "SPARKFRY": [
+      "ABILITY_STATIC",
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_LIGHTNING_ROD"
+    ],
+    "VOLTSTREAM": [
+      "ABILITY_STATIC",
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_LIGHTNING_ROD"
+    ],
+    "LURKLUME": [
+      "ABILITY_TORRENT",
+      "ABILITY_ILLUMINATE",
+      "ABILITY_STRONG_JAW"
+    ],
+    "ABYSSFANG": [
+      "ABILITY_TORRENT",
+      "ABILITY_ILLUMINATE",
+      "ABILITY_STRONG_JAW"
+    ],
+    "JELLUME": [
+      "ABILITY_POISON_POINT",
+      "ABILITY_CLEAR_BODY",
+      "ABILITY_REGENERATOR"
+    ],
+    "VENOMELLA": [
+      "ABILITY_POISON_POINT",
+      "ABILITY_CLEAR_BODY",
+      "ABILITY_REGENERATOR"
+    ],
+    "MANTLET": [
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_WATER_VEIL",
+      "ABILITY_WATER_ABSORB"
+    ],
+    "AEROMANTA": [
+      "ABILITY_SWIFT_SWIM",
+      "ABILITY_WATER_VEIL",
+      "ABILITY_WATER_ABSORB"
+    ],
+    "DUSKCHICK": [
+      "ABILITY_KEEN_EYE",
+      "ABILITY_BIG_PECKS",
+      "ABILITY_SUPER_LUCK"
+    ],
+    "CARRIONYX": [
+      "ABILITY_KEEN_EYE",
+      "ABILITY_BIG_PECKS",
+      "ABILITY_SUPER_LUCK"
+    ],
+    "FLOEPUFF": [
+      "ABILITY_THICK_FAT",
+      "ABILITY_ICE_BODY",
+      "ABILITY_HYDRATION"
+    ],
+    "GLACISEAL": [
+      "ABILITY_THICK_FAT",
+      "ABILITY_ICE_BODY",
+      "ABILITY_HYDRATION"
+    ],
+    "TUSKLET": [
+      "ABILITY_THICK_FAT",
+      "ABILITY_SNOW_CLOAK",
+      "ABILITY_SLUSH_RUSH"
+    ],
+    "GLACIROX": [
+      "ABILITY_THICK_FAT",
+      "ABILITY_SNOW_CLOAK",
+      "ABILITY_SLUSH_RUSH"
+    ],
+    "VIREMITE": [
+      "ABILITY_CORROSION",
+      "ABILITY_NONE",
+      "ABILITY_HEATPROOF"
+    ],
+    "VIREGARDE": [
+      "ABILITY_CORROSION",
+      "ABILITY_NONE",
+      "ABILITY_HEATPROOF"
+    ],
+    "VIREXAL": [
+      "ABILITY_CORROSION",
+      "ABILITY_NONE",
+      "ABILITY_HEATPROOF"
+    ],
+    "VOLTICK": [
+      "ABILITY_VOLT_ABSORB",
+      "ABILITY_NONE",
+      "ABILITY_FLASH_FIRE"
+    ],
+    "VOLTRAZE": [
+      "ABILITY_VOLT_ABSORB",
+      "ABILITY_NONE",
+      "ABILITY_FLASH_FIRE"
+    ],
+    "VOLTFLARE": [
+      "ABILITY_VOLT_ABSORB",
+      "ABILITY_NONE",
+      "ABILITY_FLASH_FIRE"
+    ],
+    "CINDROCK": [
+      "ABILITY_FLAME_BODY",
+      "ABILITY_NONE",
+      "ABILITY_SOLID_ROCK"
+    ],
+    "CHAOSSAL": [
+      "ABILITY_FLAME_BODY",
+      "ABILITY_NONE",
+      "ABILITY_SOLID_ROCK"
+    ],
+    "FERNODON": [
+      "ABILITY_ROCK_HEAD",
+      "ABILITY_CHLOROPHYLL",
+      "ABILITY_SAP_SIPPER"
+    ],
+    "TERRAFROND": [
+      "ABILITY_ROCK_HEAD",
+      "ABILITY_CHLOROPHYLL",
+      "ABILITY_SAP_SIPPER"
+    ],
+    "GORGONUB": [
+      "ABILITY_STRONG_JAW",
+      "ABILITY_STURDY",
+      "ABILITY_TOUGH_CLAWS"
+    ],
+    "NIGHFANG": [
+      "ABILITY_STRONG_JAW",
+      "ABILITY_STURDY",
+      "ABILITY_TOUGH_CLAWS"
+    ],
+    "AUREVANT": [
+      "ABILITY_DEFIANT",
+      "ABILITY_NONE",
+      "ABILITY_JUSTIFIED"
+    ],
+    "GRAVARYN": [
+      "ABILITY_BATTLE_ARMOR",
+      "ABILITY_CLEAR_BODY",
+      "ABILITY_LIGHT_METAL"
+    ],
+    "BLINDRAKE": [
+      "ABILITY_SAND_VEIL",
+      "ABILITY_KEEN_EYE",
+      "ABILITY_SAND_FORCE"
+    ],
+    "CHROMAPOD": [
+      "ABILITY_DOWNLOAD",
+      "ABILITY_TRACE",
+      "ABILITY_ANALYTIC"
+    ],
+    "DUALTHANE": [
+      "ABILITY_HEATPROOF",
+      "ABILITY_NONE",
+      "ABILITY_WATER_VEIL"
+    ],
+    "DUNESLITH": [
+      "ABILITY_SAND_VEIL",
+      "ABILITY_ROUGH_SKIN",
+      "ABILITY_SAND_FORCE"
+    ],
+    "FULGHEIST": [
+      "ABILITY_LEVITATE",
+      "ABILITY_NONE",
+      "ABILITY_MOTOR_DRIVE"
+    ],
+    "INKWISP": [
+      "ABILITY_INFILTRATOR",
+      "ABILITY_WATER_ABSORB",
+      "ABILITY_DAMP"
+    ],
+    "STEEPIRIT": [
+      "ABILITY_THICK_FAT",
+      "ABILITY_CURSED_BODY",
+      "ABILITY_AROMA_VEIL"
+    ],
+    "STRIDUNE": [
+      "ABILITY_SAND_VEIL",
+      "ABILITY_SWARM",
+      "ABILITY_SAND_RUSH"
+    ],
+    "THANORVE": [
+      "ABILITY_SHARPNESS",
+      "ABILITY_PRESSURE",
+      "ABILITY_CURSED_BODY"
+    ],
+    "WICKWRAITH": [
+      "ABILITY_FLASH_FIRE",
+      "ABILITY_FLAME_BODY",
+      "ABILITY_INFILTRATOR"
+    ]
+  }
+}

@@ -5026,6 +5026,15 @@ void ItemUseCB_Medicine(u8 taskId, TaskFunc task)
 #define tMonId      data[3]
 #define tOldFunc    4
 
+// Explicit capsule/patch choices must clear the prior Chaos ability override,
+// including the native-hidden marker used by arcade prizes.
+void PartyMenuSetNativeAbilitySlot(struct Pokemon *mon, u8 slot)
+{
+    u16 override = ABILITY_NONE;
+    SetMonData(mon, MON_DATA_ABILITY_NUM, &slot);
+    SetMonData(mon, MON_DATA_CHAOS_STARTER_ABILITY, &override);
+}
+
 void Task_AbilityCapsule(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
@@ -5042,6 +5051,16 @@ void Task_AbilityCapsule(u8 taskId)
             gPartyMenuUseExitCallback = FALSE;
             PlaySE(SE_SELECT);
             DisplayPartyMenuMessage(gText_WontHaveEffect, 1);
+            ScheduleBgCopyTilemapToVram(2);
+            gTasks[taskId].func = Task_ClosePartyMenuAfterText;
+            return;
+        }
+        enum Ability requiredAbility = GetActiveRunFilterAbilityForMonChanges();
+        if (requiredAbility != ABILITY_NONE && GetSpeciesAbility(tSpecies, tAbilityNum) != requiredAbility)
+        {
+            gPartyMenuUseExitCallback = FALSE;
+            PlaySE(SE_FAILURE);
+            DisplayPartyMenuMessage(sText_AbilityFilterBlocked, 1);
             ScheduleBgCopyTilemapToVram(2);
             gTasks[taskId].func = Task_ClosePartyMenuAfterText;
             return;
@@ -5093,7 +5112,7 @@ void Task_AbilityCapsule(u8 taskId)
             tState++;
         break;
     case 5:
-        SetMonData(&gParties[B_TRAINER_PLAYER][tMonId], MON_DATA_ABILITY_NUM, &tAbilityNum);
+        PartyMenuSetNativeAbilitySlot(&gParties[B_TRAINER_PLAYER][tMonId], tAbilityNum);
         RemoveBagItem(gSpecialVar_ItemId, 1);
         gTasks[taskId].func = Task_ClosePartyMenu;
         break;
@@ -5197,7 +5216,7 @@ void Task_AbilityPatch(u8 taskId)
             tState++;
         break;
     case 5:
-        SetMonData(&gParties[B_TRAINER_PLAYER][tMonId], MON_DATA_ABILITY_NUM, &tAbilityNum);
+        PartyMenuSetNativeAbilitySlot(&gParties[B_TRAINER_PLAYER][tMonId], tAbilityNum);
         RemoveBagItem(gSpecialVar_ItemId, 1);
         gTasks[taskId].func = Task_ClosePartyMenu;
         break;
