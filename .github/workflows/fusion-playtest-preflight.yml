@@ -1,0 +1,52 @@
+name: Fusion playtest preflight
+
+on:
+  push:
+    branches: [pokemon-fusion]
+    paths:
+      - ".github/scripts/**"
+      - ".github/workflows/playtest.yml"
+      - ".github/workflows/fusion-playtest-preflight.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply the same source migration as the playtest workflow
+        run: python3 .github/scripts/apply_stat_colors_levelcap_exp.py
+      - name: Install host check dependencies
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends gcc python3 python3-pil
+      - name: Check Kanto progression and party preservation
+        run: |
+          python3 .github/scripts/check_chaos_kanto.py
+          python3 .github/scripts/check_chaos_gym_reset.py
+          python3 .github/scripts/check_chaos_respawn.py
+          python3 .github/scripts/check_chaos_party_exit.py
+          python3 .github/scripts/check_chaos_early_pool.py
+          python3 .github/scripts/check_chaos_field.py
+          python3 .github/scripts/check_chaos_mega.py
+          python3 .github/scripts/check_chaos_alpha.py
+          python3 tools/chaos/check_bst.py
+          python3 .github/scripts/check_chaos_shortcuts.py
+          python3 .github/scripts/check_chaos_randomizer.py
+          python3 .github/scripts/check_chaos_arcade.py
+          python3 .github/scripts/check_chaos_arcade_prizes.py
+          python3 .github/scripts/check_chaos_arcade_items.py
+          python3 .github/scripts/check_chaos_arcade_games.py
+          python3 .github/scripts/check_chaos_arcade_phase5.py
+          python3 .github/scripts/check_chaos_arcade_phase6.py
+          python3 .github/scripts/check_chaos_starter_ability.py
+          python3 .github/scripts/check_chaos_abilities.py
+          python3 .github/scripts/check_chaos_ranch.py
+          python3 .github/scripts/check_chaos_stabilization.py
+          if [ -f fusion_assets/roster155/native_manifest.json ]; then
+            python3 tools/fusion/generate_roster.py
+            for test in fusion_assets/roster155/test_*.py; do python3 "$test"; done
+          fi
+

@@ -13,7 +13,7 @@ code=r'''
 #include <string.h>
 #include <stdio.h>
 typedef unsigned char u8;typedef unsigned short u16;typedef int bool32;
-enum Species {SPECIES_NONE,SPECIES_ONE,SPECIES_TWO,SPECIES_EGG};
+enum Species {SPECIES_NONE,SPECIES_ONE,SPECIES_TWO,SPECIES_EGG,SPECIES_CINDLET,SPECIES_WISPLET,SPECIES_SPROUTAIL};
 enum Ability {ABILITY_NONE,ABILITY_ONE,ABILITY_TWO,ABILITY_FILTERED,ABILITIES_COUNT=400};
 #define TRUE 1
 #define FALSE 0
@@ -44,10 +44,18 @@ enum Ability GetActiveRunFilterAbilityForMonChanges(void){return required;}
 bool32 TrySetMonAbilityToActiveRunFilter(struct Pokemon *m);
 struct {unsigned natDexNum;u8 types[2];u16 abilities[3];} gSpeciesInfo[4]={ {0,{0,0},{0,0,0}}, {1,{9,9},{1,2,3}}, {2,{10,10},{2,1,300}} };
 u16 sCustomStarterCount,sCustomStarterList[4];
+bool32 ironmon=TRUE;
+bool32 IsIronmonRun(void){return ironmon;}
 bool32 IsCustomStarterBaseEligible(enum Species s){return s==SPECIES_ONE||s==SPECIES_TWO;}
 bool32 DoesSpeciesMatchRunFilterForSettings(enum Species s,u8 mode,u16 value,u8 abilities,unsigned seed){return mode==RUN_FILTER_TYPE?gSpeciesInfo[s].types[0]==value:slots[s][0]==value||slots[s][1]==value;}
 '''+fn('GetBoxMonAbility')+fn('GetMonAbility')+fn('ApplyCustomStarterRunAbility')+fn('TrySetMonAbilityToActiveRunFilter')+fn('IsCustomStarterEligible','src/starter_choose.c')+r'''
 int main(void){
+ ironmon=FALSE;
+ assert(IsCustomStarterEligible(SPECIES_CINDLET));
+ assert(IsCustomStarterEligible(SPECIES_WISPLET));
+ assert(IsCustomStarterEligible(SPECIES_SPROUTAIL));
+ assert(!IsCustomStarterEligible(SPECIES_ONE)&&!IsCustomStarterEligible(SPECIES_EGG));
+ ironmon=TRUE;
  struct Pokemon m={{SPECIES_ONE,0,0}},ordinary=m,restored;
  save.starterMode=RUN_STARTER_CHOOSE;save.abilityMode=0;save.filterMode=RUN_FILTER_ABILITY;save.filterValue=3;
  assert(!IsCustomStarterEligible(SPECIES_ONE));
