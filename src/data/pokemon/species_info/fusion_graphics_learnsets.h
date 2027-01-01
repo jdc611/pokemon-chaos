@@ -722,9 +722,9 @@ static const u32 sFusionFront_CHITTER[] = INCGFX_U32("fusion_assets/roster155/ch
 static const u32 sFusionBack_CHITTER[] = INCGFX_U32("fusion_assets/roster155/chitter/back.png", ".4bpp.smol");
 static const u16 sFusionPal_CHITTER[] = {0x0000, 0x10A5, 0x2B9F, 0x39F0, 0x6BDF, 0x294A, 0x1A55, 0x0842, 0x5F7B, 0x47BE, 0x3B5A, 0x19AF, 0x1EFC, 0x22F8, 0x1509, 0x4695};
 static const struct LevelUpMove sFusionLearn_CHITTER[] = {
-    LEVEL_UP_MOVE(1, MOVE_STRING_SHOT),
+    LEVEL_UP_MOVE(1, MOVE_FURY_CUTTER),
     LEVEL_UP_MOVE(1, MOVE_STRUGGLE_BUG),
-    LEVEL_UP_MOVE(5, MOVE_LEER),
+    LEVEL_UP_MOVE(5, MOVE_STRING_SHOT),
     LEVEL_UP_MOVE(16, MOVE_BUG_BITE),
     LEVEL_UP_MOVE(22, MOVE_U_TURN),
     LEVEL_UP_MOVE(28, MOVE_QUICK_ATTACK),
