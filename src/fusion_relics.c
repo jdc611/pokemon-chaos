@@ -78,7 +78,6 @@ static const struct LegacyParent sResearchParents[] = {
     {SPECIES_ONEIRATH, 9, TRUE},
     {SPECIES_PRISMORPH, 5, TRUE},
     {SPECIES_SENSARITH, 9, TRUE},
-    {SPECIES_SOMNIMBUS, 9, TRUE},
     {SPECIES_TERRAFROND, 5, TRUE},
 };
 #define FUSION_STOCK_COUNT (ARRAY_COUNT(sLegacyParents) + ARRAY_COUNT(sResearchParents))
