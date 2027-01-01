@@ -878,6 +878,7 @@ static bool8 HandleStartMenuInput(void)
             && gMenuCallback != StartMenuAutoRepel
             && gMenuCallback != StartMenuMoveRelearner
             && gMenuCallback != StartMenuTrainToCap
+            && gMenuCallback != StartMenuFusionDex
             && gMenuCallback != StartMenuGameOptions
             && gMenuCallback != StartMenuGameInfo
             && gMenuCallback != StartMenuGameRules

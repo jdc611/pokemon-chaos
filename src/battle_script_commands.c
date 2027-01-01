@@ -8313,6 +8313,10 @@ static void Cmd_givecaughtmon(void)
 {
     CMD_ARGS(const u8 *passInstr);
     enum GiveCaughtMonStates state = gBattleCommunication[MULTIUSE_STATE];
+    // The controller owns the party chooser and any outstanding text. Never
+    // consume its result until the controller has returned to the battle.
+    if (gBattleControllerExecFlags || gPaletteFade.active)
+        return;
     // Restore players party in order to handle properly the case when a wild mon is caught.
     if (IsNPCFollowerWildBattle())
         LoadPlayerParty();
@@ -8320,6 +8324,7 @@ static void Cmd_givecaughtmon(void)
     switch (state)
     {
     case GIVECAUGHTMON_CHECK_PARTY_SIZE:
+        gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_NO_MESSAGE_SKIP;
         if (CalculatePlayerPartyCount() == PARTY_SIZE && B_CATCH_SWAP_INTO_PARTY >= GEN_7)
         {
             PrepareStringBattleWithWait(STRINGID_SENDCAUGHTMONPARTYORBOX, gBattlerAttacker);
@@ -8356,6 +8361,7 @@ static void Cmd_givecaughtmon(void)
         if (JOY_NEW(A_BUTTON))
         {
             PlaySE(SE_SELECT);
+            HandleBattleWindow(YESNOBOX_X_Y, WINDOW_CLEAR);
             if (gBattleCommunication[CURSOR_POSITION] == 0)
             {
                 gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_DO_CHOOSE_MON;
@@ -8368,6 +8374,7 @@ static void Cmd_givecaughtmon(void)
         else if (JOY_NEW(B_BUTTON))
         {
             PlaySE(SE_SELECT);
+            HandleBattleWindow(YESNOBOX_X_Y, WINDOW_CLEAR);
             gBattleCommunication[MULTIUSE_STATE] = GIVECAUGHTMON_GIVE_AND_SHOW_MSG;
         }
         break;
@@ -8382,9 +8389,10 @@ static void Cmd_givecaughtmon(void)
         }
         break;
     case GIVECAUGHTMON_HANDLE_CHOSEN_MON:
-        if (gSelectedMonPartyId != PARTY_SIZE)
+        // The controller has completed. PARTY_SIZE is also a valid cancel
+        // result when the party menu exits without a selection.
         {
-            if (gSelectedMonPartyId > PARTY_SIZE)
+            if (gSelectedMonPartyId >= PARTY_SIZE)
             {
                 // Choosing Pokemon was cancelled
                 gSelectedMonPartyId = PARTY_SIZE;
@@ -8434,7 +8442,14 @@ static void Cmd_givecaughtmon(void)
         // setup/form handling must never allow a caught mon to lose the run ability.
         TrySetMonAbilityToActiveRunFilter(caughtMon);
 
-        if (GiveCapturedMonToPlayer(caughtMon) != MON_GIVEN_TO_PARTY
+        u8 delivery = GiveCapturedMonToPlayer(caughtMon);
+        if (delivery == MON_CANT_GIVE)
+        {
+            // The bag normally blocks a capture without storage space. A
+            // failed transfer must still exit without reading an invalid box.
+            gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_STORAGE_FULL;
+        }
+        else if (delivery == MON_GIVEN_TO_PC
          && gBattleCommunication[MULTISTRING_CHOOSER] != B_MSG_SWAPPED_INTO_PARTY)
         {
             if (!ShouldShowBoxWasFullMessage())

@@ -137,6 +137,7 @@ struct DexNavGUI
     u8 waterCount;
     u8 waterPage;
     u8 waterIconIds[WATER_DISPLAY_CAPACITY];
+    u8 waterCaughtIconIds[WATER_DISPLAY_CAPACITY];
     enum Species landSpecies[NUM_LAND_MONS_ENCOUNTER_SLOTS];
     enum Species waterSpecies[WATER_ENCOUNTER_CAPACITY];
     u8 waterMethods[WATER_ENCOUNTER_CAPACITY];
@@ -1862,7 +1863,9 @@ static bool8 CapturedAllLandMons(u32 headerId)
     {
         for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS; ++i)
         {
-            species = landMonsInfo->wildPokemon[i].species;
+            species = gSaveBlock3Ptr->randomizerEnabled
+                    ? GetRandomizedWildSpecies(landMonsInfo, WILD_AREA_LAND, i)
+                    : landMonsInfo->wildPokemon[i].species;
             if (species != SPECIES_NONE)
             {
                 if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
@@ -1953,8 +1956,6 @@ static void DexNavLoadCapturedAllSymbols(void)
     u32 headerId = GetCurrentMapWildMonHeaderId();
     if (headerId == HEADER_NONE)
         return;
-
-    LoadCompressedSpriteSheetUsingHeap(&sCapturedAllPokemonSpriteSheet);
 
     if (CapturedAllLandMons(headerId))
         CreateSprite(&sCaptureAllMonsSpriteTemplate, 144, 22, 0);
@@ -2124,12 +2125,23 @@ static u8 TryDrawIconInSlot(enum Species species, s16 x, s16 y)
     return CreateMonIcon(species, SpriteCB_MonIcon, x, y, 0, 0xFFFFFFFF);
 }
 
+static u8 DrawCaughtMarker(enum Species species, s16 x, s16 y)
+{
+    if (species == SPECIES_NONE || species >= NUM_SPECIES
+     || !GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT))
+        return MAX_SPRITES;
+    // Reuse the GUI's captured symbol and cursor palette, rather than the
+    // overworld search HUD palette. Each indicator is an independent sprite.
+    return CreateSprite(&sCaptureAllMonsSpriteTemplate, x + 9, y - 8, 0);
+}
+
 static void DrawSpeciesIcons(void)
 {
     u32 i;
     u8 spriteId;
     s16 x, y;
     LoadCompressedSpriteSheetUsingHeap(&sNoDataIconSpriteSheet);
+    LoadCompressedSpriteSheetUsingHeap(&sCapturedAllPokemonSpriteSheet);
     for (i = 0; i < NUM_LAND_MONS_ENCOUNTER_SLOTS + WATER_DISPLAY_CAPACITY; i++)
     {
         enum Species species;
@@ -2149,8 +2161,12 @@ static void DrawSpeciesIcons(void)
         if (species == SPECIES_NONE)
             y -= 4;
         spriteId = TryDrawIconInSlot(species, x, y);
+        u8 caughtIconId = DrawCaughtMarker(species, x, y);
         if (i >= NUM_LAND_MONS_ENCOUNTER_SLOTS)
+        {
             sDexNavUiDataPtr->waterIconIds[i - NUM_LAND_MONS_ENCOUNTER_SLOTS] = spriteId;
+            sDexNavUiDataPtr->waterCaughtIconIds[i - NUM_LAND_MONS_ENCOUNTER_SLOTS] = caughtIconId;
+        }
     }
 }
 
@@ -2160,15 +2176,23 @@ static void ChangeWaterPage(void)
     sDexNavUiDataPtr->waterPage ^= 1;
     for (u32 slot = 0; slot < WATER_DISPLAY_CAPACITY; slot++)
     {
-        if (oldStart + slot < sDexNavUiDataPtr->waterCount)
-            FreeAndDestroyMonIconSprite(&gSprites[sDexNavUiDataPtr->waterIconIds[slot]]);
-        else
-            DestroySprite(&gSprites[sDexNavUiDataPtr->waterIconIds[slot]]);
+        u8 oldIcon = sDexNavUiDataPtr->waterIconIds[slot];
+        u8 oldMarker = sDexNavUiDataPtr->waterCaughtIconIds[slot];
+        if (oldIcon < MAX_SPRITES)
+        {
+            if (oldStart + slot < sDexNavUiDataPtr->waterCount)
+                FreeAndDestroyMonIconSprite(&gSprites[oldIcon]);
+            else
+                DestroySprite(&gSprites[oldIcon]);
+        }
+        if (oldMarker < MAX_SPRITES)
+            DestroySprite(&gSprites[oldMarker]);
         u32 index = sDexNavUiDataPtr->waterPage * WATER_DISPLAY_CAPACITY + slot;
         enum Species species = index < sDexNavUiDataPtr->waterCount ? sDexNavUiDataPtr->waterSpecies[index] : SPECIES_NONE;
+        s16 x = ROW_WATER_ICON_X + 24 * (slot % COL_WATER_COUNT);
         s16 y = ROW_WATER_ICON_Y + 24 * (slot / COL_WATER_COUNT);
-        sDexNavUiDataPtr->waterIconIds[slot] = TryDrawIconInSlot(species,
-            ROW_WATER_ICON_X + 24 * (slot % COL_WATER_COUNT), y - (species == SPECIES_NONE ? 4 : 0));
+        sDexNavUiDataPtr->waterIconIds[slot] = TryDrawIconInSlot(species, x, y - (species == SPECIES_NONE ? 4 : 0));
+        sDexNavUiDataPtr->waterCaughtIconIds[slot] = DrawCaughtMarker(species, x, y);
     }
     FillWindowPixelBuffer(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
     AddTextPrinterParameterized3(WINDOW_WATER_LABEL, FONT_SMALL_NARROW, 2, 0, sFontColor_White, TEXT_SKIP_DRAW,

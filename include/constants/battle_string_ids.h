@@ -956,6 +956,7 @@ enum CaughtMonStringID
     B_MSG_SOMEONES_BOX_FULL,
     B_MSG_LANETTES_BOX_FULL,
     B_MSG_SWAPPED_INTO_PARTY,
+    B_MSG_STORAGE_FULL,
 };
 
 // gPrimalWeatherBlocksStringIds

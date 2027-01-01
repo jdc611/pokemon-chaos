@@ -943,7 +943,7 @@
       "display_name": "Chitter",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 26, SPECIES_RESONARCH}"
+        "{EVO_LEVEL, 12, SPECIES_STRIDUNE}"
       ]
     },
     {
@@ -2146,7 +2146,9 @@
       ],
       "display_name": "Flufflet",
       "icon_palette": 5,
-      "evolutions": []
+      "evolutions": [
+        "{EVO_LEVEL, 30, SPECIES_SOMNIMBUS}"
+      ]
     },
     {
       "id": "fulgheist",
@@ -2797,7 +2799,9 @@
       ],
       "display_name": "Inkwisp",
       "icon_palette": 0,
-      "evolutions": []
+      "evolutions": [
+        "{EVO_LEVEL, 28, SPECIES_CHROMAPOD}"
+      ]
     },
     {
       "id": "jellume",
@@ -6201,7 +6205,9 @@
       ],
       "display_name": "Stridune",
       "icon_palette": 1,
-      "evolutions": []
+      "evolutions": [
+        "{EVO_LEVEL, 26, SPECIES_RESONARCH}"
+      ]
     },
     {
       "id": "terrafrond",

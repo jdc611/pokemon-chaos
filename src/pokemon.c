@@ -3016,18 +3016,25 @@ u8 GiveCapturedMonToPlayer(struct Pokemon *mon)
 u8 CopyMonToPC(struct Pokemon *mon)
 {
     s32 boxNo, boxPos;
+    u16 preferredBox = VarGet(VAR_PC_BOX_TO_SEND_MON);
+    u32 startBox = StorageGetCurrentBox();
 
-    SetPCBoxToSendMon(VarGet(VAR_PC_BOX_TO_SEND_MON));
+    // A stale box index must not dereference a null box or trap the scan in
+    // an endless wraparound when loading an older save.
+    if (startBox >= TOTAL_BOXES_COUNT)
+        startBox = 0;
+    if (preferredBox >= TOTAL_BOXES_COUNT)
+        preferredBox = startBox;
+    SetPCBoxToSendMon(preferredBox);
 
-    boxNo = StorageGetCurrentBox();
-
-    do
+    for (u32 offset = 0; offset < TOTAL_BOXES_COUNT; offset++)
     {
+        boxNo = (startBox + offset) % TOTAL_BOXES_COUNT;
         // Ordinary gifts/captures must never use the Nuzlocke graveyard.
         for (boxPos = 0; !Nuzlocke_IsGraveBox(boxNo) && boxPos < IN_BOX_COUNT; boxPos++)
         {
             struct BoxPokemon *checkingMon = GetBoxedMonPtr(boxNo, boxPos);
-            if (GetBoxMonData(checkingMon, MON_DATA_SPECIES) == SPECIES_NONE)
+            if (checkingMon != NULL && GetBoxMonData(checkingMon, MON_DATA_SPECIES) == SPECIES_NONE)
             {
                 MonRestorePP(mon);
                 CopyMon(checkingMon, &mon->box, sizeof(mon->box));
@@ -3040,10 +3047,7 @@ u8 CopyMonToPC(struct Pokemon *mon)
             }
         }
 
-        boxNo++;
-        if (boxNo == TOTAL_BOXES_COUNT)
-            boxNo = 0;
-    } while (boxNo != StorageGetCurrentBox());
+    }
 
     return MON_CANT_GIVE;
 }

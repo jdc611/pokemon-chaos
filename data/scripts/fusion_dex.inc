@@ -7,6 +7,7 @@ EventScript_FusionDex::
 	msgbox FusionDexSummaryText
 FusionDexBrowse::
 	special FusionDexMenu
+	waitstate
 	goto_if_eq VAR_RESULT, 127, FusionDexExit
 	special FusionDexDetail
 	goto_if_eq VAR_RESULT, 2, FusionDexTwoParents

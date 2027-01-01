@@ -777,7 +777,7 @@
         .palette = sFusionPal_CHITTER, .shinyPalette = sFusionShinyPal_CHITTER, .iconSprite = sFusionIcon_CHITTER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHITTER, .teachableLearnset = sFusionTeach_CHITTER, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_RESONARCH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 12, SPECIES_STRIDUNE}),
     },
     [SPECIES_CHROMANCE] = {
         .baseHP = 75, .baseAttack = 50, .baseDefense = 70,
@@ -1126,6 +1126,7 @@
         .palette = sFusionPal_FLUFFLET, .shinyPalette = sFusionShinyPal_FLUFFLET, .iconSprite = sFusionIcon_FLUFFLET, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLUFFLET, .teachableLearnset = sFusionTeach_FLUFFLET, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_SOMNIMBUS}),
     },
     [SPECIES_FULGHEIST] = {
         .baseHP = 72, .baseAttack = 80, .baseDefense = 65,
@@ -1317,6 +1318,7 @@
         .palette = sFusionPal_INKWISP, .shinyPalette = sFusionShinyPal_INKWISP, .iconSprite = sFusionIcon_INKWISP, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_INKWISP, .teachableLearnset = sFusionTeach_INKWISP, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_CHROMAPOD}),
     },
     [SPECIES_JELLUME] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
@@ -2328,9 +2330,9 @@
         .levelUpLearnset = sFusionLearn_STEEPIRIT, .teachableLearnset = sFusionTeach_STEEPIRIT, .eggMoveLearnset = sNoneEggMoveLearnset,
     },
     [SPECIES_STRIDUNE] = {
-        .baseHP = 50, .baseAttack = 55, .baseDefense = 45,
-        .baseSpeed = 80, .baseSpAttack = 55, .baseSpDefense = 50,
-        .types = MON_TYPES(TYPE_BUG), .catchRate = 180, .expYield = 167,
+        .baseHP = 60, .baseAttack = 75, .baseDefense = 60,
+        .baseSpeed = 80, .baseSpAttack = 70, .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_BUG), .catchRate = 180, .expYield = 200,
         .evYield_Speed = 1, .genderRatio = MON_GENDERLESS, .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SAND_VEIL, ABILITY_SWARM, ABILITY_SAND_RUSH },
@@ -2343,6 +2345,7 @@
         .palette = sFusionPal_STRIDUNE, .shinyPalette = sFusionShinyPal_STRIDUNE, .iconSprite = sFusionIcon_STRIDUNE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_STRIDUNE, .teachableLearnset = sFusionTeach_STRIDUNE, .eggMoveLearnset = sNoneEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_RESONARCH}),
     },
     [SPECIES_TERRAFROND] = {
         .baseHP = 90, .baseAttack = 110, .baseDefense = 125,
