@@ -247,15 +247,16 @@ ChaosMysteryEggVendorSold::
  msgbox Text_ChaosMysteryEggSold
  goto ChaosMysteryEggVendorDone
 Text_ChaosMysteryEggBaby::
- .string "I raise BABY POKéMON EGGS!\nThey're chosen from these seven:\p"
- .string "TOGEPI, PICHU, AZURILL, RIOLU,\nBUDEW, CLEFFA, and IGGLYBUFF.\p"
- .string "Which one hatches is a surprise.\nA little partner with big potential!$"
+ .string "I raise young POKéMON EGGS!\nThey hatch into first-stage partners.\p"
+ .string "NIBLET, TUFTSEED, NUTCHIP,\nFLICKERLET, MUDPUP, LAMBELLE,\land OTTLET are in my nursery.\p"
+ .string "Which one hatches is a surprise!$"
 Text_ChaosMysteryEggStarter::
- .string "I raise STARTER POKéMON EGGS!\nMy pool includes all 27 starters,\lfrom KANTO through PALDEA.\p"
- .string "A BULBASAUR? A SCORBUNNY?\nYou won't know until it hatches!$"
+ .string "I raise STARTER POKéMON EGGS!\nCINDLET, WISPLET, or SPROUTAIL.\p"
+ .string "You won't know which partner\nuntil the EGG hatches!$"
 Text_ChaosMysteryEggRegional::
- .string "My EGGS hatch REGIONAL FORMS!\nEight special forms from ALOLA,\lGALAR, HISUI, and PALDEA.\p"
- .string "A HISUIAN ZORUA? A PALDEAN\nWOOPER? Each has its own style.\lThe exact one is a surprise!$"
+ .string "My EGGS hatch rare young partners\nfrom different habitats.\p"
+ .string "Caves, polar shores, marshes,\nvolcanoes and more.\p"
+ .string "Each has its own style.\nThe exact one is a surprise!$"
 Text_ChaosMysteryEggOffer::
  .string "Each MYSTERY EGG costs ¥5,000.\nOne EGG per trainer from my pool.\p"
  .string "Want to take one home?$"
