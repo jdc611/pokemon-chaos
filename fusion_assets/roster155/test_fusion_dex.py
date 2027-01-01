@@ -12,13 +12,21 @@ def test_fusion_dex():
     assert "FLAG_GET_CAUGHT" in native
     assert "FusionRecipeTable(&count)" in native
     assert "OwnedSpecies(recipes[i].output, NULL) ? GetSpeciesName" in native
-    assert "mask & 1 ? GetSpeciesName" in native and "mask & 2 ? GetSpeciesName" in native
-    assert "recipe->count >= 3 && (mask & 4)" in native
+    assert "CopyParentClue(gStringVar1, recipe->parents[0])" in native
+    assert "CopyParentClue(gStringVar2, recipe->parents[1])" in native
+    assert "CopyParentClue(gStringVar3, recipe->parents[2])" in native
+    assert "if (OwnedSpecies(parent, NULL))" in native
+    assert "OwnedSpecies(sParentClues[i].caughtStage, NULL)" in native
+    assert "discovered == SPECIES_NONE ? sUnknown : GetSpeciesName(discovered)" in native
+    assert "FusionRecipeKnownMask(recipe, OwnedSpecies, NULL)" in native
+    assert "Result: {STR_VAR_3}" in script
+    assert "! means evolve" in script
     assert "FUSION_DEX_MENU_BASE 256" in native and "FUSION_DEX_CANCEL 127" in native
     assert "MENU_ACTION_FUSION_DEX" in menu and "ScriptContext_SetupScript(EventScript_FusionDex)" in menu
     assert "goto_if_eq VAR_RESULT, 127, FusionDexExit" in script
     assert "FusionDexDetailFive" in native and "FusionDexFiveParents" in script
-    assert "mask & 8" in native and "mask & 16" in native
+    assert "CopyParentClue(gStringVar1, recipe->parents[3])" in native
+    assert "CopyParentClue(gStringVar2, recipe->parents[4])" in native
     assert "15 active wins" in script and "Lv.40" in script
     hint = native.split("void FusionDexHint(void)", 1)[1]
     assert "KnownCount(recipe)" in hint and "OwnedSpecies(recipe->output, NULL)" in hint

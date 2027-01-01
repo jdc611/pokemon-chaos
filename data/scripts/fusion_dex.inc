@@ -36,11 +36,12 @@ FusionDexSummaryText::
 	.string "Recipes discovered: {STR_VAR_1}/{STR_VAR_3}\p"
 	.string "Fusions registered: {STR_VAR_2}/{STR_VAR_3}\p"
 	.string "Catch or evolve partners to reveal\n"
-	.string "each recipe. Create it to reveal\l"
-	.string "the resulting species.$"
+	.string "each recipe. ! means evolve. Create\l"
+	.string "it to reveal the resulting species.$"
 FusionDexTwoParentsText::
 	.string "Parent 1: {STR_VAR_1}\n"
 	.string "Parent 2: {STR_VAR_2}\p"
+	.string "Result: {STR_VAR_3}\p"
 	.string "Use separate, fully evolved mons.\n"
 	.string "Each needs Lv.40 and 15 active wins.$"
 FusionDexThreeParentsText::

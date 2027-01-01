@@ -12,6 +12,7 @@
 #include "task.h"
 #include "constants/pokemon.h"
 #include "constants/pokedex.h"
+#include "constants/species.h"
 #include "constants/flags.h"
 #include "fusion/core.h"
 
@@ -24,6 +25,83 @@ static bool OwnedSpecies(uint16_t species, void *unused)
 {
     (void)unused;
     return GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT) != 0;
+}
+
+// A caught earlier stage may be shown as a clue, but never counts as the exact parent.
+// Closest evolution first; these links are checked against the custom evolution data.
+static const struct { u16 parent; u16 caughtStage; } sParentClues[] =
+{
+    {SPECIES_VIREXAL, SPECIES_VIREGARDE},
+    {SPECIES_VIREXAL, SPECIES_VIREMITE},
+    {SPECIES_CHAOSSAL, SPECIES_CINDROCK},
+    {SPECIES_TERRAMOLE, SPECIES_BURROWBIT},
+    {SPECIES_RESONARCH, SPECIES_STRIDUNE},
+    {SPECIES_RESONARCH, SPECIES_CHITTER},
+    {SPECIES_OBLIVYRE, SPECIES_NOCTYRON},
+    {SPECIES_OBLIVYRE, SPECIES_SHADELET},
+    {SPECIES_MAGMARAUD, SPECIES_PYROCLAST},
+    {SPECIES_MAGMARAUD, SPECIES_CINDLET},
+    {SPECIES_RAMMIR, SPECIES_CRAGKID},
+    {SPECIES_SPECTRANTIS, SPECIES_MURKWISP},
+    {SPECIES_SPECTRANTIS, SPECIES_WISPLET},
+    {SPECIES_ECHOVANE, SPECIES_SONIBAT},
+    {SPECIES_WISPOLLEN, SPECIES_TUFTSEED},
+    {SPECIES_LUMIFLY, SPECIES_FLICKERLET},
+    {SPECIES_NIGHFANG, SPECIES_GORGONUB},
+    {SPECIES_RIVETIDE, SPECIES_RIVFIN},
+    {SPECIES_GLACIROX, SPECIES_TUSKLET},
+    {SPECIES_AEROKICK, SPECIES_GALECREST},
+    {SPECIES_AEROKICK, SPECIES_PIPRUFF},
+    {SPECIES_FERROSTAG, SPECIES_CLAMPOD},
+    {SPECIES_FERROSTAG, SPECIES_RIVETGRUB},
+    {SPECIES_VOLTFLARE, SPECIES_VOLTRAZE},
+    {SPECIES_VOLTFLARE, SPECIES_VOLTICK},
+    {SPECIES_VERDAFROST, SPECIES_FLORAVINE},
+    {SPECIES_VERDAFROST, SPECIES_SPROUTAIL},
+    {SPECIES_TERRAFROND, SPECIES_FERNODON},
+    {SPECIES_VITRISCORP, SPECIES_GEMSTING},
+    {SPECIES_HITMONORRIS, SPECIES_KICKLET},
+    {SPECIES_ARCFRILL, SPECIES_ZIPTOE},
+    {SPECIES_DRIFTOTTER, SPECIES_OTTLET},
+    {SPECIES_VOLTSTREAM, SPECIES_SPARKFRY},
+    {SPECIES_SILTANDER, SPECIES_MUDPUP},
+    {SPECIES_DUNERIB, SPECIES_RIBBUL},
+    {SPECIES_TIDECLASP, SPECIES_CRABLET},
+    {SPECIES_AEROMANTA, SPECIES_MANTLET},
+    {SPECIES_PRISMORPH, SPECIES_BITRIX},
+    {SPECIES_PRISMORPH, SPECIES_PIXIT},
+    {SPECIES_CHROMANCE, SPECIES_CHAMIN},
+    {SPECIES_VENOMELLA, SPECIES_JELLUME},
+    {SPECIES_ABYSSFANG, SPECIES_LURKLUME},
+    {SPECIES_CARRIONYX, SPECIES_DUSKCHICK},
+    {SPECIES_GLACISEAL, SPECIES_FLOEPUFF},
+    {SPECIES_PRISMAPH, SPECIES_GLIMPEBBLE},
+    {SPECIES_MYCOVOID, SPECIES_SPORELET},
+    {SPECIES_NOCTOVIS, SPECIES_OWLUME},
+    {SPECIES_MEADOWMUNCH, SPECIES_NIBLET},
+    {SPECIES_BOUGHMUNK, SPECIES_NUTCHIP},
+    {SPECIES_CHROMAPOD, SPECIES_INKWISP},
+    {SPECIES_SOMNIMBUS, SPECIES_FLUFFLET},
+    {SPECIES_FLEECELYN, SPECIES_LAMBELLE},
+};
+
+static u16 DiscoveredParent(u16 parent)
+{
+    if (OwnedSpecies(parent, NULL))
+        return parent;
+    for (u32 i = 0; i < ARRAY_COUNT(sParentClues); i++)
+        if (sParentClues[i].parent == parent && OwnedSpecies(sParentClues[i].caughtStage, NULL))
+            return sParentClues[i].caughtStage;
+    return SPECIES_NONE;
+}
+
+static u8 *CopyParentClue(u8 *dst, u16 parent)
+{
+    u16 discovered = DiscoveredParent(parent);
+    u8 *end = StringCopy(dst, discovered == SPECIES_NONE ? sUnknown : GetSpeciesName(discovered));
+    if (discovered != SPECIES_NONE && discovered != parent)
+        end = StringCopy(end, COMPOUND_STRING("!"));
+    return end;
 }
 
 static u8 KnownCount(const struct FusionRecipe *recipe)
@@ -91,7 +169,21 @@ void FusionDexMenu(void)
         out = StringCopy(out, COMPOUND_STRING("  "));
         out = ConvertIntToDecimalStringN(out, KnownCount(&recipes[i]), STR_CONV_MODE_LEFT_ALIGN, 1);
         out = StringCopy(out, COMPOUND_STRING("/"));
-        ConvertIntToDecimalStringN(out, recipes[i].count, STR_CONV_MODE_LEFT_ALIGN, 1);
+        out = ConvertIntToDecimalStringN(out, recipes[i].count, STR_CONV_MODE_LEFT_ALIGN, 1);
+        // Keep the result hidden until registered. Surface one known parent in the list;
+        // selecting a row shows every parent independently, without exposing unknown ones.
+        if (!OwnedSpecies(recipes[i].output, NULL))
+        {
+            for (u32 p = 0; p < recipes[i].count; p++)
+            {
+                if (DiscoveredParent(recipes[i].parents[p]) != SPECIES_NONE)
+                {
+                    out = StringCopy(out, COMPOUND_STRING(" "));
+                    CopyParentClue(out, recipes[i].parents[p]);
+                    break;
+                }
+            }
+        }
         items[i].name = label;
         items[i].id = FUSION_DEX_MENU_BASE + i;
     }
@@ -109,10 +201,12 @@ void FusionDexDetail(void)
     if (selected < FUSION_DEX_MENU_BASE || selected - FUSION_DEX_MENU_BASE >= count)
         return;
     const struct FusionRecipe *recipe = &recipes[selected - FUSION_DEX_MENU_BASE];
-    u8 mask = FusionRecipeKnownMask(recipe, OwnedSpecies, NULL);
-    StringCopy(gStringVar1, mask & 1 ? GetSpeciesName(recipe->parents[0]) : sUnknown);
-    StringCopy(gStringVar2, mask & 2 ? GetSpeciesName(recipe->parents[1]) : sUnknown);
-    StringCopy(gStringVar3, recipe->count >= 3 && (mask & 4) ? GetSpeciesName(recipe->parents[2]) : sUnknown);
+    CopyParentClue(gStringVar1, recipe->parents[0]);
+    CopyParentClue(gStringVar2, recipe->parents[1]);
+    if (recipe->count >= 3)
+        CopyParentClue(gStringVar3, recipe->parents[2]);
+    else
+        StringCopy(gStringVar3, OwnedSpecies(recipe->output, NULL) ? GetSpeciesName(recipe->output) : sUnknown);
     gSpecialVar_Result = recipe->count;
 }
 
@@ -126,9 +220,9 @@ void FusionDexDetailFive(void)
     const struct FusionRecipe *recipe = &recipes[selected - FUSION_DEX_MENU_BASE];
     if (recipe->count != 5)
         return;
-    u8 mask = FusionRecipeKnownMask(recipe, OwnedSpecies, NULL);
-    StringCopy(gStringVar1, mask & 8 ? GetSpeciesName(recipe->parents[3]) : sUnknown);
-    StringCopy(gStringVar2, mask & 16 ? GetSpeciesName(recipe->parents[4]) : sUnknown);
+    CopyParentClue(gStringVar1, recipe->parents[3]);
+    CopyParentClue(gStringVar2, recipe->parents[4]);
+    StringCopy(gStringVar3, OwnedSpecies(recipe->output, NULL) ? GetSpeciesName(recipe->output) : sUnknown);
 }
 
 /* Overworld rumors reveal a type, never a missing parent's name. They use
