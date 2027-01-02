@@ -17,7 +17,7 @@ learnsets = {
     name: [(int(level), move) for level, move in re.findall(r"LEVEL_UP_MOVE\((\d+), (MOVE_\w+)\)", block)]
     for name, block in re.findall(r"sFusionLearn_(\w+)\[\] = \{(.*?)\};", graphics, re.S)
 }
-assert len(records) == len(learnsets) == 188
+assert len(records) == len(learnsets) == json.loads(read("fusion_assets/roster155/native_manifest.json"))["count"]
 assert records.keys() == learnsets.keys()
 for name, rows in learnsets.items():
     assert rows, name
@@ -67,4 +67,4 @@ assert "if (OwnedSpecies(parent, NULL))" in native
 assert "OwnedSpecies(sParentClues[i].caughtStage, NULL)" in native
 assert "discovered == SPECIES_NONE ? sUnknown : GetSpeciesName(discovered)" in native
 assert "FLAG_SET_CAUGHT" not in native
-print("Fusion quality: 188 distinct icon animations, 188 validated learnsets and spoiler-safe recipe clues.")
+print(f"Fusion quality: {len(records)} distinct icon animations, {len(learnsets)} validated learnsets and spoiler-safe recipe clues.")
