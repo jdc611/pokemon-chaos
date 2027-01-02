@@ -2527,6 +2527,93 @@ void SetMultiTrainerBattle(struct ScriptContext *ctx)
     gPartnerTrainerId = TRAINER_PARTNER(ScriptReadHalfword(ctx));
 };
 
+// Fusion campaign: use the strongest three real party members as the encounter benchmark.
+// Fainted members still count; eggs and empty slots never lower a rival's level.
+static u8 FusionPartyScaleLevel(u8 *highest)
+{
+    u8 levels[PARTY_SIZE];
+    u8 count = 0;
+    u16 sum = 0;
+    *highest = 0;
+    for (u32 i = 0; i < PARTY_SIZE; i++)
+    {
+        u16 species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG);
+        if (species == SPECIES_NONE || species == SPECIES_EGG)
+            continue;
+        u8 level = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_LEVEL);
+        if (level == 0)
+            continue;
+        u8 j = count;
+        while (j > 0 && levels[j - 1] < level)
+        {
+            levels[j] = levels[j - 1];
+            j--;
+        }
+        levels[j] = level;
+        count++;
+    }
+    if (count == 0)
+        return 0;
+    *highest = levels[0];
+    if (count > 3)
+        count = 3;
+    for (u32 i = 0; i < count; i++)
+        sum += levels[i];
+    return (sum + count - 1) / count;
+}
+
+static bool32 FusionIsBridgeRoute(void)
+{
+#if IS_FRLG
+    if (gSaveBlock1Ptr == NULL)
+        return FALSE;
+    return (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE24)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE24))
+        || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE25)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE25));
+#else
+    return FALSE;
+#endif
+}
+
+static u8 FusionScaledTrainerLevel(u8 original, u8 benchmark, u8 highest, bool32 rival, bool32 ace, bool32 rocket)
+{
+    if (benchmark == 0)
+        return original;
+    if (rival)
+        return ace ? highest : benchmark;
+    // Optional route battles become more challenging if delayed, but never below their authored levels.
+    u8 gap = rocket ? 1 : 3;
+    u8 floor = benchmark > gap ? benchmark - gap : 1;
+    return original > floor ? original : floor;
+}
+
+static void FusionPromoteScaledTrainerMon(struct TrainerMon *entry)
+{
+    u16 species = entry->species;
+    if (species == SPECIES_NONE || species >= NUM_SPECIES || GetSpeciesEvolutions(species) == NULL)
+        return;
+    struct Pokemon evolutionMon;
+    bool32 canStopEvo;
+    CreateMon(&evolutionMon, species, entry->lvl, 0, OTID_STRUCT_PLAYER_ID);
+    for (u32 stage = 0; stage < 3; stage++)
+    {
+        u16 evolved = GetEvolutionTargetSpecies(&evolutionMon, EVO_MODE_NORMAL, ITEM_NONE, NULL, &canStopEvo, CHECK_EVO);
+        if (evolved == SPECIES_NONE || evolved == species || evolved >= NUM_SPECIES)
+            break;
+        species = evolved;
+        SetMonData(&evolutionMon, MON_DATA_SPECIES, &species);
+    }
+    if (species == entry->species)
+        return;
+    entry->species = species;
+    // Rebuild moves and ability for the new species; retain the trainer's item, IVs, EVs and nature.
+    for (u32 move = 0; move < MAX_MON_MOVES; move++)
+        entry->moves[move] = MOVE_NONE;
+    entry->ability = ABILITY_NONE;
+    entry->gender = TRAINER_MON_RANDOM_GENDER;
+}
+
 void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer)
 {
     s32 i;
@@ -2542,6 +2629,15 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
             monsCount = PARTY_SIZE / 2;
     }
 
+    bool32 scaleOpponent = IS_FRLG && !IsIronmonRun()
+        && (party == gParties[B_TRAINER_OPPONENT_A] || party == gParties[B_TRAINER_OPPONENT_B]);
+    bool32 scaleRival = scaleOpponent
+        && (trainer->trainerClass == TRAINER_CLASS_RIVAL_EARLY_FRLG
+         || trainer->trainerClass == TRAINER_CLASS_RIVAL_LATE_FRLG);
+    bool32 scaleBridge = scaleOpponent && !scaleRival && FusionIsBridgeRoute();
+    u8 highest = 0;
+    u8 benchmark = scaleRival || scaleBridge ? FusionPartyScaleLevel(&highest) : 0;
+
     u32 monIndices[monsCount];
     struct TrainerGenerator *trainerGen = AllocZeroed(sizeof(struct TrainerGenerator));
     MakeTrainerGenerator(trainerGen, trainer);
@@ -2555,6 +2651,16 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
     {
         u32 monIndex = monIndices[i];
         const struct TrainerMon *entry = &trainer->party[monIndex];
+        struct TrainerMon scaledEntry;
+        bool32 levelRaised = FALSE;
+        if (benchmark != 0)
+        {
+            scaledEntry = *entry;
+            scaledEntry.lvl = FusionScaledTrainerLevel(entry->lvl, benchmark, highest,
+                scaleRival, i == monsCount - 1, trainer->trainerClass == TRAINER_CLASS_TEAM_ROCKET_FRLG);
+            levelRaised = scaledEntry.lvl > entry->lvl;
+            entry = &scaledEntry;
+        }
         u16 counter = VarGet(VAR_CHAOS_RIVAL_STARTER);
         bool32 isKantoRival = IS_FRLG && (trainer->trainerClass == TRAINER_CLASS_RIVAL_EARLY_FRLG
                           || trainer->trainerClass == TRAINER_CLASS_RIVAL_LATE_FRLG
@@ -2586,7 +2692,14 @@ void CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Traine
             GenerateMonFromTrainerMon(&party[i], &counterEntry, trainerGen);
         }
         else
+        {
+            if (levelRaised)
+            {
+                FusionPromoteScaledTrainerMon(&scaledEntry);
+                entry = &scaledEntry;
+            }
             GenerateMonFromTrainerMon(&party[i], entry, trainerGen);
+        }
     }
     Free(trainerGen);
 }
