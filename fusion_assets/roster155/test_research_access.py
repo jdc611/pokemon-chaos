@@ -63,7 +63,9 @@ def test_access():
     unlock = relics.split('static bool32 Unlocked', 1)[1].split('void FusionRelicMenu', 1)[0]
     assert 'FUSION_MASTER_CHAMPION_BIT' in unlock and 'FLAG_GET_CAUGHT' in unlock
     assert len(vendors | replacement) < 127
-    reached = wild | gifts | adoption | static | roamers | fossils
+    seller = set(re.findall(r"givemon SPECIES_([A-Z0-9_]+)", read("data/maps/Route4_PokemonCenter_1F_Frlg/scripts.inc"))) & all_species
+    assert seller == {"DREGFIN"} and not ({"DREGFIN", "RIPTITAN"} & wild)
+    reached = wild | gifts | adoption | static | roamers | fossils | seller
     while True:
         expanded = reached.union(*(evolutions.get(species, set()) for species in reached))
         expanded |= {output for output, parents in recipe_rows if parents <= (expanded | vendors)}

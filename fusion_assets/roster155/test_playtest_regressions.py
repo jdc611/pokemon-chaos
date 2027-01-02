@@ -29,13 +29,14 @@ edges = {
     for key, value in records.items()
 }
 for key, expected in {
-    "CHITTER": ("EVO_LEVEL", "12", "STRIDUNE"),
-    "STRIDUNE": ("EVO_LEVEL", "26", "RESONARCH"),
-    "INKWISP": ("EVO_LEVEL", "28", "CHROMAPOD"),
-    "FLUFFLET": ("EVO_LEVEL", "30", "SOMNIMBUS"),
+    "CHITTER": ("EVO_LEVEL", "14", "STRIDUNE"),
+    "STRIDUNE": ("EVO_LEVEL", "37", "RESONARCH"),
+    "INKWISP": ("EVO_LEVEL", "36", "CHROMAPOD"),
+    "FLUFFLET": ("EVO_LEVEL", "34", "SOMNIMBUS"),
+    "DREGFIN": ("EVO_LEVEL", "30", "RIPTITAN"),
 }.items():
     assert edges[key] == [expected], key
-assert len(records) == 188
+assert len(records) == 190
 for name, value in edges.items():
     for method, threshold, target in value:
         assert target in records and target != name, (name, target)
@@ -70,4 +71,4 @@ assert "startBox >= TOTAL_BOXES_COUNT" in pc
 assert "preferredBox >= TOTAL_BOXES_COUNT" in pc
 assert "checkingMon != NULL" in pc
 assert "while (boxNo != StorageGetCurrentBox())" not in pc
-print("Fusion playtest source regression checks passed: menu, caught markers, 188 evolution records, capture delivery.")
+print("Fusion playtest source regression checks passed: menu, caught markers, 190 evolution records, capture delivery.")

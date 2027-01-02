@@ -1,6 +1,6 @@
 {
   "status": "Native custom Dex; flavor text and measurements are first-pass design values.",
-  "unique_species": 182,
+  "unique_species": 184,
   "alternate_forms": 6,
   "capacity": 256,
   "entries": [
@@ -1459,6 +1459,22 @@
       "height_dm": 35,
       "weight_hg": 650,
       "description": "Its great wings shimmer with dreamlike colors. The golden halo only dims when the creature finally comes to rest."
+    },
+    {
+      "species": "DREGFIN",
+      "regional_number": 183,
+      "category": "Drab Fish",
+      "height_dm": 4,
+      "weight_hg": 65,
+      "description": "It drifts listlessly in murky pools. A faint glimmer beneath its dull scales hints at its hidden potential."
+    },
+    {
+      "species": "RIPTITAN",
+      "regional_number": 184,
+      "category": "Gold Serpent",
+      "height_dm": 64,
+      "weight_hg": 2100,
+      "description": "Golden plates cover its long serpentine body. It drives through mighty currents and guards the waters it claims."
     }
   ],
   "alternate_form_entries": [

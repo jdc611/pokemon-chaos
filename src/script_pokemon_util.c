@@ -490,7 +490,7 @@ void ScrCmd_createmon(struct ScriptContext *ctx)
 
     monTemplate.ignoreTotalEvCheck = flags >> 26;
 #if IS_FRLG
-    if (side == B_SIDE_PLAYER && slot == PARTY_SIZE)
+    if (side == B_SIDE_PLAYER && slot == PARTY_SIZE && monTemplate.species != SPECIES_DREGFIN)
         monTemplate.species = GetRandomizedScriptedSpecies(monTemplate.species, monTemplate.level, 0);
 #endif
 

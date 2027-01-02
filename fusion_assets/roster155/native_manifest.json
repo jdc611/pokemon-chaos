@@ -1,5 +1,5 @@
 {
-  "count": 188,
+  "count": 190,
   "existing_ids": [
     "AQUALYSS",
     "AURALITH",
@@ -190,7 +190,9 @@
     "oneirocean",
     "dreamfleece",
     "gravitrovar",
-    "eternyx"
+    "eternyx",
+    "dregfin",
+    "riptitan"
   ],
   "native_records": [
     {
@@ -843,7 +845,7 @@
       "display_name": "Chamin",
       "icon_palette": 1,
       "evolutions": [
-        "{EVO_LEVEL, 26, SPECIES_CHROMANCE}"
+        "{EVO_ITEM, ITEM_DAWN_STONE, SPECIES_CHROMANCE}"
       ]
     },
     {
@@ -959,7 +961,7 @@
       "display_name": "Chitter",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 12, SPECIES_STRIDUNE}"
+        "{EVO_LEVEL, 14, SPECIES_STRIDUNE}"
       ]
     },
     {
@@ -1136,7 +1138,7 @@
       "display_name": "Cindrock",
       "icon_palette": 5,
       "evolutions": [
-        "{EVO_LEVEL, 39, SPECIES_CHAOSSAL}"
+        "{EVO_ITEM, ITEM_FIRE_STONE, SPECIES_CHAOSSAL}"
       ]
     },
     {
@@ -1199,7 +1201,7 @@
       "display_name": "Clampod",
       "icon_palette": 5,
       "evolutions": [
-        "{EVO_LEVEL, 36, SPECIES_FERROSTAG}"
+        "{EVO_LEVEL, 35, SPECIES_FERROSTAG}"
       ]
     },
     {
@@ -1315,7 +1317,7 @@
       "display_name": "Cragkid",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_RAMMIR}"
+        "{EVO_LEVEL, 33, SPECIES_RAMMIR}"
       ]
     },
     {
@@ -1620,7 +1622,7 @@
       "display_name": "Duskchick",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_CARRIONYX}"
+        "{EVO_LEVEL, 34, SPECIES_CARRIONYX}"
       ]
     },
     {
@@ -2043,7 +2045,7 @@
       "display_name": "Flickerlet",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 21, SPECIES_LUMIFLY}"
+        "{EVO_LEVEL, 18, SPECIES_LUMIFLY}"
       ]
     },
     {
@@ -2104,7 +2106,7 @@
       "display_name": "Floepuff",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_GLACISEAL}"
+        "{EVO_ITEM, ITEM_ICE_STONE, SPECIES_GLACISEAL}"
       ]
     },
     {
@@ -2163,7 +2165,7 @@
       "display_name": "Flufflet",
       "icon_palette": 5,
       "evolutions": [
-        "{EVO_LEVEL, 30, SPECIES_SOMNIMBUS}"
+        "{EVO_LEVEL, 34, SPECIES_SOMNIMBUS}"
       ]
     },
     {
@@ -2279,7 +2281,7 @@
       "display_name": "Galecrest",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 34, SPECIES_AEROKICK}"
+        "{EVO_LEVEL, 30, SPECIES_AEROKICK}"
       ]
     },
     {
@@ -2340,7 +2342,7 @@
       "display_name": "Gemsting",
       "icon_palette": 2,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_VITRISCORP}"
+        "{EVO_LEVEL, 30, SPECIES_VITRISCORP}"
       ]
     },
     {
@@ -2523,7 +2525,7 @@
       "display_name": "Glimpebble",
       "icon_palette": 1,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_PRISMAPH}"
+        "{EVO_ITEM, ITEM_MOON_STONE, SPECIES_PRISMAPH}"
       ]
     },
     {
@@ -2816,7 +2818,7 @@
       "display_name": "Inkwisp",
       "icon_palette": 0,
       "evolutions": [
-        "{EVO_LEVEL, 28, SPECIES_CHROMAPOD}"
+        "{EVO_LEVEL, 36, SPECIES_CHROMAPOD}"
       ]
     },
     {
@@ -2879,7 +2881,7 @@
       "display_name": "Jellume",
       "icon_palette": 2,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_VENOMELLA}"
+        "{EVO_LEVEL, 38, SPECIES_VENOMELLA}"
       ]
     },
     {
@@ -2934,7 +2936,7 @@
       "display_name": "Kicklet",
       "icon_palette": 5,
       "evolutions": [
-        "{EVO_LEVEL, 26, SPECIES_HITMONORRIS}"
+        "{EVO_LEVEL, 29, SPECIES_HITMONORRIS}"
       ]
     },
     {
@@ -2995,7 +2997,7 @@
       "display_name": "Lambelle",
       "icon_palette": 1,
       "evolutions": [
-        "{EVO_LEVEL, 24, SPECIES_FLEECELYN}"
+        "{EVO_LEVEL, 22, SPECIES_FLEECELYN}"
       ]
     },
     {
@@ -3174,7 +3176,7 @@
       "display_name": "Mantlet",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_AEROMANTA}"
+        "{EVO_LEVEL, 40, SPECIES_AEROMANTA}"
       ]
     },
     {
@@ -5432,7 +5434,7 @@
       "display_name": "Owlume",
       "icon_palette": 2,
       "evolutions": [
-        "{EVO_LEVEL, 26, SPECIES_NOCTOVIS}"
+        "{EVO_LEVEL, 33, SPECIES_NOCTOVIS}"
       ]
     },
     {
@@ -5727,7 +5729,7 @@
       "display_name": "Ribbul",
       "icon_palette": 1,
       "evolutions": [
-        "{EVO_LEVEL, 24, SPECIES_DUNERIB}"
+        "{EVO_LEVEL, 23, SPECIES_DUNERIB}"
       ]
     },
     {
@@ -5906,7 +5908,7 @@
       "display_name": "Rivfin",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_RIVETIDE}"
+        "{EVO_ITEM, ITEM_WATER_STONE, SPECIES_RIVETIDE}"
       ]
     },
     {
@@ -6142,7 +6144,7 @@
       "display_name": "Sonibat",
       "icon_palette": 2,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_ECHOVANE}"
+        "{EVO_LEVEL, 36, SPECIES_ECHOVANE}"
       ]
     },
     {
@@ -6203,7 +6205,7 @@
       "display_name": "Sparkfry",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_VOLTSTREAM}"
+        "{EVO_LEVEL, 39, SPECIES_VOLTSTREAM}"
       ]
     },
     {
@@ -6266,7 +6268,7 @@
       "display_name": "Sporelet",
       "icon_palette": 2,
       "evolutions": [
-        "{EVO_LEVEL, 32, SPECIES_MYCOVOID}"
+        "{EVO_ITEM, ITEM_DUSK_STONE, SPECIES_MYCOVOID}"
       ]
     },
     {
@@ -6382,7 +6384,7 @@
       "display_name": "Stridune",
       "icon_palette": 1,
       "evolutions": [
-        "{EVO_LEVEL, 26, SPECIES_RESONARCH}"
+        "{EVO_LEVEL, 37, SPECIES_RESONARCH}"
       ]
     },
     {
@@ -6833,7 +6835,7 @@
       "display_name": "Tuftseed",
       "icon_palette": 1,
       "evolutions": [
-        "{EVO_LEVEL, 20, SPECIES_WISPOLLEN}"
+        "{EVO_LEVEL, 19, SPECIES_WISPOLLEN}"
       ]
     },
     {
@@ -7020,7 +7022,7 @@
       "display_name": "Viregarde",
       "icon_palette": 2,
       "evolutions": [
-        "{EVO_LEVEL, 39, SPECIES_VIREXAL}"
+        "{EVO_LEVEL, 40, SPECIES_VIREXAL}"
       ]
     },
     {
@@ -7378,7 +7380,7 @@
       "display_name": "Voltraze",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 36, SPECIES_VOLTFLARE}"
+        "{EVO_LEVEL, 39, SPECIES_VOLTFLARE}"
       ]
     },
     {
@@ -7618,7 +7620,7 @@
       "display_name": "Ziptoe",
       "icon_palette": 3,
       "evolutions": [
-        "{EVO_LEVEL, 26, SPECIES_ARCFRILL}"
+        "{EVO_ITEM, ITEM_THUNDER_STONE, SPECIES_ARCFRILL}"
       ]
     },
     {
@@ -10199,6 +10201,115 @@
       "full_display_name": "Eternyx",
       "icon_palette": 2,
       "evolutions": []
+    },
+    {
+      "id": "dregfin",
+      "native_id": "SPECIES_DREGFIN",
+      "ability_requested": "swift swim",
+      "ability_native": "ABILITY_SWIFT_SWIM",
+      "learnset": [
+        [
+          1,
+          "MOVE_SPLASH"
+        ],
+        [
+          15,
+          "MOVE_TACKLE"
+        ],
+        [
+          20,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          25,
+          "MOVE_FLAIL"
+        ]
+      ],
+      "tm": [
+        "MOVE_PROTECT",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE"
+      ],
+      "display_name": "Dregfin",
+      "full_display_name": "Dregfin",
+      "icon_palette": 2,
+      "evolutions": [
+        "{EVO_LEVEL, 30, SPECIES_RIPTITAN}"
+      ]
+    },
+    {
+      "id": "riptitan",
+      "native_id": "SPECIES_RIPTITAN",
+      "ability_requested": "intimidate",
+      "ability_native": "ABILITY_INTIMIDATE",
+      "learnset": [
+        [
+          1,
+          "MOVE_SPLASH"
+        ],
+        [
+          15,
+          "MOVE_TACKLE"
+        ],
+        [
+          20,
+          "MOVE_WATER_GUN"
+        ],
+        [
+          25,
+          "MOVE_FLAIL"
+        ],
+        [
+          30,
+          "MOVE_AQUA_TAIL"
+        ],
+        [
+          34,
+          "MOVE_DRAGON_BREATH"
+        ],
+        [
+          39,
+          "MOVE_CRUNCH"
+        ],
+        [
+          44,
+          "MOVE_DRAGON_DANCE"
+        ],
+        [
+          49,
+          "MOVE_DRAGON_CLAW"
+        ],
+        [
+          54,
+          "MOVE_IRON_HEAD"
+        ],
+        [
+          60,
+          "MOVE_OUTRAGE"
+        ]
+      ],
+      "tm": [
+        "MOVE_AQUA_TAIL",
+        "MOVE_BITE",
+        "MOVE_CRUNCH",
+        "MOVE_DRAGON_BREATH",
+        "MOVE_DRAGON_CLAW",
+        "MOVE_DRAGON_DANCE",
+        "MOVE_DRAGON_TAIL",
+        "MOVE_EARTHQUAKE",
+        "MOVE_ICE_FANG",
+        "MOVE_IRON_HEAD",
+        "MOVE_PROTECT",
+        "MOVE_RAIN_DANCE",
+        "MOVE_REST",
+        "MOVE_SUBSTITUTE",
+        "MOVE_SURF",
+        "MOVE_WATERFALL"
+      ],
+      "display_name": "Riptitan",
+      "full_display_name": "Riptitan",
+      "icon_palette": 3,
+      "evolutions": []
     }
   ],
   "asset_manifest": [
@@ -11705,6 +11816,22 @@
     {
       "path": "fusion_assets/roster155/eternyx/back.png",
       "sha256": "c2f2487c0182089e7a73406303dd28f7b27240992975b52ed08e0b59b0070c40"
+    },
+    {
+      "path": "fusion_assets/roster155/dregfin/front.png",
+      "sha256": "421a152818e44b8287a2a5f6f507b0a0d93230dddd3e24eb90f10874d17c74c4"
+    },
+    {
+      "path": "fusion_assets/roster155/dregfin/back.png",
+      "sha256": "e4460567e56cb352eccd879cf26d324c29d945b4c627457d07617e9c431af7b5"
+    },
+    {
+      "path": "fusion_assets/roster155/riptitan/front.png",
+      "sha256": "e542256da730483a08c002b1fb337f2eb43ba956447483c621d241e2e4a18766"
+    },
+    {
+      "path": "fusion_assets/roster155/riptitan/back.png",
+      "sha256": "b539d5419cb0f5e3d7c02b469f54cab2f5bbf2830bdd32de8001cebff738144f"
     }
   ],
   "stone_mapping": {
