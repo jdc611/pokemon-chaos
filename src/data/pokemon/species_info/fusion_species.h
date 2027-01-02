@@ -322,7 +322,7 @@
         .palette = sFusionPal_PYROCLAST, .shinyPalette = sFusionShinyPal_PYROCLAST, .iconSprite = sFusionIcon_PYROCLAST, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_PYROCLAST, .teachableLearnset = sFusionTeach_PYROCLAST, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MAGMARAUD}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_MAGMARAUD}),
     },
     [SPECIES_MAGMARAUD] = {
         .baseHP = 85, .baseAttack = 125, .baseDefense = 105,
@@ -375,7 +375,7 @@
         .palette = sFusionPal_MURKWISP, .shinyPalette = sFusionShinyPal_MURKWISP, .iconSprite = sFusionIcon_MURKWISP, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MURKWISP, .teachableLearnset = sFusionTeach_MURKWISP, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_SPECTRANTIS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 37, SPECIES_SPECTRANTIS}),
     },
     [SPECIES_SPECTRANTIS] = {
         .baseHP = 75, .baseAttack = 65, .baseDefense = 75,
@@ -428,7 +428,7 @@
         .palette = sFusionPal_FLORAVINE, .shinyPalette = sFusionShinyPal_FLORAVINE, .iconSprite = sFusionIcon_FLORAVINE, .iconPalIndex = 4,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLORAVINE, .teachableLearnset = sFusionTeach_FLORAVINE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_VERDAFROST}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_VERDAFROST}),
     },
     [SPECIES_VERDAFROST] = {
         .baseHP = 105, .baseAttack = 65, .baseDefense = 95,
@@ -463,7 +463,7 @@
         .palette = sFusionPal_SHADELET, .shinyPalette = sFusionShinyPal_SHADELET, .iconSprite = sFusionIcon_SHADELET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SHADELET, .teachableLearnset = sFusionTeach_SHADELET, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_NOCTYRON}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_NOCTYRON}),
     },
     [SPECIES_NOCTYRON] = {
         .baseHP = 65, .baseAttack = 55, .baseDefense = 60,
@@ -481,7 +481,7 @@
         .palette = sFusionPal_NOCTYRON, .shinyPalette = sFusionShinyPal_NOCTYRON, .iconSprite = sFusionIcon_NOCTYRON, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_NOCTYRON, .teachableLearnset = sFusionTeach_NOCTYRON, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_OBLIVYRE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 46, SPECIES_OBLIVYRE}),
     },
     [SPECIES_OBLIVYRE] = {
         .baseHP = 80, .baseAttack = 70, .baseDefense = 80,
@@ -534,7 +534,7 @@
         .palette = sFusionPal_BITRIX, .shinyPalette = sFusionShinyPal_BITRIX, .iconSprite = sFusionIcon_BITRIX, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_BITRIX, .teachableLearnset = sFusionTeach_BITRIX, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_PRISMORPH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_PRISMORPH}),
     },
     [SPECIES_PRISMORPH] = {
         .baseHP = 80, .baseAttack = 75, .baseDefense = 75,
@@ -742,7 +742,7 @@
         .palette = sFusionPal_CHAMIN, .shinyPalette = sFusionShinyPal_CHAMIN, .iconSprite = sFusionIcon_CHAMIN, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHAMIN, .teachableLearnset = sFusionTeach_CHAMIN, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_CHROMANCE}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_DAWN_STONE, SPECIES_CHROMANCE}),
     },
     [SPECIES_CHAOSSAL] = {
         .baseHP = 105, .baseAttack = 125, .baseDefense = 130,
@@ -777,7 +777,7 @@
         .palette = sFusionPal_CHITTER, .shinyPalette = sFusionShinyPal_CHITTER, .iconSprite = sFusionIcon_CHITTER, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CHITTER, .teachableLearnset = sFusionTeach_CHITTER, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 12, SPECIES_STRIDUNE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 14, SPECIES_STRIDUNE}),
     },
     [SPECIES_CHROMANCE] = {
         .baseHP = 75, .baseAttack = 50, .baseDefense = 70,
@@ -829,7 +829,7 @@
         .palette = sFusionPal_CINDROCK, .shinyPalette = sFusionShinyPal_CINDROCK, .iconSprite = sFusionIcon_CINDROCK, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CINDROCK, .teachableLearnset = sFusionTeach_CINDROCK, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_CHAOSSAL}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_FIRE_STONE, SPECIES_CHAOSSAL}),
     },
     [SPECIES_CLAMPOD] = {
         .baseHP = 57, .baseAttack = 75, .baseDefense = 67,
@@ -847,7 +847,7 @@
         .palette = sFusionPal_CLAMPOD, .shinyPalette = sFusionShinyPal_CLAMPOD, .iconSprite = sFusionIcon_CLAMPOD, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CLAMPOD, .teachableLearnset = sFusionTeach_CLAMPOD, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_FERROSTAG}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_FERROSTAG}),
     },
     [SPECIES_CRABLET] = {
         .baseHP = 40, .baseAttack = 55, .baseDefense = 65,
@@ -883,7 +883,7 @@
         .palette = sFusionPal_CRAGKID, .shinyPalette = sFusionShinyPal_CRAGKID, .iconSprite = sFusionIcon_CRAGKID, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_CRAGKID, .teachableLearnset = sFusionTeach_CRAGKID, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RAMMIR}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_RAMMIR}),
     },
     [SPECIES_DRIFTOTTER] = {
         .baseHP = 95, .baseAttack = 60, .baseDefense = 80,
@@ -969,7 +969,7 @@
         .palette = sFusionPal_DUSKCHICK, .shinyPalette = sFusionShinyPal_DUSKCHICK, .iconSprite = sFusionIcon_DUSKCHICK, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_DUSKCHICK, .teachableLearnset = sFusionTeach_DUSKCHICK, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_CARRIONYX}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_CARRIONYX}),
     },
     [SPECIES_ECHORYN] = {
         .baseHP = 85, .baseAttack = 85, .baseDefense = 80,
@@ -1090,7 +1090,7 @@
         .palette = sFusionPal_FLICKERLET, .shinyPalette = sFusionShinyPal_FLICKERLET, .iconSprite = sFusionIcon_FLICKERLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLICKERLET, .teachableLearnset = sFusionTeach_FLICKERLET, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 21, SPECIES_LUMIFLY}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_LUMIFLY}),
     },
     [SPECIES_FLOEPUFF] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
@@ -1108,7 +1108,7 @@
         .palette = sFusionPal_FLOEPUFF, .shinyPalette = sFusionShinyPal_FLOEPUFF, .iconSprite = sFusionIcon_FLOEPUFF, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLOEPUFF, .teachableLearnset = sFusionTeach_FLOEPUFF, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_GLACISEAL}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_ICE_STONE, SPECIES_GLACISEAL}),
     },
     [SPECIES_FLUFFLET] = {
         .baseHP = 75, .baseAttack = 55, .baseDefense = 60,
@@ -1126,7 +1126,7 @@
         .palette = sFusionPal_FLUFFLET, .shinyPalette = sFusionShinyPal_FLUFFLET, .iconSprite = sFusionIcon_FLUFFLET, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_FLUFFLET, .teachableLearnset = sFusionTeach_FLUFFLET, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_SOMNIMBUS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_SOMNIMBUS}),
     },
     [SPECIES_FULGHEIST] = {
         .baseHP = 72, .baseAttack = 80, .baseDefense = 65,
@@ -1161,7 +1161,7 @@
         .palette = sFusionPal_GALECREST, .shinyPalette = sFusionShinyPal_GALECREST, .iconSprite = sFusionIcon_GALECREST, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GALECREST, .teachableLearnset = sFusionTeach_GALECREST, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 34, SPECIES_AEROKICK}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_AEROKICK}),
     },
     [SPECIES_GEMSTING] = {
         .baseHP = 55, .baseAttack = 60, .baseDefense = 70,
@@ -1179,7 +1179,7 @@
         .palette = sFusionPal_GEMSTING, .shinyPalette = sFusionShinyPal_GEMSTING, .iconSprite = sFusionIcon_GEMSTING, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GEMSTING, .teachableLearnset = sFusionTeach_GEMSTING, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VITRISCORP}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_VITRISCORP}),
     },
     [SPECIES_GLACIROX] = {
         .baseHP = 110, .baseAttack = 115, .baseDefense = 90,
@@ -1231,7 +1231,7 @@
         .palette = sFusionPal_GLIMPEBBLE, .shinyPalette = sFusionShinyPal_GLIMPEBBLE, .iconSprite = sFusionIcon_GLIMPEBBLE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_GLIMPEBBLE, .teachableLearnset = sFusionTeach_GLIMPEBBLE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_PRISMAPH}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_MOON_STONE, SPECIES_PRISMAPH}),
     },
     [SPECIES_GORGONUB] = {
         .baseHP = 55, .baseAttack = 60, .baseDefense = 70,
@@ -1318,7 +1318,7 @@
         .palette = sFusionPal_INKWISP, .shinyPalette = sFusionShinyPal_INKWISP, .iconSprite = sFusionIcon_INKWISP, .iconPalIndex = 0,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_INKWISP, .teachableLearnset = sFusionTeach_INKWISP, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_CHROMAPOD}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_CHROMAPOD}),
     },
     [SPECIES_JELLUME] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
@@ -1336,7 +1336,7 @@
         .palette = sFusionPal_JELLUME, .shinyPalette = sFusionShinyPal_JELLUME, .iconSprite = sFusionIcon_JELLUME, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_JELLUME, .teachableLearnset = sFusionTeach_JELLUME, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VENOMELLA}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_VENOMELLA}),
     },
     [SPECIES_KICKLET] = {
         .baseHP = 45, .baseAttack = 65, .baseDefense = 45,
@@ -1354,7 +1354,7 @@
         .palette = sFusionPal_KICKLET, .shinyPalette = sFusionShinyPal_KICKLET, .iconSprite = sFusionIcon_KICKLET, .iconPalIndex = 5,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_KICKLET, .teachableLearnset = sFusionTeach_KICKLET, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_HITMONORRIS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 29, SPECIES_HITMONORRIS}),
     },
     [SPECIES_LAMBELLE] = {
         .baseHP = 50, .baseAttack = 35, .baseDefense = 45,
@@ -1372,7 +1372,7 @@
         .palette = sFusionPal_LAMBELLE, .shinyPalette = sFusionShinyPal_LAMBELLE, .iconSprite = sFusionIcon_LAMBELLE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_LAMBELLE, .teachableLearnset = sFusionTeach_LAMBELLE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_FLEECELYN}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 22, SPECIES_FLEECELYN}),
     },
     [SPECIES_LUMIFLY] = {
         .baseHP = 55, .baseAttack = 45, .baseDefense = 55,
@@ -1425,7 +1425,7 @@
         .palette = sFusionPal_MANTLET, .shinyPalette = sFusionShinyPal_MANTLET, .iconSprite = sFusionIcon_MANTLET, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_MANTLET, .teachableLearnset = sFusionTeach_MANTLET, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_AEROMANTA}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_AEROMANTA}),
     },
     [SPECIES_MEADOWMUNCH] = {
         .baseHP = 75, .baseAttack = 70, .baseDefense = 60,
@@ -2065,7 +2065,7 @@
         .palette = sFusionPal_OWLUME, .shinyPalette = sFusionShinyPal_OWLUME, .iconSprite = sFusionIcon_OWLUME, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_OWLUME, .teachableLearnset = sFusionTeach_OWLUME, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_NOCTOVIS}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 33, SPECIES_NOCTOVIS}),
     },
     [SPECIES_PIPRUFF] = {
         .baseHP = 40, .baseAttack = 45, .baseDefense = 35,
@@ -2152,7 +2152,7 @@
         .palette = sFusionPal_RIBBUL, .shinyPalette = sFusionShinyPal_RIBBUL, .iconSprite = sFusionIcon_RIBBUL, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RIBBUL, .teachableLearnset = sFusionTeach_RIBBUL, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_DUNERIB}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 23, SPECIES_DUNERIB}),
     },
     [SPECIES_RIVETGRUB] = {
         .baseHP = 40, .baseAttack = 45, .baseDefense = 45,
@@ -2205,7 +2205,7 @@
         .palette = sFusionPal_RIVFIN, .shinyPalette = sFusionShinyPal_RIVFIN, .iconSprite = sFusionIcon_RIVFIN, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_RIVFIN, .teachableLearnset = sFusionTeach_RIVFIN, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_RIVETIDE}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_WATER_STONE, SPECIES_RIVETIDE}),
     },
     [SPECIES_SENSARITH] = {
         .baseHP = 95, .baseAttack = 125, .baseDefense = 110,
@@ -2274,7 +2274,7 @@
         .palette = sFusionPal_SONIBAT, .shinyPalette = sFusionShinyPal_SONIBAT, .iconSprite = sFusionIcon_SONIBAT, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SONIBAT, .teachableLearnset = sFusionTeach_SONIBAT, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_ECHOVANE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_ECHOVANE}),
     },
     [SPECIES_SPARKFRY] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
@@ -2292,7 +2292,7 @@
         .palette = sFusionPal_SPARKFRY, .shinyPalette = sFusionShinyPal_SPARKFRY, .iconSprite = sFusionIcon_SPARKFRY, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SPARKFRY, .teachableLearnset = sFusionTeach_SPARKFRY, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_VOLTSTREAM}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_VOLTSTREAM}),
     },
     [SPECIES_SPORELET] = {
         .baseHP = 50, .baseAttack = 45, .baseDefense = 45,
@@ -2310,7 +2310,7 @@
         .palette = sFusionPal_SPORELET, .shinyPalette = sFusionShinyPal_SPORELET, .iconSprite = sFusionIcon_SPORELET, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_SPORELET, .teachableLearnset = sFusionTeach_SPORELET, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 32, SPECIES_MYCOVOID}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUSK_STONE, SPECIES_MYCOVOID}),
     },
     [SPECIES_STEEPIRIT] = {
         .baseHP = 60, .baseAttack = 35, .baseDefense = 65,
@@ -2345,7 +2345,7 @@
         .palette = sFusionPal_STRIDUNE, .shinyPalette = sFusionShinyPal_STRIDUNE, .iconSprite = sFusionIcon_STRIDUNE, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_STRIDUNE, .teachableLearnset = sFusionTeach_STRIDUNE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_RESONARCH}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 37, SPECIES_RESONARCH}),
     },
     [SPECIES_TERRAFROND] = {
         .baseHP = 90, .baseAttack = 110, .baseDefense = 125,
@@ -2467,7 +2467,7 @@
         .palette = sFusionPal_TUFTSEED, .shinyPalette = sFusionShinyPal_TUFTSEED, .iconSprite = sFusionIcon_TUFTSEED, .iconPalIndex = 1,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_TUFTSEED, .teachableLearnset = sFusionTeach_TUFTSEED, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_WISPOLLEN}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 19, SPECIES_WISPOLLEN}),
     },
     [SPECIES_TUSKLET] = {
         .baseHP = 60, .baseAttack = 65, .baseDefense = 55,
@@ -2520,7 +2520,7 @@
         .palette = sFusionPal_VIREGARDE, .shinyPalette = sFusionShinyPal_VIREGARDE, .iconSprite = sFusionIcon_VIREGARDE, .iconPalIndex = 2,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VIREGARDE, .teachableLearnset = sFusionTeach_VIREGARDE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_VIREXAL}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_VIREXAL}),
     },
     [SPECIES_VIREMITE] = {
         .baseHP = 45, .baseAttack = 45, .baseDefense = 65,
@@ -2625,7 +2625,7 @@
         .palette = sFusionPal_VOLTRAZE, .shinyPalette = sFusionShinyPal_VOLTRAZE, .iconSprite = sFusionIcon_VOLTRAZE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_VOLTRAZE, .teachableLearnset = sFusionTeach_VOLTRAZE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_VOLTFLARE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 39, SPECIES_VOLTFLARE}),
     },
     [SPECIES_VOLTSTREAM] = {
         .baseHP = 85, .baseAttack = 78, .baseDefense = 85,
@@ -2694,7 +2694,7 @@
         .palette = sFusionPal_ZIPTOE, .shinyPalette = sFusionShinyPal_ZIPTOE, .iconSprite = sFusionIcon_ZIPTOE, .iconPalIndex = 3,
         FOOTPRINT(QuestionMark) NO_SHADOW
         .levelUpLearnset = sFusionLearn_ZIPTOE, .teachableLearnset = sFusionTeach_ZIPTOE, .eggMoveLearnset = sNoneEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 26, SPECIES_ARCFRILL}),
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_THUNDER_STONE, SPECIES_ARCFRILL}),
     },
     [SPECIES_MAGMAVEX] = {
         .baseHP = 85, .baseAttack = 115, .baseDefense = 120,
